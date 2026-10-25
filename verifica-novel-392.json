@@ -1,0 +1,57 @@
+{
+  "revision": 392,
+  "chapter_pairs": 40,
+  "continuous_readings_match": true,
+  "first_two_arcs_wiki_texts_unchanged": true,
+  "it_words": 78117,
+  "en_words": 80583,
+  "it_min": 1835,
+  "it_max": 2189,
+  "en_min": 1847,
+  "en_max": 2290,
+  "protected_files_checked": 894,
+  "source_hashes_checked": 3630,
+  "errors": [],
+  "editorial": {
+    "scope": "Tutti40capitoli79–118 ITEN",
+    "method": "Revisione completa dopo auditED015; lettura e riscrittura di scene e raccordi, confronto bilingue; controlli tecnici distinti dal giudizio letterario.",
+    "resolved": [
+      "Glosse difensive ripetute",
+      "POV e ruoli impropri in inglese",
+      "Originali/copie/disegni/supporti",
+      "Sequenza uscita deposito",
+      "Raccordo medico: rapporto dettato aEdith",
+      "Steadyhand presentato, non già noto adAlexander",
+      "Campione restituito entro8 del18",
+      "Distinzione105/114/117 e sviluppo concreto della barella",
+      "IngleseUS",
+      "Tutti80manoscritti revisionati e tutti40capitoli mantenuti"
+    ],
+    "limits": "Pronto alla pubblicazione dopo verifiche; non garanzia di perfezione assoluta. Campagna e novel autonome."
+  },
+  "style_signals": {
+    "IT": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    },
+    "EN": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    }
+  },
+  "wiki_articles": 1954,
+  "html_files_checked": 5587,
+  "local_links_checked": 169645,
+  "local_link_errors": 0,
+  "current_editions": {
+    "arc1": "EDIZIONE_012",
+    "arc2": "EDIZIONE_014",
+    "arc3": "EDIZIONE_016"
+  },
+  "current_novel_chapters": 118,
+  "novel_campaign_independent": true,
+  "new_arc3_written": true,
+  "zip_created": false,
+  "push_performed": false,
+  "publication_pending_user_push": true
+}
