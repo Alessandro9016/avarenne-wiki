@@ -30383,8 +30383,8 @@
       "group": "Novel — secondo arco 389",
       "url": "66658b0b3496be11.html",
       "raw": "fonti/66658b0b3496be11.md",
-      "sha256": "b1caf398b7d58ec2def5be54770c8f1fe4018ddbf3b8464f697ccc1e91ffa4df",
-      "bytes": 11341
+      "sha256": "02e667a4c8af94d3599c78d554d9235d8ea405fe687e8d37e952a7a784f78a04",
+      "bytes": 11543
     },
     {
       "source": "NOVEL/01_Bibbia_narrativa.md",
@@ -30392,8 +30392,8 @@
       "group": "Novel — secondo arco 389",
       "url": "e810145c9e3d046d.html",
       "raw": "fonti/e810145c9e3d046d.md",
-      "sha256": "09d6b46ae19b4c36de1dd88c2582c367a08cc37ba2b5977c895c251e3eadc2e2",
-      "bytes": 11222
+      "sha256": "ecdc461d3b36e5bec0c44fbd3308edf7ad7c967ca96aead4c85cfdb7271596ba",
+      "bytes": 11424
     },
     {
       "source": "NOVEL/EDIZIONE_013/LEGGIMI.md",
@@ -31240,6 +31240,807 @@
       "raw": "fonti/2fea931d21665569.csv",
       "sha256": "2ea3388c9e88d0a15a140d86da904e9bbc54607a00d8a1bf2031fba8ce306923",
       "bytes": 1479
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/079_i-conti-dei-vivi.md",
+      "title": "079 i-conti-dei-vivi",
+      "group": "Novel — terzo arco391",
+      "url": "f9641124b89d0f0c.html",
+      "raw": "fonti/f9641124b89d0f0c.md",
+      "sha256": "1415e066e438a675628cce416b3bdad95768709e97d4e8e781e5df8adc1358a1",
+      "bytes": 12897
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/079_the-accounts-of-the-living.md",
+      "title": "079 the-accounts-of-the-living",
+      "group": "Novel — terzo arco391",
+      "url": "dff3d18bb11ccf1e.html",
+      "raw": "fonti/dff3d18bb11ccf1e.md",
+      "sha256": "90bb946e2b98bc78140ce2caae320805afa8d89d0026f5993fee50abd22e14c7",
+      "bytes": 12228
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/080_le-finestre-di-casa.md",
+      "title": "080 le-finestre-di-casa",
+      "group": "Novel — terzo arco391",
+      "url": "b994b3bf120954da.html",
+      "raw": "fonti/b994b3bf120954da.md",
+      "sha256": "caae458dad54067fdaaa6eec9622154da18b101598e527d28f8ec0b545dbf352",
+      "bytes": 12729
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/080_the-windows-at-home.md",
+      "title": "080 the-windows-at-home",
+      "group": "Novel — terzo arco391",
+      "url": "4691218ae50e58c3.html",
+      "raw": "fonti/4691218ae50e58c3.md",
+      "sha256": "2cad8846d501eacf921c98b53208f3b5964b75916deeb91655557f933bd5b0f5",
+      "bytes": 12190
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/081_cio-che-viaggia-al-caldo.md",
+      "title": "081 cio-che-viaggia-al-caldo",
+      "group": "Novel — terzo arco391",
+      "url": "d3c3ca74d2bc89bf.html",
+      "raw": "fonti/d3c3ca74d2bc89bf.md",
+      "sha256": "fb6771c77b7627cbf5ab11c3284335dddaabae86f10c1216901b2f03762c041c",
+      "bytes": 12705
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/081_what-travels-warm.md",
+      "title": "081 what-travels-warm",
+      "group": "Novel — terzo arco391",
+      "url": "6c6effe2e2960b5f.html",
+      "raw": "fonti/6c6effe2e2960b5f.md",
+      "sha256": "263d14a6131903e754b88fadb6597fccaa18e4f91a93f77e2f20a9836aea42ef",
+      "bytes": 11920
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/082_il-ferro-sotto-la-lingua.md",
+      "title": "082 il-ferro-sotto-la-lingua",
+      "group": "Novel — terzo arco391",
+      "url": "968ad8fa449925ec.html",
+      "raw": "fonti/968ad8fa449925ec.md",
+      "sha256": "2971573c3e82299dfd99242cee4f600622056fd7596413ef7aca559006955656",
+      "bytes": 12085
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/082_iron-beneath-the-tongue.md",
+      "title": "082 iron-beneath-the-tongue",
+      "group": "Novel — terzo arco391",
+      "url": "8009bd4879ce30cd.html",
+      "raw": "fonti/8009bd4879ce30cd.md",
+      "sha256": "699b31c66199be6b989ce225350a2550e264f24735a7db02982ea2d814231105",
+      "bytes": 11689
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/083_la-carrozza-vuota-davanti.md",
+      "title": "083 la-carrozza-vuota-davanti",
+      "group": "Novel — terzo arco391",
+      "url": "ee4b73de39931fee.html",
+      "raw": "fonti/ee4b73de39931fee.md",
+      "sha256": "02f0607665344fd66bd3e74ec39caee50a017fe4984686e4194f8af53237f089",
+      "bytes": 11702
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/083_the-carriage-ahead.md",
+      "title": "083 the-carriage-ahead",
+      "group": "Novel — terzo arco391",
+      "url": "304c738c8ba14959.html",
+      "raw": "fonti/304c738c8ba14959.md",
+      "sha256": "41c23a0fe1367b1e1f915ea559cc6c848a8e499f600eddff3f29efc26edbabd2",
+      "bytes": 10760
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/084_la-prova-della-caduta.md",
+      "title": "084 la-prova-della-caduta",
+      "group": "Novel — terzo arco391",
+      "url": "6d2d3986577dc1fa.html",
+      "raw": "fonti/6d2d3986577dc1fa.md",
+      "sha256": "b28aa0a86337a6d345af2be753f8f0d783b8164f94ad10384ddd5754b6bf852b",
+      "bytes": 11681
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/084_the-falling-test.md",
+      "title": "084 the-falling-test",
+      "group": "Novel — terzo arco391",
+      "url": "046a230fa800c58c.html",
+      "raw": "fonti/046a230fa800c58c.md",
+      "sha256": "97a5a5caa4b784f373b5b0f018083cb7b0e9467c58984195214650cb0322064d",
+      "bytes": 11084
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/085_una-ferita-ordinaria.md",
+      "title": "085 una-ferita-ordinaria",
+      "group": "Novel — terzo arco391",
+      "url": "da062e1331aee494.html",
+      "raw": "fonti/da062e1331aee494.md",
+      "sha256": "b518fd370728d7b94e17c623ab8fd0cdc474589642c322f55ab8dc5199aa2fcc",
+      "bytes": 13088
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/085_an-ordinary-wound.md",
+      "title": "085 an-ordinary-wound",
+      "group": "Novel — terzo arco391",
+      "url": "cd169670a6714b44.html",
+      "raw": "fonti/cd169670a6714b44.md",
+      "sha256": "46584a568d05df2ca4228856a750b3145d4be97fe94c7f8e6d63a3754c03f03b",
+      "bytes": 12154
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/086_la-mano-senza-nome.md",
+      "title": "086 la-mano-senza-nome",
+      "group": "Novel — terzo arco391",
+      "url": "87a3bd5a5bf80bd6.html",
+      "raw": "fonti/87a3bd5a5bf80bd6.md",
+      "sha256": "a2c12c83d72296b64f6e8f120f7745668d071a5baa1a0d3156a84e59f7ca14a0",
+      "bytes": 13261
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/086_the-nameless-hand.md",
+      "title": "086 the-nameless-hand",
+      "group": "Novel — terzo arco391",
+      "url": "7f0440d0023c9160.html",
+      "raw": "fonti/7f0440d0023c9160.md",
+      "sha256": "03cb493c3028248f0110153a8f68d294c33c080c8c41dad0f1b47222f9e169b5",
+      "bytes": 12372
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/087_una-maschera-non-basta.md",
+      "title": "087 una-maschera-non-basta",
+      "group": "Novel — terzo arco391",
+      "url": "56b4230211363dca.html",
+      "raw": "fonti/56b4230211363dca.md",
+      "sha256": "1c9ae2cd3bbf52af5c7067fa50f59edecedb492a0f4273827d1226e33a410cdd",
+      "bytes": 12540
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/087_a-mask-is-not-enough.md",
+      "title": "087 a-mask-is-not-enough",
+      "group": "Novel — terzo arco391",
+      "url": "2958b481ee934995.html",
+      "raw": "fonti/2958b481ee934995.md",
+      "sha256": "e1cb7e88dd65eb222d10a6b057f57ce866caaf56ffa4231467aa4caf181912b5",
+      "bytes": 11539
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/088_il-primo-ospite.md",
+      "title": "088 il-primo-ospite",
+      "group": "Novel — terzo arco391",
+      "url": "60fec230b51f7f91.html",
+      "raw": "fonti/60fec230b51f7f91.md",
+      "sha256": "46fb22852a5e5ad9eb3743af44b606d1a9a20ede638d5d8629c245944843968c",
+      "bytes": 12262
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/088_the-first-guest.md",
+      "title": "088 the-first-guest",
+      "group": "Novel — terzo arco391",
+      "url": "4c7671d5971fcf7c.html",
+      "raw": "fonti/4c7671d5971fcf7c.md",
+      "sha256": "17dc0e1703e46804e154c493c7134e7ce4f98be88c8c8a984a58b96913229d7d",
+      "bytes": 11526
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/089_quello-che-un-nome-compra.md",
+      "title": "089 quello-che-un-nome-compra",
+      "group": "Novel — terzo arco391",
+      "url": "fa1e51eb6dfb9a3e.html",
+      "raw": "fonti/fa1e51eb6dfb9a3e.md",
+      "sha256": "231a7790b7dee41291440030c5a9e5c1dbc95b0e411326cc24b6f54a4a74355b",
+      "bytes": 12346
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/089_what-a-name-buys.md",
+      "title": "089 what-a-name-buys",
+      "group": "Novel — terzo arco391",
+      "url": "28bead096811a051.html",
+      "raw": "fonti/28bead096811a051.md",
+      "sha256": "baa80205aa8b3298686405f291f2c584ee8c523d3ea92f62f6a8b74cabb3e6a4",
+      "bytes": 11488
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/090_la-strada-del-ritorno.md",
+      "title": "090 la-strada-del-ritorno",
+      "group": "Novel — terzo arco391",
+      "url": "278e2e910731197e.html",
+      "raw": "fonti/278e2e910731197e.md",
+      "sha256": "780788339c34118d5cde8982c4b03134c17618492855fa3c202e3101b39d1907",
+      "bytes": 12004
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/090_the-way-back.md",
+      "title": "090 the-way-back",
+      "group": "Novel — terzo arco391",
+      "url": "8c3dcda13c4ce555.html",
+      "raw": "fonti/8c3dcda13c4ce555.md",
+      "sha256": "95a3dce7370b24957b2f5a791cebd62ce497704b7d1820274c6f06ee397effae",
+      "bytes": 10947
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/091_il-prezzo-scritto-altrove.md",
+      "title": "091 il-prezzo-scritto-altrove",
+      "group": "Novel — terzo arco391",
+      "url": "227decec3dfcae30.html",
+      "raw": "fonti/227decec3dfcae30.md",
+      "sha256": "a30126c133f7e438a4cfe8f83ef8311876144a16486626da0f595afb174902c0",
+      "bytes": 11771
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/091_the-price-written-elsewhere.md",
+      "title": "091 the-price-written-elsewhere",
+      "group": "Novel — terzo arco391",
+      "url": "02f4df80bd6d2e17.html",
+      "raw": "fonti/02f4df80bd6d2e17.md",
+      "sha256": "c80a6f1d5880776e36dc9bdb795be0575f5ebdede2d00ddaa0ff18e22ca4fb35",
+      "bytes": 11553
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/092_il-posto-lasciato-libero.md",
+      "title": "092 il-posto-lasciato-libero",
+      "group": "Novel — terzo arco391",
+      "url": "2cc82fdfd8a7bc70.html",
+      "raw": "fonti/2cc82fdfd8a7bc70.md",
+      "sha256": "7d545b39b14b6117de797d199933a1dabbcb03c92d5f7c3583356dfbde99f6b5",
+      "bytes": 12103
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/092_the-place-left-empty.md",
+      "title": "092 the-place-left-empty",
+      "group": "Novel — terzo arco391",
+      "url": "b12a970590e4afaf.html",
+      "raw": "fonti/b12a970590e4afaf.md",
+      "sha256": "abe4284c9dab634f6204e9533078caa10c33b77934e09741bcd843ed3b8cb587",
+      "bytes": 11548
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/093_le-tavole-restituite.md",
+      "title": "093 le-tavole-restituite",
+      "group": "Novel — terzo arco391",
+      "url": "336e6da24f007763.html",
+      "raw": "fonti/336e6da24f007763.md",
+      "sha256": "2fd47513c4a7a84778873a8eb902cc27ce75cf75f221d29f9cda098477e6229b",
+      "bytes": 11815
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/093_the-returned-drawings.md",
+      "title": "093 the-returned-drawings",
+      "group": "Novel — terzo arco391",
+      "url": "e3f65188b7d0ce02.html",
+      "raw": "fonti/e3f65188b7d0ce02.md",
+      "sha256": "1ddad86e4d19ac5425ff7fddc2759db360f508c3c6d81442caecc0d39a706b54",
+      "bytes": 11289
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/094_le-scarpe-sulla-ghiaia.md",
+      "title": "094 le-scarpe-sulla-ghiaia",
+      "group": "Novel — terzo arco391",
+      "url": "5ca8a7b075a4a744.html",
+      "raw": "fonti/5ca8a7b075a4a744.md",
+      "sha256": "8ea743ed46ca3fad33a5b4329209a89004294c8a60043879c1fe0234c3ab43d2",
+      "bytes": 11956
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/094_shoes-on-the-gravel.md",
+      "title": "094 shoes-on-the-gravel",
+      "group": "Novel — terzo arco391",
+      "url": "f13b469c04291db5.html",
+      "raw": "fonti/f13b469c04291db5.md",
+      "sha256": "1046a395924546067cbf59c140bd8f50fef589631e0811580367600a4bdc5749",
+      "bytes": 11387
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/095_il-banco-dei-resi.md",
+      "title": "095 il-banco-dei-resi",
+      "group": "Novel — terzo arco391",
+      "url": "9d7fdf9a6dac4b09.html",
+      "raw": "fonti/9d7fdf9a6dac4b09.md",
+      "sha256": "8e5080c9a300229d376b3d5627a3f6b9d79ce944d28e7b84aea0ef2842506008",
+      "bytes": 11800
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/095_the-returns-counter.md",
+      "title": "095 the-returns-counter",
+      "group": "Novel — terzo arco391",
+      "url": "83fda773582acf9c.html",
+      "raw": "fonti/83fda773582acf9c.md",
+      "sha256": "70705287bd1c2dc42e52cd2609ebf603238081247179ff28d66afb7781eaccd8",
+      "bytes": 11081
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/096_chi-porta-il-giornale.md",
+      "title": "096 chi-porta-il-giornale",
+      "group": "Novel — terzo arco391",
+      "url": "95f125297eb07f26.html",
+      "raw": "fonti/95f125297eb07f26.md",
+      "sha256": "bdd82a43b7a6febc7d01b260d1749877a23d299518cd50f2c29ffededf9b96b2",
+      "bytes": 12376
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/096_the-woman-with-the-papers.md",
+      "title": "096 the-woman-with-the-papers",
+      "group": "Novel — terzo arco391",
+      "url": "7a6a8766b3692e56.html",
+      "raw": "fonti/7a6a8766b3692e56.md",
+      "sha256": "efc51f75e6fbc5e760deb8b3bbf661eb29d4a001c74ab08c09ab315e8553c924",
+      "bytes": 11547
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/097_il-lato-cieco.md",
+      "title": "097 il-lato-cieco",
+      "group": "Novel — terzo arco391",
+      "url": "651ecb05df4a8a7b.html",
+      "raw": "fonti/651ecb05df4a8a7b.md",
+      "sha256": "18ad60d37fabeb76d1c5facba95f6216b054743b526cde60682fa629233d0576",
+      "bytes": 11806
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/097_the-blind-side.md",
+      "title": "097 the-blind-side",
+      "group": "Novel — terzo arco391",
+      "url": "77645ce20a4dbcff.html",
+      "raw": "fonti/77645ce20a4dbcff.md",
+      "sha256": "d86adb3d5b2cd7a1459be1e71c3ff1255b1fe2414292eb46844034119c94e93a",
+      "bytes": 11105
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/098_un-apertura-abbastanza-grande.md",
+      "title": "098 un-apertura-abbastanza-grande",
+      "group": "Novel — terzo arco391",
+      "url": "72eea816f69bc2f9.html",
+      "raw": "fonti/72eea816f69bc2f9.md",
+      "sha256": "b400ddec396dbe82c1f771c4f0e1d86f049ab76d693cd83eef31ea673754126a",
+      "bytes": 11445
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/098_an-opening-wide-enough.md",
+      "title": "098 an-opening-wide-enough",
+      "group": "Novel — terzo arco391",
+      "url": "0643d841bb51844a.html",
+      "raw": "fonti/0643d841bb51844a.md",
+      "sha256": "46c35b77ca841222ea069cba816b0cd11c8dca1513e8e9f76d67d55274dd187f",
+      "bytes": 10610
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/099_la-mano-del-maestro.md",
+      "title": "099 la-mano-del-maestro",
+      "group": "Novel — terzo arco391",
+      "url": "daf243efbbfa6502.html",
+      "raw": "fonti/daf243efbbfa6502.md",
+      "sha256": "0a27d6631e55247ed219aa608f691120e650cb50a3c638594006b70ac8ee09f9",
+      "bytes": 11597
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/099_the-master-s-hand.md",
+      "title": "099 the-master-s-hand",
+      "group": "Novel — terzo arco391",
+      "url": "64a2ab0bf9bd8d12.html",
+      "raw": "fonti/64a2ab0bf9bd8d12.md",
+      "sha256": "9df6eabf40d6331d12687740564b2c2d8961e1ee22190231f20e3ac7780b76cd",
+      "bytes": 10696
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/100_il-messaggio-che-arriva.md",
+      "title": "100 il-messaggio-che-arriva",
+      "group": "Novel — terzo arco391",
+      "url": "6262e4727e280b59.html",
+      "raw": "fonti/6262e4727e280b59.md",
+      "sha256": "6e59a03e410e37990f79092a9cdae6a2fb763f9e3bc3573cb9439c82458f501d",
+      "bytes": 11896
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/100_the-message-that-arrives.md",
+      "title": "100 the-message-that-arrives",
+      "group": "Novel — terzo arco391",
+      "url": "07f4b4c259ed5d3f.html",
+      "raw": "fonti/07f4b4c259ed5d3f.md",
+      "sha256": "0141fd001a1ed7a6adb44f6706fdb6a945cedb2984f8d4b2938376cd09cb9d43",
+      "bytes": 11059
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/101_il-pezzo-autentico.md",
+      "title": "101 il-pezzo-autentico",
+      "group": "Novel — terzo arco391",
+      "url": "cab6c4233fc1e83f.html",
+      "raw": "fonti/cab6c4233fc1e83f.md",
+      "sha256": "406de114cf17b77543cd4ef38f96892aa5ea438028ffa1dd1a25243e94e705ca",
+      "bytes": 11609
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/101_the-genuine-piece.md",
+      "title": "101 the-genuine-piece",
+      "group": "Novel — terzo arco391",
+      "url": "72a6d38a473757ce.html",
+      "raw": "fonti/72a6d38a473757ce.md",
+      "sha256": "669154d7a31e9b34310d35064d945082de63ff750a382f56375ab43160a30dec",
+      "bytes": 10491
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/102_le-dita-riaperte.md",
+      "title": "102 le-dita-riaperte",
+      "group": "Novel — terzo arco391",
+      "url": "b6b7fa22a633df22.html",
+      "raw": "fonti/b6b7fa22a633df22.md",
+      "sha256": "61a0749b09dd9977e5948b433d1b1de018f9b2d607be1e8ff724564f511b7726",
+      "bytes": 11612
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/102_fingers-open-again.md",
+      "title": "102 fingers-open-again",
+      "group": "Novel — terzo arco391",
+      "url": "9fceec22d18d366c.html",
+      "raw": "fonti/9fceec22d18d366c.md",
+      "sha256": "750345401abed1366ac823ed9f7ed5c19b21172fb701afd48a01ffb258a78a43",
+      "bytes": 11321
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/103_quello-che-e-stato-preso.md",
+      "title": "103 quello-che-e-stato-preso",
+      "group": "Novel — terzo arco391",
+      "url": "0260e88ecd7e6981.html",
+      "raw": "fonti/0260e88ecd7e6981.md",
+      "sha256": "d1376f8e0ab03abb94cc47c0124a29d428c1d1b53433b694a56b3a5e7eb0df4c",
+      "bytes": 11643
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/103_what-was-taken.md",
+      "title": "103 what-was-taken",
+      "group": "Novel — terzo arco391",
+      "url": "5cd015ec7da72fdb.html",
+      "raw": "fonti/5cd015ec7da72fdb.md",
+      "sha256": "f9a11c65ff5d9cde8e4f2ad3a1e7c5fe86affa0e0da6a02590817e16262079b4",
+      "bytes": 11294
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/104_la-lettera-di-aurelie.md",
+      "title": "104 la-lettera-di-aurelie",
+      "group": "Novel — terzo arco391",
+      "url": "a9613ed5c3027dae.html",
+      "raw": "fonti/a9613ed5c3027dae.md",
+      "sha256": "792246b849825b18e8a0ae644fc0a9883815672e2ba795247a4ea4e958a44e4b",
+      "bytes": 12092
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/104_aurelies-letter.md",
+      "title": "104 aurelies-letter",
+      "group": "Novel — terzo arco391",
+      "url": "ba4eda966985577d.html",
+      "raw": "fonti/ba4eda966985577d.md",
+      "sha256": "9107fa2bfa5afe0995d082c1632c522bae8a07508a53b59e54e37f6182816757",
+      "bytes": 11365
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/105_il-peso-di-una-chiamata.md",
+      "title": "105 il-peso-di-una-chiamata",
+      "group": "Novel — terzo arco391",
+      "url": "b650f57ac66ec092.html",
+      "raw": "fonti/b650f57ac66ec092.md",
+      "sha256": "a1e2b5932f54853a8d0def3d109bd91553f85c513ea477517b5bab154a7eeba3",
+      "bytes": 11281
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/105_the-weight-of-a-call.md",
+      "title": "105 the-weight-of-a-call",
+      "group": "Novel — terzo arco391",
+      "url": "be77111de3c45b97.html",
+      "raw": "fonti/be77111de3c45b97.md",
+      "sha256": "c76e88e61f0a6adf0223643d4eae8131505d2e2ed52d0a16faff70fee938d32d",
+      "bytes": 10805
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/106_il-tavolo-da-trasporto.md",
+      "title": "106 il-tavolo-da-trasporto",
+      "group": "Novel — terzo arco391",
+      "url": "520752ce97b51808.html",
+      "raw": "fonti/520752ce97b51808.md",
+      "sha256": "b6b955be9e25b6d2ea522c436dab1620eedde9594e3c8a1c5d15ebbb0e0867fa",
+      "bytes": 11617
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/106_the-carrying-frame.md",
+      "title": "106 the-carrying-frame",
+      "group": "Novel — terzo arco391",
+      "url": "7433134bf95d1e5b.html",
+      "raw": "fonti/7433134bf95d1e5b.md",
+      "sha256": "57c8465e10009f74b45191883f4fbd2a95c11e747158f3107ac2f4a48223fec3",
+      "bytes": 11260
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/107_la-cosa-fatta-intera.md",
+      "title": "107 la-cosa-fatta-intera",
+      "group": "Novel — terzo arco391",
+      "url": "a9cd0d6569f831de.html",
+      "raw": "fonti/a9cd0d6569f831de.md",
+      "sha256": "9aa181944453559db9e2005ebd8ac04b2e97e3566cabe6f8c947078b3b72f35f",
+      "bytes": 12233
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/107_a-thing-made-whole.md",
+      "title": "107 a-thing-made-whole",
+      "group": "Novel — terzo arco391",
+      "url": "bff6063dd2675a68.html",
+      "raw": "fonti/bff6063dd2675a68.md",
+      "sha256": "097969a7cc04385dd34ad0d232ce12918e9697cf3b4e8874688179f2745b6035",
+      "bytes": 11636
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/108_il-quarto-assenso.md",
+      "title": "108 il-quarto-assenso",
+      "group": "Novel — terzo arco391",
+      "url": "26e86ebfad0be8dd.html",
+      "raw": "fonti/26e86ebfad0be8dd.md",
+      "sha256": "0eaa1c2e7d1215ca12b9ed9a33859c68c75fd477157e337ac6a19e19ce85c8d3",
+      "bytes": 11442
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/108_the-fourth-assent.md",
+      "title": "108 the-fourth-assent",
+      "group": "Novel — terzo arco391",
+      "url": "a5d2b2c322f38ca1.html",
+      "raw": "fonti/a5d2b2c322f38ca1.md",
+      "sha256": "4c1bc432c9e3fa0622d469654079cc3ba504571e410542b335b6d4aca0b002ea",
+      "bytes": 10821
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/109_la-chiave-di-casa.md",
+      "title": "109 la-chiave-di-casa",
+      "group": "Novel — terzo arco391",
+      "url": "d54d51f5144faca7.html",
+      "raw": "fonti/d54d51f5144faca7.md",
+      "sha256": "43deb69bba8a9353a1a1b7f72987fc2d7cc37b1d10062334f30c733024701e42",
+      "bytes": 11599
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/109_the-house-key.md",
+      "title": "109 the-house-key",
+      "group": "Novel — terzo arco391",
+      "url": "bd885f10a9ec4cb1.html",
+      "raw": "fonti/bd885f10a9ec4cb1.md",
+      "sha256": "eb7365fe504c3ef61ddb559239400a0fea117ae6c7a27ecf15e2152abe8c9d6f",
+      "bytes": 10871
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/110_una-mano-ferma.md",
+      "title": "110 una-mano-ferma",
+      "group": "Novel — terzo arco391",
+      "url": "b2d2da263abaa0d5.html",
+      "raw": "fonti/b2d2da263abaa0d5.md",
+      "sha256": "8c02bff092d1d21eba3048de5eb2b1a88145b472fd124efa1d695912f89edb2f",
+      "bytes": 11499
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/110_a-steady-hand.md",
+      "title": "110 a-steady-hand",
+      "group": "Novel — terzo arco391",
+      "url": "fdee38309ea94cbd.html",
+      "raw": "fonti/fdee38309ea94cbd.md",
+      "sha256": "83341707dae556d912a7cb09d5ca84e37207ba66f1241f916d9a0a2f2456ab2a",
+      "bytes": 10802
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/111_hearth.md",
+      "title": "111 hearth",
+      "group": "Novel — terzo arco391",
+      "url": "d676b659d0b761d0.html",
+      "raw": "fonti/d676b659d0b761d0.md",
+      "sha256": "f4f625fae594c9f81150309a3a29131f6eb6bb79f07e621d833af9a1c4e7f919",
+      "bytes": 12002
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/111_hearth.md",
+      "title": "111 hearth",
+      "group": "Novel — terzo arco391",
+      "url": "37afb73b7a8f5e19.html",
+      "raw": "fonti/37afb73b7a8f5e19.md",
+      "sha256": "0539cf0764104916f43459ed5301715470e0262e5ac718c817f7d59b03062ec2",
+      "bytes": 11003
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/112_il-vuoto-fra-le-sedie.md",
+      "title": "112 il-vuoto-fra-le-sedie",
+      "group": "Novel — terzo arco391",
+      "url": "e77e6e21238ae951.html",
+      "raw": "fonti/e77e6e21238ae951.md",
+      "sha256": "b1ab374867e05cee35f53d94081296a4d4c1fe7cb3dcdebe7ac4618dace1588c",
+      "bytes": 11890
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/112_the-space-between-chairs.md",
+      "title": "112 the-space-between-chairs",
+      "group": "Novel — terzo arco391",
+      "url": "f150498866bd5b5c.html",
+      "raw": "fonti/f150498866bd5b5c.md",
+      "sha256": "b03687d9601263e81612dbcd337a20d409680b3f38eede1cfab49750921c7324",
+      "bytes": 11122
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/113_il-credito-rimasto.md",
+      "title": "113 il-credito-rimasto",
+      "group": "Novel — terzo arco391",
+      "url": "aa1db066c0cdb817.html",
+      "raw": "fonti/aa1db066c0cdb817.md",
+      "sha256": "2507bd4d4ae1d7064a5397cfcf5e4342f44886848919a87d224b80fc2067e9e5",
+      "bytes": 11945
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/113_the-remaining-debt.md",
+      "title": "113 the-remaining-debt",
+      "group": "Novel — terzo arco391",
+      "url": "e028239147513668.html",
+      "raw": "fonti/e028239147513668.md",
+      "sha256": "4529c6fb13d1fe77238eeeee2bf478871ac50e77a03e4007be19537efa9f2c8c",
+      "bytes": 11193
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/114_otto-corone.md",
+      "title": "114 otto-corone",
+      "group": "Novel — terzo arco391",
+      "url": "8cc4ec6d6b25fcc2.html",
+      "raw": "fonti/8cc4ec6d6b25fcc2.md",
+      "sha256": "c97ed00f998503fb51fd781bf24c2a50d49130eddc21a76890d677186c31e23a",
+      "bytes": 11874
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/114_eight-crowns.md",
+      "title": "114 eight-crowns",
+      "group": "Novel — terzo arco391",
+      "url": "118451e7b154a65b.html",
+      "raw": "fonti/118451e7b154a65b.md",
+      "sha256": "e21af2c4dbc8d0bbd1ddd6d3fefd8f94848ba6c502b51a1765b7688a263b33cb",
+      "bytes": 11461
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/115_lultima-corsa-del-giornale.md",
+      "title": "115 lultima-corsa-del-giornale",
+      "group": "Novel — terzo arco391",
+      "url": "e71b463766b8efe1.html",
+      "raw": "fonti/e71b463766b8efe1.md",
+      "sha256": "23b187bc87d01f2f90d281c54e4e4675d013b1e289487b6e735261b6a8abb162",
+      "bytes": 11686
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/115_the-last-newspaper-round.md",
+      "title": "115 the-last-newspaper-round",
+      "group": "Novel — terzo arco391",
+      "url": "a90a3c12ba05d4c4.html",
+      "raw": "fonti/a90a3c12ba05d4c4.md",
+      "sha256": "ce9054e642d51d45cc10a440a56c3453894ed3e80014e767008dce977edfa986",
+      "bytes": 11149
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/116_il-ritorno-promesso.md",
+      "title": "116 il-ritorno-promesso",
+      "group": "Novel — terzo arco391",
+      "url": "b5ee9238955df472.html",
+      "raw": "fonti/b5ee9238955df472.md",
+      "sha256": "4908f994a1abf027c0fa526ca6f924befadcb70c8e93f683fd330e36b3942af2",
+      "bytes": 11928
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/116_the-promised-return.md",
+      "title": "116 the-promised-return",
+      "group": "Novel — terzo arco391",
+      "url": "1306aa895e997d42.html",
+      "raw": "fonti/1306aa895e997d42.md",
+      "sha256": "d250ac84d88a1852102a4e16a9252799781f347c951f1ffe90c4e428d9813ca4",
+      "bytes": 11283
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/117_le-due-strade.md",
+      "title": "117 le-due-strade",
+      "group": "Novel — terzo arco391",
+      "url": "0799265217b29f56.html",
+      "raw": "fonti/0799265217b29f56.md",
+      "sha256": "c54e93e7d069bbab62dac1594340cfdf221c1778cce17c4f6e6945cc4c037a5a",
+      "bytes": 11626
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/117_the-two-roads.md",
+      "title": "117 the-two-roads",
+      "group": "Novel — terzo arco391",
+      "url": "242626d8514af724.html",
+      "raw": "fonti/242626d8514af724.md",
+      "sha256": "8532286800f797582527d50b48b37f45f99010bc97bff39a99f56033c6b992a9",
+      "bytes": 10909
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/IT/Volume_01/118_quattro-sedie.md",
+      "title": "118 quattro-sedie",
+      "group": "Novel — terzo arco391",
+      "url": "76486b74208c2c08.html",
+      "raw": "fonti/76486b74208c2c08.md",
+      "sha256": "f2e91bbacf983f3f4063765c2b293bbbfdc349af94670115c9d591dfe6439a42",
+      "bytes": 11641
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/EN/Volume_01/118_four-chairs.md",
+      "title": "118 four-chairs",
+      "group": "Novel — terzo arco391",
+      "url": "929f1d652bb02b49.html",
+      "raw": "fonti/929f1d652bb02b49.md",
+      "sha256": "73acf3b49740ccb3bdbbabf7cb79e65680d75396745379d8fb1e02b842f640c7",
+      "bytes": 10930
+    },
+    {
+      "source": "CANONE_VIGENTE/Continuita_letteraria_391.json",
+      "title": "Continuita letteraria 391",
+      "group": "Novel — terzo arco391",
+      "url": "a1d1a7ca7350cfc1.html",
+      "raw": "fonti/a1d1a7ca7350cfc1.json",
+      "sha256": "d049b4c493b2eeff213ca98335b5828e7b88af63bb596736c73d6b324a080602",
+      "bytes": 407734
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/MANIFEST_NOVEL_015.json",
+      "title": "MANIFEST NOVEL 015",
+      "group": "Novel — terzo arco391",
+      "url": "55b6280159f732c8.html",
+      "raw": "fonti/55b6280159f732c8.json",
+      "sha256": "6e1897eef334a907dbd8816659614eb409f80a4a0e8b1baf8c221203ef48737d",
+      "bytes": 27795
+    },
+    {
+      "source": "391_Registro_di_precedenza.md",
+      "title": "391 Registro di precedenza",
+      "group": "Novel — terzo arco391",
+      "url": "eedb30dd8519c43b.html",
+      "raw": "fonti/eedb30dd8519c43b.md",
+      "sha256": "cb12d9786620930ec303f84f5f1583e11359dcf362b36416c00d7d550ade4094",
+      "bytes": 538
+    },
+    {
+      "source": "RISERVATO_391_Revisione_narrativa_arco03.md",
+      "title": "RISERVATO 391 Revisione narrativa arco03",
+      "group": "Novel — terzo arco391",
+      "url": "1e25c767e070544e.html",
+      "raw": "fonti/1e25c767e070544e.md",
+      "sha256": "8849c8e333ea1216ff18e6c7456dacb9114f0736e230cc32dd234e6c0fbf136e",
+      "bytes": 561
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/LEGGIMI.md",
+      "title": "LEGGIMI",
+      "group": "Novel — terzo arco391",
+      "url": "a0c6bc6653012b9f.html",
+      "raw": "fonti/a0c6bc6653012b9f.md",
+      "sha256": "6bc1ed39e98b282687d5e18fddc01d7d877c2d11d601dadc3ab531864946e362",
+      "bytes": 276
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/LETTURA_Arco_03_IT.md",
+      "title": "LETTURA Arco 03 IT",
+      "group": "Novel — terzo arco391",
+      "url": "d23f8333dbf77a26.html",
+      "raw": "fonti/d23f8333dbf77a26.md",
+      "sha256": "86648a51eb31bbf3ebc0c0be3dd313cb207a3051e2ffd363f53ce40f1f3959ea",
+      "bytes": 477439
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/LETTURA_Arco_03_EN.md",
+      "title": "LETTURA Arco 03 EN",
+      "group": "Novel — terzo arco391",
+      "url": "f739ef089e3ee971.html",
+      "raw": "fonti/f739ef089e3ee971.md",
+      "sha256": "b35db687d69b56d071893c6d5565d4be7a7c0ad1e1a3d3c54f335be3d6fb616d",
+      "bytes": 449843
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/PUBBLICAZIONE/IT/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — terzo arco391",
+      "url": "a60eaedf16edd9ff.html",
+      "raw": "fonti/a60eaedf16edd9ff.csv",
+      "sha256": "175b4beeb5cc7b67bc33e040d1f83ecffcfa0de77e77cabf6c91c55b89c70165",
+      "bytes": 1552
+    },
+    {
+      "source": "NOVEL/EDIZIONE_015/PUBBLICAZIONE/EN/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — terzo arco391",
+      "url": "46ae38e1731e05ce.html",
+      "raw": "fonti/46ae38e1731e05ce.csv",
+      "sha256": "6719760ec82997e66aa8b4cf20d77fa93274f9401ccdc970a52c8429ac427fcb",
+      "bytes": 1482
     }
   ],
   "precedence": "REGISTRO_PRECEDENZA_328.txt",
@@ -31253,7 +32054,7 @@
   "practical_faq_revision": "349",
   "operational_revision": "350",
   "current_topic_register": "350_Fonti_vigenti_per_argomento.md",
-  "current_revision": 390,
+  "current_revision": 391,
   "revision_373_scope": "Culti, legalità locale e pratiche biologiche; nessuna modifica delle progressioni.",
   "revision_374_scope": "Consolidamento, 24 rapporti, 48 reti, culture, fede, scene e risposta alle crisi. Progressioni e fatti protetti invariati.",
   "revision_376_scope": "Rappresentazione e applicazioni dell’orrore generativo, intimità aliena e scala ambientale e divina; nessuna progressione modificata.",
@@ -31264,9 +32065,9 @@
   "revision_381_scope": "Trentotto capitoli IT/EN; aggiornamenti letterari distinti dalla campagna.",
   "revision_382_scope": "58 capitoli, testo integrale italiano nella wiki e Biblioteca; secondo arco concluso, continuità della campagna distinta.",
   "revision_383_scope": "78 testi italiani integrali; terzo arco concluso, campagna distinta.",
-  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_390.json",
-  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014",
-  "current_novel_precedence_source": "390_Registro_di_precedenza.md",
+  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_391.json",
+  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED015",
+  "current_novel_precedence_source": "391_Registro_di_precedenza.md",
   "revision_384_scope": "Ricomposizione in 25 capitoli, superata e conservata solo come archivio.",
   "revision_385_scope": "Primo arco italiano ampliato e revisionato, 38 capitoli separati. Inglese da riallineare; archi 2 e 3 non revisionati. Nessun accorpamento.",
   "english_novel_revision_385": false,

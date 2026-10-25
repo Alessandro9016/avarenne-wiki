@@ -1,0 +1,65 @@
+{
+  "revision": 391,
+  "chapter_pairs": 40,
+  "continuous_readings_match": true,
+  "first_two_arcs_wiki_texts_unchanged": true,
+  "it_words": 76030,
+  "en_words": 78353,
+  "it_min": 1823,
+  "it_max": 2098,
+  "en_min": 1811,
+  "en_max": 2120,
+  "protected_files_checked": 726,
+  "source_hashes_checked": 3540,
+  "errors": [],
+  "editorial": {
+    "revision": 391,
+    "scope": "40 capitoli79–118 IT/EN",
+    "method": "Stesura parallela coordinata e raccordo centrale. Otto capitoli originariamente delcoordinatore più finale118; rilettura centrale di scene e verifiche specifiche, confronto incrociato93/104/114/117.",
+    "checks": {
+      "calendar": "11–21giugno,viaggi23kmordinari;22/23futuri",
+      "healing": "12minoriferite,16rigenerazioneveraRuy;nessunrangoaggiunto",
+      "membership": "18adesioneHearth,19primaRoomSix;4membri,12sedie",
+      "resources": "6+2=8coroneintatte,Hinge1;campagnaautonoma",
+      "documents": "originaliIlian14,falso15,autentico16;geometriarubata15riappare118",
+      "knowledge": "Alexnononnisciente;Sybillecontrattovenditaignoto;nemiciignoranoRoomSixOriginEdran",
+      "powers": "IRestaI,gravitazioneRuyIInonTempest;Ruincontatto,nienteavataraggiunti",
+      "civil": "Etienne21,Celine14noncoetanei;Aurelie20fidanzatapoliticanonamoreassegnato;letteralunga16nonanticipata",
+      "bilingual": "80testiintegrali,paragrafiallineati;verificatesteradimemoriaeidentitànoncalcoabbreviato"
+    },
+    "corrections": [
+      "Eliminate glosse ripetitive sui limiti a favore di interazione concreta.",
+      "Chiarita conoscenzaMemoryInscriptiongiàvista81 prima86.",
+      "CorrettoEtienneadulto e ricordoEdran nonprovenienteTerramoderna.",
+      "Corretto117riferimentospazialenondestinazionepinopertrasferimento;nuovafili eraappresadaeroisolamente118."
+    ],
+    "limits": "Nessun revisore umano indipendente; controlli quantitativi e tecnici non certificano perfezioneletteraria.",
+    "zip_created": false,
+    "push_performed": false
+  },
+  "style_signals": {
+    "IT": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    },
+    "EN": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    }
+  },
+  "wiki_articles": 1950,
+  "html_files_checked": 5493,
+  "local_links_checked": 169045,
+  "local_link_errors": 0,
+  "current_editions": {
+    "arc1": "EDIZIONE_012",
+    "arc2": "EDIZIONE_014",
+    "arc3": "EDIZIONE_015"
+  },
+  "current_novel_chapters": 118,
+  "novel_campaign_independent": true,
+  "new_arc3_written": true,
+  "zip_created": false,
+  "push_performed": false,
+  "publication_pending_user_push": true
+}

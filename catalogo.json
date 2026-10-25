@@ -108,7 +108,7 @@
     "title": "Adrien Veyne",
     "kind": "Personaggi",
     "url": "cast-124-adrien-veyne.html",
-    "bytes": 24726,
+    "bytes": 27053,
     "image_count": 2
   },
   {
@@ -164,7 +164,7 @@
     "title": "Albin Sere",
     "kind": "Personaggi",
     "url": "cast-069-albin-sere.html",
-    "bytes": 22998,
+    "bytes": 24103,
     "image_count": 2
   },
   {
@@ -204,7 +204,7 @@
     "title": "Alexander Valcienne",
     "kind": "Personaggi",
     "url": "cast-001-alexander-valcienne.html",
-    "bytes": 108486,
+    "bytes": 117200,
     "image_count": 7
   },
   {
@@ -881,10 +881,10 @@
   },
   {
     "id": "NOVEL-ARC-03",
-    "title": "Arco 3 — The Fourth Chair: da scrivere",
+    "title": "Arco3 — The Fourth Chair",
     "kind": "Archi della novel",
     "url": "novel-arco-03-the-fourth-chair.html",
-    "bytes": 6547,
+    "bytes": 14402,
     "image_count": 0
   },
   {
@@ -1204,7 +1204,7 @@
     "title": "Aurelie Belcour",
     "kind": "Personaggi",
     "url": "cast-464-aurelie-belcour.html",
-    "bytes": 14506,
+    "bytes": 16447,
     "image_count": 4
   },
   {
@@ -1284,7 +1284,7 @@
     "title": "AVARENNE — Complete novel chapters in English",
     "kind": "Opera",
     "url": "novel-en.html",
-    "bytes": 22466,
+    "bytes": 30312,
     "image_count": 0
   },
   {
@@ -1292,7 +1292,7 @@
     "title": "AVARENNE — La novel integrale, italiano e inglese",
     "kind": "Opera",
     "url": "novel.html",
-    "bytes": 22674,
+    "bytes": 30318,
     "image_count": 0
   },
   {
@@ -1349,6 +1349,22 @@
     "kind": "Testo integrale della novel",
     "url": "novel-ed014-arco02-reading-en.html",
     "bytes": 490563,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-READING-ED015-IT",
+    "title": "AVARENNE — Terzo arco integrale in italiano",
+    "kind": "Testo integrale della novel",
+    "url": "novel-ed015-arco03-lettura.html",
+    "bytes": 514494,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-READING-ED015-EN",
+    "title": "AVARENNE — Third arc in English",
+    "kind": "Testo integrale della novel",
+    "url": "novel-ed015-arco03-reading-en.html",
+    "bytes": 485564,
     "image_count": 0
   },
   {
@@ -2904,11 +2920,163 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V01-C100",
+    "title": "Capitolo 100 — Il messaggio che arriva",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-100.html",
+    "bytes": 19561,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C101",
+    "title": "Capitolo 101 — Il pezzo autentico",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-101.html",
+    "bytes": 19221,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C102",
+    "title": "Capitolo 102 — Le dita riaperte",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-102.html",
+    "bytes": 19229,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C103",
+    "title": "Capitolo 103 — Quello che è stato preso",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-103.html",
+    "bytes": 19345,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C104",
+    "title": "Capitolo 104 — La lettera di Aurelie",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-104.html",
+    "bytes": 19654,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C105",
+    "title": "Capitolo 105 — Il peso di una chiamata",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-105.html",
+    "bytes": 18893,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C106",
+    "title": "Capitolo 106 — Il tavolo da trasporto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-106.html",
+    "bytes": 19224,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C107",
+    "title": "Capitolo 107 — La cosa fatta intera",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-107.html",
+    "bytes": 19850,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C108",
+    "title": "Capitolo 108 — Il quarto assenso",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-108.html",
+    "bytes": 18989,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C109",
+    "title": "Capitolo 109 — La chiave di casa",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-109.html",
+    "bytes": 19131,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C011",
     "title": "Capitolo 11 — I segni sul pavimento",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-capitolo-011.html",
     "bytes": 19948,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C110",
+    "title": "Capitolo 110 — Una mano ferma",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-110.html",
+    "bytes": 19091,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C111",
+    "title": "Capitolo 111 — Hearth",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-111.html",
+    "bytes": 19524,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C112",
+    "title": "Capitolo 112 — Il vuoto fra le sedie",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-112.html",
+    "bytes": 19432,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C113",
+    "title": "Capitolo 113 — Il credito rimasto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-113.html",
+    "bytes": 19547,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C114",
+    "title": "Capitolo 114 — Otto corone",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-114.html",
+    "bytes": 19606,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C115",
+    "title": "Capitolo 115 — L’ultima corsa del giornale",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-115.html",
+    "bytes": 19393,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C116",
+    "title": "Capitolo 116 — Il ritorno promesso",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-116.html",
+    "bytes": 19565,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C117",
+    "title": "Capitolo 117 — Le due strade",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-117.html",
+    "bytes": 19313,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C118",
+    "title": "Capitolo 118 — Quattro sedie",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-118.html",
+    "bytes": 19146,
     "image_count": 0
   },
   {
@@ -3492,7 +3660,15 @@
     "title": "Capitolo 78 — Il prezzo di un miracolo",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-capitolo-078.html",
-    "bytes": 19532,
+    "bytes": 19702,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C079",
+    "title": "Capitolo 79 — I conti dei vivi",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-079.html",
+    "bytes": 20590,
     "image_count": 0
   },
   {
@@ -3504,11 +3680,171 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V01-C080",
+    "title": "Capitolo 80 — Le finestre di casa",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-080.html",
+    "bytes": 20332,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C081",
+    "title": "Capitolo 81 — Ciò che viaggia al caldo",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-081.html",
+    "bytes": 20453,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C082",
+    "title": "Capitolo 82 — Il ferro sotto la lingua",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-082.html",
+    "bytes": 19793,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C083",
+    "title": "Capitolo 83 — La carrozza vuota davanti",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-083.html",
+    "bytes": 19355,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C084",
+    "title": "Capitolo 84 — La prova della caduta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-084.html",
+    "bytes": 19329,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C085",
+    "title": "Capitolo 85 — Una ferita ordinaria",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-085.html",
+    "bytes": 20801,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C086",
+    "title": "Capitolo 86 — La mano senza nome",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-086.html",
+    "bytes": 20944,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C087",
+    "title": "Capitolo 87 — Una maschera non basta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-087.html",
+    "bytes": 20223,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C088",
+    "title": "Capitolo 88 — Il primo ospite",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-088.html",
+    "bytes": 19920,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C089",
+    "title": "Capitolo 89 — Quello che un nome compra",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-089.html",
+    "bytes": 20054,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C009",
     "title": "Capitolo 9 — Il biglietto del dono",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-capitolo-009.html",
     "bytes": 19767,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C090",
+    "title": "Capitolo 90 — La strada del ritorno",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-090.html",
+    "bytes": 19657,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C091",
+    "title": "Capitolo 91 — Il prezzo scritto altrove",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-091.html",
+    "bytes": 19424,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C092",
+    "title": "Capitolo 92 — Il posto lasciato libero",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-092.html",
+    "bytes": 19686,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C093",
+    "title": "Capitolo 93 — Le tavole restituite",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-093.html",
+    "bytes": 19583,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C094",
+    "title": "Capitolo 94 — Le scarpe sulla ghiaia",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-094.html",
+    "bytes": 19524,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C095",
+    "title": "Capitolo 95 — Il banco dei resi",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-095.html",
+    "bytes": 19438,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C096",
+    "title": "Capitolo 96 — Chi porta il giornale",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-096.html",
+    "bytes": 20059,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C097",
+    "title": "Capitolo 97 — Il lato cieco",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-097.html",
+    "bytes": 19364,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C098",
+    "title": "Capitolo 98 — Un'apertura abbastanza grande",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-098.html",
+    "bytes": 19118,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C099",
+    "title": "Capitolo 99 — La mano del maestro",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-capitolo-099.html",
+    "bytes": 19177,
     "image_count": 0
   },
   {
@@ -3652,7 +3988,7 @@
     "title": "Celine Valcienne",
     "kind": "Personaggi",
     "url": "cast-003-celine-valcienne.html",
-    "bytes": 32511,
+    "bytes": 35052,
     "image_count": 4
   },
   {
@@ -3736,11 +4072,163 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V01-C100-EN",
+    "title": "Chapter 100 — The Message That Arrives",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-100-en.html",
+    "bytes": 18829,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C101-EN",
+    "title": "Chapter 101 — The Genuine Piece",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-101-en.html",
+    "bytes": 18008,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C102-EN",
+    "title": "Chapter 102 — Fingers Open Again",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-102-en.html",
+    "bytes": 18893,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C103-EN",
+    "title": "Chapter 103 — What Was Taken",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-103-en.html",
+    "bytes": 18826,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C104-EN",
+    "title": "Chapter 104 — Aurelie’s Letter",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-104-en.html",
+    "bytes": 18907,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C105-EN",
+    "title": "Chapter 105 — The Weight of a Call",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-105-en.html",
+    "bytes": 18447,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C106-EN",
+    "title": "Chapter 106 — The Carrying Frame",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-106-en.html",
+    "bytes": 18787,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C107-EN",
+    "title": "Chapter 107 — A Thing Made Whole",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-107-en.html",
+    "bytes": 19228,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C108-EN",
+    "title": "Chapter 108 — The Fourth Assent",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-108-en.html",
+    "bytes": 18493,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C109-EN",
+    "title": "Chapter 109 — The House Key",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-109-en.html",
+    "bytes": 18353,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C011-EN",
     "title": "Chapter 11 — Marks on the Floor",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-chapter-011-en.html",
     "bytes": 19262,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C110-EN",
+    "title": "Chapter 110 — A Steady Hand",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-110-en.html",
+    "bytes": 18239,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C111-EN",
+    "title": "Chapter 111 — Hearth",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-111-en.html",
+    "bytes": 18480,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C112-EN",
+    "title": "Chapter 112 — The Space Between Chairs",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-112-en.html",
+    "bytes": 18759,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C113-EN",
+    "title": "Chapter 113 — The Remaining Debt",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-113-en.html",
+    "bytes": 18775,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C114-EN",
+    "title": "Chapter 114 — Eight Crowns",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-114-en.html",
+    "bytes": 19173,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C115-EN",
+    "title": "Chapter 115 — The Last Newspaper Round",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-115-en.html",
+    "bytes": 18781,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C116-EN",
+    "title": "Chapter 116 — The Promised Return",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-116-en.html",
+    "bytes": 18840,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C117-EN",
+    "title": "Chapter 117 — The Two Roads",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-117-en.html",
+    "bytes": 18636,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C118-EN",
+    "title": "Chapter 118 — Four Chairs",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-118-en.html",
+    "bytes": 18386,
     "image_count": 0
   },
   {
@@ -4324,7 +4812,15 @@
     "title": "Chapter 78 — The Price of a Miracle",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-chapter-078-en.html",
-    "bytes": 18752,
+    "bytes": 18926,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C079-EN",
+    "title": "Chapter 79 — The Accounts of the Living",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-079-en.html",
+    "bytes": 19926,
     "image_count": 0
   },
   {
@@ -4336,11 +4832,171 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V01-C080-EN",
+    "title": "Chapter 80 — The Windows at Home",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-080-en.html",
+    "bytes": 19818,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C081-EN",
+    "title": "Chapter 81 — What Travels Warm",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-081-en.html",
+    "bytes": 19498,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C082-EN",
+    "title": "Chapter 82 — Iron Beneath the Tongue",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-082-en.html",
+    "bytes": 19422,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C083-EN",
+    "title": "Chapter 83 — The Carriage Ahead",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-083-en.html",
+    "bytes": 18353,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C084-EN",
+    "title": "Chapter 84 — The Falling Test",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-084-en.html",
+    "bytes": 18712,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C085-EN",
+    "title": "Chapter 85 — An Ordinary Wound",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-085-en.html",
+    "bytes": 19807,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C086-EN",
+    "title": "Chapter 86 — The Nameless Hand",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-086-en.html",
+    "bytes": 19960,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C087-EN",
+    "title": "Chapter 87 — A Mask Is Not Enough",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-087-en.html",
+    "bytes": 19187,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C088-EN",
+    "title": "Chapter 88 — The First Guest",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-088-en.html",
+    "bytes": 19149,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C089-EN",
+    "title": "Chapter 89 — What a Name Buys",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-089-en.html",
+    "bytes": 19231,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C009-EN",
     "title": "Chapter 9 — The Note with the Gift",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-chapter-009-en.html",
     "bytes": 19091,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C090-EN",
+    "title": "Chapter 90 — The Way Back",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-090-en.html",
+    "bytes": 18630,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C091-EN",
+    "title": "Chapter 91 — The Price Written Elsewhere",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-091-en.html",
+    "bytes": 19171,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C092-EN",
+    "title": "Chapter 92 — The Place Left Empty",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-092-en.html",
+    "bytes": 19131,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C093-EN",
+    "title": "Chapter 93 — The Returned Drawings",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-093-en.html",
+    "bytes": 18947,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C094-EN",
+    "title": "Chapter 94 — Shoes on the Gravel",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-094-en.html",
+    "bytes": 18880,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C095-EN",
+    "title": "Chapter 95 — The Returns Counter",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-095-en.html",
+    "bytes": 18644,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C096-EN",
+    "title": "Chapter 96 — The Woman with the Papers",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-096-en.html",
+    "bytes": 19230,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C097-EN",
+    "title": "Chapter 97 — The Blind Side",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-097-en.html",
+    "bytes": 18588,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C098-EN",
+    "title": "Chapter 98 — An Opening Wide Enough",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-098-en.html",
+    "bytes": 18108,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V01-C099-EN",
+    "title": "Chapter 99 — The Master's Hand",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-01-chapter-099-en.html",
+    "bytes": 18231,
     "image_count": 0
   },
   {
@@ -4936,6 +5592,14 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-CHRONOLOGY-391",
+    "title": "Cronologia del terzo arco —391",
+    "kind": "Cronologia della novel",
+    "url": "novel-cronologia-391.html",
+    "bytes": 36356,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-CHRONOLOGY-15",
     "title": "Cronologia della novel — capitoli 1–15",
     "kind": "Cronologia della novel",
@@ -4972,7 +5636,7 @@
     "title": "Cronologia della novel — capitoli 1–58",
     "kind": "Cronologia della novel",
     "url": "novel-cronologia-capitoli-1-58.html",
-    "bytes": 45956,
+    "bytes": 46352,
     "image_count": 0
   },
   {
@@ -4980,7 +5644,7 @@
     "title": "Cronologia della novel — capitoli 1–78",
     "kind": "Cronologia della novel",
     "url": "novel-cronologia-capitoli-1-78.html",
-    "bytes": 56482,
+    "bytes": 56878,
     "image_count": 0
   },
   {
@@ -5636,7 +6300,7 @@
     "title": "Edith Torrel",
     "kind": "Personaggi",
     "url": "cast-127-edith-torrel.html",
-    "bytes": 32150,
+    "bytes": 37937,
     "image_count": 4
   },
   {
@@ -5964,7 +6628,7 @@
     "title": "Elias Veyne",
     "kind": "Personaggi",
     "url": "elias-veyne.html",
-    "bytes": 78141,
+    "bytes": 89642,
     "image_count": 7
   },
   {
@@ -6284,7 +6948,7 @@
     "title": "Etienne Ravelle",
     "kind": "Personaggi",
     "url": "cast-470-etienne-ravelle.html",
-    "bytes": 18798,
+    "bytes": 19800,
     "image_count": 4
   },
   {
@@ -6748,7 +7412,7 @@
     "title": "Guida decisionale del Narratore",
     "kind": "Consultazione",
     "url": "guida-decisionale-narratore.html",
-    "bytes": 13161,
+    "bytes": 13140,
     "image_count": 0
   },
   {
@@ -7204,7 +7868,7 @@
     "title": "Ilian Uren",
     "kind": "Personaggi",
     "url": "cast-194-ilian-uren.html",
-    "bytes": 27089,
+    "bytes": 32271,
     "image_count": 2
   },
   {
@@ -7260,7 +7924,7 @@
     "title": "Indice generale A–Z",
     "kind": "Indici",
     "url": "indice-generale.html",
-    "bytes": 183368,
+    "bytes": 193234,
     "image_count": 0
   },
   {
@@ -7324,7 +7988,7 @@
     "title": "Informazioni sulla wiki",
     "kind": "Enciclopedia",
     "url": "informazioni.html",
-    "bytes": 8951,
+    "bytes": 8930,
     "image_count": 0
   },
   {
@@ -7932,7 +8596,7 @@
     "title": "La novel — dettagli, fonti e precedenza",
     "kind": "Opera",
     "url": "novel-dettagli-e-fonti.html",
-    "bytes": 7046,
+    "bytes": 6877,
     "image_count": 0
   },
   {
@@ -8212,7 +8876,7 @@
     "title": "Lise Veyne",
     "kind": "Personaggi",
     "url": "cast-126-lise-veyne.html",
-    "bytes": 24717,
+    "bytes": 26599,
     "image_count": 2
   },
   {
@@ -8220,7 +8884,7 @@
     "title": "Livia Varn",
     "kind": "Personaggi",
     "url": "cast-032-livia-varn.html",
-    "bytes": 43440,
+    "bytes": 50872,
     "image_count": 5
   },
   {
@@ -8380,7 +9044,7 @@
     "title": "L’opera",
     "kind": "Indici tematici",
     "url": "opera.html",
-    "bytes": 27541,
+    "bytes": 27520,
     "image_count": 48
   },
   {
@@ -8404,7 +9068,7 @@
     "title": "Mael Vaur",
     "kind": "Personaggi",
     "url": "cast-474-mael-vaur.html",
-    "bytes": 27952,
+    "bytes": 29288,
     "image_count": 2
   },
   {
@@ -8548,7 +9212,7 @@
     "title": "Marcel Ruy",
     "kind": "Personaggi",
     "url": "cast-031-marcel-ruy.html",
-    "bytes": 53213,
+    "bytes": 59490,
     "image_count": 4
   },
   {
@@ -8668,7 +9332,7 @@
     "title": "Martin Lethorne",
     "kind": "Personaggi",
     "url": "cast-461-martin-lethorne.html",
-    "bytes": 29715,
+    "bytes": 31420,
     "image_count": 2
   },
   {
@@ -8756,7 +9420,7 @@
     "title": "Maurice Verr",
     "kind": "Personaggi",
     "url": "cast-104-maurice-verr.html",
-    "bytes": 26561,
+    "bytes": 28285,
     "image_count": 2
   },
   {
@@ -8964,7 +9628,7 @@
     "title": "Mirel Osta",
     "kind": "Personaggi",
     "url": "cast-005-mirel-osta.html",
-    "bytes": 28358,
+    "bytes": 29273,
     "image_count": 4
   },
   {
@@ -9436,7 +10100,7 @@
     "title": "Noemi Darel",
     "kind": "Personaggi",
     "url": "cast-130-noemi-darel.html",
-    "bytes": 28077,
+    "bytes": 28718,
     "image_count": 2
   },
   {
@@ -9924,7 +10588,7 @@
     "title": "Pagina principale",
     "kind": "Enciclopedia",
     "url": "index.html",
-    "bytes": 24220,
+    "bytes": 24199,
     "image_count": 33
   },
   {
@@ -10068,7 +10732,7 @@
     "title": "Personaggi",
     "kind": "Indici tematici",
     "url": "personaggi.html",
-    "bytes": 216131,
+    "bytes": 216110,
     "image_count": 330
   },
   {
@@ -10252,7 +10916,7 @@
     "title": "Protocollo operativo del Narratore",
     "kind": "Consegna",
     "url": "protocollo-narratore.html",
-    "bytes": 34798,
+    "bytes": 34777,
     "image_count": 0
   },
   {
@@ -10956,7 +11620,7 @@
     "title": "Sabine Varel",
     "kind": "Personaggi",
     "url": "cast-089-sabine-varel.html",
-    "bytes": 19417,
+    "bytes": 20745,
     "image_count": 2
   },
   {
@@ -11180,7 +11844,7 @@
     "title": "Secondo arco — revisione 389",
     "kind": "Opera",
     "url": "novel-revisione-389.html",
-    "bytes": 11547,
+    "bytes": 11940,
     "image_count": 0
   },
   {
@@ -11188,7 +11852,7 @@
     "title": "Secondo arco — revisione 390",
     "kind": "Opera",
     "url": "novel-revisione-390.html",
-    "bytes": 11601,
+    "bytes": 11994,
     "image_count": 0
   },
   {
@@ -11796,7 +12460,7 @@
     "title": "Sybille Kest",
     "kind": "Personaggi",
     "url": "cast-475-sybille-kest.html",
-    "bytes": 24359,
+    "bytes": 25400,
     "image_count": 2
   },
   {
@@ -12020,7 +12684,7 @@
     "title": "Teren Holt",
     "kind": "Personaggi",
     "url": "cast-070-teren-holt.html",
-    "bytes": 33601,
+    "bytes": 40303,
     "image_count": 2
   },
   {
@@ -12038,6 +12702,14 @@
     "url": "loc-047-teru.html",
     "bytes": 11235,
     "image_count": 2
+  },
+  {
+    "id": "NOVEL-REVISION-391",
+    "title": "Terzo arco — revisione391",
+    "kind": "Opera",
+    "url": "novel-revisione-391.html",
+    "bytes": 11078,
+    "image_count": 0
   },
   {
     "id": "LOC-038",
@@ -14188,7 +14860,7 @@
     "title": "Varek Lureth",
     "kind": "Personaggi",
     "url": "cast-200-varek-lureth.html",
-    "bytes": 18441,
+    "bytes": 20784,
     "image_count": 0
   },
   {
@@ -14676,7 +15348,7 @@
     "title": "Xenia Helren",
     "kind": "Personaggi",
     "url": "cast-193-xenia-helren.html",
-    "bytes": 19577,
+    "bytes": 22089,
     "image_count": 2
   },
   {
@@ -14812,7 +15484,7 @@
     "title": "Yselle Valcienne",
     "kind": "Personaggi",
     "url": "cast-004-yselle-valcienne.html",
-    "bytes": 41698,
+    "bytes": 46955,
     "image_count": 4
   },
   {
