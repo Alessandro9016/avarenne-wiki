@@ -1,0 +1,62 @@
+{
+  "revision": 393,
+  "chapter_pairs": 40,
+  "continuous_readings_match": true,
+  "first_118_chapters_wiki_texts_unchanged": true,
+  "it_words": 76152,
+  "en_words": 79027,
+  "it_min": 1831,
+  "it_max": 2046,
+  "en_min": 1822,
+  "en_max": 2149,
+  "protected_files_checked": 662,
+  "source_hashes_checked": 3720,
+  "errors": [],
+  "editorial": {
+    "revision": 393,
+    "scope": "Quarto arco, capitoli 119–158 in italiano e inglese.",
+    "method": [
+      "Regia comune basata sulla continuità dei primi 118 capitoli e sulle schede dei poteri.",
+      "Stesura integrale in blocchi coordinati, con confronto IT/EN e revisione dei rispettivi autori.",
+      "Letture indipendenti dei capitoli 119–125 in inglese, dei capitoli finali 155–158 in entrambe le lingue e dei raccordi operativi.",
+      "Verifica editoriale dei capitoli 131–139 e dei raccordi 130–131, 139–143, 154–155.",
+      "Controlli separati di lunghezza, corrispondenza delle versioni, protezione delle edizioni precedenti e integrità dei collegamenti."
+    ],
+    "corrections": [
+      "Rimossi ricordi di un sequestro non avvenuto il 10 giugno: l’episodio riguardava coercizione e recupero dei documenti.",
+      "Controistruzione di Scroll sul supporto originale al posto di trasferimenti di conservazione appartenenti ad Archive.",
+      "Ruin mantiene il contatto fisico; Astrolabe I non controlla direzioni gravitazionali né trasferisce persone.",
+      "Precisati custodia dei documenti, percorso di evacuazione, condizioni dei feriti e guarigioni.",
+      "Corrette attribuzioni di genere, pronomi, oggetti e tempi di consegna della corrispondenza.",
+      "Nessuna Fonte II già acquisita né avanzamento automatico di Elias; incontri futuri distinti dagli eventi avvenuti."
+    ],
+    "protected": "Primi 118 capitoli e fonti protette invariati; la continuità della campagna resta autonoma.",
+    "limits": "La revisione editoriale non è una garanzia di perfezione assoluta né una valutazione del mercato. Il volume I prosegue dopo il quarto arco."
+  },
+  "style_signals": {
+    "IT": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    },
+    "EN": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    }
+  },
+  "wiki_articles": 2042,
+  "html_files_checked": 5765,
+  "local_links_checked": 175755,
+  "local_link_errors": 0,
+  "current_editions": {
+    "arc1": "EDIZIONE_012",
+    "arc2": "EDIZIONE_014",
+    "arc3": "EDIZIONE_016",
+    "arc4": "EDIZIONE_017"
+  },
+  "current_novel_chapters": 158,
+  "novel_campaign_independent": true,
+  "new_arc4_written": true,
+  "zip_created": false,
+  "push_performed": false,
+  "publication_pending_user_push": true
+}
