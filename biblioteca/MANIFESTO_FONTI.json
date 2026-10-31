@@ -30383,7 +30383,7 @@
       "group": "Novel — secondo arco 389",
       "url": "66658b0b3496be11.html",
       "raw": "fonti/66658b0b3496be11.md",
-      "sha256": "b817aee53e3c54ca90446ad17d174a6c5a6bb08dc25a73cac21af6a0498c0a3a",
+      "sha256": "2427549d1c36fb0de491461e6ba594445a75649496ee0d52a8176caf568a6a0e",
       "bytes": 11549
     },
     {
@@ -30392,7 +30392,7 @@
       "group": "Novel — secondo arco 389",
       "url": "e810145c9e3d046d.html",
       "raw": "fonti/e810145c9e3d046d.md",
-      "sha256": "53b8a6743cb6f9e60639fdef085789e567d17ee5a9f5d72fbbf0bf8d6f81c42c",
+      "sha256": "247d08a9d295dae79091e23f2d139d57cc7f99ade3da27cc7615640001137ecc",
       "bytes": 11430
     },
     {
@@ -33661,6 +33661,825 @@
       "raw": "fonti/829b2a7656033d58.csv",
       "sha256": "b29e49a8627dd70ee6198fd2e39d22400855882374cc16e97f814a85bb741c8e",
       "bytes": 1627
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/119_la-strada-ancora-bianca.md",
+      "title": "119 la-strada-ancora-bianca",
+      "group": "Novel — quarto arco 394",
+      "url": "15932c6d52f967fa.html",
+      "raw": "fonti/15932c6d52f967fa.md",
+      "sha256": "66415cabbf0f7962233c09fc0f1c31b6d7c3200c6d4a6965315fa3f33d2a08ac",
+      "bytes": 12253
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/119_the-unmapped-road.md",
+      "title": "119 the-unmapped-road",
+      "group": "Novel — quarto arco 394",
+      "url": "8c817b0f6faca0c2.html",
+      "raw": "fonti/8c817b0f6faca0c2.md",
+      "sha256": "0d406d97d93cf5d698ba1fd676b452bc54de8f95cdb2cfc49eee794d98e0f265",
+      "bytes": 11662
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/120_il-quarto-nome-sulla-busta.md",
+      "title": "120 il-quarto-nome-sulla-busta",
+      "group": "Novel — quarto arco 394",
+      "url": "17ec64f2d67b88bb.html",
+      "raw": "fonti/17ec64f2d67b88bb.md",
+      "sha256": "598a1c12f1e67c67dc4fc0a538ecf7617ad5cb969faf5e8be9b16264d4722f51",
+      "bytes": 12318
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/120_the-fourth-name-on-the-envelope.md",
+      "title": "120 the-fourth-name-on-the-envelope",
+      "group": "Novel — quarto arco 394",
+      "url": "ed3ac9fdbf1748c1.html",
+      "raw": "fonti/ed3ac9fdbf1748c1.md",
+      "sha256": "d42edaab2dab4e9de9970caa36f08167ebeb9f1b964ed5d500ca10901b4cc2e9",
+      "bytes": 11681
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/121_la-sede-che-non-combacia.md",
+      "title": "121 la-sede-che-non-combacia",
+      "group": "Novel — quarto arco 394",
+      "url": "c309cd7c5edd2ba0.html",
+      "raw": "fonti/c309cd7c5edd2ba0.md",
+      "sha256": "5748379b6f90e0de6ef411d6b2c66d15d836b60633540e57c2586471947af0e5",
+      "bytes": 12161
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/121_the-socket-that-does-not-fit.md",
+      "title": "121 the-socket-that-does-not-fit",
+      "group": "Novel — quarto arco 394",
+      "url": "6c22c5aa38372202.html",
+      "raw": "fonti/6c22c5aa38372202.md",
+      "sha256": "0ef2263eb8402b8deecb7fced9e6953b46f6e0efdbae88b45f27b74b1eadc50c",
+      "bytes": 12056
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/122_il-respiro-nella-cassa.md",
+      "title": "122 il-respiro-nella-cassa",
+      "group": "Novel — quarto arco 394",
+      "url": "3fa47465001602c3.html",
+      "raw": "fonti/3fa47465001602c3.md",
+      "sha256": "677ebd657bc625fb13a0f0cbe83b236f2f72a4730dcb595a1f5b538052588fe6",
+      "bytes": 11610
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/122_the-breath-in-the-crate.md",
+      "title": "122 the-breath-in-the-crate",
+      "group": "Novel — quarto arco 394",
+      "url": "3671f5219087a47d.html",
+      "raw": "fonti/3671f5219087a47d.md",
+      "sha256": "7207e7aef8f45f12c9dd32c1c35eb9f58fadfcd90aa004afcad188bda86152aa",
+      "bytes": 11348
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/123_la-chiave-fra-due-tavole.md",
+      "title": "123 la-chiave-fra-due-tavole",
+      "group": "Novel — quarto arco 394",
+      "url": "9360e7d9e35b31ba.html",
+      "raw": "fonti/9360e7d9e35b31ba.md",
+      "sha256": "9272b45678b1a511ef1e80ff0005687f8f05cbe8af6bf1645adfc8cabc96d793",
+      "bytes": 11873
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/123_the-key-between-two-boards.md",
+      "title": "123 the-key-between-two-boards",
+      "group": "Novel — quarto arco 394",
+      "url": "9954c4fc1ef80805.html",
+      "raw": "fonti/9954c4fc1ef80805.md",
+      "sha256": "536beba4a97ff90916770e2c463c68b8c975be21e9e9da2f7896e26cd62a3411",
+      "bytes": 11271
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/124_due-nomi-prima-del-buio.md",
+      "title": "124 due-nomi-prima-del-buio",
+      "group": "Novel — quarto arco 394",
+      "url": "c6d0d211e3e478a0.html",
+      "raw": "fonti/c6d0d211e3e478a0.md",
+      "sha256": "9b3fd902ea34eb1a26e2bd1f3335b89964730d9edb5c0cc958827b03dd59ad86",
+      "bytes": 11899
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/124_two-names-before-nightfall.md",
+      "title": "124 two-names-before-nightfall",
+      "group": "Novel — quarto arco 394",
+      "url": "9fc6fb63409daa46.html",
+      "raw": "fonti/9fc6fb63409daa46.md",
+      "sha256": "a4b48f2a5df051c6deb0bab936d3d041513433dbf790a427597abf6a8a6f4cfd",
+      "bytes": 11617
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/125_la-casa-con-due-finestre.md",
+      "title": "125 la-casa-con-due-finestre",
+      "group": "Novel — quarto arco 394",
+      "url": "9a3d394c8e3cbe4b.html",
+      "raw": "fonti/9a3d394c8e3cbe4b.md",
+      "sha256": "e491e0028c2ed00d6d2e1762000f3c720640fbb6883be60c0cd8baf120e5e1ca",
+      "bytes": 12138
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/125_the-house-with-two-windows.md",
+      "title": "125 the-house-with-two-windows",
+      "group": "Novel — quarto arco 394",
+      "url": "58a5f9fba07afe17.html",
+      "raw": "fonti/58a5f9fba07afe17.md",
+      "sha256": "f02ce00eb9caaa538655c31e7168a3a6738176f6069e33212355d310e76342ab",
+      "bytes": 11796
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/126_lora-del-ritiro.md",
+      "title": "126 lora-del-ritiro",
+      "group": "Novel — quarto arco 394",
+      "url": "ea6392822278fe21.html",
+      "raw": "fonti/ea6392822278fe21.md",
+      "sha256": "c7a43bf0e7c151c9acefdebeb2e7f9e5a161d1d825165b08c7c8b19021a558ea",
+      "bytes": 12461
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/126_collection-time.md",
+      "title": "126 collection-time",
+      "group": "Novel — quarto arco 394",
+      "url": "11e1bbad54ba8894.html",
+      "raw": "fonti/11e1bbad54ba8894.md",
+      "sha256": "480eb53bba030825e7a14f3a74cf5b70886f796ae05f8c2a072f222d7ceb0a04",
+      "bytes": 11994
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/127_la-copia-rimasta-viva.md",
+      "title": "127 la-copia-rimasta-viva",
+      "group": "Novel — quarto arco 394",
+      "url": "f2c7c208350af40e.html",
+      "raw": "fonti/f2c7c208350af40e.md",
+      "sha256": "4f48d4baba21e7475411ce0d294fa1e0d7b26d4e68a3cdd3d2b909ce60053130",
+      "bytes": 12188
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/127_the-copy-that-survived.md",
+      "title": "127 the-copy-that-survived",
+      "group": "Novel — quarto arco 394",
+      "url": "7a3b272db8ff818e.html",
+      "raw": "fonti/7a3b272db8ff818e.md",
+      "sha256": "b15a03e3fec8177a8e3574fad4f5656d35c34f6b4e9b1f27dc8488123e323ab1",
+      "bytes": 11634
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/128_il-nome-nel-secondo-contratto.md",
+      "title": "128 il-nome-nel-secondo-contratto",
+      "group": "Novel — quarto arco 394",
+      "url": "e8169d89a38803e7.html",
+      "raw": "fonti/e8169d89a38803e7.md",
+      "sha256": "dca7fb106b9f938c3f0ba768d13ee834571c22e438f515d998224ae5b2420b52",
+      "bytes": 12085
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/128_the-name-in-the-second-contract.md",
+      "title": "128 the-name-in-the-second-contract",
+      "group": "Novel — quarto arco 394",
+      "url": "0e627b1bb7715313.html",
+      "raw": "fonti/0e627b1bb7715313.md",
+      "sha256": "5af4a8f2dffb08614c3f2e229f89a3c854029ff64ef14bef65e85187a6902d35",
+      "bytes": 11691
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/129_la-scelta-della-porta.md",
+      "title": "129 la-scelta-della-porta",
+      "group": "Novel — quarto arco 394",
+      "url": "a110d163aa579cb8.html",
+      "raw": "fonti/a110d163aa579cb8.md",
+      "sha256": "9827eb349a8e176757cf131e63ed4c607d4927eefbe87e99ef8cd96fb3344793",
+      "bytes": 11921
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/129_choosing-the-door.md",
+      "title": "129 choosing-the-door",
+      "group": "Novel — quarto arco 394",
+      "url": "be38ab9f6b003b86.html",
+      "raw": "fonti/be38ab9f6b003b86.md",
+      "sha256": "93d299a37c212457b402ad283c15e169114b6e0b372783ec1d5c390cf3287748",
+      "bytes": 11555
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/130_lospite-che-non-avevamo-invitato.md",
+      "title": "130 lospite-che-non-avevamo-invitato",
+      "group": "Novel — quarto arco 394",
+      "url": "ac15835d77c2ef6f.html",
+      "raw": "fonti/ac15835d77c2ef6f.md",
+      "sha256": "9961def8c423554437ab085a86e71e9eb44d863b2276763c6cd46a866edef323",
+      "bytes": 12424
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/130_the-uninvited-guest.md",
+      "title": "130 the-uninvited-guest",
+      "group": "Novel — quarto arco 394",
+      "url": "92576507a187da5f.html",
+      "raw": "fonti/92576507a187da5f.md",
+      "sha256": "552482df530e937a5387d5b39250b9d1eed4fffdc55b55badb9e7d328d27679d",
+      "bytes": 12015
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/131_le-parole-che-vendono.md",
+      "title": "131 le-parole-che-vendono",
+      "group": "Novel — quarto arco 394",
+      "url": "b8e35f16fb069f59.html",
+      "raw": "fonti/b8e35f16fb069f59.md",
+      "sha256": "206af4cc5e3a3e6f7c79b4ff4f870ff79a15fe471d06603f2b4969c84a17bccb",
+      "bytes": 12642
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/131_words-that-sell.md",
+      "title": "131 words-that-sell",
+      "group": "Novel — quarto arco 394",
+      "url": "54f045de5e15afc0.html",
+      "raw": "fonti/54f045de5e15afc0.md",
+      "sha256": "8ee696625d22684e91a706e728cef332b31978782dac8a6e5407c5e0ec61c83c",
+      "bytes": 12003
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/132_il-prezzo-di-essere-protetti.md",
+      "title": "132 il-prezzo-di-essere-protetti",
+      "group": "Novel — quarto arco 394",
+      "url": "be61f9b9d3b7307d.html",
+      "raw": "fonti/be61f9b9d3b7307d.md",
+      "sha256": "c208bca8653c812f2bb76e4eb54329729ecf8fa18ab49b7232f12768abde4406",
+      "bytes": 12185
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/132_the-price-of-protection.md",
+      "title": "132 the-price-of-protection",
+      "group": "Novel — quarto arco 394",
+      "url": "98165e6d11e37a03.html",
+      "raw": "fonti/98165e6d11e37a03.md",
+      "sha256": "6288449122ff8088883d0de983f36196721bc338bdfc5a28afc06b802304c2b9",
+      "bytes": 11243
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/133_quello-che-un-luogo-trattiene.md",
+      "title": "133 quello-che-un-luogo-trattiene",
+      "group": "Novel — quarto arco 394",
+      "url": "27d5f10826804b74.html",
+      "raw": "fonti/27d5f10826804b74.md",
+      "sha256": "637f6d8559a41185edc98ba46e44321ad5f3bf5fd89e8ac6ccdd2713a35acae3",
+      "bytes": 13986
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/133_what-a-place-holds.md",
+      "title": "133 what-a-place-holds",
+      "group": "Novel — quarto arco 394",
+      "url": "1d8cdcd3d2765d35.html",
+      "raw": "fonti/1d8cdcd3d2765d35.md",
+      "sha256": "884c28ca27a533311c304baddaf68229aebfc03ad3a76ac278ef07dbc231abf3",
+      "bytes": 13074
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/134_la-casa-che-non-comprero.md",
+      "title": "134 la-casa-che-non-comprero",
+      "group": "Novel — quarto arco 394",
+      "url": "612f939b8e67bd52.html",
+      "raw": "fonti/612f939b8e67bd52.md",
+      "sha256": "5021ea71b02777d6bd9b5eebc493967152796d2e7ce699bed535fb70c2101523",
+      "bytes": 11974
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/134_the-house-i-will-not-buy.md",
+      "title": "134 the-house-i-will-not-buy",
+      "group": "Novel — quarto arco 394",
+      "url": "97f88e0e89aa4e22.html",
+      "raw": "fonti/97f88e0e89aa4e22.md",
+      "sha256": "ea3cf2a519a14f38b367aa525559839ab964826155680ee1ba1e1a87684bfde4",
+      "bytes": 11527
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/135_una-strada-che-non-basta.md",
+      "title": "135 una-strada-che-non-basta",
+      "group": "Novel — quarto arco 394",
+      "url": "96bb1dfb2608dcf9.html",
+      "raw": "fonti/96bb1dfb2608dcf9.md",
+      "sha256": "c6accfa145b904a35b3fcac4101078118ff1847d7c05701fbf37e4e7caaf4989",
+      "bytes": 12943
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/135_a-road-that-is-not-enough.md",
+      "title": "135 a-road-that-is-not-enough",
+      "group": "Novel — quarto arco 394",
+      "url": "5909df16445f3265.html",
+      "raw": "fonti/5909df16445f3265.md",
+      "sha256": "7ec9d65b6fd90340fc3c34a886963e79c68df12f2368ec4b94e59d1af137c869",
+      "bytes": 12195
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/136_le-cose-che-mi-appartengono.md",
+      "title": "136 le-cose-che-mi-appartengono",
+      "group": "Novel — quarto arco 394",
+      "url": "555dceb07f01ea35.html",
+      "raw": "fonti/555dceb07f01ea35.md",
+      "sha256": "864c48e3547e3f26ee9da31b8860dbb7f902d44df20ed0e7995695f9bc14ff5b",
+      "bytes": 12003
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/136_what-belongs-to-me.md",
+      "title": "136 what-belongs-to-me",
+      "group": "Novel — quarto arco 394",
+      "url": "6acc4e1ba3924cc4.html",
+      "raw": "fonti/6acc4e1ba3924cc4.md",
+      "sha256": "8b8ed7f2c4946485bc152389c722b41a02f1ed1122b81a06d0836e5d17e45700",
+      "bytes": 11688
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/137_la-stanza-del-respiro.md",
+      "title": "137 la-stanza-del-respiro",
+      "group": "Novel — quarto arco 394",
+      "url": "201ecc796352c933.html",
+      "raw": "fonti/201ecc796352c933.md",
+      "sha256": "94ab4fad20958cebabc6d57d63cb9bee870d7ee425e3d4d623a686febc8e8ef1",
+      "bytes": 11576
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/137_the-breathing-room.md",
+      "title": "137 the-breathing-room",
+      "group": "Novel — quarto arco 394",
+      "url": "fff1b578a3d1f460.html",
+      "raw": "fonti/fff1b578a3d1f460.md",
+      "sha256": "702c3714c1b06a2398b538d52c8d693b0c774a7f7ecdb56664428cc69960a3b8",
+      "bytes": 11333
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/138_la-luce-sulle-cose-vere.md",
+      "title": "138 la-luce-sulle-cose-vere",
+      "group": "Novel — quarto arco 394",
+      "url": "0bdc6f053a344cbf.html",
+      "raw": "fonti/0bdc6f053a344cbf.md",
+      "sha256": "184163202d0c7c471a7fde0025769c1066389f9b36471ca626212d69638fd1af",
+      "bytes": 11911
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/138_light-on-real-things.md",
+      "title": "138 light-on-real-things",
+      "group": "Novel — quarto arco 394",
+      "url": "04f4d28c3e916650.html",
+      "raw": "fonti/04f4d28c3e916650.md",
+      "sha256": "bedfecb97ff9ed298693b28600b73029ca0fe38b1eba3952139e12bb48a21dbb",
+      "bytes": 11508
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/139_il-nome-che-resta-fuori.md",
+      "title": "139 il-nome-che-resta-fuori",
+      "group": "Novel — quarto arco 394",
+      "url": "9ed85f78957d332a.html",
+      "raw": "fonti/9ed85f78957d332a.md",
+      "sha256": "1c26d33ff3644a3f480372200d9d7d91b922a7cbb8334b5358d2e2d5b1d5bc24",
+      "bytes": 11948
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/139_the-name-left-out.md",
+      "title": "139 the-name-left-out",
+      "group": "Novel — quarto arco 394",
+      "url": "79be53c4bd678c98.html",
+      "raw": "fonti/79be53c4bd678c98.md",
+      "sha256": "891f808de21a1d70dcddaa0df7221c45efea54a0cfcee5e9214239b15878f52c",
+      "bytes": 11617
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/140_sotto-il-peso.md",
+      "title": "140 sotto-il-peso",
+      "group": "Novel — quarto arco 394",
+      "url": "0a014e5eda52464e.html",
+      "raw": "fonti/0a014e5eda52464e.md",
+      "sha256": "f68733f68717122cb29b3bf4e43383e13bd0d729f84043a0b7bef9aebb909704",
+      "bytes": 11927
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/140_under-the-weight.md",
+      "title": "140 under-the-weight",
+      "group": "Novel — quarto arco 394",
+      "url": "0d0250d4b1778891.html",
+      "raw": "fonti/0d0250d4b1778891.md",
+      "sha256": "ff650f9fe81f225db5b667f2aff83c6e6a97367d49ffbcfd1a81a9905a69bfbb",
+      "bytes": 10937
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/141_lombra-non-e-una-casa.md",
+      "title": "141 lombra-non-e-una-casa",
+      "group": "Novel — quarto arco 394",
+      "url": "8a026580fee7b314.html",
+      "raw": "fonti/8a026580fee7b314.md",
+      "sha256": "84cfcc23bdfb3dad1a8af5cd0fe738a5031132fb92568a9d4704c3a26754da29",
+      "bytes": 11515
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/141_shadow-is-not-a-home.md",
+      "title": "141 shadow-is-not-a-home",
+      "group": "Novel — quarto arco 394",
+      "url": "45c0b88132fa9531.html",
+      "raw": "fonti/45c0b88132fa9531.md",
+      "sha256": "d50dd3a6d8fe67cb48578aef52eb5d7a44afbd05347ff701ddfe037ab1b21199",
+      "bytes": 10398
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/142_la-porta-abbastanza-larga.md",
+      "title": "142 la-porta-abbastanza-larga",
+      "group": "Novel — quarto arco 394",
+      "url": "ed2084649a7a2920.html",
+      "raw": "fonti/ed2084649a7a2920.md",
+      "sha256": "4bd1420a4ab4571911c8dd89e1b0bab74ecb7decf2a9dcac113568b9ea5b1d43",
+      "bytes": 11225
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/142_a-door-wide-enough.md",
+      "title": "142 a-door-wide-enough",
+      "group": "Novel — quarto arco 394",
+      "url": "1d714206897a463b.html",
+      "raw": "fonti/1d714206897a463b.md",
+      "sha256": "f09c885ba00ecb40a6de7c478d1340df97805e3d2e583dc14c7c2171cfb9fc68",
+      "bytes": 10435
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/143_il-fatto-e-la-fiamma.md",
+      "title": "143 il-fatto-e-la-fiamma",
+      "group": "Novel — quarto arco 394",
+      "url": "80d2e15f8d1b1801.html",
+      "raw": "fonti/80d2e15f8d1b1801.md",
+      "sha256": "167297cc1f54f29e45a433553ced28be93314537754984173e9c2460b635a34e",
+      "bytes": 11862
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/143_the-fact-and-the-flame.md",
+      "title": "143 the-fact-and-the-flame",
+      "group": "Novel — quarto arco 394",
+      "url": "b8669ee94b4ae6f1.html",
+      "raw": "fonti/b8669ee94b4ae6f1.md",
+      "sha256": "e4fa36e72fe9ddd2b7cab08021c3e7ecd12901f375fb942aaa3beeff19d9e8e9",
+      "bytes": 11003
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/144_laltra-parte-del-muro.md",
+      "title": "144 laltra-parte-del-muro",
+      "group": "Novel — quarto arco 394",
+      "url": "d7bc25198368ecf6.html",
+      "raw": "fonti/d7bc25198368ecf6.md",
+      "sha256": "9196ae27b8d439e60768992795c80b2262c17fba57e2814485af1d5f34f6b414",
+      "bytes": 12097
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/144_the-other-side-of-the-wall.md",
+      "title": "144 the-other-side-of-the-wall",
+      "group": "Novel — quarto arco 394",
+      "url": "c0b529801b577a5b.html",
+      "raw": "fonti/c0b529801b577a5b.md",
+      "sha256": "9e6661b4b06fdae891d6fe425c83c9eeb15542e499a23f9b584cb446d5e36915",
+      "bytes": 11248
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/145_la-fine-di-un-raccordo.md",
+      "title": "145 la-fine-di-un-raccordo",
+      "group": "Novel — quarto arco 394",
+      "url": "0aff79161dceca35.html",
+      "raw": "fonti/0aff79161dceca35.md",
+      "sha256": "9c576f79654cc59dc54495414a02f33e94092ddaa43fb862ab42976997e40351",
+      "bytes": 12083
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/145_the-end-of-a-connection.md",
+      "title": "145 the-end-of-a-connection",
+      "group": "Novel — quarto arco 394",
+      "url": "722a03c79249bf49.html",
+      "raw": "fonti/722a03c79249bf49.md",
+      "sha256": "ff7e5b9f354107034d84bb17503dc22bd5d293b6d9c9c563e75cf34a64bbef8e",
+      "bytes": 11260
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/146_lultimo-destinatario.md",
+      "title": "146 lultimo-destinatario",
+      "group": "Novel — quarto arco 394",
+      "url": "d97b168d18803c4a.html",
+      "raw": "fonti/d97b168d18803c4a.md",
+      "sha256": "b0dab0ac12ff86ff86b671b841a9728a784f0bbb1100118272fbe8368d7dfe14",
+      "bytes": 11997
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/146_the-last-recipient.md",
+      "title": "146 the-last-recipient",
+      "group": "Novel — quarto arco 394",
+      "url": "be6883299921fc37.html",
+      "raw": "fonti/be6883299921fc37.md",
+      "sha256": "f0e56799e89e4765cd4cc0a32d011dc67fbc125273acc7dd25c9c8d410b90a89",
+      "bytes": 11004
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/147_le-mani-sul-tavolo.md",
+      "title": "147 le-mani-sul-tavolo",
+      "group": "Novel — quarto arco 394",
+      "url": "b5b0d1dbafb48936.html",
+      "raw": "fonti/b5b0d1dbafb48936.md",
+      "sha256": "4534ea09d886376a4d37a66215635332eb76b5e6ad6c6ab45e1f4d815ffb1270",
+      "bytes": 11665
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/147_hands-on-the-table.md",
+      "title": "147 hands-on-the-table",
+      "group": "Novel — quarto arco 394",
+      "url": "dcf8a4eb8e162d6d.html",
+      "raw": "fonti/dcf8a4eb8e162d6d.md",
+      "sha256": "259749d127565ab7d4c0d10a7eb9a4e29532f0c2fe46257cfd037aa26963c0d9",
+      "bytes": 10826
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/148_le-persone-contate.md",
+      "title": "148 le-persone-contate",
+      "group": "Novel — quarto arco 394",
+      "url": "62dc3ef9dc52c2c5.html",
+      "raw": "fonti/62dc3ef9dc52c2c5.md",
+      "sha256": "333dde9782d24c4ea947ec0e4f30e50eca35fc2febcb5a5579950a405b698751",
+      "bytes": 12294
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/148_the-people-counted.md",
+      "title": "148 the-people-counted",
+      "group": "Novel — quarto arco 394",
+      "url": "f4aa6c558c6e1ee0.html",
+      "raw": "fonti/f4aa6c558c6e1ee0.md",
+      "sha256": "e97a4e89f06cc03eb12698cf7c8ce648440a080882c60cda49295aa343baac52",
+      "bytes": 11690
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/149_il-lavoro-che-non-si-vende.md",
+      "title": "149 il-lavoro-che-non-si-vende",
+      "group": "Novel — quarto arco 394",
+      "url": "bdf3f9fc3f45c0d1.html",
+      "raw": "fonti/bdf3f9fc3f45c0d1.md",
+      "sha256": "1aad226bdb4c613419074313eb8e82031b68010b05d040efca2128adee65fe43",
+      "bytes": 12316
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/149_work-that-is-not-for-sale.md",
+      "title": "149 work-that-is-not-for-sale",
+      "group": "Novel — quarto arco 394",
+      "url": "f15ac7c5dd7db5d6.html",
+      "raw": "fonti/f15ac7c5dd7db5d6.md",
+      "sha256": "b26b394b751b49e2a6cf2e21f0a7b52a3ecff6a262ebfecf43548178cd042539",
+      "bytes": 11747
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/150_una-stanza-presa-in-prestito.md",
+      "title": "150 una-stanza-presa-in-prestito",
+      "group": "Novel — quarto arco 394",
+      "url": "84e263030c969cf3.html",
+      "raw": "fonti/84e263030c969cf3.md",
+      "sha256": "d462c1e454b7bfbbc38076e599607a8a3b717e3d8ba849c1a4cf961f5ce40298",
+      "bytes": 12744
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/150_a-borrowed-room.md",
+      "title": "150 a-borrowed-room",
+      "group": "Novel — quarto arco 394",
+      "url": "ff94470130bd98c4.html",
+      "raw": "fonti/ff94470130bd98c4.md",
+      "sha256": "0d45f816f6fafa701e43bfa836df6c9f4d4ce30488f825955e15603e42427012",
+      "bytes": 12124
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/151_il-potere-di-tornare-a-casa.md",
+      "title": "151 il-potere-di-tornare-a-casa",
+      "group": "Novel — quarto arco 394",
+      "url": "deb1374b03e7256f.html",
+      "raw": "fonti/deb1374b03e7256f.md",
+      "sha256": "527ba4fff4af4faf68bf66631486f744a8b27c257ebaa9e7150e9547ca2fa593",
+      "bytes": 13109
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/151_the-power-to-go-home.md",
+      "title": "151 the-power-to-go-home",
+      "group": "Novel — quarto arco 394",
+      "url": "dcfca0621f5c23b0.html",
+      "raw": "fonti/dcfca0621f5c23b0.md",
+      "sha256": "f94818e8d53480de1439f07822ad4ca6bd45993f002325c6ffd7ecb152aa7fc9",
+      "bytes": 12390
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/152_il-segno-e-la-voce.md",
+      "title": "152 il-segno-e-la-voce",
+      "group": "Novel — quarto arco 394",
+      "url": "46996e7e90ee55b5.html",
+      "raw": "fonti/46996e7e90ee55b5.md",
+      "sha256": "cd4f942f2ef1a289aa3a629ebbad676883a89e0ab162ce4e076b3583ed48456c",
+      "bytes": 12410
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/152_the-mark-and-the-voice.md",
+      "title": "152 the-mark-and-the-voice",
+      "group": "Novel — quarto arco 394",
+      "url": "5b60e6a5fbb8f075.html",
+      "raw": "fonti/5b60e6a5fbb8f075.md",
+      "sha256": "a434dae7c0490f8f854b23ed2a9e2a8f49313ce5312112475b930244e2d1a386",
+      "bytes": 11648
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/153_quello-che-dobbiamo-portarci.md",
+      "title": "153 quello-che-dobbiamo-portarci",
+      "group": "Novel — quarto arco 394",
+      "url": "5c5b1840a9fbdce3.html",
+      "raw": "fonti/5c5b1840a9fbdce3.md",
+      "sha256": "531847d7db448b2b41367701926506f828f9a966a3e73c8a8dd1bda47df28be8",
+      "bytes": 11941
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/153_what-we-must-carry.md",
+      "title": "153 what-we-must-carry",
+      "group": "Novel — quarto arco 394",
+      "url": "b4176aa1f7c8d093.html",
+      "raw": "fonti/b4176aa1f7c8d093.md",
+      "sha256": "153f127b1bdf614d487033fbb302ea00975502dba6f1842a5374f905e1e49ec1",
+      "bytes": 11512
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/154_un-posto-che-resta-libero.md",
+      "title": "154 un-posto-che-resta-libero",
+      "group": "Novel — quarto arco 394",
+      "url": "3d0570c7fa6b96bf.html",
+      "raw": "fonti/3d0570c7fa6b96bf.md",
+      "sha256": "93f7a841e1fcbeeada52af5b133ac837e68fdef3e809ee6544c14e2f1e97be32",
+      "bytes": 12702
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/154_a-place-left-free.md",
+      "title": "154 a-place-left-free",
+      "group": "Novel — quarto arco 394",
+      "url": "f2f6aff0af152641.html",
+      "raw": "fonti/f2f6aff0af152641.md",
+      "sha256": "c7d335d9317f03303a285dc0f9195b193604c1feece87620e9105dd2dc18c179",
+      "bytes": 12016
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/155_la-via-di-ritorno.md",
+      "title": "155 la-via-di-ritorno",
+      "group": "Novel — quarto arco 394",
+      "url": "01af045053ae8155.html",
+      "raw": "fonti/01af045053ae8155.md",
+      "sha256": "a353483b2dcf75429a223bc4cdfef1f6fe061720094c47962424029fecb2e5d3",
+      "bytes": 13269
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/155_the-way-back.md",
+      "title": "155 the-way-back",
+      "group": "Novel — quarto arco 394",
+      "url": "a806e13b1a68a647.html",
+      "raw": "fonti/a806e13b1a68a647.md",
+      "sha256": "7b258c1b768da9ee6d6f700de5a9c53fedd99c1b8e85ee8475685f95a8467939",
+      "bytes": 12604
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/156_le-mani-che-non-cambiano-nome.md",
+      "title": "156 le-mani-che-non-cambiano-nome",
+      "group": "Novel — quarto arco 394",
+      "url": "20e244210c69b7d4.html",
+      "raw": "fonti/20e244210c69b7d4.md",
+      "sha256": "f49105566057873ae924db36d2b04d8ca2ad73a453de10adbd05b9acc5b0d882",
+      "bytes": 12357
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/156_hands-that-keep-their-name.md",
+      "title": "156 hands-that-keep-their-name",
+      "group": "Novel — quarto arco 394",
+      "url": "6ab967a827786c1d.html",
+      "raw": "fonti/6ab967a827786c1d.md",
+      "sha256": "412d045859a181d7e62f8fe5b83025355e479ed154749602cff8f41262e867ed",
+      "bytes": 11639
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/157_le-rose-e-la-strada.md",
+      "title": "157 le-rose-e-la-strada",
+      "group": "Novel — quarto arco 394",
+      "url": "0067f9b3e2075eb7.html",
+      "raw": "fonti/0067f9b3e2075eb7.md",
+      "sha256": "c66eeb264c0d657b547b3fd4cadfa1c43a833d0969383ba33d73331e145bcef3",
+      "bytes": 12211
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/157_the-roses-and-the-road.md",
+      "title": "157 the-roses-and-the-road",
+      "group": "Novel — quarto arco 394",
+      "url": "74446cc9bc0adf47.html",
+      "raw": "fonti/74446cc9bc0adf47.md",
+      "sha256": "c6eeb70f7c1eea9d46719a7e291f977512f3a3a5ad02eaf63b5d1d864f2a3c5e",
+      "bytes": 11412
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/IT/Volume_01/158_dove-comincia-il-prossimo-passo.md",
+      "title": "158 dove-comincia-il-prossimo-passo",
+      "group": "Novel — quarto arco 394",
+      "url": "f194c6138bab906a.html",
+      "raw": "fonti/f194c6138bab906a.md",
+      "sha256": "8552a114d46a9ca62872cea5bb2c1d0b6b781366bbca76e80e2250d1776438cb",
+      "bytes": 12827
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/EN/Volume_01/158_where-the-next-step-begins.md",
+      "title": "158 where-the-next-step-begins",
+      "group": "Novel — quarto arco 394",
+      "url": "628cb8f348d52745.html",
+      "raw": "fonti/628cb8f348d52745.md",
+      "sha256": "d482979ae182afb3a9cd88a5cdf071d8e3ac1ecafbd7a0f249a5df15f63db66a",
+      "bytes": 12073
+    },
+    {
+      "source": "CANONE_VIGENTE/Continuita_letteraria_394.json",
+      "title": "Continuita letteraria 394",
+      "group": "Novel — quarto arco 394",
+      "url": "6a150de5e09b7270.html",
+      "raw": "fonti/6a150de5e09b7270.json",
+      "sha256": "5e3f68ebfd7b3fb2d61285b316511da207737cf3b9270a4d63555711695de9f6",
+      "bytes": 596016
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/MANIFEST_NOVEL_018.json",
+      "title": "MANIFEST NOVEL 018",
+      "group": "Novel — quarto arco 394",
+      "url": "4ed0a8da484d82da.html",
+      "raw": "fonti/4ed0a8da484d82da.json",
+      "sha256": "e8ddec0d753a27956f9f19248b5ef59160dae1e1566b269dbffde92bf594981d",
+      "bytes": 28491
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/REGISTRO_NOVEL_394.json",
+      "title": "REGISTRO NOVEL 394",
+      "group": "Novel — quarto arco 394",
+      "url": "c731b98fd2745048.html",
+      "raw": "fonti/c731b98fd2745048.json",
+      "sha256": "0ed1af44b55092b308033e9d48e8df48e6d2e028ffa9581673c8305dcf31a963",
+      "bytes": 120494
+    },
+    {
+      "source": "394_Registro_di_precedenza.md",
+      "title": "394 Registro di precedenza",
+      "group": "Novel — quarto arco 394",
+      "url": "1228ea651446a26f.html",
+      "raw": "fonti/1228ea651446a26f.md",
+      "sha256": "23212b8c01fedddd21f0043314990e05e762fe3491ccc9b5b4a8bb3dee72e5c5",
+      "bytes": 525
+    },
+    {
+      "source": "RISERVATO_394_Regia_quarto_arco.md",
+      "title": "RISERVATO 394 Regia quarto arco",
+      "group": "Novel — quarto arco 394",
+      "url": "77bc6f90fa199065.html",
+      "raw": "fonti/77bc6f90fa199065.md",
+      "sha256": "095125f8a53d6de2b8590121c09140dbf253d8b54c2dd5ccd2eeebac9d2b5678",
+      "bytes": 11652
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/LEGGIMI.md",
+      "title": "LEGGIMI",
+      "group": "Novel — quarto arco 394",
+      "url": "3bb536ad6239e905.html",
+      "raw": "fonti/3bb536ad6239e905.md",
+      "sha256": "a008dfc9c92b4a11378c0fcbcb792ab4cf9278a43184cfb7ff7c300e37c00cfb",
+      "bytes": 282
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/LETTURA_Arco_04_IT.md",
+      "title": "LETTURA Arco 04 IT",
+      "group": "Novel — quarto arco 394",
+      "url": "f47b9937d3e955ba.html",
+      "raw": "fonti/f47b9937d3e955ba.md",
+      "sha256": "6b9b700d4d07330d5c78d9185011ad69a6383086612647ba02a5dc4c35a33491",
+      "bytes": 487397
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/LETTURA_Arco_04_EN.md",
+      "title": "LETTURA Arco 04 EN",
+      "group": "Novel — quarto arco 394",
+      "url": "edd8bc33e60bb044.html",
+      "raw": "fonti/edd8bc33e60bb044.md",
+      "sha256": "f61546ef999370416856c5f684597492558fe3276c7b57d86841e5e93f66afe4",
+      "bytes": 462820
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/PUBBLICAZIONE/IT/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — quarto arco 394",
+      "url": "2af882528b0358ad.html",
+      "raw": "fonti/2af882528b0358ad.csv",
+      "sha256": "33b49e0b27cdf4e5f49736fa3290431168160f93d1f428003c9fcc0b482d4571",
+      "bytes": 1733
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/PUBBLICAZIONE/EN/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — quarto arco 394",
+      "url": "85b817b58fb63cbb.html",
+      "raw": "fonti/85b817b58fb63cbb.csv",
+      "sha256": "cfa5cd1f56b3b06ac3fd43d52beb51fbb294adf6e93637305ce33b35c00d99d9",
+      "bytes": 1627
+    },
+    {
+      "source": "NOVEL/EDIZIONE_018/REVISIONE_EDITORIALE.md",
+      "title": "REVISIONE EDITORIALE",
+      "group": "Novel — revisione editoriale 394",
+      "url": "f33af640403528c6.html",
+      "raw": "fonti/f33af640403528c6.md",
+      "sha256": "061f18654c3dfe6c3e73470e5ca6103c3864c7ed3ddff611499e795e039e3099",
+      "bytes": 1698
     }
   ],
   "precedence": "REGISTRO_PRECEDENZA_328.txt",
@@ -33674,7 +34493,7 @@
   "practical_faq_revision": "349",
   "operational_revision": "350",
   "current_topic_register": "350_Fonti_vigenti_per_argomento.md",
-  "current_revision": 393,
+  "current_revision": 394,
   "revision_373_scope": "Culti, legalità locale e pratiche biologiche; nessuna modifica delle progressioni.",
   "revision_374_scope": "Consolidamento, 24 rapporti, 48 reti, culture, fede, scene e risposta alle crisi. Progressioni e fatti protetti invariati.",
   "revision_376_scope": "Rappresentazione e applicazioni dell’orrore generativo, intimità aliena e scala ambientale e divina; nessuna progressione modificata.",
@@ -33685,9 +34504,9 @@
   "revision_381_scope": "Trentotto capitoli IT/EN; aggiornamenti letterari distinti dalla campagna.",
   "revision_382_scope": "58 capitoli, testo integrale italiano nella wiki e Biblioteca; secondo arco concluso, continuità della campagna distinta.",
   "revision_383_scope": "78 testi italiani integrali; terzo arco concluso, campagna distinta.",
-  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_393.json",
-  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED017",
-  "current_novel_precedence_source": "393_Registro_di_precedenza.md",
+  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_394.json",
+  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018",
+  "current_novel_precedence_source": "394_Registro_di_precedenza.md",
   "revision_384_scope": "Ricomposizione in 25 capitoli, superata e conservata solo come archivio.",
   "revision_385_scope": "Primo arco italiano ampliato e revisionato, 38 capitoli separati. Inglese da riallineare; archi 2 e 3 non revisionati. Nessun accorpamento.",
   "english_novel_revision_385": false,

@@ -1,0 +1,571 @@
+{
+  "revision": 394,
+  "chapter_pairs": 40,
+  "continuous_readings_match": true,
+  "first_118_chapters_wiki_texts_unchanged": true,
+  "it_words": 78014,
+  "en_words": 81184,
+  "it_min": 1835,
+  "it_max": 2206,
+  "en_min": 1815,
+  "en_max": 2299,
+  "protected_files_checked": 830,
+  "source_hashes_checked": 3811,
+  "errors": [],
+  "editorial": {
+    "revision": 394,
+    "date": "2026-10-31",
+    "scope": "Revisione editoriale del quarto arco, 40 capitoli 119–158, IT/EN.",
+    "status": "LETTURE_E_CORREZIONI_COMPLETE_NESSUN_RILIEVO_NOTO_PENDENTE",
+    "method": [
+      "Revisione per blocchi dei testi italiani e inglesi, con rapporti per capitolo.",
+      "Letture integrali finali dei blocchi e controlli specifici dei raccordi 130–131, 142–143, 148–149 e 154–155.",
+      "Lettura indipendente integrale del combattimento e dei soccorsi 143–148; applicate e ricontrollate le correzioni segnalate."
+    ],
+    "changes": [
+      "Ridotte le ripetizioni delle aperture meccaniche in 133 e 135; maggiore spazio a responsabilità professionale e conseguenze della pubblicazione.",
+      "Resi più concreti attacchi e contromisure in 143–148. Chiariti cassa bassa e due custodie portatili, spostamenti e trasferimento delle sole difese integre.",
+      "Rafforzati conflitti personali, dissenso e costi nei capitoli di chiusura; rielaborata la scelta finale di Elias in 158.",
+      "Rivisti dialoghi, commenti narrativi ridondanti e naturalezza inglese; corretto il precedente disallineamento nell’ordine dei paragrafi EN125.",
+      "Corretti riferimenti di continuità relativi a ritorno del campione, posizione della guardia, luogo del dieci giugno, finestre della casa, mezzi Blue Lantern e tempi del confronto 154."
+    ],
+    "sources": [
+      "REVISIONE_119_130.md",
+      "REVISIONE_131_142.md",
+      "CONTROLLO_INDIPENDENTE_143_148.md",
+      "REVISIONE_149_158.md"
+    ],
+    "protected": "Edizioni precedenti preservate. Primi 118 capitoli invariati. Campagna e novel autonome.",
+    "limits": "Valutazione editoriale della presente edizione, non garanzia di perfezione assoluta o risultato commerciale. Non è stato scritto il quinto arco.",
+    "final_reading": {
+      "revision": 394,
+      "date": "2026-10-31",
+      "method": "Letture integrali per blocchi, completate in sessioni successive. Passaggi modificati dopo la lettura ricontrollati. Controlli separati dei raccordi. Non una dichiarazione di ottanta riletture integrali eseguite in una sola sessione o da una sola persona.",
+      "covered_versions": 80,
+      "unresolved_known_findings": 0,
+      "files": [
+        {
+          "n": 119,
+          "language": "EN",
+          "sha256": "92e3fce7185d62f9d972cc7017f0fe7a6508945a53a18aec09f095fc2a3e0a91",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 119,
+          "language": "IT",
+          "sha256": "23222f85543d23ffa556002abd2be113c9a2eaa367a0bab9ac8b55405e943edf",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 120,
+          "language": "EN",
+          "sha256": "93170dbf353f6d00bc8743c5816be8029a3e502f3a81a02546e2b8bc06679c66",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 120,
+          "language": "IT",
+          "sha256": "9a25f31eba3676614326706766eae412fdb26ccf3df6f42d95bf17966af23392",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 121,
+          "language": "EN",
+          "sha256": "9370792f06d4a5d3e863f87471b24d3581b6e049164bda7538b5893b37c98894",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 121,
+          "language": "IT",
+          "sha256": "2e66770457d267b39d32037121cfb0d2fec253d33a9ab884e3338415c5073899",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 122,
+          "language": "EN",
+          "sha256": "0a90e9324809d8909c21143f3daca392362b8ac2159216e25fd366a8f89d8030",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 122,
+          "language": "IT",
+          "sha256": "ba84156c572905e9f2512ce80ed81e6277607b4071e21e51636835e31bdfa97e",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 123,
+          "language": "EN",
+          "sha256": "8e35761ea8b50820d6a557b20959112f79d74f880fc595d11a3c6e2ac029324a",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 123,
+          "language": "IT",
+          "sha256": "da4e0b6dd0008269f9956c383f46e3a067c979cf715c51a972650d71e8cb0987",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 124,
+          "language": "EN",
+          "sha256": "b9cef2e040e05b265c89a210ff2b9dda8a897af6e08342f2480b6c41f7195a7c",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 124,
+          "language": "IT",
+          "sha256": "74c1259d23f1b0f4aa505e23300e224e583a684c2b33de17e5503fe8eb983bba",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 125,
+          "language": "EN",
+          "sha256": "3a2b6a5c849e10d506ebcf70bfb230084e498c0c3005dbc3c698383436d50bad",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 125,
+          "language": "IT",
+          "sha256": "f126d63871c67ae22b02593620e2504113351a1a5b08ecd8b05340c8b4771b81",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 126,
+          "language": "EN",
+          "sha256": "75bb070a18475856bdc5fa91defde0813431549ac2584e372311712870f4327e",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 126,
+          "language": "IT",
+          "sha256": "ca23ddd08f24af2867c9ab8810b6b86b5d60b83885814bfe0a7c5c7974ecf8ed",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 127,
+          "language": "EN",
+          "sha256": "a069f9fd343049ab90a07123bc77c1ec9772632a2defca363cbe4514a6185c2f",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 127,
+          "language": "IT",
+          "sha256": "b6990b4edf387fc7052536b991019a125110f1c526790162a113df2572109488",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 128,
+          "language": "EN",
+          "sha256": "1d8c4b408dc11100815d0ab00077ceb4e9bbe3ca1ac90b4200cf39881709b272",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 128,
+          "language": "IT",
+          "sha256": "36be934efdfe48ca9a9317666f3bc2b5bae65759bba51673e93939a0e70422a2",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 129,
+          "language": "EN",
+          "sha256": "c73be1cdc41ed30625dc0466434938ac0f127adfb99be499f1872e03574a93c7",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 129,
+          "language": "IT",
+          "sha256": "caebbf9e785290cc6204e31c5e5100e96382f1ad2415bb7cbbd92af17490c25b",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 130,
+          "language": "EN",
+          "sha256": "77c438c264440f194460a4e2a6bb9a5c8302f0c1f7c4f67130e2a0aec8f1de6d",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 130,
+          "language": "IT",
+          "sha256": "2ecfeb3c31225892732d7e2f9941f8c95ad403865173aa20440c9749352e6837",
+          "reading_report": "LETTURA_FINALE_119_130.json"
+        },
+        {
+          "n": 131,
+          "language": "EN",
+          "sha256": "610adcae9a470df95660e6e2cc5dfd72da1fa72978443617ff850c89fb99ba41",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 131,
+          "language": "IT",
+          "sha256": "519773aa8d2826e6a90aaa1ab8b2f851b73d1809f3cc1a041852004a940b46c5",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 132,
+          "language": "EN",
+          "sha256": "89f86a1535f18ae3ab29687075417552aa71d6c6468ecbaad8b888d60b1b094c",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 132,
+          "language": "IT",
+          "sha256": "b688493675a812574b5ec95adf5b8a7679f65d39cc3f1073762354e180d44b7d",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 133,
+          "language": "EN",
+          "sha256": "3b5203b2901067322e1d9c6daf4b79d50de0ba45eb541207e5484128bd74bb6a",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 133,
+          "language": "IT",
+          "sha256": "406333c416602dadb8509736a66a03874010896c41040f262ceb916babab47f6",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 134,
+          "language": "EN",
+          "sha256": "31024fa563bd789d05283dcf67091530565262a48c9129bba50d93180be9e91a",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 134,
+          "language": "IT",
+          "sha256": "d65b76291d8688c06278f4e61ab97c1ade031d8a1a0d7b9b25026dc83acbd36e",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 135,
+          "language": "EN",
+          "sha256": "eb9a0ecd9de02d980d262fc67561f5d4ea113ec910d0898556a2560978712503",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 135,
+          "language": "IT",
+          "sha256": "c0e9f290d8afbc3ceb4e7c1fc1c8bcbc60238e9d9df83f33a6a33edbedf50dbc",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 136,
+          "language": "EN",
+          "sha256": "8b8ed7f2c4946485bc152389c722b41a02f1ed1122b81a06d0836e5d17e45700",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 136,
+          "language": "IT",
+          "sha256": "864c48e3547e3f26ee9da31b8860dbb7f902d44df20ed0e7995695f9bc14ff5b",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 137,
+          "language": "EN",
+          "sha256": "702c3714c1b06a2398b538d52c8d693b0c774a7f7ecdb56664428cc69960a3b8",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 137,
+          "language": "IT",
+          "sha256": "94ab4fad20958cebabc6d57d63cb9bee870d7ee425e3d4d623a686febc8e8ef1",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 138,
+          "language": "EN",
+          "sha256": "6189916d1809f02d208b1c23cfc331fbb346d4c629d4135c9a98f6b2ee60f995",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 138,
+          "language": "IT",
+          "sha256": "39e63556021e6f83dff4cfa001d2f9efa8a0784bc8b13c6acaeda06e217041cb",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 139,
+          "language": "EN",
+          "sha256": "891f808de21a1d70dcddaa0df7221c45efea54a0cfcee5e9214239b15878f52c",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 139,
+          "language": "IT",
+          "sha256": "1c26d33ff3644a3f480372200d9d7d91b922a7cbb8334b5358d2e2d5b1d5bc24",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 140,
+          "language": "EN",
+          "sha256": "5b4575b867088deda6ae6e9c36b5c3b097680f1b848a1d9bb4415975b63a3a90",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 140,
+          "language": "IT",
+          "sha256": "cec1a6ebc846efb73f901f45b16cb6d3fb6434d98ede8ae330cf2240e7b8308b",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 141,
+          "language": "EN",
+          "sha256": "1752916bf9cfdd3066acbe3d2a19f141436f9feb1555b30189b25dcd6a73d4f8",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 141,
+          "language": "IT",
+          "sha256": "2abbf14722f3d498b44e64228bad43a595dcd9dea733bb3372a42607635e980b",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 142,
+          "language": "EN",
+          "sha256": "cbbc81c0127bb5519675edaf8d97a996779c32f1a08a488deaf8432c3de58a21",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 142,
+          "language": "IT",
+          "sha256": "f59af73b770f046546a158517926edce74f467e08057a6de902d5f27ae38cd46",
+          "reading_report": "LETTURA_FINALE_131_142.json"
+        },
+        {
+          "n": 143,
+          "language": "EN",
+          "sha256": "a8712063ef50053c350012c6e38017ad0241d7ea2420494856b33cf92b0f80f1",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 143,
+          "language": "IT",
+          "sha256": "c33f0951d398f77b930d1af87050a27d9c702a5463bf3505075f3d6c0ada1d73",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 144,
+          "language": "EN",
+          "sha256": "513ac1f472e2ecfa4c5170aebd68f0c66b55558f4bba4c67039897ef2d823655",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 144,
+          "language": "IT",
+          "sha256": "58c9df0271ea1fac449ff17289b18a43e4e90f93051a32d65aa20720ac72417a",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 145,
+          "language": "EN",
+          "sha256": "0b5adcdc07c381273ae943695d3471a08d2817a08fdcfefddbc1c684430d95a6",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 145,
+          "language": "IT",
+          "sha256": "3eecdd45ad32188ef6a102da7ea9bc81e5d2b06dfb02729af564864f8c1f4c7d",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 146,
+          "language": "EN",
+          "sha256": "a46c9a907eb2d50aba16f6caefcd6aa20d2efeb6d70a015625ff6a2f0e538029",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 146,
+          "language": "IT",
+          "sha256": "5836df8424958a09be8320b57d8eb92a86d72a0640dde464f7ed46a168a37eda",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 147,
+          "language": "EN",
+          "sha256": "6f6aeef1d20c00a99af3d08850280193bb9c94169ca50ba506991973a7641484",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 147,
+          "language": "IT",
+          "sha256": "8a0e04d168b19f91a0f8ca1ff06e6e71e66fd4afbb19c98678fd54bc34b313b4",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 148,
+          "language": "EN",
+          "sha256": "e175ee67c7ab6cb1840c4e857dba43ba5c6cef99b73c0ba4fe2dc72ac141e350",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 148,
+          "language": "IT",
+          "sha256": "908c94f4c5e24e763dd3837d5cd8f01c1921019c6d23ea5dff10e877ba036470",
+          "reading_report": "CONTROLLO_INDIPENDENTE_143_148.md + correzioni e riletture del coordinatore"
+        },
+        {
+          "n": 149,
+          "language": "EN",
+          "sha256": "00e5378594d4d63bab11fe929cb4a92994c4f376e6ea33a653b65c5162e769a5",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 149,
+          "language": "IT",
+          "sha256": "1c4b50829619510ae866ff15d76f741bfed670ee3600d312f2b25fae4c5f5da1",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 150,
+          "language": "EN",
+          "sha256": "0fbf408851b6b09f33439de090a5f98ff4cc25674c894859185090d242b155b3",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 150,
+          "language": "IT",
+          "sha256": "83d5aa905c528255a39e3a664c6ace22d46a57b0c70cfc0b59c10617e1df4da4",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 151,
+          "language": "EN",
+          "sha256": "f409ba287277616a874324c452bbb858d138d4307775f7506ced185dc82bd541",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 151,
+          "language": "IT",
+          "sha256": "5c32fc63c91394cd7dd429ac422f7c1e10e6a6dfaad3a3b049bf76b588e954cb",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 152,
+          "language": "EN",
+          "sha256": "8cf009229a29f78c4ccbe4695687a0d2321167bc8207ea303b99428baf54645d",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 152,
+          "language": "IT",
+          "sha256": "9c78b6f712ad772acc95b4a24266cba1e281aec39c31f2f9c4e0b6255b2c1eef",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 153,
+          "language": "EN",
+          "sha256": "5fee8bd13370d249d49d597a670e2e978433e08e7656559b0bda55bbdd31b001",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 153,
+          "language": "IT",
+          "sha256": "37bc5f3a5505f13ad4719a1904d3b205de4d55da8febdd4dda21d8d5dcd8e147",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 154,
+          "language": "EN",
+          "sha256": "50c10923d26cd0e104c063eb63a3f4c4eb82e8d3864c0fd8f5ca458076724bda",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 154,
+          "language": "IT",
+          "sha256": "448ae5045bc2aed1a656c0bee7ab8308d13408ff936ca2a1014541bc9e5524eb",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 155,
+          "language": "EN",
+          "sha256": "86e1faea4107ffe0a7612deff1f3a2958e4130172917b516300d9d25e6462047",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 155,
+          "language": "IT",
+          "sha256": "824528e6356007b7fc1d8ea2f5a4f70c358ccc7ed756d799183aa6e547dd3fa0",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 156,
+          "language": "EN",
+          "sha256": "cb0ba4e9918914868fcf3509d69969366edce6dbcf3f5d7aeca3fd3a9a94db9b",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 156,
+          "language": "IT",
+          "sha256": "5e27eccf265ba789ffa3d28109445caa7d05d5347aca0ac3cdd676b1c0ac1e16",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 157,
+          "language": "EN",
+          "sha256": "631ccbf58701fc904d0005dba1ce7d8f375c6655c46589dcf12494bd96853f95",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 157,
+          "language": "IT",
+          "sha256": "186703e5499e3bbcab8d82a695ecb8503862e88958c91bbbe4bcf5f5dda3f710",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 158,
+          "language": "EN",
+          "sha256": "5cfbba968ea2401c65e4cd7a380d006f916f205b0ff1437376c5cc1fa1c83381",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        },
+        {
+          "n": 158,
+          "language": "IT",
+          "sha256": "b52fc63db5907583f1e1e1ed38dd3035d941c17a7ea357d09025931bcdf451f4",
+          "reading_report": "LETTURA_FINALE_149_158.json"
+        }
+      ],
+      "reports": [
+        "LETTURA_FINALE_119_130.json",
+        "LETTURA_FINALE_131_142.json",
+        "LETTURA_FINALE_149_158.json",
+        "CONTROLLO_INDIPENDENTE_143_148.md"
+      ],
+      "root_fixes": [
+        "144 apparato evacuato intero; inceppamento del ritorno nel trasporto.",
+        "145 e146 posizioni fisiche di cassa, scatola di cuoio e custodia con lacci rossi.",
+        "144 istruzione di Edith in inglese;148 sanguinamento, scarpa e percezione del peso.",
+        "123 e124 ripetizioni locali;126 ritorno fisico della metà numerata sotto vigilanza.",
+        "133 ruota solo potenziale e guardia femminile;134 guardia assente dal pianerottolo e casa con due finestre.",
+        "141 officina del dieci giugno;153 altra vettura e mani vuote;154 apertura prima dell’arrivo degli stadi IV."
+      ]
+    }
+  },
+  "style_signals": {
+    "IT": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    },
+    "EN": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    }
+  },
+  "wiki_articles": 2046,
+  "html_files_checked": 5860,
+  "local_links_checked": 176348,
+  "local_link_errors": 0,
+  "current_editions": {
+    "arc1": "EDIZIONE_012",
+    "arc2": "EDIZIONE_014",
+    "arc3": "EDIZIONE_016",
+    "arc4": "EDIZIONE_018"
+  },
+  "current_novel_chapters": 158,
+  "novel_campaign_independent": true,
+  "new_arc4_written": false,
+  "arc4_editorially_revised": true,
+  "zip_created": false,
+  "push_performed": false,
+  "publication_pending_user_push": true
+}
