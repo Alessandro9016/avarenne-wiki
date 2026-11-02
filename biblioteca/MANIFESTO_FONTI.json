@@ -30383,8 +30383,8 @@
       "group": "Novel — secondo arco 389",
       "url": "66658b0b3496be11.html",
       "raw": "fonti/66658b0b3496be11.md",
-      "sha256": "2427549d1c36fb0de491461e6ba594445a75649496ee0d52a8176caf568a6a0e",
-      "bytes": 11549
+      "sha256": "0aa474d7d1c335d489d48f2d71ed6c59ea3d5a9310ddaf953bdf5a2946a82f88",
+      "bytes": 11528
     },
     {
       "source": "NOVEL/01_Bibbia_narrativa.md",
@@ -30392,8 +30392,8 @@
       "group": "Novel — secondo arco 389",
       "url": "e810145c9e3d046d.html",
       "raw": "fonti/e810145c9e3d046d.md",
-      "sha256": "247d08a9d295dae79091e23f2d139d57cc7f99ade3da27cc7615640001137ecc",
-      "bytes": 11430
+      "sha256": "df02d6ea9cbdd6a5b0b3865c8fdd300b5b38a48db3ffe1cdb23e8342eaf5c010",
+      "bytes": 11409
     },
     {
       "source": "NOVEL/EDIZIONE_013/LEGGIMI.md",
@@ -34480,6 +34480,843 @@
       "raw": "fonti/f33af640403528c6.md",
       "sha256": "061f18654c3dfe6c3e73470e5ca6103c3864c7ed3ddff611499e795e039e3099",
       "bytes": 1698
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/159_la-pagina-intera.md",
+      "title": "159 la-pagina-intera",
+      "group": "Novel — quinto arco 395",
+      "url": "9e20d3fe91caee45.html",
+      "raw": "fonti/9e20d3fe91caee45.md",
+      "sha256": "e4f94a9af95b7c4278e6dd0233ecdbafda36795e3d7e548637f3a203ea7c8231",
+      "bytes": 12223
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/159_the-whole-page.md",
+      "title": "159 the-whole-page",
+      "group": "Novel — quinto arco 395",
+      "url": "776e91b4a8654dd6.html",
+      "raw": "fonti/776e91b4a8654dd6.md",
+      "sha256": "faf3810b2a16f81b9e9084aedbbf178043b36d9ee9185a4743fcd29cffdfc2bf",
+      "bytes": 12057
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/160_quattro-posti.md",
+      "title": "160 quattro-posti",
+      "group": "Novel — quinto arco 395",
+      "url": "c6d648a1738e170c.html",
+      "raw": "fonti/c6d648a1738e170c.md",
+      "sha256": "1fc1cf569d0db950495c6246540466d94496f044ae323d73016fc9d70c81d171",
+      "bytes": 12523
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/160_four-places.md",
+      "title": "160 four-places",
+      "group": "Novel — quinto arco 395",
+      "url": "f96a70446b04f675.html",
+      "raw": "fonti/f96a70446b04f675.md",
+      "sha256": "801311207db8e5f2692224be706ae8ba470bf18715362c4c73b1fe885c806761",
+      "bytes": 12090
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/161_il-turno-promesso.md",
+      "title": "161 il-turno-promesso",
+      "group": "Novel — quinto arco 395",
+      "url": "cd8f4250766e3f0c.html",
+      "raw": "fonti/cd8f4250766e3f0c.md",
+      "sha256": "8cd2668d57267ae5d4a908bc553a719055d9202a176efdecbeecdf3b89f21ad1",
+      "bytes": 12027
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/161_the-promised-shift.md",
+      "title": "161 the-promised-shift",
+      "group": "Novel — quinto arco 395",
+      "url": "13c945f77da31c30.html",
+      "raw": "fonti/13c945f77da31c30.md",
+      "sha256": "5558523fab5c7c42f028ed0f0cd65cb768e371d5b1361c604dab5e824e6430da",
+      "bytes": 11596
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/162_il-tratto-che-manca.md",
+      "title": "162 il-tratto-che-manca",
+      "group": "Novel — quinto arco 395",
+      "url": "387eaf1673af958f.html",
+      "raw": "fonti/387eaf1673af958f.md",
+      "sha256": "1156dbdc5fe5caf45b9ddfd7ffa617e67b50f56b6db6b68e1df43e30c7888e4b",
+      "bytes": 11653
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/162_the-missing-stretch.md",
+      "title": "162 the-missing-stretch",
+      "group": "Novel — quinto arco 395",
+      "url": "c2d7e7ff32adb970.html",
+      "raw": "fonti/c2d7e7ff32adb970.md",
+      "sha256": "1f70baefe29e93b4aafca55c25752d145e1ec004bb00c24da86ba6e275bb075d",
+      "bytes": 10744
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/163_quattro-corone.md",
+      "title": "163 quattro-corone",
+      "group": "Novel — quinto arco 395",
+      "url": "0f927de6db71b547.html",
+      "raw": "fonti/0f927de6db71b547.md",
+      "sha256": "4493b6673f1e824b63481f8fc693a7e493dd12195d2372c5e738ccc7993b347b",
+      "bytes": 12118
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/163_four-crowns.md",
+      "title": "163 four-crowns",
+      "group": "Novel — quinto arco 395",
+      "url": "f33f64ba1209136d.html",
+      "raw": "fonti/f33f64ba1209136d.md",
+      "sha256": "144cfd89104e77ef51a526ab305bfc4ce38c321ce4c44e0a41a4b0bcbdfe6a39",
+      "bytes": 11396
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/164_la-figlia-del-conte.md",
+      "title": "164 la-figlia-del-conte",
+      "group": "Novel — quinto arco 395",
+      "url": "df823ee2502c7402.html",
+      "raw": "fonti/df823ee2502c7402.md",
+      "sha256": "e1871c0969f55299b537027bd78f40523f9a2f7e7a6cd98090653b19b7ca8d63",
+      "bytes": 12072
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/164_the-count-s-daughter.md",
+      "title": "164 the-count-s-daughter",
+      "group": "Novel — quinto arco 395",
+      "url": "ddca5264e0a16542.html",
+      "raw": "fonti/ddca5264e0a16542.md",
+      "sha256": "99a3342e92a2843c5119f8d5c2b92d8c482f6c6b8507add20d3054ffb47752c8",
+      "bytes": 11351
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/165_una-riva-usata.md",
+      "title": "165 una-riva-usata",
+      "group": "Novel — quinto arco 395",
+      "url": "8f69b6f663644b0a.html",
+      "raw": "fonti/8f69b6f663644b0a.md",
+      "sha256": "589b719936348d3a06b82addef66e109b33812b08aaeaf445b39f4f5d9abc014",
+      "bytes": 11503
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/165_a-shore-in-use.md",
+      "title": "165 a-shore-in-use",
+      "group": "Novel — quinto arco 395",
+      "url": "0d14fc996628dda2.html",
+      "raw": "fonti/0d14fc996628dda2.md",
+      "sha256": "f9397ff6a7a62d68a38b3ffdce02cb35716a1906e684e37b6f992b8afcd60162",
+      "bytes": 10595
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/166_il-centro-del-passo.md",
+      "title": "166 il-centro-del-passo",
+      "group": "Novel — quinto arco 395",
+      "url": "38e0c60fcd794294.html",
+      "raw": "fonti/38e0c60fcd794294.md",
+      "sha256": "81c5b84e876a3f1579128a94d19ddc4f765ce7efd0e9205f38db7163f8c0defe",
+      "bytes": 11837
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/166_the-center-of-the-step.md",
+      "title": "166 the-center-of-the-step",
+      "group": "Novel — quinto arco 395",
+      "url": "d89fd7b754902f28.html",
+      "raw": "fonti/d89fd7b754902f28.md",
+      "sha256": "cb2a6711f5b17e44be0c67de4af1b013b8a09545c255975b1499f2a8af50f9ee",
+      "bytes": 11061
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/167_il-passo-proprio.md",
+      "title": "167 il-passo-proprio",
+      "group": "Novel — quinto arco 395",
+      "url": "7f3824271dc38a00.html",
+      "raw": "fonti/7f3824271dc38a00.md",
+      "sha256": "f879bbf5e3d4e09cc5417da2bf152fdcf431acf6dbd7ad9e7cfdb94d3518d0c2",
+      "bytes": 12176
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/167_his-own-step.md",
+      "title": "167 his-own-step",
+      "group": "Novel — quinto arco 395",
+      "url": "be3512ccac44fdb0.html",
+      "raw": "fonti/be3512ccac44fdb0.md",
+      "sha256": "ff613bd21a3a307bfe92ad8a563440f8fac271983af02dae58003d6897c9db0f",
+      "bytes": 11526
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/168_il-treno-del-mattino.md",
+      "title": "168 il-treno-del-mattino",
+      "group": "Novel — quinto arco 395",
+      "url": "00d3cd92c95fd3a4.html",
+      "raw": "fonti/00d3cd92c95fd3a4.md",
+      "sha256": "735b9ac441efaef3c2449f133600c9725a3d5d434d73ea25f7b59a750a1a4fb0",
+      "bytes": 11702
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/168_the-morning-train.md",
+      "title": "168 the-morning-train",
+      "group": "Novel — quinto arco 395",
+      "url": "9ef42093b863bdb9.html",
+      "raw": "fonti/9ef42093b863bdb9.md",
+      "sha256": "7d2133a44f50a803abb6ed43bea17d9a7e069c3509f249945c365078f452b4ac",
+      "bytes": 10750
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/169_dopo-il-dodici.md",
+      "title": "169 dopo-il-dodici",
+      "group": "Novel — quinto arco 395",
+      "url": "a5b22011179bd28a.html",
+      "raw": "fonti/a5b22011179bd28a.md",
+      "sha256": "1fcff6a58383a3bf74dac61cf5c8cab1e712ece52f822036513db840a8299707",
+      "bytes": 11792
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/169_after-the-twelfth.md",
+      "title": "169 after-the-twelfth",
+      "group": "Novel — quinto arco 395",
+      "url": "daa542553df69fac.html",
+      "raw": "fonti/daa542553df69fac.md",
+      "sha256": "230b7eb2d28ddf4ba8c36313f5e9f2592638a309de6554641f1517cd297f0b80",
+      "bytes": 10599
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/170_il-peso-sul-pontile.md",
+      "title": "170 il-peso-sul-pontile",
+      "group": "Novel — quinto arco 395",
+      "url": "0b2e83dc8ecabf6d.html",
+      "raw": "fonti/0b2e83dc8ecabf6d.md",
+      "sha256": "16808fba972d355f5a87f09e1c5dbcfe9a7eecb7e0245328ccdb6f3d5913b944",
+      "bytes": 12063
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/170_weight-on-the-landing.md",
+      "title": "170 weight-on-the-landing",
+      "group": "Novel — quinto arco 395",
+      "url": "222fc2be8d10085c.html",
+      "raw": "fonti/222fc2be8d10085c.md",
+      "sha256": "89349b46ac44b3f4dd9e7f4ba96929111575779d66d97a99aa14a7df37230c5e",
+      "bytes": 11044
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/171_la-strofa-interrotta.md",
+      "title": "171 la-strofa-interrotta",
+      "group": "Novel — quinto arco 395",
+      "url": "c9856c27d8de4025.html",
+      "raw": "fonti/c9856c27d8de4025.md",
+      "sha256": "06aafbdc05080013d52c0dbbf96874e33eb8936225f6264fcbd94ed92056861c",
+      "bytes": 11794
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/171_the-interrupted-verse.md",
+      "title": "171 the-interrupted-verse",
+      "group": "Novel — quinto arco 395",
+      "url": "11c6e4152ff85e8b.html",
+      "raw": "fonti/11c6e4152ff85e8b.md",
+      "sha256": "23cd16759ffef8642acf8160d0f4915da4022ea5d1aafdda2dfea2506d235d85",
+      "bytes": 10761
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/172_tre-mani-sul-foglio.md",
+      "title": "172 tre-mani-sul-foglio",
+      "group": "Novel — quinto arco 395",
+      "url": "dd6243b6374024ed.html",
+      "raw": "fonti/dd6243b6374024ed.md",
+      "sha256": "66986800f3bd682603b71bd43d18b089d17776ccc4030a5045de875107ee6b3e",
+      "bytes": 12815
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/172_three-hands-on-the-page.md",
+      "title": "172 three-hands-on-the-page",
+      "group": "Novel — quinto arco 395",
+      "url": "e247396c4e069b6c.html",
+      "raw": "fonti/e247396c4e069b6c.md",
+      "sha256": "fa99e31df15a56e4dd53fd120949be450d2909f0ed87eee5e2f4f0d26995fd7a",
+      "bytes": 11503
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/173_chi-puo-essere-nominato.md",
+      "title": "173 chi-puo-essere-nominato",
+      "group": "Novel — quinto arco 395",
+      "url": "a9e6168ecf96f958.html",
+      "raw": "fonti/a9e6168ecf96f958.md",
+      "sha256": "27e81efe42aefb7bfd4cb68f3c05daa1ace40b5d5e9048e59245aadcdaa2d6e3",
+      "bytes": 11945
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/173_who-may-be-named.md",
+      "title": "173 who-may-be-named",
+      "group": "Novel — quinto arco 395",
+      "url": "37121a30b08f7e13.html",
+      "raw": "fonti/37121a30b08f7e13.md",
+      "sha256": "5f6328fad614cef770dc2e11314dbb7d22a8522619823d311bceedb37a89fab6",
+      "bytes": 11626
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/174_il-canto-senza-promessa.md",
+      "title": "174 il-canto-senza-promessa",
+      "group": "Novel — quinto arco 395",
+      "url": "6acb08301052168e.html",
+      "raw": "fonti/6acb08301052168e.md",
+      "sha256": "2fd9e4737e0c158e5f93f4256dceb0f915152e65699fe28ae05fcb032f3f4fa7",
+      "bytes": 11769
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/174_the-song-without-the-promise.md",
+      "title": "174 the-song-without-the-promise",
+      "group": "Novel — quinto arco 395",
+      "url": "894b02533188b72e.html",
+      "raw": "fonti/894b02533188b72e.md",
+      "sha256": "c6108854a17b86fa3034588d26e4c9671c1285bceef1a52bd241f36cdca0c984",
+      "bytes": 11272
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/175_il-salario-del-ritorno.md",
+      "title": "175 il-salario-del-ritorno",
+      "group": "Novel — quinto arco 395",
+      "url": "c439a45512120eb9.html",
+      "raw": "fonti/c439a45512120eb9.md",
+      "sha256": "db5bca4c918e32d5f3611d4e1cf54d8a873217c6ab833218b8815f029dd8d35e",
+      "bytes": 11859
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/175_the-pay-for-coming-back.md",
+      "title": "175 the-pay-for-coming-back",
+      "group": "Novel — quinto arco 395",
+      "url": "da80a31f35aefd79.html",
+      "raw": "fonti/da80a31f35aefd79.md",
+      "sha256": "fa20f7b96a62ed975d8ce01b1152c7c9ae79d20b3ce3abe4489937ffc5591356",
+      "bytes": 11517
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/176_la-strada-non-scelta.md",
+      "title": "176 la-strada-non-scelta",
+      "group": "Novel — quinto arco 395",
+      "url": "afd70a448fe7a38f.html",
+      "raw": "fonti/afd70a448fe7a38f.md",
+      "sha256": "8253bc08af187409f45c4cd93406fcf90e609356904d69ecb18cedcff106c19d",
+      "bytes": 12016
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/176_the-road-not-taken.md",
+      "title": "176 the-road-not-taken",
+      "group": "Novel — quinto arco 395",
+      "url": "7b6a415966f739bc.html",
+      "raw": "fonti/7b6a415966f739bc.md",
+      "sha256": "a5c2a5de32c7beb63cedb659a8b275c032f1ebed9b5edaa0ed4e723b3fbbbb1f",
+      "bytes": 11676
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/177_un-incarico-non-e-una-persona.md",
+      "title": "177 un-incarico-non-e-una-persona",
+      "group": "Novel — quinto arco 395",
+      "url": "bfc01baad20b0f4d.html",
+      "raw": "fonti/bfc01baad20b0f4d.md",
+      "sha256": "2b1e731a26d7a6bf337cd824fd761a722f0bfd34764005a6f9c21651c90f1e31",
+      "bytes": 11992
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/177_a-post-is-not-a-person.md",
+      "title": "177 a-post-is-not-a-person",
+      "group": "Novel — quinto arco 395",
+      "url": "be4ac491ec514ee2.html",
+      "raw": "fonti/be4ac491ec514ee2.md",
+      "sha256": "48d5e6a9ad71b294cb415a53d9d60dcb9881ec3e4a3b8b3f4078fec476f42e7c",
+      "bytes": 11504
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/178_il-confine-detto-ad-alta-voce.md",
+      "title": "178 il-confine-detto-ad-alta-voce",
+      "group": "Novel — quinto arco 395",
+      "url": "abdacd1d9f59d73e.html",
+      "raw": "fonti/abdacd1d9f59d73e.md",
+      "sha256": "bd442d10e210026d7f3636b6e5372140277137dd28b5c7d57e90ff2f8825655c",
+      "bytes": 11776
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/178_the-boundary-spoken-aloud.md",
+      "title": "178 the-boundary-spoken-aloud",
+      "group": "Novel — quinto arco 395",
+      "url": "efc5dbf6c30d0d0d.html",
+      "raw": "fonti/efc5dbf6c30d0d0d.md",
+      "sha256": "40d650bf6b61f3982ecb30f518a8c6ec847d8949b94a63c8cf5d50056346c40b",
+      "bytes": 11237
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/179_la-lettera-che-attraverso-il-mare.md",
+      "title": "179 la-lettera-che-attraverso-il-mare",
+      "group": "Novel — quinto arco 395",
+      "url": "38a93021658526f0.html",
+      "raw": "fonti/38a93021658526f0.md",
+      "sha256": "046eeadbc792f372b8cd19e41a508dccaf149eec030581021ca937e1f27d00f3",
+      "bytes": 12053
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/179_the-letter-that-crossed-the-sea.md",
+      "title": "179 the-letter-that-crossed-the-sea",
+      "group": "Novel — quinto arco 395",
+      "url": "156a60303faa0abd.html",
+      "raw": "fonti/156a60303faa0abd.md",
+      "sha256": "c6dafaca769636e26e571d22640fa0d0d2d12d74925051977b072e6e60a078bc",
+      "bytes": 11306
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/180_il-nome-sul-mandato.md",
+      "title": "180 il-nome-sul-mandato",
+      "group": "Novel — quinto arco 395",
+      "url": "d8c3050ad58074db.html",
+      "raw": "fonti/d8c3050ad58074db.md",
+      "sha256": "fad614ea09d5def634c361357f41bf2a55bd8a955fc6bb89de58931d0914b9dc",
+      "bytes": 12180
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/180_the-name-on-the-mandate.md",
+      "title": "180 the-name-on-the-mandate",
+      "group": "Novel — quinto arco 395",
+      "url": "aaa70b81de72e7ef.html",
+      "raw": "fonti/aaa70b81de72e7ef.md",
+      "sha256": "5541b5a0a367596c89e0c2d54d31c692f6b8d8d86f544e2e98c4b8b7dceff08e",
+      "bytes": 11397
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/181_cio-che-una-guarigione-lascia-scegliere.md",
+      "title": "181 cio-che-una-guarigione-lascia-scegliere",
+      "group": "Novel — quinto arco 395",
+      "url": "113ceccb783f4b8b.html",
+      "raw": "fonti/113ceccb783f4b8b.md",
+      "sha256": "9b30992495ae81efb2d82e50be3244e336567a19362083ed1b3d5b08cdb9482b",
+      "bytes": 11761
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/181_what-healing-lets-them-choose.md",
+      "title": "181 what-healing-lets-them-choose",
+      "group": "Novel — quinto arco 395",
+      "url": "089f4d72c231e5e6.html",
+      "raw": "fonti/089f4d72c231e5e6.md",
+      "sha256": "91f08ec45437fe20a5d4b19daa6cd2264e2a0d50738e55f082166dc2a17f88d5",
+      "bytes": 10878
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/182_la-stessa-distanza-un-altro-carico.md",
+      "title": "182 la-stessa-distanza-un-altro-carico",
+      "group": "Novel — quinto arco 395",
+      "url": "1b4696eeec84fa60.html",
+      "raw": "fonti/1b4696eeec84fa60.md",
+      "sha256": "46eda4448fd04024e6f73dddc465cbc405904e483bf734a4b0c0fa02def2d900",
+      "bytes": 11537
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/182_the-same-distance-a-different-load.md",
+      "title": "182 the-same-distance-a-different-load",
+      "group": "Novel — quinto arco 395",
+      "url": "6f6780cf3ee2cf2e.html",
+      "raw": "fonti/6f6780cf3ee2cf2e.md",
+      "sha256": "70fc8ed8b7ec7678159b21d8f6bbaaf8d9830f131be6b53bbbebdecd14944e9a",
+      "bytes": 10647
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/183_il-dono-avvelenato.md",
+      "title": "183 il-dono-avvelenato",
+      "group": "Novel — quinto arco 395",
+      "url": "bf5bd27a10e2d2f8.html",
+      "raw": "fonti/bf5bd27a10e2d2f8.md",
+      "sha256": "fd426f663f0836eca6be0591c4dcc4d7a00922c392ae05a5ed084fda0b15b55c",
+      "bytes": 12057
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/183_the-poisoned-gift.md",
+      "title": "183 the-poisoned-gift",
+      "group": "Novel — quinto arco 395",
+      "url": "f896efd1349e11b5.html",
+      "raw": "fonti/f896efd1349e11b5.md",
+      "sha256": "b1b6e0175be68572eb864bb750c4b0b0566cda8236abbedab5b7ba6a640835ed",
+      "bytes": 11040
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/184_lordine-e-il-consenso.md",
+      "title": "184 lordine-e-il-consenso",
+      "group": "Novel — quinto arco 395",
+      "url": "56b55f6163bd0a7c.html",
+      "raw": "fonti/56b55f6163bd0a7c.md",
+      "sha256": "d8418311020b53e8ec3215cfa56f266761a6f2375716d6a369e4171d0b0af3b3",
+      "bytes": 11882
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/184_the-order-and-the-consent.md",
+      "title": "184 the-order-and-the-consent",
+      "group": "Novel — quinto arco 395",
+      "url": "12db3852ef766249.html",
+      "raw": "fonti/12db3852ef766249.md",
+      "sha256": "95fe284c4626cbf413b8518792e32d7586d1997e92595072d11feab5f845c047",
+      "bytes": 10932
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/185_una-sentenza-umana.md",
+      "title": "185 una-sentenza-umana",
+      "group": "Novel — quinto arco 395",
+      "url": "9c85dcd768dd60f8.html",
+      "raw": "fonti/9c85dcd768dd60f8.md",
+      "sha256": "f6f54f8c00c3c5d683bd15643c5fb6e8b19ddaa547f37a433524d0fd89b52d4f",
+      "bytes": 12152
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/185_a-human-judgment.md",
+      "title": "185 a-human-judgment",
+      "group": "Novel — quinto arco 395",
+      "url": "cdc88a2465454d15.html",
+      "raw": "fonti/cdc88a2465454d15.md",
+      "sha256": "a5a4e79f8e0a44a37828605d3676031a0c9589178dcac4b3d4aed395bfd67c2a",
+      "bytes": 11067
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/186_la-riva-non-si-firma-da-sola.md",
+      "title": "186 la-riva-non-si-firma-da-sola",
+      "group": "Novel — quinto arco 395",
+      "url": "1eee051e5e84989e.html",
+      "raw": "fonti/1eee051e5e84989e.md",
+      "sha256": "4daacb126f7879eaf40f16e7392388933cbcbadea807db976463b5b52475ecad",
+      "bytes": 11574
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/186_the-shore-cannot-sign-for-itself.md",
+      "title": "186 the-shore-cannot-sign-for-itself",
+      "group": "Novel — quinto arco 395",
+      "url": "7c1c680fb7b649e4.html",
+      "raw": "fonti/7c1c680fb7b649e4.md",
+      "sha256": "52aecb727cba875cb49a17645f9644d03018a77d73438bfdcd9e9ee11205dd45",
+      "bytes": 10918
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/187_una-risposta-senza-promessa.md",
+      "title": "187 una-risposta-senza-promessa",
+      "group": "Novel — quinto arco 395",
+      "url": "f215abf59b2583a7.html",
+      "raw": "fonti/f215abf59b2583a7.md",
+      "sha256": "2dffd3d9fb5e89554ba9ec07055fbb9dfaa4862d679accecd7adb36b8fc61527",
+      "bytes": 11687
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/187_an-answer-without-a-promise.md",
+      "title": "187 an-answer-without-a-promise",
+      "group": "Novel — quinto arco 395",
+      "url": "82999c660a921485.html",
+      "raw": "fonti/82999c660a921485.md",
+      "sha256": "d36469e3b73c58ecbf5c6f27d75b272d7bfbe2fc07ba4662f6954d2a0a08ec10",
+      "bytes": 11228
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/188_il-turno-che-non-finisce.md",
+      "title": "188 il-turno-che-non-finisce",
+      "group": "Novel — quinto arco 395",
+      "url": "a584d2d7080bc38f.html",
+      "raw": "fonti/a584d2d7080bc38f.md",
+      "sha256": "da17d4fcb33f693387df9c0133b84d16a6f4e0590095db9f36e0ae133c361b3d",
+      "bytes": 11349
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/188_the-shift-that-never-ends.md",
+      "title": "188 the-shift-that-never-ends",
+      "group": "Novel — quinto arco 395",
+      "url": "da14d4efca781490.html",
+      "raw": "fonti/da14d4efca781490.md",
+      "sha256": "1d53e4a4e9729e4aa6d82f73af5d2a1e3b075ef9efaccbe3b7b32b7d66118ac1",
+      "bytes": 10842
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/189_toccare-il-legame.md",
+      "title": "189 toccare-il-legame",
+      "group": "Novel — quinto arco 395",
+      "url": "aad841936952b61d.html",
+      "raw": "fonti/aad841936952b61d.md",
+      "sha256": "80d470d515eed942b83ba8c12c2daca59900455908a1d82bb1e17cc6b216e315",
+      "bytes": 11593
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/189_touching-the-bond.md",
+      "title": "189 touching-the-bond",
+      "group": "Novel — quinto arco 395",
+      "url": "cb280c6dd0c9ef46.html",
+      "raw": "fonti/cb280c6dd0c9ef46.md",
+      "sha256": "b4a1304c3fbc10a2e9d33da79dddce68a62d4b72e3dc3eba1785050d67fda1da",
+      "bytes": 10979
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/190_il-percorso-scelto.md",
+      "title": "190 il-percorso-scelto",
+      "group": "Novel — quinto arco 395",
+      "url": "f4be3b730a966d82.html",
+      "raw": "fonti/f4be3b730a966d82.md",
+      "sha256": "1cbdc0406c0bfd85d8a16e9111502c87292258d0940a9a14dff5c57806a31cce",
+      "bytes": 11599
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/190_the-chosen-route.md",
+      "title": "190 the-chosen-route",
+      "group": "Novel — quinto arco 395",
+      "url": "7d74d7115c4486c7.html",
+      "raw": "fonti/7d74d7115c4486c7.md",
+      "sha256": "aad44a5ad4a0a6ccfb7f0c866d25c25f16505bb3f0ed0336e4ffeb2766b7dea9",
+      "bytes": 11189
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/191_la-parola-restituita.md",
+      "title": "191 la-parola-restituita",
+      "group": "Novel — quinto arco 395",
+      "url": "c10004eb6d4a8d3f.html",
+      "raw": "fonti/c10004eb6d4a8d3f.md",
+      "sha256": "e0990baa7a9f93b5384f51f7a0b437d49c34edffb57963f3febebfb7836190ff",
+      "bytes": 11823
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/191_the-word-returned.md",
+      "title": "191 the-word-returned",
+      "group": "Novel — quinto arco 395",
+      "url": "499cb229af688ff1.html",
+      "raw": "fonti/499cb229af688ff1.md",
+      "sha256": "bad5d6bce34eea69c29a0d7735fdb9a2f958be379f2ad023347283a361cb782b",
+      "bytes": 10899
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/192_il-giorno-dopo-il-prodigio.md",
+      "title": "192 il-giorno-dopo-il-prodigio",
+      "group": "Novel — quinto arco 395",
+      "url": "e4c061ce107cc233.html",
+      "raw": "fonti/e4c061ce107cc233.md",
+      "sha256": "9e59df05fd181ce4ab5f63dcca5c170718ca4206977a959b859daa708556e89e",
+      "bytes": 11278
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/192_the-day-after-the-wonder.md",
+      "title": "192 the-day-after-the-wonder",
+      "group": "Novel — quinto arco 395",
+      "url": "57f1b8b3c28d8788.html",
+      "raw": "fonti/57f1b8b3c28d8788.md",
+      "sha256": "6b211180ba056b0de68a8200c3b2eb541e465a2152ab380118f97150eb268fd0",
+      "bytes": 10396
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/193_quello-che-resta-nel-resoconto.md",
+      "title": "193 quello-che-resta-nel-resoconto",
+      "group": "Novel — quinto arco 395",
+      "url": "9ad50b56c8b0b8c9.html",
+      "raw": "fonti/9ad50b56c8b0b8c9.md",
+      "sha256": "cfc8c30e84dae60b626e9df264e8b4b7df09d1e9e2ca82eaad33e252c6fc371d",
+      "bytes": 11561
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/193_what-stays-in-the-account.md",
+      "title": "193 what-stays-in-the-account",
+      "group": "Novel — quinto arco 395",
+      "url": "e0679261b42e817a.html",
+      "raw": "fonti/e0679261b42e817a.md",
+      "sha256": "6edeb8d29eab456ef01d2dba45e5356e828b7ed8f950db17661b1c7b89508f0f",
+      "bytes": 11083
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/194_il-nome-che-avevano-tenuto.md",
+      "title": "194 il-nome-che-avevano-tenuto",
+      "group": "Novel — quinto arco 395",
+      "url": "ed43af28292492c1.html",
+      "raw": "fonti/ed43af28292492c1.md",
+      "sha256": "668008246526d004e7e2bc57976b64647dbee68d1b395bac85bc503ebb914f24",
+      "bytes": 12052
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/194_the-name-they-had-kept.md",
+      "title": "194 the-name-they-had-kept",
+      "group": "Novel — quinto arco 395",
+      "url": "bbf0b06da99eac12.html",
+      "raw": "fonti/bbf0b06da99eac12.md",
+      "sha256": "295136457bb641340185a4985d59b80a54620a68b79a1d1c459c27ee4d34f7bb",
+      "bytes": 10918
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/195_chi-parlera-domani.md",
+      "title": "195 chi-parlera-domani",
+      "group": "Novel — quinto arco 395",
+      "url": "b4e967b5cf3a655f.html",
+      "raw": "fonti/b4e967b5cf3a655f.md",
+      "sha256": "94c79de1518332ced002616d2ce4fdfdf760f1c8c52999d082e1104b63eb8c25",
+      "bytes": 11405
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/195_who-will-speak-tomorrow.md",
+      "title": "195 who-will-speak-tomorrow",
+      "group": "Novel — quinto arco 395",
+      "url": "625253a49626149e.html",
+      "raw": "fonti/625253a49626149e.md",
+      "sha256": "4b0cb488edd90d05ae87f243cc54aa0c7782543bc8ec8d5e81262b974d568d00",
+      "bytes": 10480
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/196_dodici-corone.md",
+      "title": "196 dodici-corone",
+      "group": "Novel — quinto arco 395",
+      "url": "77507426009b2839.html",
+      "raw": "fonti/77507426009b2839.md",
+      "sha256": "6513b4cff99a7190ec0725b679c9116809b27f9a227b1fa70c932cc1439ead77",
+      "bytes": 11398
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/196_twelve-crowns.md",
+      "title": "196 twelve-crowns",
+      "group": "Novel — quinto arco 395",
+      "url": "fe53cdff2afaa8f2.html",
+      "raw": "fonti/fe53cdff2afaa8f2.md",
+      "sha256": "52988d2c117dc86ff9ca61dc753adafb5d5ace5c080d79a6ce33eed70460530f",
+      "bytes": 10449
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/197_la-stanza-ancora-nostra.md",
+      "title": "197 la-stanza-ancora-nostra",
+      "group": "Novel — quinto arco 395",
+      "url": "b5ed718046dc5703.html",
+      "raw": "fonti/b5ed718046dc5703.md",
+      "sha256": "915e63ab9d65c5422f91763d121d83ff7d84d12c14a6e5e77cf4a5f1cb347823",
+      "bytes": 12527
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/197_the-room-still-ours.md",
+      "title": "197 the-room-still-ours",
+      "group": "Novel — quinto arco 395",
+      "url": "a68e7f3bc506383e.html",
+      "raw": "fonti/a68e7f3bc506383e.md",
+      "sha256": "dd3f7ce2911899b0fe26d530c788d5be63ad9b3eaa31f11b464e4cb0a4687b27",
+      "bytes": 12162
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/IT/Volume_01/198_la-direzione-del-mattino.md",
+      "title": "198 la-direzione-del-mattino",
+      "group": "Novel — quinto arco 395",
+      "url": "b758f25acb243c72.html",
+      "raw": "fonti/b758f25acb243c72.md",
+      "sha256": "d0c8d7a77e9c33aafb118de73b80b25864e5e7786e114b1a5bafd8ebaaf87523",
+      "bytes": 11778
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/EN/Volume_01/198_the-morning-s-direction.md",
+      "title": "198 the-morning-s-direction",
+      "group": "Novel — quinto arco 395",
+      "url": "2732a347c55fbd0f.html",
+      "raw": "fonti/2732a347c55fbd0f.md",
+      "sha256": "eac080213e0200eeb4190dfe6bc630866146a11a960fe34457fcc0d052999eb7",
+      "bytes": 11158
+    },
+    {
+      "source": "CANONE_VIGENTE/Continuita_letteraria_395.json",
+      "title": "Continuita letteraria 395",
+      "group": "Novel — quinto arco395",
+      "url": "3ac9250ced8c22ce.html",
+      "raw": "fonti/3ac9250ced8c22ce.json",
+      "sha256": "8bdfed575ccb8a9fc6b51ce81d1194cdf65530886529f3dbbc2eea91a53441c3",
+      "bytes": 773340
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/MANIFEST_NOVEL_019.json",
+      "title": "MANIFEST NOVEL 019",
+      "group": "Novel — quinto arco395",
+      "url": "aac6fd9fd1d77d48.html",
+      "raw": "fonti/aac6fd9fd1d77d48.json",
+      "sha256": "669cb25b2d169bcde3679bce229c71a01d42d3cd93450acc346738e271451ce4",
+      "bytes": 28301
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/REGISTRO_NOVEL_395.json",
+      "title": "REGISTRO NOVEL 395",
+      "group": "Novel — quinto arco395",
+      "url": "c673112941e09d97.html",
+      "raw": "fonti/c673112941e09d97.json",
+      "sha256": "a469a6dc8255d7478b0cd6912fd5e0b3a2f677a81ed3b33c23f9c02cbd79be3b",
+      "bytes": 150406
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/MANIFEST_VOLUME_01_COMPLETO.json",
+      "title": "MANIFEST VOLUME 01 COMPLETO",
+      "group": "Novel — quinto arco395",
+      "url": "10a3b77d90024994.html",
+      "raw": "fonti/10a3b77d90024994.json",
+      "sha256": "61effc54e1ec9d16cd9484e480613006e0ffde6b3ab8037642be0d9bb1257d4f",
+      "bytes": 155279
+    },
+    {
+      "source": "395_Registro_di_precedenza.md",
+      "title": "395 Registro di precedenza",
+      "group": "Novel — quinto arco395",
+      "url": "4a8b46708e711591.html",
+      "raw": "fonti/4a8b46708e711591.md",
+      "sha256": "62625c46846f2f09413868d4450a83d48371d9c4fddc8e3cc4d28e3bf365692a",
+      "bytes": 353
+    },
+    {
+      "source": "RISERVATO_395_Regia_quinto_arco.md",
+      "title": "RISERVATO 395 Regia quinto arco",
+      "group": "Novel — quinto arco395",
+      "url": "0fcd691a19662be0.html",
+      "raw": "fonti/0fcd691a19662be0.md",
+      "sha256": "b7a5fefc683bab0b8cef1fff5595061ad63e888023b92e56f4475b38041e4f14",
+      "bytes": 15779
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/LEGGIMI.md",
+      "title": "LEGGIMI",
+      "group": "Novel — quinto arco395",
+      "url": "b0ea099580eb3181.html",
+      "raw": "fonti/b0ea099580eb3181.md",
+      "sha256": "ce38a30d5afde8491d418fa19285e52507e68bcf267a0f6056360ba14a4464b6",
+      "bytes": 275
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/LETTURA_Arco_05_IT.md",
+      "title": "LETTURA Arco 05 IT",
+      "group": "Novel — quinto arco395",
+      "url": "a17da2df44dae0de.html",
+      "raw": "fonti/a17da2df44dae0de.md",
+      "sha256": "3663cc6a6cdfcc63fe1c35e9946de640456ed205556fc429039385b4437d92a5",
+      "bytes": 473260
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/LETTURA_Arco_05_EN.md",
+      "title": "LETTURA Arco 05 EN",
+      "group": "Novel — quinto arco395",
+      "url": "2f67b694b39bfe58.html",
+      "raw": "fonti/2f67b694b39bfe58.md",
+      "sha256": "c9ed9f58301a1c06f77aef437a4a4d01472ea07568d2adb5f82d787aef0f48ca",
+      "bytes": 444232
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/PUBBLICAZIONE/IT/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — quinto arco395",
+      "url": "8adeccb75e5449da.html",
+      "raw": "fonti/8adeccb75e5449da.csv",
+      "sha256": "085a254f624ede2c29502e815a6c5b6f45df24c8ea3814d0e2a458da69ce023b",
+      "bytes": 1658
+    },
+    {
+      "source": "NOVEL/EDIZIONE_019/PUBBLICAZIONE/EN/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — quinto arco395",
+      "url": "94e45c34f4be3201.html",
+      "raw": "fonti/94e45c34f4be3201.csv",
+      "sha256": "5bb893acb537dd86bb663e66246d2b815913de223725bd46b30c362d5d58168d",
+      "bytes": 1619
+    },
+    {
+      "source": "NOVEL/LETTURA_Volume_01_COMPLETO_IT.md",
+      "title": "LETTURA Volume 01 COMPLETO IT",
+      "group": "Novel — quinto arco395",
+      "url": "98aa664bdffdd1f9.html",
+      "raw": "fonti/98aa664bdffdd1f9.md",
+      "sha256": "db4b4a31759506ce5ff8b7c234655e9e29ffbb90e47fc6d16f3fa7e99d34808e",
+      "bytes": 2387866
+    },
+    {
+      "source": "NOVEL/LETTURA_Volume_01_COMPLETO_EN.md",
+      "title": "LETTURA Volume 01 COMPLETO EN",
+      "group": "Novel — quinto arco395",
+      "url": "ac8f476ee8ab9340.html",
+      "raw": "fonti/ac8f476ee8ab9340.md",
+      "sha256": "564a2046d460324645b2844cf01ac38760854de02d0437f4b2416b3af413cc0f",
+      "bytes": 2258128
     }
   ],
   "precedence": "REGISTRO_PRECEDENZA_328.txt",
@@ -34493,7 +35330,7 @@
   "practical_faq_revision": "349",
   "operational_revision": "350",
   "current_topic_register": "350_Fonti_vigenti_per_argomento.md",
-  "current_revision": 394,
+  "current_revision": 395,
   "revision_373_scope": "Culti, legalità locale e pratiche biologiche; nessuna modifica delle progressioni.",
   "revision_374_scope": "Consolidamento, 24 rapporti, 48 reti, culture, fede, scene e risposta alle crisi. Progressioni e fatti protetti invariati.",
   "revision_376_scope": "Rappresentazione e applicazioni dell’orrore generativo, intimità aliena e scala ambientale e divina; nessuna progressione modificata.",
@@ -34504,9 +35341,9 @@
   "revision_381_scope": "Trentotto capitoli IT/EN; aggiornamenti letterari distinti dalla campagna.",
   "revision_382_scope": "58 capitoli, testo integrale italiano nella wiki e Biblioteca; secondo arco concluso, continuità della campagna distinta.",
   "revision_383_scope": "78 testi italiani integrali; terzo arco concluso, campagna distinta.",
-  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_394.json",
-  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018",
-  "current_novel_precedence_source": "394_Registro_di_precedenza.md",
+  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_395.json",
+  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019",
+  "current_novel_precedence_source": "395_Registro_di_precedenza.md",
   "revision_384_scope": "Ricomposizione in 25 capitoli, superata e conservata solo come archivio.",
   "revision_385_scope": "Primo arco italiano ampliato e revisionato, 38 capitoli separati. Inglese da riallineare; archi 2 e 3 non revisionati. Nessun accorpamento.",
   "english_novel_revision_385": false,

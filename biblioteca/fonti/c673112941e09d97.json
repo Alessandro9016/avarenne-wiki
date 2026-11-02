@@ -1,0 +1,2274 @@
+{
+  "chapters": [
+    {
+      "n": 159,
+      "title": "La pagina intera",
+      "en_title": "The Whole Page",
+      "date": "812-06-30",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-002",
+      "place": "Lethorne, laboratorio Ruy e casa Veyne",
+      "cast": [
+        "CAST-002",
+        "CAST-031",
+        "CAST-124",
+        "CAST-126"
+      ],
+      "story": "Ruy esamina il quaderno intero e si impegna a verificare il metodo del fornitore, senza promettere la riuscita. Elias difende un calcolo corretto ma riconosce dove ha confuso destinazione nota e accesso reale. Accetta la visita da Cadrin; a casa deve spiegare il tempo che sottrarrà al lavoro.",
+      "consequence": "Crescita desiderata e organizzata, non già avvenuta; dieci corone intatte.",
+      "summary": "Elias porta a Ruy il quaderno intero. Il maestro distingue una somma corretta dalla sostituzione indebita di un dato successivo e separa coordinate ricostruite da accesso effettivo. Mostra Local Fold; Elias resta I. Concordano la visita del 3 luglio. A casa Elias redistribuisce con Adrien una consegna e avverte il cliente.",
+      "new_facts": [
+        "Ruy ed Elias prevedono visita a Rovenne il 3 e verifica il 4 luglio, con trasferimento e ospitalità predisposti nel contatto professionale.",
+        "La cifra alterata proveniva da un rilievo successivo non datato con sostegno riposizionato: non prova le condizioni precedenti; ripristinando il dato originario il risultato non coincide.",
+        "Adrien consegnerà un lavoro il 3, Elias preparerà materiale e avviso; una variazione di orario viene comunicata dal cliente.",
+        "Il campione ligneo lasciato da Ruy è ordinario; Elias lo muove soltanto con Small Transfer I."
+      ],
+      "knowledge": "Ruy resta esterno al club. Elias vede Local Fold esercitato da Ruy, non lo possiede. Il diagramma del deposito non fornisce accesso. Nessuna Fonte acquistata o incorporata.",
+      "resources": {
+        "Elias_crowns": 10,
+        "Elias_stage": "Astrolabe I",
+        "bank": "Non ancora visto; visita concordata",
+        "private_income_expense": 0
+      },
+      "counts": {
+        "IT": {
+          "words": 1943,
+          "paragraphs": 30
+        },
+        "EN": {
+          "words": 2099,
+          "paragraphs": 30
+        }
+      },
+      "sha256": {
+        "IT": "cbfc716b17e85b347f199a4eecada728a394803a41bab7db66f38b6e49de85eb",
+        "EN": "eabb47b4d7d7a80725b93969941fcd87e8816ef8f91b39c1f54a721dcc3b3a93"
+      },
+      "new": [
+        "Ruy ed Elias prevedono visita a Rovenne il 3 e verifica il 4 luglio, con trasferimento e ospitalità predisposti nel contatto professionale.",
+        "La cifra alterata proveniva da un rilievo successivo non datato con sostegno riposizionato: non prova le condizioni precedenti; ripristinando il dato originario il risultato non coincide.",
+        "Adrien consegnerà un lavoro il 3, Elias preparerà materiale e avviso; una variazione di orario viene comunicata dal cliente.",
+        "Il campione ligneo lasciato da Ruy è ordinario; Elias lo muove soltanto con Small Transfer I."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/159_la-pagina-intera.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/159_la-pagina-intera.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/159_the-whole-page.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-159.html",
+      "en_url": "novel-volume-01-chapter-159-en.html",
+      "id": "NOVEL-V01-C159"
+    },
+    {
+      "n": 160,
+      "title": "Quattro posti",
+      "en_title": "Four Places",
+      "date": "812-07-01",
+      "time": "pomeriggio e sera",
+      "pov": "CAST-001",
+      "place": "Rovenne, strada per Lethorne, Room Six",
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-127"
+      ],
+      "story": "Alexander raggiunge realmente Lethorne in carrozza prima della riunione. I quattro discutono quanto ciascuno può offrire a una commissione senza essere sempre disponibile. Una copia ricevuta dalla rete degli approdi porta una formula che Alexander riconosce; tiene per sé il ricordo di Edran, chiede da dove venga il testo. Ruy non partecipa al club.",
+      "consequence": "Club composto da quattro persone; invito a esaminare una richiesta concreta, non riconoscimento del Creator.",
+      "summary": "Alexander viaggia realmente da Rovenne a Lethorne e incontra i tre nella Room Six. Livia mostra un plico professionale di Mara con richiesta di copie e rilievi e un estratto del Return Canticle. Alexander riconosce privatamente la derivazione di un patto antico e chiede provenienze. I quattro discutono disponibilità distinte e preparano una risposta per incontrare Sena; Alexander riparte per Rovenne.",
+      "new_facts": [
+        "Invito a Hearth spedito la sera del 29 giugno, ricevuto il 30; accettazione tramite recapito ordinario.",
+        "Mara spedisce da Ossen il 29 giugno al recapito professionale di Livia comunicato tramite Cadrin; Livia riceve il 1 luglio prima della riunione.",
+        "La lettera chiede competenze di copie e lettura degli spazi; Mara non conosce Exchange o sede.",
+        "Il plico contiene un estratto del Return Canticle e richiama i passaggi provvisori già usati dopo il 12 giugno.",
+        "Risposta predisposta per incontrare Sena senza accettare un incarico collettivo o fissare ancora la partenza."
+      ],
+      "knowledge": "Solo Alexander riconosce la propria memoria come Edran; nessuna rivelazione o riconoscimento altrui. Gli altri conoscono ora richiesta professionale e nome di Mara; Tavel è nominato come custode locale, non incontrato. Ruy assente dalla riunione.",
+      "resources": {
+        "Elias_crowns": 10,
+        "club_members": 4,
+        "Hinge_openings": 1,
+        "Alexander_finances": "67700 lorde / 7500 impegni / 60200 libere, invariate",
+        "travel": "Carrozza Rovenne–Lethorne circa tre ore, attesa per ingombro; ritorno ordinario dopo riunione"
+      },
+      "counts": {
+        "IT": {
+          "words": 1962,
+          "paragraphs": 25
+        },
+        "EN": {
+          "words": 2121,
+          "paragraphs": 25
+        }
+      },
+      "sha256": {
+        "IT": "a17d91488dacec5d455a89318e3d0a7ee10b9005737f42be0cb20d148f8c541e",
+        "EN": "30d0ba41a0c638db34e6c027058d18f40d0a68d025b1f17526f199ee4165a952"
+      },
+      "new": [
+        "Invito a Hearth spedito la sera del 29 giugno, ricevuto il 30; accettazione tramite recapito ordinario.",
+        "Mara spedisce da Ossen il 29 giugno al recapito professionale di Livia comunicato tramite Cadrin; Livia riceve il 1 luglio prima della riunione.",
+        "La lettera chiede competenze di copie e lettura degli spazi; Mara non conosce Exchange o sede.",
+        "Il plico contiene un estratto del Return Canticle e richiama i passaggi provvisori già usati dopo il 12 giugno.",
+        "Risposta predisposta per incontrare Sena senza accettare un incarico collettivo o fissare ancora la partenza."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/160_quattro-posti.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/160_quattro-posti.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/160_four-places.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-160.html",
+      "en_url": "novel-volume-01-chapter-160-en.html",
+      "id": "NOVEL-V01-C160"
+    },
+    {
+      "n": 161,
+      "title": "Il turno promesso",
+      "en_title": "The Promised Shift",
+      "date": "812-07-02",
+      "time": "pomeriggio",
+      "pov": "CAST-127",
+      "place": "Lethorne, reparto ordinario",
+      "cast": [
+        "CAST-127"
+      ],
+      "story": "Edith assolve il turno concordato, sostiene una paziente che vuole ascoltare prima di consentire una cura e gestisce un disaccordo pratico con chi pretende disponibilità illimitata. Il futuro viaggio è un desiderio che deve trovare copertura reale, non un motivo per abbandonare il reparto.",
+      "consequence": "Promessa del 158 mantenuta; Edith concorda successivamente una finestra di assenza, resta ordinaria.",
+      "summary": "Edith copre il turno del 2 luglio per permettere a una collega di sostenere un colloquio. Prepara una paziente ferita dopo averle spiegato i gesti, assiste il medico e accompagna i bisogni del reparto. Rifiuta di promettere una copertura totale aggiuntiva e avvia un confronto sulla futura assenza. La collega torna e riceve le consegne.",
+      "new_facts": [
+        "La paziente ordinaria ha una ferita al polso dovuta a una lama di lavoro; il medico la tratta con assistenza di Edith.",
+        "La figlia affida ad altra persona il completamento del lavoro e chiede che il turno già svolto venga contato, senza pagamento attestato.",
+        "La collega raggiunge in tempo il colloquio e torna: esito non conosciuto.",
+        "Edith e responsabile concordano persone da consultare e un nuovo confronto sull’assenza; nessuna partenza autorizzata ancora."
+      ],
+      "knowledge": "POV limitato a Edith: intenzioni altrui non lette, nessun potere. Non conosce ancora una data concordata di partenza della missione. Nuove figure di reparto restano anonime.",
+      "resources": {
+        "Edith": "Ordinaria, nessuna Effige",
+        "shift": "Promessa del 2 luglio mantenuta e consegne effettuate",
+        "future_absence": "Ancora da concordare"
+      },
+      "counts": {
+        "IT": {
+          "words": 1950,
+          "paragraphs": 25
+        },
+        "EN": {
+          "words": 2067,
+          "paragraphs": 25
+        }
+      },
+      "sha256": {
+        "IT": "bfc141395f738c75c8744f83944b78c692187eb26d4614259c721ced7fd7f13e",
+        "EN": "01234e29988a646e7a2bb1c358e2d7198b89d13f772934829ae0fe1f5cfb374d"
+      },
+      "new": [
+        "La paziente ordinaria ha una ferita al polso dovuta a una lama di lavoro; il medico la tratta con assistenza di Edith.",
+        "La figlia affida ad altra persona il completamento del lavoro e chiede che il turno già svolto venga contato, senza pagamento attestato.",
+        "La collega raggiunge in tempo il colloquio e torna: esito non conosciuto.",
+        "Edith e responsabile concordano persone da consultare e un nuovo confronto sull’assenza; nessuna partenza autorizzata ancora."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/161_il-turno-promesso.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/161_il-turno-promesso.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/161_the-promised-shift.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-161.html",
+      "en_url": "novel-volume-01-chapter-161-en.html",
+      "id": "NOVEL-V01-C161"
+    },
+    {
+      "n": 162,
+      "title": "Il tratto che manca",
+      "en_title": "The Missing Stretch",
+      "date": "812-07-03",
+      "time": "giornata",
+      "pov": "CAST-002",
+      "place": "Lethorne–Rovenne, officina di Cadrin",
+      "cast": [
+        "CAST-002",
+        "CAST-031",
+        "CAST-208"
+      ],
+      "story": "Visita promessa a Cadrin con viaggio reale. Un componente di lavoro deve seguire un percorso angolato: Elias a I misura e alleggerisce, ma non può orientare una caduta o aprire una soglia II. Una squadra risolve con mezzi ordinari, perdendo tempo e una consegna. Il fornitore mostra il banco didattico senza attribuirlo a Cadrin come merce occulta.",
+      "consequence": "Limite I reso concreto senza revocare competenza; modello II disponibile per esame.",
+      "summary": "Elias e Ruy raggiungono Rovenne in carrozza il 3 luglio. Nell’officina di Cadrin un telaio non gira nel percorso: Elias misura e alleggerisce solo una piccola staffa; Ruy valuta insufficiente la propria configurazione non preparata per la massa e il fronte. La squadra prepara appoggi ordinari e colloca la macchina, perdendo una consegna. Il fornitore mostra il banco e l’arresto prima dell’esame completo del giorno dopo.",
+      "new_facts": [
+        "Risposta a Mara affidata alla posta ferroviaria del 3 luglio, con proposta di incontrare Sena a Lethorne il 6.",
+        "Viaggio mattutino Lethorne–Rovenne: tre ore e mezza; ospitalità ordinaria predisposta per la notte.",
+        "Il telaio entra con piano e appoggi ripreparati, ma la corsa della consegna successiva viene persa.",
+        "Banco: due terminali piatti separatamente avvolti, guida regolabile, arresto largo un pollice, bordo di una piastra riparato. Proprietario anonimo, controparte professionale di Cadrin."
+      ],
+      "knowledge": "Ruy conosce soltanto un incontro fra amici, non sede o segreti del club. Elias osserva un effetto del banco, non incorpora II. La dimostrazione limitata è preliminare alla verifica del 4.",
+      "resources": {
+        "Elias_crowns": 10,
+        "Elias_stage": "Astrolabe I",
+        "bank": "Ancora di proprietà e in custodia del fornitore",
+        "travel": "Tre ore e mezza di carrozza, notte a Rovenne"
+      },
+      "counts": {
+        "IT": {
+          "words": 1836,
+          "paragraphs": 22
+        },
+        "EN": {
+          "words": 1862,
+          "paragraphs": 22
+        }
+      },
+      "sha256": {
+        "IT": "14cf6b79f8585c104e7082d058464ea13c99513037414b6633c706efa1e98d0f",
+        "EN": "03941bac18bc1d53ca6ad86b95fd838f3fd9d5c713408594326413bd4efa0e6a"
+      },
+      "new": [
+        "Risposta a Mara affidata alla posta ferroviaria del 3 luglio, con proposta di incontrare Sena a Lethorne il 6.",
+        "Viaggio mattutino Lethorne–Rovenne: tre ore e mezza; ospitalità ordinaria predisposta per la notte.",
+        "Il telaio entra con piano e appoggi ripreparati, ma la corsa della consegna successiva viene persa.",
+        "Banco: due terminali piatti separatamente avvolti, guida regolabile, arresto largo un pollice, bordo di una piastra riparato. Proprietario anonimo, controparte professionale di Cadrin."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/162_il-tratto-che-manca.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/162_il-tratto-che-manca.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/162_the-missing-stretch.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-162.html",
+      "en_url": "novel-volume-01-chapter-162-en.html",
+      "id": "NOVEL-V01-C162"
+    },
+    {
+      "n": 163,
+      "title": "Quattro corone",
+      "en_title": "Four Crowns",
+      "date": "812-07-04",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-002",
+      "place": "Rovenne, spazio di prova del fornitore; rientro Lethorne",
+      "cast": [
+        "CAST-002",
+        "CAST-031",
+        "CAST-208",
+        "CAST-124",
+        "CAST-126"
+      ],
+      "story": "Ruy verifica provenienza, configurazione investita e interruzione del banco a due terminali. Il proprietario delimita il prestito e mostra le quattro funzioni; Elias distingue effetto del Medium e proprio esercizio. Accetta e versa quattro corone per istruzione e preparazioni, non per acquistare la fonte. Il ritorno richiede le ore di viaggio.",
+      "consequence": "Dieci→sei corone; proprietà del banco resta esterna, prestito temporaneo esplicito.",
+      "summary": "Ruy verifica documentazione del metodo, riparazione e contatto controllabile, provando personalmente l’arresto. Il proprietario dimostra le quattro funzioni II; Elias ha un contatto di studio delimitato e resta I. Accetta e paga quattro corone per istruzione e preparazioni. Banco prestato a Ruy fino al 9, trasportato chiuso a Lethorne con viaggio reale. A casa Elias conserva le sei corone rimaste.",
+      "new_facts": [
+        "Provenienza del metodo e manutenzione esaminate; Ruy riconosce un metodo compatibile con la propria capacità di insegnare II.",
+        "Riferimento di Marked Destination investito su punto fisso raggiunto presso la finestra e nascosto da pannelli; distinto dalla preparazione dei due accessi di Opened Threshold.",
+        "Quattro corone pagate: dieci→sei. Nessuna vendita della Fonte o garanzia di riuscita.",
+        "Il proprietario ritirerà il banco al laboratorio di Ruy la mattina del 9 durante un proprio giro di lavoro.",
+        "Supporto del polso e posizione del controllo adattati a Elias; preparazione concordata per il 7.",
+        "Rientro nel pomeriggio del 4: poco più di tre ore e mezza in carrozza; banco chiuso collocato al laboratorio."
+      ],
+      "knowledge": "Contatto di studio interrotto su istruzione del maestro non significa autonomia personale. Elias non acquisisce II nel 163. Ruy cura il prestito professionale, il club non riceve una Fonte propria.",
+      "resources": {
+        "Elias_crowns_before": 10,
+        "Elias_payment": 4,
+        "Elias_crowns_after": 6,
+        "Elias_stage": "Astrolabe I",
+        "bank": "Prestito al laboratorio, proprietà esterna; restituzione 9 mattina",
+        "new_personal_equipment": "Nessuna Fonte acquistata"
+      },
+      "counts": {
+        "IT": {
+          "words": 1894,
+          "paragraphs": 22
+        },
+        "EN": {
+          "words": 1962,
+          "paragraphs": 22
+        }
+      },
+      "sha256": {
+        "IT": "4e72a79db51b44135254fb9551f120487d67fb28196a89a835a111433f26fedc",
+        "EN": "1265081cd568d74bddbaafa5695776b8cbb8e59f0de89a594c5a411984457201"
+      },
+      "new": [
+        "Provenienza del metodo e manutenzione esaminate; Ruy riconosce un metodo compatibile con la propria capacità di insegnare II.",
+        "Riferimento di Marked Destination investito su punto fisso raggiunto presso la finestra e nascosto da pannelli; distinto dalla preparazione dei due accessi di Opened Threshold.",
+        "Quattro corone pagate: dieci→sei. Nessuna vendita della Fonte o garanzia di riuscita.",
+        "Il proprietario ritirerà il banco al laboratorio di Ruy la mattina del 9 durante un proprio giro di lavoro.",
+        "Supporto del polso e posizione del controllo adattati a Elias; preparazione concordata per il 7.",
+        "Rientro nel pomeriggio del 4: poco più di tre ore e mezza in carrozza; banco chiuso collocato al laboratorio."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/163_quattro-corone.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/163_quattro-corone.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/163_four-crowns.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-163.html",
+      "en_url": "novel-volume-01-chapter-163-en.html",
+      "id": "NOVEL-V01-C163"
+    },
+    {
+      "n": 164,
+      "title": "La figlia del conte",
+      "en_title": "The Count's Daughter",
+      "date": "812-07-05",
+      "time": "pomeriggio",
+      "pov": "CAST-001",
+      "place": "Rovenne, visita dei Belcour",
+      "cast": [
+        "CAST-001",
+        "CAST-464",
+        "CAST-089",
+        "CAST-003"
+      ],
+      "story": "Aurelie contesta un accordo familiare che altri considerano già concluso; Alexander deve ascoltare senza convertire il proprio rango in cortesia coercitiva. Celine reclama tempo e una decisione domestica concreta. La notizia di una data utile nel procedimento Ravelle impone una scelta di presenza, non un nuovo mistero sul veleno.",
+      "consequence": "Consenso e affetti sviluppati senza nozze o romance obbligati; calendario giudiziario concordato.",
+      "summary": "Aurelie porta la copia dei termini familiari e contesta una nota che tratterebbe soggiorno e residenza come già decisi. Alexander tenta di rispondere per lei, poi negoziano una prossima azione lasciando aperti tempi e condizioni. Celine ottiene la biblioteca il 12 per lettura e disegno con due coetanee, con copertura ordinaria concordata con Sabine. Una comunicazione fissa presenza utile di Alexander il 17 nella fase conclusiva Ravelle. Il duca avvia una lettera a Etienne e conclude il pomeriggio con la sorella.",
+      "new_facts": [
+        "Lettera di Livia ricevuta il 5 a Rovenne conferma risposta consegnata a Mara il 4 tramite posta ferroviaria e incontro Sena a Lethorne il 6.",
+        "Soggiorno di Aurelie non confermato, distinto dalla futura residenza; ciascuno conserva copia delle proposte. Nessun matrimonio o spostamento patrimoniale compiuto.",
+        "Celine userà la biblioteca il 12 con due ragazze coetanee anonime per lettura e disegno; Sabine ha orario delimitato e servizio successivo già previsto.",
+        "Ufficio competente della Corona comunica fase conclusiva Ravelle il 17 luglio, Alexander parte lesa. Calendario di ritorno da organizzare, nessuna sentenza anticipata."
+      ],
+      "knowledge": "Aurelie e Celine ignorano Edran; memoria antica rimane privata. Alexander non conosce per Halo intenzioni familiari o esito del processo. Il foglio di Livia contiene aggiornamento professionale, non rivelazione del club.",
+      "resources": {
+        "Alexander_finances": "67700 lorde / 7500 impegni / 60200 libere invariate",
+        "Elias_crowns": 6,
+        "wedding": "Nessuna data o firma nuova",
+        "travel": "Alexander a Rovenne; futuro ritorno a Lethorne da organizzare"
+      },
+      "counts": {
+        "IT": {
+          "words": 1901,
+          "paragraphs": 23
+        },
+        "EN": {
+          "words": 1945,
+          "paragraphs": 23
+        }
+      },
+      "sha256": {
+        "IT": "c022f64ae5001e0020765be49306eb9d8c6396ba0732da51ebe749b3f40256c3",
+        "EN": "04cb91e11263a58ae2abdfa3babc5ea89f74e004499a6a5f04d6586e5611943f"
+      },
+      "new": [
+        "Lettera di Livia ricevuta il 5 a Rovenne conferma risposta consegnata a Mara il 4 tramite posta ferroviaria e incontro Sena a Lethorne il 6.",
+        "Soggiorno di Aurelie non confermato, distinto dalla futura residenza; ciascuno conserva copia delle proposte. Nessun matrimonio o spostamento patrimoniale compiuto.",
+        "Celine userà la biblioteca il 12 con due ragazze coetanee anonime per lettura e disegno; Sabine ha orario delimitato e servizio successivo già previsto.",
+        "Ufficio competente della Corona comunica fase conclusiva Ravelle il 17 luglio, Alexander parte lesa. Calendario di ritorno da organizzare, nessuna sentenza anticipata."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/164_la-figlia-del-conte.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/164_la-figlia-del-conte.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/164_the-count-s-daughter.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-164.html",
+      "en_url": "novel-volume-01-chapter-164-en.html",
+      "id": "NOVEL-V01-C164"
+    },
+    {
+      "n": 165,
+      "title": "Una riva usata",
+      "en_title": "A Shore in Use",
+      "date": "812-07-06",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-002",
+      "place": "Lethorne, luogo di lavoro e recapito della missione",
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-073",
+        "CAST-127",
+        "CAST-124"
+      ],
+      "story": "Sena, giunta con tempo ferroviario esplicito, spiega un carico che non può più scaricare nell'area concessa pur avendo un passaggio provvisorio. Elias confronta pratiche e itinerario, non pretende risolvere un territorio mai visto. La missione concorda sei corone a consegna della consulenza e copre viaggio/alloggio; Livia delimita cosa può attestare.",
+      "consequence": "Incarico definito, compenso non anticipato; partenza proposta il 9 luglio.",
+      "summary": "Sena raggiunge Lethorne dopo il treno da Ossen e mostra una tavola consumata e una sequenza di scarico per spiegare il lavoro impedito dall’uso esclusivo contestato. Elias e Livia delimitano rilievo e attestazioni. Concordano missione dal 9, copertura delle spese e sei corone a Elias alla consegna; Edith deve ancora ottenere copertura del servizio.",
+      "new_facts": [
+        "Sena compie il 6 luglio i 187 km ferroviari Ossen–Lethorne, quasi sette ore di movimento più attese; pernotta presso recapito commerciale e tornerà il 7.",
+        "Tavola di riparazione con scanalatura e tre assicelle mostrano una sequenza di carico, non un confine storico.",
+        "Shore Companies tramite mandato operativo Sena paga trasporto, pasti e alloggio dei partecipanti concordati. Sei corone alla consegna della consulenza di Elias; nessuna anticipazione.",
+        "Partenza proposta con corsa mattutina del 9. Livia ha incarico professionale separato; presenza Edith da confermare."
+      ],
+      "knowledge": "Sena non conosce club, Room Six o identità Edran. Elias sa misurare ma non legge Ossen da una mappa. La versione 804 resta da confrontare, non già provata errata per magia.",
+      "resources": {
+        "Elias_crowns": 6,
+        "Elias_stage": "Astrolabe I",
+        "commission": "Sei corone future, spese coperte dal fondo Shore",
+        "bank": "Prestito al laboratorio Ruy"
+      },
+      "counts": {
+        "IT": {
+          "words": 1811,
+          "paragraphs": 21
+        },
+        "EN": {
+          "words": 1839,
+          "paragraphs": 21
+        }
+      },
+      "sha256": {
+        "IT": "c39d336676d5ed877dc6e78a5c65609b0b6013ed604a65821e3909d93a677b65",
+        "EN": "54fdf4088359509d8f488cc9baa01c8087946f5cefacc9e693d61d62bf262224"
+      },
+      "new": [
+        "Sena compie il 6 luglio i 187 km ferroviari Ossen–Lethorne, quasi sette ore di movimento più attese; pernotta presso recapito commerciale e tornerà il 7.",
+        "Tavola di riparazione con scanalatura e tre assicelle mostrano una sequenza di carico, non un confine storico.",
+        "Shore Companies tramite mandato operativo Sena paga trasporto, pasti e alloggio dei partecipanti concordati. Sei corone alla consegna della consulenza di Elias; nessuna anticipazione.",
+        "Partenza proposta con corsa mattutina del 9. Livia ha incarico professionale separato; presenza Edith da confermare."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/165_una-riva-usata.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/165_una-riva-usata.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/165_a-shore-in-use.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-165.html",
+      "en_url": "novel-volume-01-chapter-165-en.html",
+      "id": "NOVEL-V01-C165"
+    },
+    {
+      "n": 166,
+      "title": "Il centro del passo",
+      "en_title": "The Center of the Step",
+      "date": "812-07-07",
+      "time": "giornata",
+      "pov": "CAST-002",
+      "place": "Lethorne, laboratorio Ruy",
+      "cast": [
+        "CAST-002",
+        "CAST-031",
+        "CAST-124",
+        "CAST-126"
+      ],
+      "story": "Preparazione in azione: due estremità effettivamente raggiunte, carichi piccoli, flusso riducibile. Elias modifica un riferimento e sente il modello tirarlo fuori dal proprio centro; riduce il carico e interrompe con Ruy, senza lesione obbligatoria né cinque prove ripetute. La correzione riguarda una configurazione precisa, non un sermone sull'umiltà.",
+      "consequence": "Tentativo delimitato riuscito come preparazione, nessuna promozione proclamata.",
+      "summary": "Elias e Ruy preparano il metodo nel laboratorio, correggendo la posizione degli accessi per evitare un riscontro soltanto visivo. Nel contatto delimitato Elias confonde riferimento esterno e proprio centro; riduce e interrompe, poi corregge l’instradamento con quota minore. La preparazione progredisce ma non produce II autonomo. A casa ammette di non poter finire bene altro lavoro.",
+      "new_facts": [
+        "Sedia Ruy e posizione controllo vengono adattati a un diverso angolo scelto da Elias senza ampliare il fronte.",
+        "Errore concreto: ritorno del flusso instradato come se il proprio centro fosse nel punto esterno; arresto controllato senza lesione.",
+        "Elias mantiene Small Transfer I su rondella ordinaria del pezzo di un cliente, dopo aver raggiunto partenza e arrivo.",
+        "Ripresa concordata la mattina dell’8 con quaderno intero."
+      ],
+      "knowledge": "Ruy vede e ascolta il riscontro, non legge la mente. Il mezzo continua a offrire la configurazione, nessuna promozione o esercizio II proprio fuori dal contatto.",
+      "resources": {
+        "Elias_crowns": 6,
+        "Elias_stage": "Astrolabe I",
+        "bank": "Prestato e integro, al laboratorio",
+        "injury": "Nessuna nuova lesione; affaticamento e recupero"
+      },
+      "counts": {
+        "IT": {
+          "words": 1881,
+          "paragraphs": 22
+        },
+        "EN": {
+          "words": 1911,
+          "paragraphs": 22
+        }
+      },
+      "sha256": {
+        "IT": "97292f452f4957a534f44122b5d5cdf37634ac785dcefefbdcd72afff1fcdb34",
+        "EN": "e5f0b7632ed2033eceebc40d7e5e6e0cc84c1ce77e18215c80152747d07fa4e1"
+      },
+      "new": [
+        "Sedia Ruy e posizione controllo vengono adattati a un diverso angolo scelto da Elias senza ampliare il fronte.",
+        "Errore concreto: ritorno del flusso instradato come se il proprio centro fosse nel punto esterno; arresto controllato senza lesione.",
+        "Elias mantiene Small Transfer I su rondella ordinaria del pezzo di un cliente, dopo aver raggiunto partenza e arrivo.",
+        "Ripresa concordata la mattina dell’8 con quaderno intero."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/166_il-centro-del-passo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/166_il-centro-del-passo.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/166_the-center-of-the-step.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-166.html",
+      "en_url": "novel-volume-01-chapter-166-en.html",
+      "id": "NOVEL-V01-C166"
+    },
+    {
+      "n": 167,
+      "title": "Il passo proprio",
+      "en_title": "His Own Step",
+      "date": "812-07-08",
+      "time": "mattina, recupero pomeridiano",
+      "pov": "CAST-002",
+      "place": "Lethorne, laboratorio Ruy",
+      "cast": [
+        "CAST-002",
+        "CAST-031"
+      ],
+      "story": "Elias incorpora la circolazione II mediante contatto autentico: Local Fold su percorso raggiunto, Directed Fall su piccolo carico, Marked Destination come riferimento e Opened Threshold fra estremità investite. Ruy ritira la guida; dopo interruzione e recupero Elias ripete esercizi propri. La meraviglia è un tragitto realmente attraversato, non un elenco recitato.",
+      "consequence": "Astrolabe II acquisito e mantenuto; carichi iniziali registrati, nessuna capacità III o Root.",
+      "summary": "Elias riapre e trasforma realmente la propria Inscription mediante modello e contatto autentici, corregge il richiamo verso il riferimento esterno e integra le quattro autorità II. Dopo interruzione, distacco del banco e recupero, esercita autonomamente Local Fold camminando un tragitto accorciato, Directed Fall sul campione ligneo, Marked Destination su punto raggiunto e Opened Threshold fra due accessi nuovi. Ruy registra Wayfarer II; il banco resta da restituire.",
+      "new_facts": [
+        "Astrolabe II acquisito l’8 luglio, quattro funzioni integrate e ripetute senza guida o contatto didattico.",
+        "Local Fold: sei passi ordinari diventano due nel tratto alterato; al ritorno piega richiamata e distanza ordinaria.",
+        "Directed Fall: piccolo campione di legno raggiunto cade verso lato predisposto; Marked Destination: punto fisso presso scaffale recuperato senza vederne il segno.",
+        "Opened Threshold: disco e campione passano interi tra vassoi ordinari spostati e investiti personalmente.",
+        "Riscontro documenta piccoli carichi, punti vicini, spesa, riposo e autonomia; nessun deposito III, Root o banco acquistato."
+      ],
+      "knowledge": "Solo Elias e Ruy presenti all’acquisizione; Elias desidera raccontarla a Lise ma il racconto non è già scena compiuta. Ruy resta esterno al club. Capacità II mantenute dopo distacco, nessun prestito continuo.",
+      "resources": {
+        "Elias_crowns": 6,
+        "Elias_stage": "Astrolabe II — Wayfarer",
+        "new_functions": [
+          "Local Fold",
+          "Directed Fall",
+          "Marked Destination",
+          "Opened Threshold"
+        ],
+        "bank": "Chiuso, in prestito presso Ruy, ritiro proprietario 9 mattina",
+        "personal_sample": "Piccolo legno ordinario del 159, nessun artefatto"
+      },
+      "counts": {
+        "IT": {
+          "words": 1964,
+          "paragraphs": 22
+        },
+        "EN": {
+          "words": 1990,
+          "paragraphs": 22
+        }
+      },
+      "sha256": {
+        "IT": "109bedd46e219ab2a82104a6989fa483ac204d7170159adab10d7a47786c64b2",
+        "EN": "fc738c71cb3e71d479186758e2cc1bbe92574ca048d5c313bd220fe3477528d8"
+      },
+      "new": [
+        "Astrolabe II acquisito l’8 luglio, quattro funzioni integrate e ripetute senza guida o contatto didattico.",
+        "Local Fold: sei passi ordinari diventano due nel tratto alterato; al ritorno piega richiamata e distanza ordinaria.",
+        "Directed Fall: piccolo campione di legno raggiunto cade verso lato predisposto; Marked Destination: punto fisso presso scaffale recuperato senza vederne il segno.",
+        "Opened Threshold: disco e campione passano interi tra vassoi ordinari spostati e investiti personalmente.",
+        "Riscontro documenta piccoli carichi, punti vicini, spesa, riposo e autonomia; nessun deposito III, Root o banco acquistato."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/167_il-passo-proprio.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/167_il-passo-proprio.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/167_his-own-step.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-167.html",
+      "en_url": "novel-volume-01-chapter-167-en.html",
+      "id": "NOVEL-V01-C167"
+    },
+    {
+      "n": 168,
+      "title": "Il treno del mattino",
+      "en_title": "The Morning Train",
+      "date": "812-07-09",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-002",
+      "place": "Lethorne–Ossen Reach, ferrovia",
+      "cast": [
+        "CAST-002",
+        "CAST-031",
+        "CAST-032",
+        "CAST-127",
+        "CAST-124",
+        "CAST-126",
+        "CAST-073"
+      ],
+      "story": "Il banco viene restituito al proprietario prima della partenza. Ruy integro resta a Lethorne. Elias, Livia ed Edith prendono una delle due corse per Ossen: circa 6,68 ore di movimento più attese. Nello scompartimento il risultato II convive con paura, fame e scelte di lavoro; nessuno lo tratta come abilità illimitata.",
+      "consequence": "Trio a Ossen nel pomeriggio; missione paga trasporto e alloggio, sei corone personali intatte.",
+      "summary": "Il proprietario ritira il banco integro dopo le sei del 9 luglio. Elias conserva II senza il mezzo e parte con Livia ed Edith; Ruy resta a Lethorne. La copertura del servizio di Edith è stata concessa l’8. Il trio compie i 187 km ferroviari fino a Ossen, con circa sei ore e quaranta di movimento più soste, raggiunge l’alloggio e viene accompagnato verso Mara.",
+      "new_facts": [
+        "Banco restituito prima della partenza, nessuna Fonte in inventario del club.",
+        "Edith ottiene copertura 9–25 luglio e ripresa dal 26, tramite scambio e distribuzione dei turni concordati l’8; consegne completate.",
+        "Sei corone di Elias portate nel sacchetto, biglietti/pasti/alloggio dalla missione.",
+        "Lettera ordinaria di Alexander ricevuta prima della partenza: arrivo il 10 via Lethorne e futuro ritorno per Ravelle 17.",
+        "Poche righe di arrivo preparate per famiglia, copisteria e reparto, da affidare alla prima spedizione utile."
+      ],
+      "knowledge": "Livia ed Edith apprendono l’esito II dal racconto, non assistono retroattivamente alla trasformazione. Ruy non parte né conosce il club. La reazione di Elias a un rumore ferroviario non revoca II.",
+      "resources": {
+        "Elias_crowns": 6,
+        "Elias_stage": "Astrolabe II",
+        "bank": "Restituito al proprietario",
+        "Hinge_openings": 1,
+        "travel": "Trio Ossen nel pomeriggio9,187km e6,68ore circa di movimento più soste"
+      },
+      "counts": {
+        "IT": {
+          "words": 1892,
+          "paragraphs": 22
+        },
+        "EN": {
+          "words": 1854,
+          "paragraphs": 22
+        }
+      },
+      "sha256": {
+        "IT": "e40b2a18fd0e487c952f86b913890a7acb7493a8602e4b7c714e5ceab29ec4c8",
+        "EN": "ebddfa12627842d5b90f275683826e58b12c2c8deddaf947c9c859233ffede85"
+      },
+      "new": [
+        "Banco restituito prima della partenza, nessuna Fonte in inventario del club.",
+        "Edith ottiene copertura 9–25 luglio e ripresa dal 26, tramite scambio e distribuzione dei turni concordati l’8; consegne completate.",
+        "Sei corone di Elias portate nel sacchetto, biglietti/pasti/alloggio dalla missione.",
+        "Lettera ordinaria di Alexander ricevuta prima della partenza: arrivo il 10 via Lethorne e futuro ritorno per Ravelle 17.",
+        "Poche righe di arrivo preparate per famiglia, copisteria e reparto, da affidare alla prima spedizione utile."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/168_il-treno-del-mattino.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/168_il-treno-del-mattino.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/168_the-morning-train.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-168.html",
+      "en_url": "novel-volume-01-chapter-168-en.html",
+      "id": "NOVEL-V01-C168"
+    },
+    {
+      "n": 169,
+      "title": "Dopo il dodici",
+      "en_title": "After the Twelfth",
+      "date": "812-07-09",
+      "time": "tardo pomeriggio e sera",
+      "pov": "CAST-072",
+      "place": "Ossen Reach, approdi",
+      "cast": [
+        "CAST-072",
+        "CAST-073",
+        "CAST-002",
+        "CAST-032",
+        "CAST-127"
+      ],
+      "story": "Mara affronta famiglie che hanno usato gli accessi provvisori dal 12 giugno e altre che hanno firmato accordi separati. Non può ordinare loro di tornare sotto un patto unico. Fa lavorare Sena con i nuovi consulenti mentre difende il mandato limitato ricevuto. Acqua dolce e tessuti umidi entrano nella sua giornata Serekh senza esotismo.",
+      "consequence": "Udienza trascorsa resa attraverso conseguenze; nessun reset della scadenza.",
+      "summary": "Mara incontra una famiglia che ha firmato per un altro approdo e già effettuato due consegne; conserva il dato senza pretendere che rientrino nel mandato comune. Chi lavora sul passaggio provvisorio chiede una verifica del carico successivo. Sena presenta i tre consulenti. Mara delimita mandato e raccolta delle attestazioni, prepara osservazione per il 10 e registra i passaggi già compiuti.",
+      "new_facts": [
+        "Famiglia anonima del barcaiolo ha firmato accordo separato, due carichi consegnati; prezzo e destinatario non da diffondere nella copia circolante.",
+        "Donna anonima lascia un sacco lacerato per mostrare difficoltà di scarico; osserveranno il primo carico del 10.",
+        "Mara Serekh 56 di linea d’acqua dolce usa recipiente e panno propri, nessuna Effige.",
+        "Sena mostra il tratto consentito e quello rivendicato esclusivo: disposizione di merce e controlli ordinari, non muro o prigione."
+      ],
+      "knowledge": "Mara conosce le competenze professionali degli ospiti, non Exchange o Edran. Decisione 12 giugno trascorsa e accessi provvisori usati; i nuovi contratti non cancellano gli usi precedenti.",
+      "resources": {
+        "Elias_crowns": 6,
+        "Elias_stage": "Astrolabe II",
+        "Mara": "Ordinaria, mandato limitato alle compagnie rappresentate",
+        "documents": "Copia contratto separato confrontabile con dettagli privati protetti"
+      },
+      "counts": {
+        "IT": {
+          "words": 1882,
+          "paragraphs": 22
+        },
+        "EN": {
+          "words": 1829,
+          "paragraphs": 22
+        }
+      },
+      "sha256": {
+        "IT": "aa6603e32f037588977e8b80c4bfa6dd4dbe4bb486b30d655ac656effbd36ae3",
+        "EN": "11e7692a7197bac9cba29f13519697dde54aae509e058cabf5ef3f154930c954"
+      },
+      "new": [
+        "Famiglia anonima del barcaiolo ha firmato accordo separato, due carichi consegnati; prezzo e destinatario non da diffondere nella copia circolante.",
+        "Donna anonima lascia un sacco lacerato per mostrare difficoltà di scarico; osserveranno il primo carico del 10.",
+        "Mara Serekh 56 di linea d’acqua dolce usa recipiente e panno propri, nessuna Effige.",
+        "Sena mostra il tratto consentito e quello rivendicato esclusivo: disposizione di merce e controlli ordinari, non muro o prigione."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/169_dopo-il-dodici.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/169_dopo-il-dodici.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/169_after-the-twelfth.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-169.html",
+      "en_url": "novel-volume-01-chapter-169-en.html",
+      "id": "NOVEL-V01-C169"
+    },
+    {
+      "n": 170,
+      "title": "Il peso sul pontile",
+      "en_title": "Weight on the Landing",
+      "date": "812-07-10",
+      "time": "mattina",
+      "pov": "CAST-002",
+      "place": "Ossen Reach, pontile di lavoro",
+      "cast": [
+        "CAST-002",
+        "CAST-073",
+        "CAST-032"
+      ],
+      "story": "Una squadra sceglie se perdere una consegna o sovraccaricare il percorso concesso. Elias usa II per ridistribuire un carico raggiunto entro capacità verificate, ma lascia alle persone la decisione sul turno e sul salario. Il problema non è un'altra porta bloccata: il terreno che serve al lavoro è occupato da un uso esclusivo contestato.",
+      "consequence": "Competenza II produce utilità concreta; mappa d'uso comincia dalle azioni osservate.",
+      "summary": "Elias osserva lo scarico: il passaggio esiste, ma non contiene tutte le soste, mani e carichi del lavoro. Verifica piccoli colli ceramici e usa Directed Fall per una presa laterale utile. La squadra divide consegna e orari con accordo sul lavoro; un adulto lascia realmente al termine promesso. Elias misura con l’addetto anche una carriola vuota e confronta il primo rilievo con Livia.",
+      "new_facts": [
+        "Directed Fall autonomo su piccolo collo, poi due equivalenti verificati presso sostegno; niente grande cassa o carico complessivo imposto al pontile.",
+        "Parte della consegna parte col servizio previsto, resto attende corsa successiva con diverso accordo di turno e compenso; nessun nuovo pagamento a Elias.",
+        "Sacco riparato durante la notte tiene; presa laterale suggerisce appoggio ordinario che resti utile senza presenza magica.",
+        "Addetto all’uso esclusivo ripete manovra con carriola vuota; disegno distingue ruota, corpo e mani, riportando esplicitamente carico assente.",
+        "Livia non ha assistito allo scarico, riceve osservazioni e fonti distinte."
+      ],
+      "knowledge": "Elias non pronuncia titolo civile. Sena apprende che ha incorporato II l’8. Nessuna coercizione personale di Ishra introdotta; i lavoratori possono lasciare il turno e uno lo fa.",
+      "resources": {
+        "Elias_crowns": 6,
+        "Elias_stage": "Astrolabe II",
+        "use": "Directed Fall locale, piccoli carichi verificati e riposo",
+        "commission": "Compenso6 ancora futuro",
+        "proof": "Rilievo d’uso da confrontare con serie testuali nel172"
+      },
+      "counts": {
+        "IT": {
+          "words": 1920,
+          "paragraphs": 21
+        },
+        "EN": {
+          "words": 1895,
+          "paragraphs": 21
+        }
+      },
+      "sha256": {
+        "IT": "4002decd43c1ff12cfa723758cb859091dca37b9b9a9b76c3f4208d0c320f5b3",
+        "EN": "0136bd49844395b87183db1bce483df961209f9357d865e578860e1afa3355a0"
+      },
+      "new": [
+        "Directed Fall autonomo su piccolo collo, poi due equivalenti verificati presso sostegno; niente grande cassa o carico complessivo imposto al pontile.",
+        "Parte della consegna parte col servizio previsto, resto attende corsa successiva con diverso accordo di turno e compenso; nessun nuovo pagamento a Elias.",
+        "Sacco riparato durante la notte tiene; presa laterale suggerisce appoggio ordinario che resti utile senza presenza magica.",
+        "Addetto all’uso esclusivo ripete manovra con carriola vuota; disegno distingue ruota, corpo e mani, riportando esplicitamente carico assente.",
+        "Livia non ha assistito allo scarico, riceve osservazioni e fonti distinte."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/170_il-peso-sul-pontile.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/170_il-peso-sul-pontile.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/170_weight-on-the-landing.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-170.html",
+      "en_url": "novel-volume-01-chapter-170-en.html",
+      "id": "NOVEL-V01-C170"
+    },
+    {
+      "n": 171,
+      "title": "La strofa interrotta",
+      "en_title": "The Interrupted Verse",
+      "date": "812-07-10",
+      "time": "pomeriggio e sera",
+      "pov": "CAST-001",
+      "place": "Rovenne–Lethorne–Ossen Reach",
+      "cast": [
+        "CAST-001",
+        "CAST-072",
+        "CAST-073",
+        "CAST-002",
+        "CAST-032",
+        "CAST-127"
+      ],
+      "story": "Alexander raggiunge Ossen con carrozza mattutina e coincidenza ferroviaria dichiarata, arrivando dopo dieci ore circa di movimento complessivo. Un canto di lavoro viene interrotto da una necessità ordinaria. Riconosce il proprio nome antico nella ripresa e ricorda un'intenzione, non la promessa letterale della variante. Non rivela l'identità agli altri.",
+      "consequence": "Memoria personale autentica e culto vivo; nessun riconoscimento automatico del visitatore.",
+      "summary": "Alexander parte da Rovenne prima dell’alba, compie la carrozza fino a Lethorne e la coincidenza ferroviaria per Ossen, arrivando nel tardo pomeriggio. Con Sena e Mara ascolta un canto di lavoro interrotto e ripreso, che conserva il nome Edran Vael. Riconosce privatamente intenzione e memoria proprie, non la promessa letterale attribuitagli. Ascolta una trasmissione familiare concreta e ritrova i tre all’alloggio per il confronto del giorno seguente.",
+      "new_facts": [
+        "Carrozza Rovenne–Lethorne: tre ore e mezza; attesa quasi un’ora; treno 187 km e circa 6,68 ore di movimento più soste. Oltre dieci ore di movimento complessivo.",
+        "Sena riceve Alexander; il recapito della missione ha predisposto il biglietto nel viaggio concordato. Nessuna nuova spesa personale del duca.",
+        "Alexander ascolta realmente nome Edran Vael nel canto ripreso dopo interruzione per una corda; nessuno identifica il visitatore come Creator.",
+        "Memoria personale: intenzione che uscita e ritorno non dipendano dal nuovo consenso di un padrone, non concessione universale di proprietà della riva.",
+        "Cantatrice anonima descrive apprendimento familiare e acquisizione di altre parti in un’altra compagnia.",
+        "Alexander porta la pianta della biblioteca per il 12 e l’avviso Ravelle 17; confronto sulla barca annunciato per 11 mattina."
+      ],
+      "knowledge": "Solo Alexander conosce Edran come propria continuità. Non ricava persone e situazione moderna dal corpus innato. Mara conosce visitatore e interesse, non identità antica. Tavel non ancora incontrato nel 171.",
+      "resources": {
+        "Alexander_finances": "67700 lorde / 7500 impegni / 60200 libere invariate",
+        "travel": "Alexander a Ossen10tardo pomeriggio dopo percorso reale",
+        "club_members": 4,
+        "Elias_stage": "Astrolabe II"
+      },
+      "counts": {
+        "IT": {
+          "words": 1932,
+          "paragraphs": 22
+        },
+        "EN": {
+          "words": 1857,
+          "paragraphs": 22
+        }
+      },
+      "sha256": {
+        "IT": "2da647eabe646af1610b229d2b7033c8cf2927125473d7ac83d49659dd1a425e",
+        "EN": "aeb7e546de5eb2b3a3626ce522d2cc632b9bf606982d7a9d30ab4dece295b36b"
+      },
+      "new": [
+        "Carrozza Rovenne–Lethorne: tre ore e mezza; attesa quasi un’ora; treno 187 km e circa 6,68 ore di movimento più soste. Oltre dieci ore di movimento complessivo.",
+        "Sena riceve Alexander; il recapito della missione ha predisposto il biglietto nel viaggio concordato. Nessuna nuova spesa personale del duca.",
+        "Alexander ascolta realmente nome Edran Vael nel canto ripreso dopo interruzione per una corda; nessuno identifica il visitatore come Creator.",
+        "Memoria personale: intenzione che uscita e ritorno non dipendano dal nuovo consenso di un padrone, non concessione universale di proprietà della riva.",
+        "Cantatrice anonima descrive apprendimento familiare e acquisizione di altre parti in un’altra compagnia.",
+        "Alexander porta la pianta della biblioteca per il 12 e l’avviso Ravelle 17; confronto sulla barca annunciato per 11 mattina."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/171_la-strofa-interrotta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/171_la-strofa-interrotta.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/171_the-interrupted-verse.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-171.html",
+      "en_url": "novel-volume-01-chapter-171-en.html",
+      "id": "NOVEL-V01-C171"
+    },
+    {
+      "n": 172,
+      "title": "Tre mani sul foglio",
+      "en_title": "Three Hands on the Page",
+      "date": "812-07-11",
+      "time": "mattina",
+      "pov": "CAST-002",
+      "place": "Ossen Reach, barca ferma",
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-030",
+        "CAST-072",
+        "CAST-073",
+        "CAST-001"
+      ],
+      "story": "Un'unica scena centrale confronta tre serie indipendenti, testo anteriore al 804, traduzione e uso: il diritto di passaggio non è proprietà esclusiva. Tavel spiega provenienze e limite della conclusione; Elias rende leggibile la differenza fra mappe, Livia registra chi attesta cosa. La correzione viene consegnata alla procedura competente, senza aprire altre tre cacce ai registri.",
+      "consequence": "Nodo documentale 804 chiarito in modo trasparente; resta l'esecuzione materiale e il dissenso.",
+      "cited_people": [
+        {
+          "name": "Selen Ardan",
+          "role": "Funzionaria canonica destinataria della pratica; citata, non in scena",
+          "source": "outputs/RISERVATO_100_Storia_industriale_stati_e_conflitti_aperti.md, IND-03"
+        }
+      ],
+      "summary": "Su barca ferma Tavel confronta tre serie indipendenti con copie della formula anteriori al 804, traduzione contestata e usi documentati. Il mutamento da facoltà d’uso a proprietà esclusiva viene mostrato nel contesto e vale contro pretese di ogni parte. Elias sovrappone rilievo corrente e carta catastale autentica senza confonderne gli scopi; Livia registra limiti e provenienze. La conclusione sufficiente è depositata presso ufficio competente. Mara richiede avviso circoscritto; resta attuazione materiale, non caccia a nuove copie.",
+      "new_facts": [
+        "Tre fascicoli da compagnie diverse, catene di conservazione distinte corroborate da incontri e richiami di transito; non un unico testo recente riprodotto tre volte.",
+        "Una voce omonima riguarda un punto oltre la curva ed è esclusa dal riscontro locale senza compromettere la sufficienza del resto.",
+        "Testo antecedente al 804 distingue uso per passaggio e operazioni collegate dalla proprietà esclusiva; traduzione 804 compie il mutamento contestato.",
+        "Carta catastale 806 e rilievo d’uso autentici ma rispondono a domande diverse. Corretto un riferimento di appoggio preso dal bordo sbagliato.",
+        "Testimone anonima venditrice di pane conferma un passaggio; fascicolo comprende nomi di famiglia e episodio privato per controllo della deposizione, non pubblicazione generale.",
+        "Convergenza sufficiente anche escludendo racconti accessori. Nodo 804 chiarito; promessa del canto distinta.",
+        "Relazione e allegati ricevuti 11 luglio dall’ufficio competente per la concessione e seguito interlocutorio, pratica destinata a Selen Ardan.",
+        "All’alloggio si predispone avviso circoscritto da confrontare prima di spedire: raccordo con 173."
+      ],
+      "knowledge": "Elias POV non conosce memoria di Edran. Alexander ascolta e chiede distinzione dei problemi senza rivelarsi. Archive conserva/confronta dati osservati, non intenzione del traduttore. Selen è citata come destinataria, nessuna sua apparizione. Nessuna proprietà automatica attribuita alle compagnie.",
+      "resources": {
+        "Elias_crowns": 6,
+        "Elias_stage": "Astrolabe II",
+        "bank": "Già restituito9, assente a Ossen",
+        "documents": "Relazione depositata, esemplare con riferimento di ricezione trattenuto; testi riavvolti da Tavel",
+        "civil_status": "Confronto804 chiuso; attuazione materiale e gestione degli usi da sviluppare",
+        "Hinge_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1962,
+          "paragraphs": 22
+        },
+        "EN": {
+          "words": 1873,
+          "paragraphs": 22
+        }
+      },
+      "sha256": {
+        "IT": "fea7afe281b396bea142dfd31a0c6e01ea52834d1ec3f9b4054a6bb5290eed34",
+        "EN": "47c3cdf81626a1b8e6133b402e0c566b2ba83e303ce0bbc8a11bc96f517990c8"
+      },
+      "new": [
+        "Tre fascicoli da compagnie diverse, catene di conservazione distinte corroborate da incontri e richiami di transito; non un unico testo recente riprodotto tre volte.",
+        "Una voce omonima riguarda un punto oltre la curva ed è esclusa dal riscontro locale senza compromettere la sufficienza del resto.",
+        "Testo antecedente al 804 distingue uso per passaggio e operazioni collegate dalla proprietà esclusiva; traduzione 804 compie il mutamento contestato.",
+        "Carta catastale 806 e rilievo d’uso autentici ma rispondono a domande diverse. Corretto un riferimento di appoggio preso dal bordo sbagliato.",
+        "Testimone anonima venditrice di pane conferma un passaggio; fascicolo comprende nomi di famiglia e episodio privato per controllo della deposizione, non pubblicazione generale.",
+        "Convergenza sufficiente anche escludendo racconti accessori. Nodo 804 chiarito; promessa del canto distinta.",
+        "Relazione e allegati ricevuti 11 luglio dall’ufficio competente per la concessione e seguito interlocutorio, pratica destinata a Selen Ardan.",
+        "All’alloggio si predispone avviso circoscritto da confrontare prima di spedire: raccordo con 173."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/172_tre-mani-sul-foglio.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/172_tre-mani-sul-foglio.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/172_three-hands-on-the-page.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-172.html",
+      "en_url": "novel-volume-01-chapter-172-en.html",
+      "id": "NOVEL-V01-C172"
+    },
+    {
+      "n": 173,
+      "title": "Chi può essere nominato",
+      "en_title": "Who May Be Named",
+      "date": "812-07-11",
+      "time": "pomeriggio",
+      "pov": "CAST-032",
+      "place": "Ossen Reach, alloggio della missione e approdo",
+      "cast": [
+        "CAST-032",
+        "CAST-072",
+        "CAST-030"
+      ],
+      "story": "Livia rifiuta una pubblicazione che trasformerebbe un'attestazione utile in elenco di famiglie e rotte vulnerabili. Mara non può concedere il consenso per tutte. Preparano una versione pubblica circoscritta e un deposito competente delle testimonianze complete; una testimone ritira una parte per ragioni proprie e la prova rimane sufficiente.",
+      "consequence": "Tutela concreta senza falsificazione o nuovo ostacolo artificiale alla conclusione 804.",
+      "summary": "Una testimone limita uso e pubblicazione di dettagli familiari; il confronto del 804 resta sufficiente. Livia affida a Tavel controllo e spedizione, visita una stanza senza prenderla e partecipa a una commedia di equivoci. Il tempo personale scelto non compromette il lavoro affidato.",
+      "new_facts": [
+        "Ritiro parziale di episodio, nomi dei bambini e soste private; restano testimonianza autorizzata e riscontri sufficienti.",
+        "Avviso breve corretto e fascicolo spedito al destinatario competente; nessuna nuova prova da cercare.",
+        "Livia visita una stanza e assiste a rappresentazione gratuita, senza acquisti o accordi di locazione."
+      ],
+      "knowledge": "Livia osserva personalmente consenso e preparazione dei documenti; apprende da Tavel la partenza della busta, non certifica arrivo. Held Moment conserva e richiama soltanto battuta e suoni realmente uditi; nessuna conoscenza del seguito della commedia.",
+      "resources": "Held Surface breve su foglio umido; Held Moment sulla sequenza udita. Nessuna entrata, spesa personale, oggetto acquisito o cambio di rango.",
+      "counts": {
+        "IT": {
+          "words": 1845,
+          "paragraphs": 22,
+          "sha256": "c4276820da8fe2fe54e1ace580267b9b3a9afddc19afd91f9e7f5e2f339a1285"
+        },
+        "EN": {
+          "words": 2045,
+          "paragraphs": 22,
+          "sha256": "cca1e63664d9be09168f2cf25ceab2005897e38b957b062dbb5be731301c9329"
+        }
+      },
+      "new": [
+        "Ritiro parziale di episodio, nomi dei bambini e soste private; restano testimonianza autorizzata e riscontri sufficienti.",
+        "Avviso breve corretto e fascicolo spedito al destinatario competente; nessuna nuova prova da cercare.",
+        "Livia visita una stanza e assiste a rappresentazione gratuita, senza acquisti o accordi di locazione."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/173_chi-puo-essere-nominato.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/173_chi-puo-essere-nominato.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/173_who-may-be-named.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-173.html",
+      "en_url": "novel-volume-01-chapter-173-en.html",
+      "id": "NOVEL-V01-C173"
+    },
+    {
+      "n": 174,
+      "title": "Il canto senza promessa",
+      "en_title": "The Song Without the Promise",
+      "date": "812-07-12",
+      "time": "giornata",
+      "pov": "CAST-001",
+      "place": "Ossen Reach, luogo di riunione delle compagnie",
+      "cast": [
+        "CAST-001",
+        "CAST-030",
+        "CAST-074",
+        "CAST-072"
+      ],
+      "story": "Tavel distingue la riformulazione del −2190 dalla traduzione recente. Oren può rifiutare una conclusione teologica senza negare la prova civile. Alexander ascolta persone che hanno onorato Edran e non vogliono affidargli la vita; un uso miracoloso circoscritto di Cradle libera una scarsità materiale reale del lavoro, lasciando a loro la proprietà del risultato.",
+      "consequence": "Fede dopo la correzione; nessuna gratitudine obbligata o rivelazione del Creator.",
+      "summary": "Un canto vissuto apre il dissenso sulla riformulazione antica. Tavel delimita la prova e Oren mantiene la fede senza riconoscere Alexander. Quando un recipiente si rompe, Cradle crea acqua dolce pulita in due vasche esistenti: il lavoro riparte e nessuno deve cedere il proprio futuro al benefattore.",
+      "new_facts": [
+        "Distinte correzione 804 già conclusa e riformulazione del −2190.",
+        "Alexander crea acqua dolce pulita in due vasche ordinarie esistenti; prodotto stabile, finito e disponibile agli usi del lavoro.",
+        "Oren riconosce Cradle, non Edran; nessuna rivelazione al culto."
+      ],
+      "knowledge": "Alexander riconosce nome e intenzione antichi senza attribuirsi la promessa letterale apocrifa. Tavel espone limite della prova parziale; nessuna memoria universale. Alexander non conosce le convinzioni interne altrui; deduzioni e timori restano del POV.",
+      "resources": "Cradle Genesis cumulativo IV, investimento proprio e interruzione del flusso; acqua reale rimane. Nessun nuovo manufatto investito, proprietà sulle persone, pagamento o variazione delle finanze Alex.",
+      "counts": {
+        "IT": {
+          "words": 1850,
+          "paragraphs": 23,
+          "sha256": "2fd9e4737e0c158e5f93f4256dceb0f915152e65699fe28ae05fcb032f3f4fa7"
+        },
+        "EN": {
+          "words": 1964,
+          "paragraphs": 23,
+          "sha256": "c6108854a17b86fa3034588d26e4c9671c1285bceef1a52bd241f36cdca0c984"
+        }
+      },
+      "new": [
+        "Distinte correzione 804 già conclusa e riformulazione del −2190.",
+        "Alexander crea acqua dolce pulita in due vasche ordinarie esistenti; prodotto stabile, finito e disponibile agli usi del lavoro.",
+        "Oren riconosce Cradle, non Edran; nessuna rivelazione al culto."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/174_il-canto-senza-promessa.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/174_il-canto-senza-promessa.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/174_the-song-without-the-promise.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-174.html",
+      "en_url": "novel-volume-01-chapter-174-en.html",
+      "id": "NOVEL-V01-C174"
+    },
+    {
+      "n": 175,
+      "title": "Il salario del ritorno",
+      "en_title": "The Pay for Coming Back",
+      "date": "812-07-12",
+      "time": "pomeriggio e sera",
+      "pov": "CAST-002",
+      "place": "Ossen Reach, piazzale di scarico",
+      "cast": [
+        "CAST-002",
+        "CAST-073",
+        "CAST-246",
+        "CAST-250"
+      ],
+      "story": "Manon arriva tramite un contatto di lavoro verificato e mostra il contratto che permette di reclamare una squadra dopo il turno. Benoit verifica le distanze prima di sostenere un recupero; non promette che Astrolabe I trasporti adulti. Elias scopre che un itinerario di uscita praticabile non è il diritto di usarlo.",
+      "consequence": "Operazione autonoma Ishra agganciata a persone e contratto concreto, non al compratore ignoto di Mael.",
+      "summary": "Manon e Benoit arrivano per un contatto verificato con la squadra e mostrano condizioni economiche di richiamo dopo il turno. Il lavoro di scarico rende visibili competenze diverse e una donna che può andarsene ma paga un costo economico. Elias accetta di rilevare una strada alternativa; Manon resta a Ossen, Benoit e Sena partiranno con lui all'alba.",
+      "new_facts": [
+        "Ishra Neth compare come responsabile locale su carta ordinaria; nessuna coercizione personale magica osservata o in atto.",
+        "Un lavoro breve di scarico viene concluso; i lavoratori scelgono liberamente dove passare la sera.",
+        "Manon resta a Ossen a disposizione di chi voglia parlarle; Benoit delimita la propria disponibilità al rilievo concordato."
+      ],
+      "knowledge": "Elias legge soltanto le condizioni mostrate e sente un racconto diretto di trattenute economiche; non scopre perciò Voren o la rete completa. Benoit apprende dal gesto e dalla risposta di Elias che è al II da poco; nessun sapere del club.",
+      "resources": "Held Ground cumulativo di Manon Banner II sostiene la posizione realmente presa attraverso la fune di guida, non comanda lavoratori. Benoit usa Weight Shift I su una piccola carrucola; Elias Directed Fall II su carico raggiunto. Sei corone personali Elias intatte; viaggio predisposto dalla missione senza monete o spese private aggiunte.",
+      "counts": {
+        "IT": {
+          "words": 1915,
+          "paragraphs": 22,
+          "sha256": "db5bca4c918e32d5f3611d4e1cf54d8a873217c6ab833218b8815f029dd8d35e"
+        },
+        "EN": {
+          "words": 2018,
+          "paragraphs": 22,
+          "sha256": "fa20f7b96a62ed975d8ce01b1152c7c9ae79d20b3ce3abe4489937ffc5591356"
+        }
+      },
+      "new": [
+        "Ishra Neth compare come responsabile locale su carta ordinaria; nessuna coercizione personale magica osservata o in atto.",
+        "Un lavoro breve di scarico viene concluso; i lavoratori scelgono liberamente dove passare la sera.",
+        "Manon resta a Ossen a disposizione di chi voglia parlarle; Benoit delimita la propria disponibilità al rilievo concordato."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/175_il-salario-del-ritorno.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/175_il-salario-del-ritorno.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/175_the-pay-for-coming-back.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-175.html",
+      "en_url": "novel-volume-01-chapter-175-en.html",
+      "id": "NOVEL-V01-C175"
+    },
+    {
+      "n": 176,
+      "title": "La strada non scelta",
+      "en_title": "The Road Not Taken",
+      "date": "812-07-13",
+      "time": "mattina",
+      "pov": "CAST-002",
+      "place": "Ossen Reach–Stillwater Steps, strada e cantiere",
+      "cast": [
+        "CAST-002",
+        "CAST-250",
+        "CAST-073"
+      ],
+      "story": "Rilievo dei 25 km verso Stillwater Steps con cinque ore di movimento almeno. Il percorso più breve passerebbe su terreno reclamato e concentra tutte le persone in un punto esposto. Elias rinuncia a farne la propria soluzione brillante e misura una rotta ordinaria alternativa con Benoit, segnando solo destinazioni realmente raggiunte.",
+      "consequence": "Percorso finale scelto e predisposto fisicamente; nessun accesso ottenuto da una mappa.",
+      "summary": "Elias, Benoit e Sena percorrono i venticinque chilometri fino a Stillwater, con oltre cinque ore di movimento e soste. Un cortile privato rende inaccettabile il percorso più breve. Individuano un tragitto ordinario alternativo; Elias esercita Local Fold su un tratto raggiunto e investe un punto d'attesa con Marked Destination. Restano a Stillwater per completare il lavoro.",
+      "new_facts": [
+        "Viaggio di oltre cinque ore effettive concluso in tarda mattinata; nessun ritorno nello stesso pomeriggio a Ossen.",
+        "Cortile di una casa rifiutato dagli abitanti: nessun accordo, attraversamento o danneggiamento.",
+        "Tragitto dietro le case individuato e percorso; resta praticabile anche senza magia, da provare con carichi reali.",
+        "Punto d'attesa realmente raggiunto investito da Elias come destinazione recuperabile; nessuna soglia aperta."
+      ],
+      "knowledge": "Elias non conosce destinazioni, case o persone attraverso il disegno; le raggiunge durante il rilievo. Near Coordinates confronta margini raggiunti, non rivela stanze nascoste o intenzioni. Una nota per Manon è preparata per primo mezzo utile, non dichiarata già ricevuta a Ossen.",
+      "resources": "Local Fold II riduce un breve tratto circoscritto; ritorna normale alla cessazione. Marked Destination II su punto visitato e investito; non acquisito Return Mark III né Opened Threshold nuovo per semplice marchio. Viaggio e permanenza coperti dall'incarico; sei corone Elias intatte.",
+      "counts": {
+        "IT": {
+          "words": 1913,
+          "paragraphs": 22,
+          "sha256": "8253bc08af187409f45c4cd93406fcf90e609356904d69ecb18cedcff106c19d"
+        },
+        "EN": {
+          "words": 2079,
+          "paragraphs": 22,
+          "sha256": "a5c2a5de32c7beb63cedb659a8b275c032f1ebed9b5edaa0ed4e723b3fbbbb1f"
+        }
+      },
+      "new": [
+        "Viaggio di oltre cinque ore effettive concluso in tarda mattinata; nessun ritorno nello stesso pomeriggio a Ossen.",
+        "Cortile di una casa rifiutato dagli abitanti: nessun accordo, attraversamento o danneggiamento.",
+        "Tragitto dietro le case individuato e percorso; resta praticabile anche senza magia, da provare con carichi reali.",
+        "Punto d'attesa realmente raggiunto investito da Elias come destinazione recuperabile; nessuna soglia aperta."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/176_la-strada-non-scelta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/176_la-strada-non-scelta.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/176_the-road-not-taken.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-176.html",
+      "en_url": "novel-volume-01-chapter-176-en.html",
+      "id": "NOVEL-V01-C176"
+    },
+    {
+      "n": 177,
+      "title": "Un incarico non è una persona",
+      "en_title": "A Post Is Not a Person",
+      "date": "812-07-13",
+      "time": "pomeriggio e sera",
+      "pov": "CAST-127",
+      "place": "Ossen Reach, ricovero di lavoro",
+      "cast": [
+        "CAST-127",
+        "CAST-246",
+        "CAST-072"
+      ],
+      "story": "Edith esamina gli effetti ordinari della fatica e un legame che interferisce con il riposo senza pretendere diagnostica di Effige. Una lavoratrice vuole restare con i familiari invece di essere trasferita per comodità della missione. Edith costruisce assistenza e informazioni per la scelta; Manon deve accettare un rifiuto.",
+      "consequence": "Corpi e consenso guidano il piano; nessuna mutilazione usata per motivare la liberazione.",
+      "summary": "Edith assiste a Ossen una lavoratrice con polso dolorante e fatica dopo sonno interrotto. La donna rifiuta una stanza lontana per restare vicino alla madre: Edith riconosce di aver preferito una soluzione logistica all'ascolto. Madre, sorella, Mara e Manon concordano aiuto circoscritto senza servizio permanente. Edith conserva tempo per il proprio romanzo e torna alla visita promessa; non annuncia una guarigione compiuta.",
+      "new_facts": [
+        "Edith, Mara e Manon restano a Ossen mentre Elias, Benoit e Sena sono a Stillwater.",
+        "Paziente anonima libera di cessare il lavoro; sonno disturbato da richiami ordinari e ruolo familiare, nessuna presa Crown su persona.",
+        "Paziente sceglie di restare vicino a madre e sorella, assenza di trasferimento imposto; sostegni ordinari e assistenza con tempi definiti.",
+        "Dolore non risolto miracolosamente; visita successiva concordata. Questa paziente non è fissata come il lavoratore da guarire nel 181."
+      ],
+      "knowledge": "Edith usa osservazioni e competenze infermieristiche ordinarie; nessuna diagnosi spirituale o Effige acquisita. Nessuna conoscenza del rilievo a Stillwater senza messaggio ricevuto; il capitolo non attesta arrivo della nota del 176.",
+      "resources": "Borsa e panno ordinari; sedia prestata spostata da Manon per sostegno del braccio, nessun manufatto creato. Nessuna spesa o entrata privata fissata; Edith ordinaria, affetti e tempo personale non diventano risorse del club.",
+      "counts": {
+        "IT": {
+          "words": 1919,
+          "paragraphs": 22,
+          "sha256": "2b1e731a26d7a6bf337cd824fd761a722f0bfd34764005a6f9c21651c90f1e31"
+        },
+        "EN": {
+          "words": 2026,
+          "paragraphs": 22,
+          "sha256": "48d5e6a9ad71b294cb415a53d9d60dcb9881ec3e4a3b8b3f4078fec476f42e7c"
+        }
+      },
+      "new": [
+        "Edith, Mara e Manon restano a Ossen mentre Elias, Benoit e Sena sono a Stillwater.",
+        "Paziente anonima libera di cessare il lavoro; sonno disturbato da richiami ordinari e ruolo familiare, nessuna presa Crown su persona.",
+        "Paziente sceglie di restare vicino a madre e sorella, assenza di trasferimento imposto; sostegni ordinari e assistenza con tempi definiti.",
+        "Dolore non risolto miracolosamente; visita successiva concordata. Questa paziente non è fissata come il lavoratore da guarire nel 181."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/177_un-incarico-non-e-una-persona.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/177_un-incarico-non-e-una-persona.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/177_a-post-is-not-a-person.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-177.html",
+      "en_url": "novel-volume-01-chapter-177-en.html",
+      "id": "NOVEL-V01-C177"
+    },
+    {
+      "n": 178,
+      "title": "Il confine detto ad alta voce",
+      "en_title": "The Boundary Spoken Aloud",
+      "date": "812-07-14",
+      "time": "mattina",
+      "pov": "CAST-002",
+      "place": "Stillwater Steps, area di lavoro e riva",
+      "cast": [
+        "CAST-002",
+        "CAST-073",
+        "CAST-250",
+        "CAST-246",
+        "CAST-477"
+      ],
+      "story": "Elias osserva Ishra applicare Crown III a carichi, accessi e regole di un piazzale già raggiunto. Non sta ancora trattenendo persone: gli adulti possono cessare il lavoro. Il suo mandato economico annuncia una futura pretesa sui turni che Sena contesta. Elias capisce la differenza fra un ordine ai materiali e il potere di decidere delle persone. Nessun lavoratore viene imprigionato sotto gli occhi dei protagonisti per poi essere lasciato giorni senza aiuto.",
+      "consequence": "Condizioni della coercizione osservate, non raccontate da POV cattivo.",
+      "summary": "Elias osserva Crown III sul piazzale di Stillwater con Sena e Benoit: corsie, carichi e assegnazioni sono investiti, mentre le persone escono liberamente. Ishra propone una futura disponibilità di squadra contestata da Sena. Manon arriva solo in tarda mattinata, dopo partenza all'alba e oltre cinque ore di strada. Una nota chiede visita di Alexander ed Edith senza dichiarare ostaggi inesistenti.",
+      "new_facts": [
+        "Pannello locale dei posti e turni e ambiente raggiunto sostengono le norme Crown di Ishra.",
+        "Le persone attraversano il confine ed escono: nessuna prigionia personale è ancora esercitata.",
+        "Manon arriva da Ossen in tarda mattinata dopo più di cinque ore effettive.",
+        "Nota di Elias affidata a vettore in rientro verso Ossen; il 179 ne mostra la ricezione."
+      ],
+      "knowledge": "Sena comunica a Elias rango III Crown di Ishra; egli osserva applicazioni locali, non ricava identità o segreti dalla sola percezione. Nessuna conoscenza di Voren ancora comunicata qui; non oggi resta frase ambigua annotata, non profezia.",
+      "resources": "Crown III: Ordered Domain su corsie e materiali, selezione della componente presa, revoca di funzione su fermo; nessun comando Will alle persone. Elias confronta margini raggiunti con Near Coordinates; nessuna sfida II contro III o nuova Source. Spese di missione, saldi privati invariati.",
+      "counts": {
+        "IT": {
+          "words": 1837,
+          "paragraphs": 21,
+          "sha256": "bd442d10e210026d7f3636b6e5372140277137dd28b5c7d57e90ff2f8825655c"
+        },
+        "EN": {
+          "words": 1938,
+          "paragraphs": 21,
+          "sha256": "40d650bf6b61f3982ecb30f518a8c6ec847d8949b94a63c8cf5d50056346c40b"
+        }
+      },
+      "new": [
+        "Pannello locale dei posti e turni e ambiente raggiunto sostengono le norme Crown di Ishra.",
+        "Le persone attraversano il confine ed escono: nessuna prigionia personale è ancora esercitata.",
+        "Manon arriva da Ossen in tarda mattinata dopo più di cinque ore effettive.",
+        "Nota di Elias affidata a vettore in rientro verso Ossen; il 179 ne mostra la ricezione."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/178_il-confine-detto-ad-alta-voce.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/178_il-confine-detto-ad-alta-voce.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/178_the-boundary-spoken-aloud.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-178.html",
+      "en_url": "novel-volume-01-chapter-178-en.html",
+      "id": "NOVEL-V01-C178"
+    },
+    {
+      "n": 179,
+      "title": "La lettera che attraversò il mare",
+      "en_title": "The Letter That Crossed the Sea",
+      "date": "812-07-14",
+      "time": "pomeriggio",
+      "pov": "CAST-001",
+      "place": "Ossen Reach, recapito postale e alloggio",
+      "cast": [
+        "CAST-001",
+        "CAST-072",
+        "CAST-127",
+        "CAST-336"
+      ],
+      "story": "Mara mostra ad Alexander una lettera inviatale da Eren Teth, donna umana Tempest II, il 24 giugno dalle South Shoals, arrivata a Ossen il 14 luglio attraverso posta marittima, trasbordo e ferrovia. Eren descrive una deviazione realmente rilevata nella rotta di due proprie consegne e chiede un recapito affidabile per confrontare bollettini. Non conosce il club né Alexander. Mara domanda se possa inoltrare una risposta limitata: il futuro contatto si crea qui. Naor/Black Wake restano nel loro teatro, nessun naufragio nuovo inventato come passato né incontro fisico con Eren.",
+      "consequence": "Black Wake resta nel proprio teatro; nessun trasferimento arbitrario di Naor, nessun nuovo membro.",
+      "summary": "Mara mostra ad Alexander una lettera a lei indirizzata da Eren Teth, spedita dalle South Shoals il 24 giugno e ricevuta il 14 luglio. Due consegne su rotta deviata motivano una richiesta circoscritta di confronto. Mara inoltra risposta e crea un possibile recapito futuro, non un rapporto già esistente. Giunge la nota da Stillwater: Alexander ed Edith organizzano partenza all'alba del 15 con almeno cinque ore di viaggio.",
+      "new_facts": [
+        "Eren resta soltanto mittente della lettera, non presenza fisica o membro del club.",
+        "Recapito di Mara trovato attraverso elenco degli approdi; nessuna conoscenza pregressa di Alexander da parte di Eren.",
+        "Lettera via posta marittima, trasbordi Serele/Belanne e ferrovia via Lethorne; arrivo Ossen 14 luglio.",
+        "Risposta circoscritta spedita da Mara; arrivo presso Eren non ancora avvenuto.",
+        "Alexander ed Edith concordano viaggio Ossen–Stillwater all'alba del 15, minimo cinque ore più soste; Edith dispone continuità ordinaria della visita a Ossen."
+      ],
+      "knowledge": "Il racconto di Eren su due consegne non identifica capi Black Wake e non certifica un naufragio. Alexander legge nota di Elias ricevuta a fine pomeriggio: persone libere, condizioni su materiali; niente ostaggi abbandonati. Alexander non rivela Edran o Room Six e non iscrive Eren nel club.",
+      "resources": "Posta e viaggio affidati a rete/missione, nessuna spesa personale di Alex o Elias introdotta. Nessun artefatto remoto o potere nuovo; finanze Alex immutate.",
+      "counts": {
+        "IT": {
+          "words": 1902,
+          "paragraphs": 21,
+          "sha256": "046eeadbc792f372b8cd19e41a508dccaf149eec030581021ca937e1f27d00f3"
+        },
+        "EN": {
+          "words": 1963,
+          "paragraphs": 21,
+          "sha256": "c6dafaca769636e26e571d22640fa0d0d2d12d74925051977b072e6e60a078bc"
+        }
+      },
+      "new": [
+        "Eren resta soltanto mittente della lettera, non presenza fisica o membro del club.",
+        "Recapito di Mara trovato attraverso elenco degli approdi; nessuna conoscenza pregressa di Alexander da parte di Eren.",
+        "Lettera via posta marittima, trasbordi Serele/Belanne e ferrovia via Lethorne; arrivo Ossen 14 luglio.",
+        "Risposta circoscritta spedita da Mara; arrivo presso Eren non ancora avvenuto.",
+        "Alexander ed Edith concordano viaggio Ossen–Stillwater all'alba del 15, minimo cinque ore più soste; Edith dispone continuità ordinaria della visita a Ossen."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/179_la-lettera-che-attraverso-il-mare.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/179_la-lettera-che-attraverso-il-mare.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/179_the-letter-that-crossed-the-sea.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-179.html",
+      "en_url": "novel-volume-01-chapter-179-en.html",
+      "id": "NOVEL-V01-C179"
+    },
+    {
+      "n": 180,
+      "title": "Il nome sul mandato",
+      "en_title": "The Name on the Mandate",
+      "date": "812-07-15",
+      "time": "mattina",
+      "pov": "CAST-002",
+      "place": "Stillwater Steps, cantiere e percorso di rientro",
+      "cast": [
+        "CAST-002",
+        "CAST-246",
+        "CAST-250",
+        "CAST-477",
+        "CAST-073",
+        "CAST-476"
+      ],
+      "story": "Una copia realmente acquisita e un incarico verificabile mostrano la relazione esterna con Voren, Chain V. Non è lì e non esercita per firma un vincolo su tutti. Elias distingue il potere presente di Ishra dall'autorità che essa invoca; il bersaglio pratico è sottrarle persone, mezzi e dominio raggiunto.",
+      "consequence": "Minaccia angelica compresa entro prove limitate; nessun piano per sconfiggere Voren con due IV.",
+      "summary": "Una copia consegnata a un lavoratore collega l'incarico locale di Ishra a Voren Ashk. Manon e Benoit ne conoscono nome e rango V Chain dalla documentazione professionale consultata a Sarn; non fingono di sapere dove sia. La sezione pertinente è confrontata con il mandato mostrato da Ishra: carta ordinaria, nessuna presa V remota. Il lavoratore recupera attrezzi propri e resta libero di scegliere dove attendere assistenza per il piede dolorante.",
+      "new_facts": [
+        "Voren è nominato e collegato documentalmente all'incarico locale, assente fisicamente.",
+        "Nessun investimento Chain V passa attraverso il foglio o la firma.",
+        "Lavoratore anonimo con precedente dolore al piede attende volontariamente Edith fuori dal piazzale; possiede cassetta e uccello di legno incompleto che intaglia nel proprio tempo.",
+        "La sua copia rimane sua; una trascrizione controllata segue i canali della missione verso destinatari competenti.",
+        "Percorso esterno e distribuzione delle partenze restano lavoro concreto, non piano per annientare Ashen Tithe."
+      ],
+      "knowledge": "Elias apprende il nome e il rango dalla documentazione e dalle interlocutrici, non dal potere di una firma. La relazione esterna non prova ogni ordine del capo o colpe di tutta Sarn Gate. Voren indicato nei cast solo come riferimento documentale; non presente in scena, come Eren nel 179.",
+      "resources": "Nessuna nuova magia V, combattimento o Source acquisita. Attrezzi personali restituiti al proprietario; saldo conteso non quantificato né versato qui. Saldi Elias e Alex invariati.",
+      "counts": {
+        "IT": {
+          "words": 1908,
+          "paragraphs": 21,
+          "sha256": "fad614ea09d5def634c361357f41bf2a55bd8a955fc6bb89de58931d0914b9dc"
+        },
+        "EN": {
+          "words": 1999,
+          "paragraphs": 21,
+          "sha256": "5541b5a0a367596c89e0c2d54d31c692f6b8d8d86f544e2e98c4b8b7dceff08e"
+        }
+      },
+      "new": [
+        "Voren è nominato e collegato documentalmente all'incarico locale, assente fisicamente.",
+        "Nessun investimento Chain V passa attraverso il foglio o la firma.",
+        "Lavoratore anonimo con precedente dolore al piede attende volontariamente Edith fuori dal piazzale; possiede cassetta e uccello di legno incompleto che intaglia nel proprio tempo.",
+        "La sua copia rimane sua; una trascrizione controllata segue i canali della missione verso destinatari competenti.",
+        "Percorso esterno e distribuzione delle partenze restano lavoro concreto, non piano per annientare Ashen Tithe."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/180_il-nome-sul-mandato.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/180_il-nome-sul-mandato.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/180_the-name-on-the-mandate.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-180.html",
+      "en_url": "novel-volume-01-chapter-180-en.html",
+      "id": "NOVEL-V01-C180"
+    },
+    {
+      "n": 181,
+      "title": "Ciò che una guarigione lascia scegliere",
+      "en_title": "What Healing Lets Them Choose",
+      "date": "812-07-15",
+      "time": "alba e viaggio; mezzogiorno e pomeriggio",
+      "pov": "CAST-001",
+      "place": "Stillwater Steps, ricovero e riva",
+      "cast": [
+        "CAST-001",
+        "CAST-127",
+        "CAST-246",
+        "CAST-002",
+        "CAST-073",
+        "CAST-250"
+      ],
+      "story": "Alexander guarisce una lesione ordinaria di lavoro, con consenso e pieno effetto. La persona riprende autonomia e sceglie di lasciare quella mansione: nessun vincolo le impedisce di partire. Halo mostra un investimento locale sul piazzale, non su tutta la comunità. Con Edith Alexander organizza chi potrà prestare assistenza durante la sua assenza, senza lasciare ostaggi conosciuti per andare a una cerimonia.",
+      "consequence": "Miracolo efficace e conseguenze mantenute, nessuna nuova immunità avversaria.",
+      "summary": "Alexander ed Edith percorrono realmente Ossen–Stillwater in oltre cinque ore più soste. Con consenso, Heart ripara pienamente la lesione al piede del lavoratore incontrato nel 180. L'uomo decide di lasciare quella mansione, riprende attrezzi e uccello di legno e si allontana liberamente. Halo rende osservabile un investimento locale su pannello e corsie; assistenza e comunicazioni sono concordate per l'assenza di Alexander.",
+      "new_facts": [
+        "Arrivo di Alexander ed Edith da Ossen attorno al mezzogiorno del 15 luglio, dopo viaggio effettivo iniziato all'alba.",
+        "Lesione del lavoratore pienamente riparata; cammina senza dolore, torna a prendere il panno dimenticato e lascia il lavoro per propria scelta.",
+        "Nessun vincolo personale attivo impedisce l'uscita; cure e ripresa dell'impiego restano decisioni separate.",
+        "Alexander parte il 16, via strada fino a Ossen e ferrovia a Lethorne, con ritorno previsto il 18; assistenza ordinaria in sua assenza definita."
+      ],
+      "knowledge": "Alexander apprende relazione documentale con Voren dalla trascrizione mostrata da Manon; nessuna percezione remota del titolare Chain V. Halo mostra soltanto investimento raggiunto su sito e materiali; non l'identità o la posizione del firmatario esterno. Il sopralluogo non garantisce contro future condizioni ancora inesistenti; nessuna persona conosciuta viene lasciata prigioniera.",
+      "resources": "Heart IV usa riparazione cumulativa a contatto con risultato completo e mantenuto; nessun danno residuo imposto per ottenere ritorno del paziente. Halo IV rende osservabile presenza investita locale, senza nuova autorità o Root. Spese di missione e saldi privati invariati; nessuna risorsa o obbedienza acquisita dalla guarigione.",
+      "counts": {
+        "IT": {
+          "words": 1839,
+          "paragraphs": 20,
+          "sha256": "9b30992495ae81efb2d82e50be3244e336567a19362083ed1b3d5b08cdb9482b"
+        },
+        "EN": {
+          "words": 1866,
+          "paragraphs": 20,
+          "sha256": "91f08ec45437fe20a5d4b19daa6cd2264e2a0d50738e55f082166dc2a17f88d5"
+        }
+      },
+      "new": [
+        "Arrivo di Alexander ed Edith da Ossen attorno al mezzogiorno del 15 luglio, dopo viaggio effettivo iniziato all'alba.",
+        "Lesione del lavoratore pienamente riparata; cammina senza dolore, torna a prendere il panno dimenticato e lascia il lavoro per propria scelta.",
+        "Nessun vincolo personale attivo impedisce l'uscita; cure e ripresa dell'impiego restano decisioni separate.",
+        "Alexander parte il 16, via strada fino a Ossen e ferrovia a Lethorne, con ritorno previsto il 18; assistenza ordinaria in sua assenza definita."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/181_cio-che-una-guarigione-lascia-scegliere.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/181_cio-che-una-guarigione-lascia-scegliere.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/181_what-healing-lets-them-choose.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-181.html",
+      "en_url": "novel-volume-01-chapter-181-en.html",
+      "id": "NOVEL-V01-C181"
+    },
+    {
+      "n": 182,
+      "title": "La stessa distanza, un altro carico",
+      "en_title": "The Same Distance, a Different Load",
+      "date": "812-07-16",
+      "time": "mattina, pomeriggio e tardo pomeriggio",
+      "pov": "CAST-002",
+      "place": "Stillwater Steps, percorso alternativo",
+      "cast": [
+        "CAST-002",
+        "CAST-250",
+        "CAST-246",
+        "CAST-001"
+      ],
+      "story": "Elias verifica II sul percorso predisposto con carichi compatibili, sostegni ordinari e possibilità di interrompere. Non apre ancora un'altra porta: sceglie la distribuzione delle persone lungo tratti che possono davvero percorrere, applicando Local Fold e Directed Fall solo dove ha presa. Benoit contesta una velocità che renderebbe il quartiere meno sicuro.",
+      "consequence": "Capacità finale preparata con limiti visibili e collaborazione; autonomia II non revocata.",
+      "summary": "Un tamburo da portare alla lettura rende concreto il rilievo: Elias deve distribuire attese, persone e carichi invece di usare la strada come un banco vuoto. Local Fold e Directed Fall guidano il trasporto entro appoggi e accessi reali. Lavoratori interessati a partire verificano il percorso con effetti propri; Benoit si assenta per un impegno personale e Elias delimita il lavoro che può continuare. Nel pomeriggio ascolta con Manon la lettura per cui ha aiutato a portare il tamburo.",
+      "new_facts": [
+        "Alexander parte da Stillwater all'alba del 16, coerente con il viaggio mostrato nel 183.",
+        "Tamburo trasportato integro lungo il percorso raggiunto; la lettura con musica è un uso civile reale, non prova astratta o nuova caccia documentaria.",
+        "Tempi e carichi vengono separati secondo preferenze e destinazioni delle persone; qualcuno sceglie di passare a percorso normale.",
+        "Benoit mantiene un proprio impegno nel pomeriggio; il lavoro non impone disponibilità illimitata."
+      ],
+      "knowledge": "Elias distingue misura condivisa, impiego nuovo e parte da rinviare finché manca un secondo giudizio pertinente. Il II è capacità propria mantenuta, ma non rende un gruppo di persone un carico unico o noto da una mappa.",
+      "resources": "Local Fold II e Directed Fall II esercitati su tratto e slitta effettivamente raggiunti, con riduzione e interruzione quando necessarie. Nessun portale interurbano, deposito III o fonte didattica ancora posseduta. Nessuna spesa o entrata personale; saldo Elias sei corone.",
+      "counts": {
+        "IT": {
+          "words": 1824,
+          "paragraphs": 20,
+          "sha256": "46eda4448fd04024e6f73dddc465cbc405904e483bf734a4b0c0fa02def2d900"
+        },
+        "EN": {
+          "words": 1889,
+          "paragraphs": 20,
+          "sha256": "70fc8ed8b7ec7678159b21d8f6bbaaf8d9830f131be6b53bbbebdecd14944e9a"
+        }
+      },
+      "new": [
+        "Alexander parte da Stillwater all'alba del 16, coerente con il viaggio mostrato nel 183.",
+        "Tamburo trasportato integro lungo il percorso raggiunto; la lettura con musica è un uso civile reale, non prova astratta o nuova caccia documentaria.",
+        "Tempi e carichi vengono separati secondo preferenze e destinazioni delle persone; qualcuno sceglie di passare a percorso normale.",
+        "Benoit mantiene un proprio impegno nel pomeriggio; il lavoro non impone disponibilità illimitata."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/182_la-stessa-distanza-un-altro-carico.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/182_la-stessa-distanza-un-altro-carico.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/182_the-same-distance-a-different-load.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-182.html",
+      "en_url": "novel-volume-01-chapter-182-en.html",
+      "id": "NOVEL-V01-C182"
+    },
+    {
+      "n": 183,
+      "title": "Il dono avvelenato",
+      "en_title": "The Poisoned Gift",
+      "date": "812-07-16",
+      "time": "alba–sera; arrivo a Lethorne in serata",
+      "pov": "CAST-001",
+      "place": "Ossen–Lethorne, ferrovia; ufficio competente",
+      "cast": [
+        "CAST-001",
+        "CAST-470",
+        "CAST-506"
+      ],
+      "story": "Alexander torna realmente a Lethorne per la fase conclusiva già fissata del procedimento Ravelle. Etienne vuole che sia nominata la sua estraneità senza pretendere che l'amico protegga il padre. Il confronto avviene davanti ad atti e responsabilità ordinarie già maturate, non attraverso Halo usato come verdetto infallibile.",
+      "consequence": "Linea del veleno entra nella chiusura del volume; nessun ritorno istantaneo a Ossen.",
+      "summary": "Alexander lascia Stillwater all'alba del 16, percorre oltre cinque ore fino a Ossen, attende il treno e raggiunge Lethorne dopo quasi sette ore ferroviarie. Conferma l'avviso del collegio per il 17 come parte lesa e vede registrata la propria dichiarazione sull'uso di Will. La sera incontra Etienne: innocenza del figlio, rapporto col padre e timore del controllo della volontà restano questioni vissute senza riconciliazione perfetta. Dorme a Lethorne prima della decisione.",
+      "new_facts": [
+        "Due tratte e attesa impediscono un arrivo nel primo pomeriggio: Alexander arriva a Lethorne la sera del 16.",
+        "Comunicazione all'ufficio di arrivo e convocazione per il 17 ricevute; Alexander è parte lesa, non componente del collegio.",
+        "Etienne ha scelto di vedere il padre e di essere presente alla fase conclusiva; non chiede permesso all'amico.",
+        "Nessuna nuova imposizione di Will su Etienne o su un soggetto del procedimento.",
+        "Alexander resta a Lethorne per la notte; nessun rientro impossibile a Rovenne il 16."
+      ],
+      "knowledge": "Etienne conosce l'imposizione sul padre dalla dichiarazione già ricevuta; la paura non è risolta da una nuova prova magica. Alexander racconta il miracolo d'acqua cui ha assistito a Ossen, non il trasporto del tamburo avvenuto dopo la sua partenza. Marcel Ravelle è soltanto riferimento e memoria nel capitolo; compare fisicamente nel 185 del collega.",
+      "resources": "Nessun potere esercitato, acquisto di Source o nuovo incarico attribuito ad Etienne. Viaggio e permanenza organizzati nel quadro già pattuito; finanze Alexander invariate.",
+      "counts": {
+        "IT": {
+          "words": 1878,
+          "paragraphs": 20,
+          "sha256": "fd426f663f0836eca6be0591c4dcc4d7a00922c392ae05a5ed084fda0b15b55c"
+        },
+        "EN": {
+          "words": 1891,
+          "paragraphs": 20,
+          "sha256": "b1b6e0175be68572eb864bb750c4b0b0566cda8236abbedab5b7ba6a640835ed"
+        }
+      },
+      "new": [
+        "Due tratte e attesa impediscono un arrivo nel primo pomeriggio: Alexander arriva a Lethorne la sera del 16.",
+        "Comunicazione all'ufficio di arrivo e convocazione per il 17 ricevute; Alexander è parte lesa, non componente del collegio.",
+        "Etienne ha scelto di vedere il padre e di essere presente alla fase conclusiva; non chiede permesso all'amico.",
+        "Nessuna nuova imposizione di Will su Etienne o su un soggetto del procedimento.",
+        "Alexander resta a Lethorne per la notte; nessun rientro impossibile a Rovenne il 16."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/183_il-dono-avvelenato.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/183_il-dono-avvelenato.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/183_the-poisoned-gift.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-183.html",
+      "en_url": "novel-volume-01-chapter-183-en.html",
+      "id": "NOVEL-V01-C183"
+    },
+    {
+      "n": 184,
+      "title": "L’ordine e il consenso",
+      "en_title": "The Order and the Consent",
+      "date": "812-07-17",
+      "time": "mattina e tarda mattinata",
+      "pov": "CAST-002",
+      "place": "Stillwater Steps, luogo di lavoro",
+      "cast": [
+        "CAST-002",
+        "CAST-246",
+        "CAST-477"
+      ],
+      "story": "Senza Alexander, Elias e Manon aiutano un gruppo adulto a terminare il proprio incarico e a far pagare il turno già compiuto. Ishra contesta percorso e materiale, ma non ha ancora imposto il successivo vincolo sulle persone. Elias trova un trasporto e una scelta utile; nove lavoratori lasciano davvero il cantiere. Quella libertà resta valida. La perdita di manodopera e rendita dà a Ishra il movente per preparare una nuova estensione illegale, che non è già attiva.",
+      "consequence": "Elias dirige un risultato proprio; escalation causale di Ishra resa attraverso azioni.",
+      "summary": "Nove adulti chiedono il saldo del turno già compiuto e scelgono di lasciare l'incarico. Il carro assegnato resta al piazzale; i conti vengono corretti con riscontri del lavoro, quietanze limitate al denaro ricevuto. Effetti personali seguono il percorso scelto e trasporti ordinari concordati dai proprietari; Elias applica II a impieghi circoscritti. Tutti e nove escono davvero e prendono destinazioni diverse. Ishra osserva i posti vuoti, senza una coercizione personale già esercitata.",
+      "new_facts": [
+        "Nove lavoratori ricevono il salario dovuto qui descritto senza una rinuncia collettiva a ogni ulteriore pretesa.",
+        "Carro del datore resta assegnato; effetti propri escono, eventuale singolo attrezzo conteso resta separato dalla partenza della persona.",
+        "Tutti e nove lasciano davvero il cantiere il 17; nessuna libertà viene annullata o rinviata al climax del 20.",
+        "I lavoratori concordano eventuale trasporto ordinario con le proprie risorse; una donna usa parte della paga per un nastro blu scelto personalmente.",
+        "La perdita di persone e posti è osservata da Ishra; il successivo vincolo del 188 non è ancora attivo."
+      ],
+      "knowledge": "Elias osserva un gesto di Ishra sul pannello, ma non legge intenzioni o un piano futuro come certezza. Manon riconosce il proprio desiderio di conservare lavoratori capaci senza trasformarlo in diritto sulla loro scelta.",
+      "resources": "Elias II usa Local Fold e Directed Fall su tratti e carichi raggiunti e provati; potere proprio, nessun acquisto o progressione ulteriore. Elias conserva sei corone; denaro della squadra e piccole spese delle figure anonime non entrano nei saldi del club. Ishra esercita condizioni sui materiali assegnati; nessuna detenzione personale, Chain V remoto o sconfitta di Voren.",
+      "counts": {
+        "IT": {
+          "words": 1887,
+          "paragraphs": 20,
+          "sha256": "d8418311020b53e8ec3215cfa56f266761a6f2375716d6a369e4171d0b0af3b3"
+        },
+        "EN": {
+          "words": 1899,
+          "paragraphs": 20,
+          "sha256": "95fe284c4626cbf413b8518792e32d7586d1997e92595072d11feab5f845c047"
+        }
+      },
+      "new": [
+        "Nove lavoratori ricevono il salario dovuto qui descritto senza una rinuncia collettiva a ogni ulteriore pretesa.",
+        "Carro del datore resta assegnato; effetti propri escono, eventuale singolo attrezzo conteso resta separato dalla partenza della persona.",
+        "Tutti e nove lasciano davvero il cantiere il 17; nessuna libertà viene annullata o rinviata al climax del 20.",
+        "I lavoratori concordano eventuale trasporto ordinario con le proprie risorse; una donna usa parte della paga per un nastro blu scelto personalmente.",
+        "La perdita di persone e posti è osservata da Ishra; il successivo vincolo del 188 non è ancora attivo."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/184_lordine-e-il-consenso.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/184_lordine-e-il-consenso.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/184_the-order-and-the-consent.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-184.html",
+      "en_url": "novel-volume-01-chapter-184-en.html",
+      "id": "NOVEL-V01-C184"
+    },
+    {
+      "n": 185,
+      "title": "Una sentenza umana",
+      "en_title": "A Human Judgment",
+      "date": "812-07-17",
+      "time": "pomeriggio e sera",
+      "pov": "CAST-001",
+      "place": "Lethorne, collegio della Corona; carrozza per Rovenne; casa Valcienne",
+      "cast": [
+        "CAST-001",
+        "CAST-470",
+        "CAST-506",
+        "CAST-003",
+        "CAST-089"
+      ],
+      "story": "Il procedimento scelto si conclude con sentenza ordinaria fondata sulle prove dell'avvelenamento: Marcel risponde del proprio gesto, Etienne e personale restano estranei. Nuova scelta letteraria: il collegio competente della Corona, con Alexander parte lesa e non giudice, infligge quindici anni di detenzione e l’interdizione dalle funzioni di tutela e amministrazione patrimoniale; nessuna confisca automatica dei beni di Etienne. Il risarcimento civile seguirà la liquidazione ordinaria e non entra qui nelle finanze di Alexander. Non è una norma penale generale inventata per tutti i reati. A Rovenne Alexander parla con Etienne e Celine senza chiedere perdono per aver lasciato giudicare il responsabile.",
+      "consequence": "Linea Ravelle chiusa nel Volume I, rapporto con Etienne trasformato senza rottura o riconciliazione obbligate.",
+      "summary": "Il collegio della Corona conclude il procedimento per l’avvelenamento: distingue atti acquisiti indipendentemente e dichiarazione sotto Will, riconosce Marcel Ravelle responsabile e pronuncia quindici anni di detenzione con interdizione da tutela e amministrazione patrimoniale. Etienne e personale estranei; famiglia non automaticamente spogliata dei beni; liquidazione risarcitoria distinta. Alexander parte lesa e non giudice. Dopo saluto Etienne, viaggio reale di tre ore e mezza a Rovenne e colloquio serale con Celine.",
+      "new_facts": [
+        "Sentenza17luglio:15anni di detenzione e interdizione tutela/amministrazione patrimoniale.",
+        "Nessuna confisca automatica alla famiglia né liquidazione risarcitoria pagata in questa scena.",
+        "Etienne intende visitare il padre; all’offerta di compagnia risponde di non sapere ancora.",
+        "Alexander rientra daLethorne aRovenne in3,5ore; cena conCeline sera17.",
+        "La biblioteca è stata effettivamente usata daCeline e due ospiti il12luglio, come predisposto nel164."
+      ],
+      "knowledge": "La natura Will del primo colloquio è dichiarata agli atti; i riscontri27 restano autonomi e limitati. Etienne non complice, Celine non soggetta al progetto di bozza mai divenuto incarico. IdentitàEdran non rivelata.",
+      "resources": "FinanzeAlexander 67700lorde/7500impegni/60200libere invariate. Nessun risarcimento incassato.",
+      "counts": {
+        "it": {
+          "words": 1869,
+          "paragraphs": 24
+        },
+        "en": {
+          "words": 1873,
+          "paragraphs": 24
+        }
+      },
+      "sha256": {
+        "it": "8101bfec4c5a841d13d8f8f4386dfaf1f99fa49497fcd2e4484e8d8c65820aab",
+        "en": "07af4ec24f0f0ffdc940c81eff34a6d5640d5f25ade3abd42abf06024ae234e2"
+      },
+      "new": [
+        "Sentenza17luglio:15anni di detenzione e interdizione tutela/amministrazione patrimoniale.",
+        "Nessuna confisca automatica alla famiglia né liquidazione risarcitoria pagata in questa scena.",
+        "Etienne intende visitare il padre; all’offerta di compagnia risponde di non sapere ancora.",
+        "Alexander rientra daLethorne aRovenne in3,5ore; cena conCeline sera17.",
+        "La biblioteca è stata effettivamente usata daCeline e due ospiti il12luglio, come predisposto nel164."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/185_una-sentenza-umana.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/185_una-sentenza-umana.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/185_a-human-judgment.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-185.html",
+      "en_url": "novel-volume-01-chapter-185-en.html",
+      "id": "NOVEL-V01-C185"
+    },
+    {
+      "n": 186,
+      "title": "La riva non si firma da sola",
+      "en_title": "The Shore Cannot Sign for Itself",
+      "date": "812-07-18",
+      "time": "giornata",
+      "pov": "CAST-002",
+      "place": "Ossen Reach e Stillwater Steps",
+      "cast": [
+        "CAST-002",
+        "CAST-072",
+        "CAST-073"
+      ],
+      "story": "L'esito competente sul confronto del 804 consente una delimitazione praticabile, ma qualcuno deve assumere turni, manutenzione e uso dello spazio senza trasformarli in servitù personale. Elias presenta alternative osservate; Mara non vende i dissenzienti per ottenere una soluzione ordinata. Un accordo operativo cambia davvero lo scarico.",
+      "consequence": "Chiusura civile resa esecuzione materiale; non nuova istruttoria o ulteriore caccia alle prove.",
+      "summary": "Elias prova il percorso di scarico con carro e carichi reali; corregge il giro, concorda alternanza con argano, assi e responsabilità praticabili. Mara conserva il diritto di dissenso e di usare un approdo differente.",
+      "new_facts": [
+        "Il primo carro rivela un errore di accesso; percorso corretto con alternanza fra passaggio e sollevamento.",
+        "Tavole ottenute mediante taglio e riparazione del ripiano del proprietario, senza acquisti di Elias."
+      ],
+      "knowledge": "La conclusione del804 resta acquisita, non una nuova istruttoria. Nessuna rivelazione di Edran.",
+      "resources": "Elias sei corone; Alexander 67700 lorde/7500 impegni/60200 libere invariati. Missione copre spostamenti. Hinge non usata.",
+      "counts": {
+        "it": {
+          "words": 1835,
+          "paragraphs": 29
+        },
+        "en": {
+          "words": 1943,
+          "paragraphs": 29
+        }
+      },
+      "sha256": {
+        "it": "7b18cafaf2ce8781a741e4ea784dd0f53abdf1131b43ff44272f563172327dc6",
+        "en": "b5e5d4511beb791b249dd238c9845f76c85cb9743b1b7e3e2235623a03c8fe1c"
+      },
+      "new": [
+        "Il primo carro rivela un errore di accesso; percorso corretto con alternanza fra passaggio e sollevamento.",
+        "Tavole ottenute mediante taglio e riparazione del ripiano del proprietario, senza acquisti di Elias."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/186_la-riva-non-si-firma-da-sola.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/186_la-riva-non-si-firma-da-sola.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/186_the-shore-cannot-sign-for-itself.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-186.html",
+      "en_url": "novel-volume-01-chapter-186-en.html",
+      "id": "NOVEL-V01-C186"
+    },
+    {
+      "n": 187,
+      "title": "Una risposta senza promessa",
+      "en_title": "An Answer Without a Promise",
+      "date": "812-07-18",
+      "time": "mattina e sera",
+      "pov": "CAST-001",
+      "place": "Rovenne–Lethorne–Ossen Reach",
+      "cast": [
+        "CAST-001",
+        "CAST-464",
+        "CAST-003",
+        "CAST-089"
+      ],
+      "story": "Prima del ritorno ad Ossen, Alexander chiarisce con Aurelie una condizione concreta di autonomia della relazione, senza fissare nozze; Celine ottiene tempo futuro definito e non una promessa eterna. Viaggia poi realmente via Lethorne. La memoria di Edran non lo esonera dagli affetti del presente.",
+      "consequence": "Alexander rientra per il conflitto finale dopo viaggio esplicito, finanze invariate.",
+      "summary": "Alexander concorda con Aurelie libertà di uscita e gestione della propria assenza, senza nozze o stanziamenti. Offre a Celine un pomeriggio definito secondo i suoi impegni; viaggia in carrozza e ferrovia a Ossen e ascolta il lavoro di Elias.",
+      "new_facts": [
+        "Aurelie chiede che un disaccordo personale non autorizzi a trattenere un mezzo o negare una partenza.",
+        "Alexander torna il18luglio via Lethorne con ore di viaggio effettive; raggiunge Elias alla sera.",
+        "Il primo pomeriggio intero futuro a Rovenne è riservato alla scelta di Celine; nessun rientro esatto garantito."
+      ],
+      "knowledge": "Aurelie e Celine conoscono Alexander, non Edran. Alexander conosce la sentenza17luglio; non usa poteri per sostituirsi alle decisioni degli altri.",
+      "resources": "Elias sei corone; Alexander 67700 lorde/7500 impegni/60200 libere invariati. Missione copre spostamenti. Hinge non usata.",
+      "counts": {
+        "it": {
+          "words": 1828,
+          "paragraphs": 34
+        },
+        "en": {
+          "words": 1984,
+          "paragraphs": 34
+        }
+      },
+      "sha256": {
+        "it": "32b0c06d9ae0bfa8c6630af59cf1a5c9008693c1510ed576cbed291947c4d31e",
+        "en": "6e91957ce356347d556c80401d2b9b8f9ee04238e749909c613f89c8a52bd6a0"
+      },
+      "new": [
+        "Aurelie chiede che un disaccordo personale non autorizzi a trattenere un mezzo o negare una partenza.",
+        "Alexander torna il18luglio via Lethorne con ore di viaggio effettive; raggiunge Elias alla sera.",
+        "Il primo pomeriggio intero futuro a Rovenne è riservato alla scelta di Celine; nessun rientro esatto garantito."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/187_una-risposta-senza-promessa.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/187_una-risposta-senza-promessa.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/187_an-answer-without-a-promise.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-187.html",
+      "en_url": "novel-volume-01-chapter-187-en.html",
+      "id": "NOVEL-V01-C187"
+    },
+    {
+      "n": 188,
+      "title": "Il turno che non finisce",
+      "en_title": "The Shift That Never Ends",
+      "date": "812-07-20",
+      "time": "mattina, primo confronto",
+      "pov": "CAST-002",
+      "place": "Stillwater Steps, cantiere di riva",
+      "cast": [
+        "CAST-002",
+        "CAST-477",
+        "CAST-246",
+        "CAST-250",
+        "CAST-001"
+      ],
+      "story": "Ishra usa il dominio già raggiunto per impedire il termine effettivo del turno e trattenere la squadra: la coercizione smette di nascondersi dietro la paga. Elias conduce un primo gruppo lungo il percorso scelto, rinuncia a un effetto troppo largo e conserva la tenuta di quello utile. Manon protegge la linea con Banner II e mezzi reali. Il vincolo sulle persone è un nuovo atto apertamente illegale compiuto ora; non si tratta di prigionieri lasciati lì nei giorni precedenti. La squadra attuale è distinta dai nove già partiti. Alexander viene avvisato immediatamente, raggiunge il sito e interviene nel capitolo seguente.",
+      "consequence": "Crisi soprannaturale presente con persone individuate; nessun nuovo ostaggio di comodo.",
+      "summary": "Ishra impone ora la sanzione sui lavoratori della squadra attuale tramite pannello e dominio. Elias apre un primo passaggio laterale, Manon difende una linea raggiunta, Benoit avverte Alexander nello stesso sito. Alexander arriva mentre il salvataggio continua.",
+      "new_facts": [
+        "Il19luglio Alexander percorre Ossen–Stillwater25km in circa5ore e pernotta sul posto; Elias lo vede.",
+        "Il20mattina la nuova coercizione personale raggiunge la squadra attuale; nessuno dei nove partiti17 né la lavoratrice guarita15 torna prigioniero.",
+        "Benoit raggiunge fisicamente Alexander presso il magazzino dello stesso sito."
+      ],
+      "knowledge": "Crisi nuova20luglio; Voren assente e nessun suo investimento remoto. Nessuno apprende Edran. Esiti precedenti confermati.",
+      "resources": "Elias6corone; Hinge1apertura immutata aLethorne. Alexanderfinanzeinvariate. IshraCrownIIIconEffigeintegra, presa locale recisa nel189.",
+      "counts": {
+        "it": {
+          "words": 1850,
+          "paragraphs": 26
+        },
+        "en": {
+          "words": 1915,
+          "paragraphs": 26
+        }
+      },
+      "sha256": {
+        "it": "c72bd9c166be212203ba463363ceb64344c89cb944f45cf238e74053f080613b",
+        "en": "1b3166eb80cb24695bc2a46310868cbc00e31e335613790114a8b5c34b86d2a5"
+      },
+      "new": [
+        "Il19luglio Alexander percorre Ossen–Stillwater25km in circa5ore e pernotta sul posto; Elias lo vede.",
+        "Il20mattina la nuova coercizione personale raggiunge la squadra attuale; nessuno dei nove partiti17 né la lavoratrice guarita15 torna prigioniero.",
+        "Benoit raggiunge fisicamente Alexander presso il magazzino dello stesso sito."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/188_il-turno-che-non-finisce.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/188_il-turno-che-non-finisce.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/188_the-shift-that-never-ends.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-188.html",
+      "en_url": "novel-volume-01-chapter-188-en.html",
+      "id": "NOVEL-V01-C188"
+    },
+    {
+      "n": 189,
+      "title": "Toccare il legame",
+      "en_title": "Touching the Bond",
+      "date": "812-07-20",
+      "time": "stessa mattina, ingresso di Alexander",
+      "pov": "CAST-001",
+      "place": "Stillwater Steps, dominio di Ishra",
+      "cast": [
+        "CAST-001",
+        "CAST-477",
+        "CAST-127",
+        "CAST-250",
+        "CAST-002"
+      ],
+      "story": "Alexander guadagna accesso fisico al raccordo operativo conteso mentre protegge una persona raggiunta. Ruin agisce per contatto su quel vincolo effettivo; non annulla tutta Crown nel mondo o il mandato remoto di Voren. Ishra perde una presa reale e tenta una diversa posizione con le risorse rimaste, senza immunità aggiunta. Il confronto IV contro III dura una fase breve e decisiva, senza immunità artificiale di Ishra: il tempo maggiore è imposto dalle persone da proteggere e dai tragitti reali, non da un duello di pari rango.",
+      "consequence": "Una liberazione resta valida; battaglia contro III locale, non vittoria angelica inventata.",
+      "summary": "Alexander protegge un lavoratore, espone il rapporto tramite Halo, arresta il gesto di Ishra con Scroll e termina con Ruin il raccordo che rinnova la sanzione. Interrompe subito una diversa delega, trattiene Ishra e guarisce il polso lesionato del lavoratore con consenso. Guardia locale prepara il perimetro; nessuna consegna a semplici corde.",
+      "new_facts": [
+        "Il raccordo pannello→sanzione personale è terminato e non si rinnova; nessuna Effige cancellata.",
+        "Ishra è immobilizzata da Alexander nel sito; custodia appropriata da organizzare nel191.",
+        "Polso guarito con Heart pienamente e consenso.",
+        "Il mandato esterno resta carta ordinaria; il pannello conserva assegnazioni e investimento residuo da disattivare sul supporto originale nel191.",
+        "Scroll Will induce Ishra a decidere di non completare il gesto, pur restando ostile; nessuna paralisi motoria."
+      ],
+      "knowledge": "Crisi nuova20luglio; Voren assente e nessun suo investimento remoto. Nessuno apprende Edran. Esiti precedenti confermati.",
+      "resources": "Elias6corone; Hinge1apertura immutata aLethorne. Alexanderfinanzeinvariate. IshraCrownIIIconEffigeintegra, presa locale recisa nel189.",
+      "counts": {
+        "it": {
+          "words": 1837,
+          "paragraphs": 28
+        },
+        "en": {
+          "words": 1924,
+          "paragraphs": 28
+        }
+      },
+      "sha256": {
+        "it": "2dbe09cc29debcd78ded724594c26732946e169149d0724684a176a90a714eda",
+        "en": "e08b7923ad25a5b7d32a339be1fcea310cae545d60c51f665a8cf68f09a8ec58"
+      },
+      "new": [
+        "Il raccordo pannello→sanzione personale è terminato e non si rinnova; nessuna Effige cancellata.",
+        "Ishra è immobilizzata da Alexander nel sito; custodia appropriata da organizzare nel191.",
+        "Polso guarito con Heart pienamente e consenso.",
+        "Il mandato esterno resta carta ordinaria; il pannello conserva assegnazioni e investimento residuo da disattivare sul supporto originale nel191.",
+        "Scroll Will induce Ishra a decidere di non completare il gesto, pur restando ostile; nessuna paralisi motoria."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/189_toccare-il-legame.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/189_toccare-il-legame.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/189_touching-the-bond.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-189.html",
+      "en_url": "novel-volume-01-chapter-189-en.html",
+      "id": "NOVEL-V01-C189"
+    },
+    {
+      "n": 190,
+      "title": "Il percorso scelto",
+      "en_title": "The Chosen Route",
+      "date": "812-07-20",
+      "time": "stessa mattina, azione concomitante",
+      "pov": "CAST-002",
+      "place": "Stillwater Steps, percorso alternativo e zona sicura",
+      "cast": [
+        "CAST-002",
+        "CAST-250",
+        "CAST-246",
+        "CAST-127",
+        "CAST-001"
+      ],
+      "story": "Elias coordina il passaggio delle persone con percorsi già raggiunti, peso distribuito e tratte reali, usando II per salvaguardare il gruppo senza deposito III o teleport collettivo improvvisato. Un adulto sceglie di aiutare un altro e cambia il carico: Elias adatta il piano, non tratta la volontà come errore. Edith riceve persone e bisogni concreti.",
+      "consequence": "Climax centrale Elias: scelta, capacità mantenuta e conseguenza fisica distinta dall'ennesima porta aperta.",
+      "summary": "Liberata la presa Crown, Elias gestisce il disordine e il percorso fisico ancora ingombro. Accetta che un compagno torni per sostenere un altro e adatta carichi e tratte con Astrolabe II. Verifica uscite e persone, lasciando libero chi sceglie di partire.",
+      "new_facts": [
+        "Percorso basso liberato e carichi messi in sicurezza con sostegni ordinari.",
+        "LocalFold e DirectedFall combinati con WeightShift e riferimento raggiunto, non deposito o teleport collettivo.",
+        "Conta delle persone verificata per volti e risposte, senza trattenere chi parte.",
+        "Alexander domanda direttamente aElias dove può farli passare e quanto spazio occorre libero. Elias risponde eAlexfa applicare la sua indicazione alle guardie; raccordo effettivo al197root."
+      ],
+      "knowledge": "Crisi nuova20luglio; Voren assente e nessun suo investimento remoto. Nessuno apprende Edran. Esiti precedenti confermati.",
+      "resources": "Elias6corone; Hinge1apertura immutata aLethorne. Alexanderfinanzeinvariate. IshraCrownIIIconEffigeintegra, presa locale recisa nel189.",
+      "counts": {
+        "it": {
+          "words": 1903,
+          "paragraphs": 25
+        },
+        "en": {
+          "words": 2021,
+          "paragraphs": 25
+        }
+      },
+      "sha256": {
+        "it": "ecf5118c2ba3d84ae2ed0842e33cd1b848c2f2f5c1069ee6e600661aa3867047",
+        "en": "dab10973001b854ca33b88076cff5c50fde054159f4e53cfaa23744dc98ed816"
+      },
+      "new": [
+        "Percorso basso liberato e carichi messi in sicurezza con sostegni ordinari.",
+        "LocalFold e DirectedFall combinati con WeightShift e riferimento raggiunto, non deposito o teleport collettivo.",
+        "Conta delle persone verificata per volti e risposte, senza trattenere chi parte.",
+        "Alexander domanda direttamente aElias dove può farli passare e quanto spazio occorre libero. Elias risponde eAlexfa applicare la sua indicazione alle guardie; raccordo effettivo al197root."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/190_il-percorso-scelto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/190_il-percorso-scelto.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/190_the-chosen-route.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-190.html",
+      "en_url": "novel-volume-01-chapter-190-en.html",
+      "id": "NOVEL-V01-C190"
+    },
+    {
+      "n": 191,
+      "title": "La parola restituita",
+      "en_title": "The Word Returned",
+      "date": "812-07-20",
+      "time": "fine mattina e pomeriggio, conclusione",
+      "pov": "CAST-001",
+      "place": "Stillwater Steps, area di lavoro",
+      "cast": [
+        "CAST-001",
+        "CAST-477",
+        "CAST-072",
+        "CAST-030",
+        "CAST-127"
+      ],
+      "story": "Scroll appone controistruzione su supporto originale realmente raggiunto, spezzando una pretesa specifica senza possedere le persone che la rifiutano. Cradle rende disponibile un mezzo o materiale utile prima scarso e ne lascia l'uso alla comunità. Ishra viene disarmata e affidata a custodia appropriata locale: niente amnistia automatica, morte obbligatoria o annientamento di Voren. Tavel Archive III, assistito da guardie locali e dal gruppo, assume un primo turno di contenimento di pari rango; Alexander resta finché la custodia locale concordata è effettiva. Le due custodie di Mael, Mireya e la vicenda Glass Hunt non entrano qui. La detenzione non si affida a un semplice paio di manette.",
+      "consequence": "Operazione locale chiusa in modo verificabile; minaccia V esterna intatta e delimitata.",
+      "summary": "Alexander controistruisce il pannello originale lasciando conservate le prove, guarisce pienamente un taglio con consenso e aspetta la custodia effettiva: TavelIII, guardie e protezioni registrate finite testate sul tentativo di Ishra. Crea legno e ferramenta stabili per un riparo progettato e montato dai lavoratori.",
+      "new_facts": [
+        "Tavel giunge dal magazzino a monte nello stesso sito; EchoBastionfinito, risposta combinataEventWeaving e presidio direttoIII.",
+        "Un tentativo di contatto investito consuma uno strato, viene fermato; sequenza guardia/archivista verificata.",
+        "Alex resta fino al turno operativo e rimane disponibile sul sito duranteilprimoturno/organizzazionecontinuazione.",
+        "Cradle crea montanti/travi/tavole/ferramenta stabili, nessun mantenimento quotidiano.",
+        "Mara richiede componenti intercambiabili anche per due tetti esistenti; scelta materiali legata ai tre lavori, non a un limite diCradle."
+      ],
+      "knowledge": "IdentitàEdran non rivelata. Prove e inferenze distinte; Vorenassente, mandatoordinario non investimentoV.",
+      "resources": "Elias6corone, Hinge1apertura aLethorne nonusata, finanzeAlexanderimmutate. Pannello originale custodito con tracce econtroistruzione, IshravivaCrownIIIcustodiaTavel+guardie.",
+      "counts": {
+        "it": {
+          "words": 1833,
+          "paragraphs": 24
+        },
+        "en": {
+          "words": 1862,
+          "paragraphs": 24
+        }
+      },
+      "sha256": {
+        "it": "b1e32df72fc88cce578ce9d6fd3a37907078a453581b0d673e72016a223d8e62",
+        "en": "c6831c61d6c6d45e2fa2610d4eb0f46cecfb203d8ccf016f41edfad8be8ca4ed"
+      },
+      "new": [
+        "Tavel giunge dal magazzino a monte nello stesso sito; EchoBastionfinito, risposta combinataEventWeaving e presidio direttoIII.",
+        "Un tentativo di contatto investito consuma uno strato, viene fermato; sequenza guardia/archivista verificata.",
+        "Alex resta fino al turno operativo e rimane disponibile sul sito duranteilprimoturno/organizzazionecontinuazione.",
+        "Cradle crea montanti/travi/tavole/ferramenta stabili, nessun mantenimento quotidiano.",
+        "Mara richiede componenti intercambiabili anche per due tetti esistenti; scelta materiali legata ai tre lavori, non a un limite diCradle."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/191_la-parola-restituita.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/191_la-parola-restituita.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/191_the-word-returned.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-191.html",
+      "en_url": "novel-volume-01-chapter-191-en.html",
+      "id": "NOVEL-V01-C191"
+    },
+    {
+      "n": 192,
+      "title": "Il giorno dopo il prodigio",
+      "en_title": "The Day After the Wonder",
+      "date": "812-07-21",
+      "time": "giornata",
+      "pov": "CAST-002",
+      "place": "Ossen Reach e Stillwater Steps",
+      "cast": [
+        "CAST-002",
+        "CAST-073",
+        "CAST-246",
+        "CAST-250"
+      ],
+      "story": "Le persone liberate scelgono dove dormire, lavorare o partire. Elias verifica il lavoro civile con chi lo userà: il miracolo non esige una tassa cosmica e il percorso torna a essere manutenzione ordinaria. Manon rifiuta di trasformare la gratitudine in nuovo obbligo di squadra; Benoit mantiene il proprio tempo fuori dal mestiere.",
+      "consequence": "Risultati materiali e libertà continuano senza sorveglianza dei protagonisti.",
+      "summary": "Elias verifica riparo e percorso con chi li usa. Le persone scelgono lavoro, partenza e aiuto; Manon rifiuta la gratitudine come reclutamento, Benoit conserva tempo personale. Il percorso regge un carico ordinario senza necessità del potere di Elias.",
+      "new_facts": [
+        "Riparo perde acqua da giunto mal disposto e viene riparato con mezzi ordinari.",
+        "Chi parte può recuperare attrezzi e andare senza obbligo di entrare in squadra.",
+        "Elias presta il laccio del quaderno per una sacca; nessuna variazione di denaro."
+      ],
+      "knowledge": "IdentitàEdran non rivelata. Prove e inferenze distinte; Vorenassente, mandatoordinario non investimentoV.",
+      "resources": "Elias6corone, Hinge1apertura aLethorne nonusata, finanzeAlexanderimmutate. Pannello originale custodito con tracce econtroistruzione, IshravivaCrownIIIcustodiaTavel+guardie.",
+      "counts": {
+        "it": {
+          "words": 1819,
+          "paragraphs": 24
+        },
+        "en": {
+          "words": 1861,
+          "paragraphs": 24
+        }
+      },
+      "sha256": {
+        "it": "51c1ed36889056f6d0cacfb0c0b77ab278ed4bd7cde1534ba405bb16fc05704b",
+        "en": "90e20d0b46e41840df9f96776bce617fef4948cd9edfb292be611a78905dc8ec"
+      },
+      "new": [
+        "Riparo perde acqua da giunto mal disposto e viene riparato con mezzi ordinari.",
+        "Chi parte può recuperare attrezzi e andare senza obbligo di entrare in squadra.",
+        "Elias presta il laccio del quaderno per una sacca; nessuna variazione di denaro."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/192_il-giorno-dopo-il-prodigio.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/192_il-giorno-dopo-il-prodigio.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/192_the-day-after-the-wonder.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-192.html",
+      "en_url": "novel-volume-01-chapter-192-en.html",
+      "id": "NOVEL-V01-C192"
+    },
+    {
+      "n": 193,
+      "title": "Quello che resta nel resoconto",
+      "en_title": "What Stays in the Account",
+      "date": "812-07-22",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-032",
+      "place": "Ossen Reach, raccolta delle testimonianze",
+      "cast": [
+        "CAST-032",
+        "CAST-072",
+        "CAST-030"
+      ],
+      "story": "Livia registra successi e limiti, responsabilità di Ishra e solo ciò che le prove collegano a Voren. Si oppone tanto a un racconto che cancelli i lavoratori quanto a una leggenda che identifichi Alexander senza fondamento. Le vittime decidono quali dettagli personali rendere pubblici. La correzione del canto resta separata dal verbale del soccorso.",
+      "consequence": "Verità, conoscenze e pubblicazione delimitate; nessuna falsa onniscienza Archive.",
+      "summary": "A Ossen Livia prepara un nucleo probatorio circoscritto sulla coercizione e sul mandato esterno. Ascolta richieste concrete: una stoffa smarrita, desiderio di cantare, incarico di copia. Accetta competenza e contatto professionale di una concorrente; la stoffa ritrovata porta un danno da affrontare senza pretendere gratitudine.",
+      "new_facts": [
+        "Tavel rimane aStillwater per presidio, una sua lettera arriva aOssen con consegna reale.",
+        "Unico testimone infere riconoscimento Creator da miracolo; Livia non lo tratta come prova e non apprende identità.",
+        "Recapito professionale scambiato con copista ordinaria non nominata; nessuna nuova paga diElias.",
+        "Livia ritorna aOssen21sera5orestrada;stoffatrasportata21Ossenconcarico,ritrovatamagazzinoOssen22nessunroundtripimplicito25km."
+      ],
+      "knowledge": "IdentitàEdran non rivelata. Prove e inferenze distinte; Vorenassente, mandatoordinario non investimentoV.",
+      "resources": "Elias6corone, Hinge1apertura aLethorne nonusata, finanzeAlexanderimmutate. Pannello originale custodito con tracce econtroistruzione, IshravivaCrownIIIcustodiaTavel+guardie.",
+      "counts": {
+        "it": {
+          "words": 1859,
+          "paragraphs": 25
+        },
+        "en": {
+          "words": 1941,
+          "paragraphs": 25
+        }
+      },
+      "sha256": {
+        "it": "1c67b8b102e80b857fe2f1f8143fc313beafd66ee0a5a43c4e07baedd8fadca4",
+        "en": "1dd0448f007e1542f81a7953a1e2de64ba0879ba5d1784cd04fa1cacc8c63559"
+      },
+      "new": [
+        "Tavel rimane aStillwater per presidio, una sua lettera arriva aOssen con consegna reale.",
+        "Unico testimone infere riconoscimento Creator da miracolo; Livia non lo tratta come prova e non apprende identità.",
+        "Recapito professionale scambiato con copista ordinaria non nominata; nessuna nuova paga diElias.",
+        "Livia ritorna aOssen21sera5orestrada;stoffatrasportata21Ossenconcarico,ritrovatamagazzinoOssen22nessunroundtripimplicito25km."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/193_quello-che-resta-nel-resoconto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/193_quello-che-resta-nel-resoconto.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/193_what-stays-in-the-account.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-193.html",
+      "en_url": "novel-volume-01-chapter-193-en.html",
+      "id": "NOVEL-V01-C193"
+    },
+    {
+      "n": 194,
+      "title": "Il nome che avevano tenuto",
+      "en_title": "The Name They Had Kept",
+      "date": "812-07-23",
+      "time": "mattina,pomeriggio,sera",
+      "pov": "CAST-001",
+      "place": "StillwaterSteps–OssenReach,incontrocompagnie",
+      "cast": [
+        "CAST-001",
+        "CAST-072",
+        "CAST-030",
+        "CAST-074",
+        "NOV-395-01",
+        "CAST-477"
+      ],
+      "story": "Le compagnie cantano con una correzione accettata da alcuni e contestata da altri; la pratica non muore con la promessa apocrifa. Alexander ascolta il nome Edran conservato da persone che non conosce e sceglie di non rivendicarlo pubblicamente. Un gesto suo risponde alla memoria senza fornire una prova automatica agli altri.",
+      "consequence": "Chiusura tematica dell'arco e intimità del protagonista; identità antica non rivelata al club o al culto.",
+      "summary": "Il23mattinaSenard assume custodia dopo verifica. Alex/Tavel viaggiano cinque ore fino aOssen. La sera il canto porta già la correzione nel lavoro delle voci: Oren aiuta i lettori senza ripetere la disputa probatoria. Alex sente il proprio nome, perde un volto nella memoria, riceve aiuto nel canto e restituisce la copia che vorrebbe custodire. Nessuna autorivelazione.",
+      "new_facts": [
+        "AdèleSenard NOV-395-01,donnaumana43,ChainIII Gaoler,ufficiocompetente,custodia professionale;nessunclub.",
+        "Richiesta20;parteLethorne22,treno6,68hOssen+25km5hstrada connotteintermedia;Stillwater23mattina.",
+        "HeldChamber+SelectiveBond+DependentExercise raggiunti,turno con2guardie,Alex/Tavelconsegna effettiva epartenza23pomeriggio5oreversoOssen.",
+        "Ilcanto conservaEdrancomenomeantico,nessunriconoscimentoCreatorinAlexander. Copia del canto richiedibile ancora nonricevuta.",
+        "Revisione su richiesta root dopo confronto174: eliminata seconda disputa Oren/Tavel, correzione già acquisita con varianti ancora cantate; Oren sposta lampada e condivide copia, Alex perde l’attacco e accetta aiuto."
+      ],
+      "knowledge": "IdentitàEdran non rivelata. Club4,nuovopersonaggiocustodeesterno. Esitiprocessoeoperazionelocaleconservati;Vorenassente.",
+      "resources": "Elias6corone fino195,12dalpagamento196;Hinge1fermaaLethorne;finanzeAlexander67700/7500/60200immutate. IshravivaCrownIIIin custodiaSenard+guardie.",
+      "counts": {
+        "it": {
+          "words": 1915,
+          "paragraphs": 25
+        },
+        "en": {
+          "words": 1915,
+          "paragraphs": 25
+        }
+      },
+      "sha256": {
+        "it": "d8d1a987bdc5afcd5233d41f10fb902d8c80112ac0a811f29d5bc2a6dc547726",
+        "en": "e7f0a55d0f9ecaec7e2e66128f77084280c04cc6440378540fa6205e28c63288"
+      },
+      "new": [
+        "AdèleSenard NOV-395-01,donnaumana43,ChainIII Gaoler,ufficiocompetente,custodia professionale;nessunclub.",
+        "Richiesta20;parteLethorne22,treno6,68hOssen+25km5hstrada connotteintermedia;Stillwater23mattina.",
+        "HeldChamber+SelectiveBond+DependentExercise raggiunti,turno con2guardie,Alex/Tavelconsegna effettiva epartenza23pomeriggio5oreversoOssen.",
+        "Ilcanto conservaEdrancomenomeantico,nessunriconoscimentoCreatorinAlexander. Copia del canto richiedibile ancora nonricevuta.",
+        "Revisione su richiesta root dopo confronto174: eliminata seconda disputa Oren/Tavel, correzione già acquisita con varianti ancora cantate; Oren sposta lampada e condivide copia, Alex perde l’attacco e accetta aiuto."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/194_il-nome-che-avevano-tenuto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/194_il-nome-che-avevano-tenuto.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/194_the-name-they-had-kept.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-194.html",
+      "en_url": "novel-volume-01-chapter-194-en.html",
+      "id": "NOVEL-V01-C194"
+    },
+    {
+      "n": 195,
+      "title": "Chi parlerà domani",
+      "en_title": "Who Will Speak Tomorrow",
+      "date": "812-07-24",
+      "time": "giornata",
+      "pov": "CAST-072",
+      "place": "Ossen Reach, approdi e assemblea circoscritta",
+      "cast": [
+        "CAST-072",
+        "CAST-073",
+        "CAST-246"
+      ],
+      "story": "Mara accetta un mandato più limitato ma più verificabile e lascia che una compagnia scelga un accordo differente. Sena riapre un lavoro concreto secondo le nuove modalità. L'autonomia non è proclamata soltanto: qualcuno può dissentire e continuare a usare il passaggio. Nessun protagonista diventa proprietario morale della Sponda.",
+      "consequence": "La comunità continua per iniziativa propria; esecuzione civile consolidata.",
+      "summary": "Mara riceve mandato limitato e riconosce accordo diverso di una compagnia. Alla riva Sena eManon gestiscono mezzo largo ecinghia rotta con collaborazione concreta; il dissenso non impedisce il passaggio. Mara lascia rispondere adaltri e accetta dissenso sulcanto.",
+      "new_facts": [
+        "MandatoMara piùlimitato, accordo compagnia dissenziente distinto;nessunaunanimitàimposta.",
+        "Accesso utilizzabile da3lavoratoriManon senza adesione allecompagnie."
+      ],
+      "knowledge": "IdentitàEdran non rivelata. Club4,nuovopersonaggiocustodeesterno. Esitiprocessoeoperazionelocaleconservati;Vorenassente.",
+      "resources": "Elias6corone fino195,12dalpagamento196;Hinge1fermaaLethorne;finanzeAlexander67700/7500/60200immutate. IshravivaCrownIIIin custodiaSenard+guardie.",
+      "counts": {
+        "it": {
+          "words": 1810,
+          "paragraphs": 25
+        },
+        "en": {
+          "words": 1805,
+          "paragraphs": 25
+        }
+      },
+      "sha256": {
+        "it": "0a5101bdd7fcabb07404c204c7382eda64dd007895ad9691b664a81193003990",
+        "en": "1d90681b9b1eb38f04df65f10badaad760bc9e526a83f29f18d5b31c4e63fde7"
+      },
+      "new": [
+        "MandatoMara piùlimitato, accordo compagnia dissenziente distinto;nessunaunanimitàimposta.",
+        "Accesso utilizzabile da3lavoratoriManon senza adesione allecompagnie."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/195_chi-parlera-domani.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/195_chi-parlera-domani.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/195_who-will-speak-tomorrow.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-195.html",
+      "en_url": "novel-volume-01-chapter-195-en.html",
+      "id": "NOVEL-V01-C195"
+    },
+    {
+      "n": 196,
+      "title": "Dodici corone",
+      "en_title": "Twelve Crowns",
+      "date": "812-07-25",
+      "time": "mattina,pomeriggio e sera",
+      "pov": "CAST-002",
+      "place": "Ossen Reach–Lethorne, ferrovia",
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-127",
+        "CAST-073",
+        "CAST-001",
+        "CAST-124",
+        "CAST-126"
+      ],
+      "story": "La missione riceve il lavoro concordato e paga le sei corone, senza bonus o spese personali fittizie: sei→dodici. Il trio torna a Lethorne con durata e partenza esplicite; Alexander organizza il proprio rientro separatamente. Elias non compra una Fonte fuori scena e riconosce cosa potrà fare col denaro senza spenderlo già. Il committente è Shore Companies, mandato operativo limitato affidato a Sena: paga da fondo già accettato della missione il lavoro di rilievo di Elias. Livia riceve lavoro ordinario compensato tramite il proprio incarico fuori dal borsellino di Elias, senza sommarlo al contante del protagonista.",
+      "consequence": "Contabilità chiusa; Astrolabe II proprio e banco restituito, nessun bottino gratuito.",
+      "summary": "Sena paga aElias6corone dalfondo della missione:6→12. Viaggio ferroviarioOssen–Lethorne circa9ore complessive,6,68di movimento. Alexander prende coincidenzaRovenne per dormireacasa e stareconCeline26pomeriggio. Il trio torna ai propri alloggi; Elias va dalpadreprima di nuoviincarichi e recupera la cucitura conLise.",
+      "new_facts": [
+        "Elias12corone intatte a casa dopo6pagateSena,nessunbonusoFonteacquistata.",
+        "Spese missione viaggi/alloggio/pasti coperti; compensoLiviaseparato.",
+        "Alexander stesso trenoOssen–Lethorne in altro scompartimento, poi coincidenza ordinaria perRovenne poco piùdi1h,notte a casa il25,impegnoCeline26pomeriggio.",
+        "Lise attendeancoraesitoscuola;Elias vaacasaprima.",
+        "NastroLiviaprestato duranteviaggioe restituitoallarrivo;quadernosenzalacciodopo192."
+      ],
+      "knowledge": "IdentitàEdran non rivelata. Club4,nuovopersonaggiocustodeesterno. Esitiprocessoeoperazionelocaleconservati;Vorenassente.",
+      "resources": "Elias6corone fino195,12dalpagamento196;Hinge1fermaaLethorne;finanzeAlexander67700/7500/60200immutate. IshravivaCrownIIIin custodiaSenard+guardie.",
+      "counts": {
+        "it": {
+          "words": 1832,
+          "paragraphs": 22
+        },
+        "en": {
+          "words": 1832,
+          "paragraphs": 22
+        }
+      },
+      "sha256": {
+        "it": "7ee827c37aa85b9d48d4c2b589c4b2d31dc1d68840fb3ec02cfe14ac56497119",
+        "en": "ef81b9587c793d4bfe176a969ce1673208df5d9a63eafcd48ef04cfeb21c4587"
+      },
+      "new": [
+        "Elias12corone intatte a casa dopo6pagateSena,nessunbonusoFonteacquistata.",
+        "Spese missione viaggi/alloggio/pasti coperti; compensoLiviaseparato.",
+        "Alexander stesso trenoOssen–Lethorne in altro scompartimento, poi coincidenza ordinaria perRovenne poco piùdi1h,notte a casa il25,impegnoCeline26pomeriggio.",
+        "Lise attendeancoraesitoscuola;Elias vaacasaprima.",
+        "NastroLiviaprestato duranteviaggioe restituitoallarrivo;quadernosenzalacciodopo192."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/196_dodici-corone.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/196_dodici-corone.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/196_twelve-crowns.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-196.html",
+      "en_url": "novel-volume-01-chapter-196-en.html",
+      "id": "NOVEL-V01-C196"
+    },
+    {
+      "n": 197,
+      "title": "La stanza ancora nostra",
+      "en_title": "The Room Still Ours",
+      "date": "812-07-26",
+      "time": "giornata e sera",
+      "pov": "CAST-002",
+      "place": "Lethorne: laboratorio Ruy, casa Veyne e Room Six",
+      "cast": [
+        "CAST-002",
+        "CAST-031",
+        "CAST-124",
+        "CAST-126",
+        "CAST-001",
+        "CAST-032",
+        "CAST-127",
+        "CAST-028",
+        "CAST-072",
+        "CAST-336",
+        "CAST-003"
+      ],
+      "story": "Ruy vede l'esercizio II autonomo senza inventare nuovi esami o residui di ferita. Elias torna alla propria famiglia, poi i quattro si incontrano in Room Six. Un contatto di Eren resta esterno e futuro invitabile. Arriva una richiesta concreta da Deren con oggetto e condizioni esaminabili; discutono chi vuole partecipare e per quanto tempo. Richiesta di Deren: Dama Rinn CAST-028 scrive tramite la rete professionale di Ruy per confrontare un lotto di componenti e la stabilità dei campioni nel circuito di pompaggio già esistente. Non è ancora esploso nulla; la specifica di ARC-06 verrà scelta nel Volume II. Nella partenza scelta Elias e Livia sono incaricati; Edith decide una presenza di tre giorni ottenuta con sostituzione del turno. Alexander accompagna come visitatore interessato, non compra la direzione dello scambio.",
+      "consequence": "Club sempre quattro, Hinge non consumata; incarico Deren scelto senza convocazione cosmica.",
+      "summary": "Elias ritorna al lavoro e alla famiglia. Riceve da Ruy la richiesta di Dama Rinn e la discute nella riunione dei quattro. Il gruppo sceglie una trasferta a Deren, con limiti e recapiti concreti.",
+      "new_facts": [
+        "Dama Rinn ha raggiunto Deren prima di spedire la richiesta il22luglio; lettera ricevuta aLethorne il25.",
+        "Alexander ha rispettato il pomeriggio del26 conCeline aRovenne e arriva aLethorne con la corsa ferroviaria serale, circa1,08ore più accessi.",
+        "Edith dispone di tre giorni, con ritorno e copertura dei turni stabiliti.",
+        "Incarico accettato dai presenti: Elias eLivia prestazioni richieste, Edith assenza circoscritta, Alexander visitatore interessato."
+      ],
+      "knowledge": "Conoscenze del POV limitate a esperienze, messaggi e dichiarazioni effettivamente ricevuti. Nessuna identità di Edran rivelata agli altri.",
+      "resources": {
+        "elias_stage": 2,
+        "elias_crowns": 12,
+        "hinge_openings": 1,
+        "hinge_used": false,
+        "exchange_members": 4,
+        "alex_gross": 67700,
+        "alex_commitments": 7500,
+        "alex_free": 60200
+      },
+      "counts": {
+        "IT": {
+          "words": 1984,
+          "paragraphs": 36,
+          "sha256_bytes": "e5c43bc86fe7e8de25401f7bb48feacce0ca4400173b9405e151ce210753edf2"
+        },
+        "EN": {
+          "words": 2161,
+          "paragraphs": 36,
+          "sha256_bytes": "36343b664411967d43a631b50d6f62e320e43ee4d2b179ed5d8dc60d44e1548f"
+        }
+      },
+      "new": [
+        "Dama Rinn ha raggiunto Deren prima di spedire la richiesta il22luglio; lettera ricevuta aLethorne il25.",
+        "Alexander ha rispettato il pomeriggio del26 conCeline aRovenne e arriva aLethorne con la corsa ferroviaria serale, circa1,08ore più accessi.",
+        "Edith dispone di tre giorni, con ritorno e copertura dei turni stabiliti.",
+        "Incarico accettato dai presenti: Elias eLivia prestazioni richieste, Edith assenza circoscritta, Alexander visitatore interessato."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/197_la-stanza-ancora-nostra.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/197_la-stanza-ancora-nostra.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/197_the-room-still-ours.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-197.html",
+      "en_url": "novel-volume-01-chapter-197-en.html",
+      "id": "NOVEL-V01-C197"
+    },
+    {
+      "n": 198,
+      "title": "La direzione del mattino",
+      "en_title": "The Morning's Direction",
+      "date": "812-07-27",
+      "time": "mattina, partenza",
+      "pov": "CAST-002",
+      "place": "Lethorne, casa Veyne, stazione e treno per Deren",
+      "cast": [
+        "CAST-002",
+        "CAST-031",
+        "CAST-124",
+        "CAST-126",
+        "CAST-001",
+        "CAST-032",
+        "CAST-127",
+        "CAST-028"
+      ],
+      "story": "Dopo aver concordato incarico, disponibilità e coperture del lavoro, la squadra che ha scelto di partire sale sul treno per Deren. I saluti mantengono gli affetti di Lethorne e Rovenne, non li bruciano per un presagio. Elias porta dodici corone e un potere proprio, sceglie una direzione di cui conosce i limiti. Il Volume I termina con la partenza reale; il 199 apre il Volume II e l'arco 6. Sono sul treno Elias, Livia, Edith e Alexander, con rientri distinti e tre giorni di disponibilità di Edith. La missione Deren paga i biglietti e l’alloggio sulla richiesta accettata, non le finanze del duca né le dodici corone di Elias. Il viaggio richiede circa 10,89 ore di movimento più attesa; il volume termina prima dell’arrivo. Familiari e impegni non vengono dimenticati.",
+      "consequence": "Chiusura compiuta con futuro scelto, nessun horror cliffhanger o minaccia arbitraria.",
+      "summary": "Elias saluta Adrien, Lise e Ruy. I quattro salgono sul treno per Deren dopo aver accettato l’incarico e organizzato gli impegni. Il Volume I si chiude durante la partenza, prima dell’arrivo.",
+      "new_facts": [
+        "Tutti e quattro partono il27luglio. Viaggio e alloggio coperti dalla commissione.",
+        "Elias marca un riferimento realmente raggiunto alla stazione; l’esercizio viene lasciato andare durante il viaggio.",
+        "Scuola diLise ancora in attesa, nessun avanzamento adAstrolabeIII, nessuna nuova adesione oRoottrasferita."
+      ],
+      "knowledge": "Conoscenze del POV limitate a esperienze, messaggi e dichiarazioni effettivamente ricevuti. Nessuna identità di Edran rivelata agli altri.",
+      "resources": {
+        "elias_stage": 2,
+        "elias_crowns": 12,
+        "hinge_openings": 1,
+        "hinge_used": false,
+        "exchange_members": 4,
+        "alex_gross": 67700,
+        "alex_commitments": 7500,
+        "alex_free": 60200
+      },
+      "counts": {
+        "IT": {
+          "words": 1904,
+          "paragraphs": 36,
+          "sha256_bytes": "8d9f373e6017e1e246c7faf86fa7e724e5769559ff5899477f58da48725c8a1c"
+        },
+        "EN": {
+          "words": 2018,
+          "paragraphs": 36,
+          "sha256_bytes": "d2ce152c0036306ed2f24948b77a422a722dab64fac951d411b1f3c491b5f6f1"
+        }
+      },
+      "new": [
+        "Tutti e quattro partono il27luglio. Viaggio e alloggio coperti dalla commissione.",
+        "Elias marca un riferimento realmente raggiunto alla stazione; l’esercizio viene lasciato andare durante il viaggio.",
+        "Scuola diLise ancora in attesa, nessun avanzamento adAstrolabeIII, nessuna nuova adesione oRoottrasferita."
+      ],
+      "file": "EDIZIONE_019/IT/Volume_01/198_la-direzione-del-mattino.md",
+      "manuscript_source": "NOVEL/EDIZIONE_019/IT/Volume_01/198_la-direzione-del-mattino.md",
+      "english_source": "NOVEL/EDIZIONE_019/EN/Volume_01/198_the-morning-s-direction.md",
+      "status": "INTEGRALE_IT_EN_395",
+      "url": "novel-volume-01-capitolo-198.html",
+      "en_url": "novel-volume-01-chapter-198-en.html",
+      "id": "NOVEL-V01-C198"
+    }
+  ],
+  "resources_end": {
+    "date": "812-07-27 mattina, treno Lethorne–Deren",
+    "elias": "Astrolabe II, Wayfarer. Quattro funzioni II incorporate e autonome; banco didattico restituito. Dodici corone personali: dieci meno quattro per preparazioni più sei per consulenza.",
+    "exchange": "Quattro membri; nessuna nuova adesione. Hinge ferma a Lethorne con una sola apertura, mai usata o ricaricata.",
+    "alexander": "Cinque Effigi IV. Identità Edran non divulgata. The Origin e The First Testament immutati. Finanze: 67.700 lordi, 7.500 impegnati, 60.200 liberi.",
+    "ravelle": "Responsabilità per avvelenamento accertata dal collegio competente. Quindici anni di detenzione e interdizione dalle funzioni di tutela/amministrazione. Etienne estraneo, nessuna confisca automatica familiare. Risarcimento non ancora liquidato nelle finanze di Alex.",
+    "shore": "Confronto della traduzione804 risolto, diritti d’uso distinti dalla proprietà. Intervento locale concluso; comunità autonome, non riconoscono automaticamente Edran nel duca.",
+    "ishra": "Operazione Crown III locale interrotta. Dopo il primo contenimento di Tavel III e Alex, dal23luglio la custodia effettiva è affidata alla delegata Adèle Senard, Chain III, con guardie e turni verificati. Voren Chain V resta esterno e non sconfitto.",
+    "eren": "Donna umana Tempest II ancora alle South Shoals. Contatto epistolare tramite Mara; non membro del club.",
+    "party": "Elias, Livia, Edith e Alexander sul treno per Deren. Edith ha accettato tre giorni con sostituzione. Incarico professionale tramite Dama Rinn e Ruy, non mandato cosmico.",
+    "next": "Volume II/arco6 da199 non scritto; arrivo a Deren successivo alla chiusura del Volume I. Non anticipare guasti, esiti, iscrizioni o avanzamenti futuri."
+  },
+  "novel_only_people": [
+    {
+      "id": "NOV-395-01",
+      "name": "Adèle Senard",
+      "age": 43,
+      "biology": "Umana vivente",
+      "powers": [
+        {
+          "effigy": "Chain",
+          "stage": 3
+        }
+      ],
+      "role": "Delegata professionale alla custodia di Ishra nella continuità letteraria. Chain III, arrivata con viaggio reale e guardie il23luglio; non membro dell’Exchange e senza legami antichi introdotti.",
+      "first_chapter": 194,
+      "continuity": "Richiesta20luglio; partenza22daLethorne, treno6,68ore finoOssen, poi25km/5ore versoStillwater con pernottamento. Il23 subentra dopo verifica reale, prima che Alex eTavel tornino aOssen.",
+      "status": "Nuova figura minore della novel, non sostituisce un personaggio precedente del canone iniziale."
+    }
+  ]
+}
