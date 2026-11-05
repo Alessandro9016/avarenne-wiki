@@ -1,0 +1,280 @@
+{
+  "revision": 397,
+  "chapter_pairs": 40,
+  "first_198_wiki_bodies_unchanged": true,
+  "protected_files_checked": 847,
+  "source_hashes_checked": 3994,
+  "it_words": 77161,
+  "en_words": 76665,
+  "word_ranges": {
+    "it": [
+      1809,
+      2112
+    ],
+    "en": [
+      1804,
+      2058
+    ]
+  },
+  "errors": [],
+  "editorial": {
+    "revision": 397,
+    "date": "2026-11-05",
+    "whole_arc_reviewed": true,
+    "chapter_range": [
+      199,
+      238
+    ],
+    "manuscripts": 80,
+    "method": "Tutti gli 80 testi letti integralmente in autorevisione dai rispettivi autori. Seconda lettura indipendente IT/EN per199–222 e233–238. Regia su223–232: lettura italiana dei10 capitoli e confronto bilingue dei passaggi decisivi223,226,230, con autorevisione bilingue dell’autore delblocco. Verificati raccordi198→199,208→211,222→223,232→233 e ritorno236→238.",
+    "peer_reports": [
+      "PEER_199_210.md",
+      "PEER_211_222.md",
+      "PEER_233_238.md"
+    ],
+    "corrections": [
+      "Scena228 differenziata da203, con disaccordo reale sulla collaborazione futura;229 raccordato.",
+      "Oggetto226 reso concreto: sagoma ordinaria, calibro, facce di riferimento; nessun nuovoMedium.",
+      "Rimossa amnesia implicita nei ricordi diEdran.",
+      "Rese inglesi199/201/206/217/218/220 corrette semanticamente.",
+      "SeatVII pubblica nell’almanacco202; gradoHaloV dichiarato231 è udibile anche dall’addetto anonimo.",
+      "235/238: proposta iniziale per sopralluogo distinta dall’aggiornamento clinico sulposto; nessun giro postale istantaneo.",
+      "235: pubblicazione richiamata dalla lettera22luglio è precedente alviaggioDeren; relazione attuale estesa distinta dal comunicato228.",
+      "234recipiente riempito prima dimostrazione;236sacchetto/accordo pronominale;237ENrank.",
+      "Uniformata grafia ingleseUS e mantenuto ilvoi fraElias eRuy."
+    ],
+    "scope_limits": "Revisione editoriale completata, non garanzia di perfezione letteraria o di successo commerciale. Controlli di esportazione e wiki ancora da eseguire. Gli esiti della novel non sono eventi imposti alla campagna.",
+    "counts": [
+      {
+        "n": 199,
+        "IT": 2071,
+        "EN": 1977
+      },
+      {
+        "n": 200,
+        "IT": 1909,
+        "EN": 1858
+      },
+      {
+        "n": 201,
+        "IT": 1974,
+        "EN": 1857
+      },
+      {
+        "n": 202,
+        "IT": 1981,
+        "EN": 1915
+      },
+      {
+        "n": 203,
+        "IT": 2112,
+        "EN": 1906
+      },
+      {
+        "n": 204,
+        "IT": 2081,
+        "EN": 1907
+      },
+      {
+        "n": 205,
+        "IT": 1971,
+        "EN": 1943
+      },
+      {
+        "n": 206,
+        "IT": 1901,
+        "EN": 1901
+      },
+      {
+        "n": 207,
+        "IT": 1879,
+        "EN": 1823
+      },
+      {
+        "n": 208,
+        "IT": 1914,
+        "EN": 1862
+      },
+      {
+        "n": 209,
+        "IT": 1947,
+        "EN": 1860
+      },
+      {
+        "n": 210,
+        "IT": 2030,
+        "EN": 1893
+      },
+      {
+        "n": 211,
+        "IT": 1995,
+        "EN": 2049
+      },
+      {
+        "n": 212,
+        "IT": 1952,
+        "EN": 1943
+      },
+      {
+        "n": 213,
+        "IT": 1936,
+        "EN": 1920
+      },
+      {
+        "n": 214,
+        "IT": 1822,
+        "EN": 1806
+      },
+      {
+        "n": 215,
+        "IT": 1879,
+        "EN": 1965
+      },
+      {
+        "n": 216,
+        "IT": 1884,
+        "EN": 1875
+      },
+      {
+        "n": 217,
+        "IT": 1968,
+        "EN": 1940
+      },
+      {
+        "n": 218,
+        "IT": 1933,
+        "EN": 1993
+      },
+      {
+        "n": 219,
+        "IT": 1979,
+        "EN": 1956
+      },
+      {
+        "n": 220,
+        "IT": 1961,
+        "EN": 1829
+      },
+      {
+        "n": 221,
+        "IT": 1986,
+        "EN": 1888
+      },
+      {
+        "n": 222,
+        "IT": 1993,
+        "EN": 1819
+      },
+      {
+        "n": 223,
+        "IT": 1857,
+        "EN": 1893
+      },
+      {
+        "n": 224,
+        "IT": 1959,
+        "EN": 2054
+      },
+      {
+        "n": 225,
+        "IT": 1943,
+        "EN": 2058
+      },
+      {
+        "n": 226,
+        "IT": 1916,
+        "EN": 2013
+      },
+      {
+        "n": 227,
+        "IT": 1861,
+        "EN": 1911
+      },
+      {
+        "n": 228,
+        "IT": 1911,
+        "EN": 1891
+      },
+      {
+        "n": 229,
+        "IT": 1839,
+        "EN": 1847
+      },
+      {
+        "n": 230,
+        "IT": 1876,
+        "EN": 1861
+      },
+      {
+        "n": 231,
+        "IT": 1835,
+        "EN": 1807
+      },
+      {
+        "n": 232,
+        "IT": 1839,
+        "EN": 1804
+      },
+      {
+        "n": 233,
+        "IT": 1951,
+        "EN": 2055
+      },
+      {
+        "n": 234,
+        "IT": 1904,
+        "EN": 2011
+      },
+      {
+        "n": 235,
+        "IT": 1865,
+        "EN": 1992
+      },
+      {
+        "n": 236,
+        "IT": 1809,
+        "EN": 1836
+      },
+      {
+        "n": 237,
+        "IT": 1842,
+        "EN": 1942
+      },
+      {
+        "n": 238,
+        "IT": 1896,
+        "EN": 2005
+      }
+    ]
+  },
+  "style_signals": {
+    "IT": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    },
+    "EN": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    }
+  },
+  "wiki_articles": 2218,
+  "html_files_checked": 6215,
+  "local_links_checked": 188341,
+  "local_link_errors": 0,
+  "current_editions": {
+    "arc1": "EDIZIONE_012",
+    "arc2": "EDIZIONE_014",
+    "arc3": "EDIZIONE_016",
+    "arc4": "EDIZIONE_018",
+    "arc5": "EDIZIONE_019",
+    "arc6": "EDIZIONE_020"
+  },
+  "current_novel_chapters": 238,
+  "volume1_complete": true,
+  "volume2_complete": false,
+  "volume2_written_chapters": 40,
+  "novel_campaign_independent": true,
+  "zip_created": false,
+  "push_performed": false,
+  "publication_pending_user_push": true
+}

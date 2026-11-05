@@ -1,0 +1,3066 @@
+{
+  "chapters": [
+    {
+      "n": 199,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "La città dopo il vetro",
+      "date": "812-07-27",
+      "pov": "CAST-002",
+      "place": "treno e Deren",
+      "scene": "Completare il viaggio cominciato al 198. Il paesaggio e un carico che non entra nel portabagagli mostrano il II senza inventare un’urgenza. Arrivo serale e sistemazione con il recapito di Dama.",
+      "turn": "La commissione ha finalmente un luogo reale, non soltanto una lettera.",
+      "reader_question": "Quale domanda non sa ancora di dover fare?",
+      "causal_predecessor": 198,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-127",
+        "CAST-028"
+      ],
+      "cited_is_not_present": true,
+      "title": "La città dopo il vetro",
+      "en_title": "The City Beyond the Glass",
+      "time": "giornata di viaggio e sera",
+      "citedIDs": [
+        "CAST-031",
+        "CAST-124",
+        "CAST-126"
+      ],
+      "summary": "Il viaggio già iniziato prosegue per quasi undici ore di movimento più attese. Elias usa Directed Fall per aiutare a ruotare un piccolo carico nel portabagagli. Il gruppo raggiunge Deren la sera e il recapito professionale predisposto da Dama. Dopo una breve partita nel cortile, Elias scrive a casa che sono arrivati.",
+      "new_facts": [
+        "Directed Fall agisce su piccolo carico raggiunto; la cornice di legno destinata a un’insegna è ruotata e fissata con sostegni ordinari.",
+        "Arrivo serale a Deren dopo circa10,89ore di movimento e accessi/attese fino a quasi13ore complessive.",
+        "Il recapito del laboratorio riceve quattro viaggiatori; Dama porta l’appuntamento al banco alla mattina28.",
+        "Deren mostra carbone bagnato, terreno e strade assestati, scuole, botteghe e vita nei cortili; non solo infrastrutture di miniera.",
+        "Lettera di arrivo per Adrien e Lise preparata, da spedire tramite recapito ordinario."
+      ],
+      "knowledge": "POV Elias. Nessun impianto già ispezionato; le domande di Ruy sono consegnate a Dama. Edith ribadisce ritorno29mattina e servizio30. Identità Edran non rivelata.",
+      "resources": {
+        "Elias_crowns": 12,
+        "Elias_stage": "Astrolabe II",
+        "Alexander": "Cinque Effigi IV",
+        "travel_lodging": "Secondo accordi della visita, nessun addebito al contante di Elias"
+      },
+      "counts": {
+        "IT": {
+          "words": 2071,
+          "paragraphs": 24,
+          "sha256": "bdf3285fe110771cecda5f09031c0af111cbb89e09087758710c073cabe9ccff"
+        },
+        "EN": {
+          "words": 1977,
+          "paragraphs": 24,
+          "sha256": "329cead2f2d372406f1f3c383aac1665c6d980fa6c81189b250488a4a1d1f695"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-127",
+        "CAST-028"
+      ],
+      "new": [
+        "Directed Fall agisce su piccolo carico raggiunto; la cornice di legno destinata a un’insegna è ruotata e fissata con sostegni ordinari.",
+        "Arrivo serale a Deren dopo circa10,89ore di movimento e accessi/attese fino a quasi13ore complessive.",
+        "Il recapito del laboratorio riceve quattro viaggiatori; Dama porta l’appuntamento al banco alla mattina28.",
+        "Deren mostra carbone bagnato, terreno e strade assestati, scuole, botteghe e vita nei cortili; non solo infrastrutture di miniera.",
+        "Lettera di arrivo per Adrien e Lise preparata, da spedire tramite recapito ordinario."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/199_la-citta-dopo-il-vetro.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/199_la-citta-dopo-il-vetro.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/199_the-city-beyond-the-glass.md",
+      "url": "novel-volume-02-capitolo-199.html",
+      "en_url": "novel-volume-02-chapter-199-en.html",
+      "id": "NOVEL-V02-C199",
+      "design_ability_ids": []
+    },
+    {
+      "n": 200,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Chi firma la misura",
+      "date": "812-07-28",
+      "pov": "CAST-028",
+      "place": "Deren, banco di confronto",
+      "scene": "Dama stabilisce con Elias e Livia le prestazioni e le cinque corone, non un compenso retroattivo. Vuole la firma di chi esegue la prova; un dato difforme resta sul banco e viene verificato senza rinviare la visita per orgoglio.",
+      "turn": "L’incarico e la responsabilità diventano reciproci; Dama cede una parte del controllo effettivo.",
+      "reader_question": "Che cosa promette esattamente il certificato?",
+      "causal_predecessor": 199,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-028",
+        "CAST-002",
+        "CAST-032",
+        "CAST-027"
+      ],
+      "cited_is_not_present": true,
+      "title": "Chi firma la misura",
+      "en_title": "Who Signs the Measurement",
+      "time": "mattina",
+      "citedIDs": [
+        "CAST-031"
+      ],
+      "summary": "Dama concorda prima commissione e cinque corone alla consegna, Livia ha prestazione separata. Il campione asciutto conservato dà il riscontro certificato; un pezzo umido ritirato dal tratto isolato dà misura diversa. Dama mantiene condizione e dato, cede firma delle letture a chi le esegue e prepara con Elren il confronto successivo.",
+      "new_facts": [
+        "Committente usa laboratorio associato Collegium a Deren; Dama concorda prestazioni nel budget e accettazione tecnica.",
+        "Cinque corone a Elias alla consegna del lavoro accettato; nessun pagamento ancora. Copie di Livia e ospitalità hanno accordi propri.",
+        "Componente fissato: guarnizione anulare con parte resinata nella sede fra due superfici del circuito di drenaggio.",
+        "Campione custodito e certificato asciutti autentici; pezzo ritirato umido conservato separatamente con posizione nota.",
+        "Ramo isolato e percorso operativo mantenuti dal personale, drenaggio in funzione.",
+        "Dama ed Elren hanno abitudini di lavoro e attrito sul riconoscimento; le firme distinguono letture e controllo."
+      ],
+      "knowledge": "POV Dama,38anni ordinaria. Scarto reale di misura e ampliamento commerciale sono osservati; responsabilità personale non ancora attribuita. Nessuna resina diagnosticata mediante conoscenza onnisciente.",
+      "resources": {
+        "Elias_crowns": 12,
+        "promised_fee": 5,
+        "paid": 0,
+        "Dama": "Ordinaria",
+        "Elren": "Oracle IV"
+      },
+      "counts": {
+        "IT": {
+          "words": 1909,
+          "paragraphs": 21,
+          "sha256": "45e62b80cdba121dc517461638d7987b0f3435df7ed8e0edf0383a4124fd6a6f"
+        },
+        "EN": {
+          "words": 1858,
+          "paragraphs": 21,
+          "sha256": "1acaf7e11950f304401cc1e56137e3f38ef8b04a60f2b8552e166a5c174578e6"
+        }
+      },
+      "cast": [
+        "CAST-028",
+        "CAST-002",
+        "CAST-032",
+        "CAST-027"
+      ],
+      "new": [
+        "Committente usa laboratorio associato Collegium a Deren; Dama concorda prestazioni nel budget e accettazione tecnica.",
+        "Cinque corone a Elias alla consegna del lavoro accettato; nessun pagamento ancora. Copie di Livia e ospitalità hanno accordi propri.",
+        "Componente fissato: guarnizione anulare con parte resinata nella sede fra due superfici del circuito di drenaggio.",
+        "Campione custodito e certificato asciutti autentici; pezzo ritirato umido conservato separatamente con posizione nota.",
+        "Ramo isolato e percorso operativo mantenuti dal personale, drenaggio in funzione.",
+        "Dama ed Elren hanno abitudini di lavoro e attrito sul riconoscimento; le firme distinguono letture e controllo."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/200_chi-firma-la-misura.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/200_chi-firma-la-misura.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/200_who-signs-the-measurement.md",
+      "url": "novel-volume-02-capitolo-200.html",
+      "en_url": "novel-volume-02-chapter-200-en.html",
+      "id": "NOVEL-V02-C200",
+      "design_ability_ids": []
+    },
+    {
+      "n": 201,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Una formula che tiene",
+      "date": "812-07-28",
+      "pov": "CAST-002",
+      "place": "Deren, sala di prova",
+      "scene": "Elren rende visibile il funzionamento di un modello con Formal Tool e lo protegge con Vector Mantle. Elias prova un campione nello spazio previsto e poi nella configurazione del montaggio: due risultati diversi, entrambi veri.",
+      "turn": "Il problema è identificato come cambio di condizioni, non dichiarato un falso universale.",
+      "reader_question": "Chi ha venduto l’estensione della promessa?",
+      "causal_predecessor": 200,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-027",
+        "CAST-028",
+        "CAST-032"
+      ],
+      "cited_is_not_present": true,
+      "title": "Una formula che tiene",
+      "en_title": "A Formula That Holds",
+      "time": "tarda mattina e pomeriggio",
+      "citedIDs": [
+        "CAST-031"
+      ],
+      "summary": "Elren rende operativo un modello compreso di spinta/opposizione in un dispositivo investito con Formal Tool e protegge il fronte raggiunto con Vector Mantle. Nel confronto asciutto la tenuta dà il risultato certificato. Ricostruendo condizioni umide e sede del montaggio, una guarnizione equivalente si espande e restringe il passaggio. Dama ed Elias misurano e Livia registra entrambi i risultati con i limiti.",
+      "new_facts": [
+        "Formal Tool: piastra investita al giunto di un braccio/asta di prova, quota assegnata e trigger; forza modellizzata reale.",
+        "Vector Mantle mobile devia una piccola scheggia di riscontro nel recipiente, protegge il tratto di prova e viene richiamato dopo scarico.",
+        "Stesso lotto, guarnizione equivalente prima asciutta e poi esposta all’acqua nella sede compressa: parte resinata aumenta ingombro interno e restringe il passaggio.",
+        "La prova originale resta valida nel proprio campo; estensione commerciale all’umido non coperta dal medesimo riscontro.",
+        "Elias usa brevemente il comando ordinario del dispositivo sotto alimentazione di Elren, non incorpora Oracle.",
+        "Dama ed Elren ricordano una presentazione in cui il modello aveva preceduto il controllo senza firma: integrazione narrativa ordinaria del loro attrito professionale, non segreto nuovo."
+      ],
+      "knowledge": "POV Elias. Geometria raggiunta e letture ordinarie corroborano il restringimento. Non conoscono tutte le destinazioni della partita o il responsabile remoto dall’anello. La scorta criminale non entra in questa diagnosi.",
+      "resources": {
+        "Elias_crowns": 12,
+        "Elias_stage": "Astrolabe II",
+        "Elren": "Oracle IV, esercizi cumulativi III Formal Tool e Vector Mantle",
+        "first_commission": "Ancora da completare sul montaggio; pagamento nel207",
+        "samples": "Asciutto certificato, umido ritirato, equivalente sottoposto a prova umida conservati distinti"
+      },
+      "counts": {
+        "IT": {
+          "words": 1974,
+          "paragraphs": 22,
+          "sha256": "fdb6d0096d3bf3e3faa02916d277651c248b5684ddad911abc0601600f76b170"
+        },
+        "EN": {
+          "words": 1857,
+          "paragraphs": 22,
+          "sha256": "a8757bc5c089f673674b7fc03d89a1c21378d5d0b3804644053920b48add0122"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-027",
+        "CAST-028",
+        "CAST-032"
+      ],
+      "new": [
+        "Formal Tool: piastra investita al giunto di un braccio/asta di prova, quota assegnata e trigger; forza modellizzata reale.",
+        "Vector Mantle mobile devia una piccola scheggia di riscontro nel recipiente, protegge il tratto di prova e viene richiamato dopo scarico.",
+        "Stesso lotto, guarnizione equivalente prima asciutta e poi esposta all’acqua nella sede compressa: parte resinata aumenta ingombro interno e restringe il passaggio.",
+        "La prova originale resta valida nel proprio campo; estensione commerciale all’umido non coperta dal medesimo riscontro.",
+        "Elias usa brevemente il comando ordinario del dispositivo sotto alimentazione di Elren, non incorpora Oracle.",
+        "Dama ed Elren ricordano una presentazione in cui il modello aveva preceduto il controllo senza firma: integrazione narrativa ordinaria del loro attrito professionale, non segreto nuovo."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/201_una-formula-che-tiene.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/201_una-formula-che-tiene.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/201_a-formula-that-holds.md",
+      "url": "novel-volume-02-capitolo-201.html",
+      "en_url": "novel-volume-02-chapter-201-en.html",
+      "id": "NOVEL-V02-C201",
+      "design_ability_ids": [
+        "EFF-16-III-M01",
+        "EFF-16-III-M04"
+      ]
+    },
+    {
+      "n": 202,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Nomi di questo secolo",
+      "date": "812-07-28",
+      "pov": "CAST-001",
+      "place": "Deren, alloggio e Origin",
+      "scene": "Alexander legge un riferimento pubblico ai titolari moderni Halo e Heart. Non nasconde al lettore pensieri che gli appartengono. In un intervallo privato diagnostica in The Origin la continuità radiante: il sapere V c’è, l’organizzazione angelica va ristabilita.",
+      "turn": "La linea del recupero comincia prima che serva una vittoria; nomi moderni e prova della Seat sono distinti.",
+      "reader_question": "Quanto del proprio centro può davvero sostenere?",
+      "causal_predecessor": 201,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "Nomi di questo secolo",
+      "en_title": "Names of This Century",
+      "time": "pomeriggio",
+      "citedIDs": [
+        "CAST-007",
+        "CAST-008",
+        "CAST-003"
+      ],
+      "summary": "Alexander trova in un almanacco i nomi moderni di Sairen e Oriel. Entra fisicamente nella propria Origin e confronta le funzioni IV stabili con la configurazione angelica ancora da ristabilire. Prepara una coppa di vetro su base ceramica e una luce investita a quota delimitata; rientra nel medesimo punto e scrive a Celine.",
+      "new_facts": [
+        "Almanacco pubblico corrente: Sairen e Oriel titolari delle Seat di Halo e Heart al VII; Sairen ricordato al VI prima della caduta. Il dato non dimostra colpa o derivazione.",
+        "Origin raggiunta con foglio, matita e quaderno; una sola persona attraversa e ritorna.",
+        "Coppa di vetro ordinaria prodotta con Cradle IV, base ceramica chiara e labbro lievemente irregolare; luce Halo IV investita con alimentazione delimitata.",
+        "La diagnosi distingue insistenza sul singolo effetto e organizzazione del centro. La prova di separazione completa resta al 213."
+      ],
+      "knowledge": "Memorie del duca complete; nessuna trasformazione V. La lampada resta sul banco interno della Origin, non portata al laboratorio.",
+      "resources": {
+        "Elias_crowns": 12,
+        "Elias_stage": "Astrolabe II",
+        "Alexander": "Cinque Effigi IV",
+        "Edith": "Ordinaria"
+      },
+      "counts": {
+        "IT": {
+          "words": 1981,
+          "paragraphs": 24,
+          "sha256": "537e8ce07085e64b94b39c78f3c8832b9568940bd653cda571897a20de35953b"
+        },
+        "EN": {
+          "words": 1915,
+          "paragraphs": 24,
+          "sha256": "0d42750a97419a9f08076f26c693d57dd71d213923004b7fee1b569137d6f29b"
+        }
+      },
+      "cast": [
+        "CAST-001"
+      ],
+      "new": [
+        "Almanacco pubblico corrente: Sairen e Oriel titolari delle Seat di Halo e Heart al VII; Sairen ricordato al VI prima della caduta. Il dato non dimostra colpa o derivazione.",
+        "Origin raggiunta con foglio, matita e quaderno; una sola persona attraversa e ritorna.",
+        "Coppa di vetro ordinaria prodotta con Cradle IV, base ceramica chiara e labbro lievemente irregolare; luce Halo IV investita con alimentazione delimitata.",
+        "La diagnosi distingue insistenza sul singolo effetto e organizzazione del centro. La prova di separazione completa resta al 213."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/202_nomi-di-questo-secolo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/202_nomi-di-questo-secolo.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/202_names-of-this-century.md",
+      "url": "novel-volume-02-capitolo-202.html",
+      "en_url": "novel-volume-02-chapter-202-en.html",
+      "id": "NOVEL-V02-C202",
+      "design_ability_ids": []
+    },
+    {
+      "n": 203,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Una sera pagata",
+      "date": "812-07-28",
+      "pov": "CAST-032",
+      "place": "Deren, laboratorio e strade",
+      "scene": "Livia trascrive ciò che è stato osservato, poi sceglie una serata propria in città invece di aspettare che Elren abbia finito di pensare. Un oggetto di lavoro desiderato ma non comprato e un dialogo con Dama fanno vivere il merito fuori dalla tesi.",
+      "turn": "Livia lascia al collega una parte verificabile del lavoro senza custodire tutto nella propria borsa.",
+      "reader_question": "Riuscirà a mantenere quella fiducia quando circoleranno estratti?",
+      "causal_predecessor": 202,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-028",
+        "CAST-027"
+      ],
+      "cited_is_not_present": true,
+      "title": "Una sera pagata",
+      "en_title": "An Evening Paid For",
+      "time": "fine lavoro e sera",
+      "citedIDs": [
+        "CAST-002"
+      ],
+      "summary": "Livia termina la trascrizione e lascia due riscontri circoscritti a Elren. Esce con Dama, prova uno scrittoio portatile senza comprarlo e trascorre una sera fra cena, musica e ballo. Una lettera privata e un nome di melodia dimenticato restano parte della sua vita esterna al lavoro.",
+      "new_facts": [
+        "Prestazione di Livia separata e non quantificata.",
+        "Scrittoio desiderato: due ali, incavo per calamaio, bordo comodo; nessun acquisto, prenotazione o credito.",
+        "Dama ed Elren mostrano familiarità e attrito concreto, senza nuovo segreto.",
+        "Livia sceglie di ballare anche una seconda melodia e scrive a una persona privata non identificata."
+      ],
+      "knowledge": "POV Livia. Nessuna lettura di menti; i riscontri del laboratorio vengono controllati da Elren e non richiedono la sua presenza continua.",
+      "resources": {
+        "Elias_crowns": 12,
+        "Elias_stage": "Astrolabe II",
+        "Alexander": "Cinque Effigi IV",
+        "Edith": "Ordinaria"
+      },
+      "counts": {
+        "IT": {
+          "words": 2112,
+          "paragraphs": 24,
+          "sha256": "394316795a58e96fb141cac2da89cf6eab66492fae344db7d9a6ab850350e4f4"
+        },
+        "EN": {
+          "words": 1906,
+          "paragraphs": 24,
+          "sha256": "213de3ff5633a60ec12b08ef7c48ed156b28b5d9b56bddc48fd77acaef4e4d17"
+        }
+      },
+      "cast": [
+        "CAST-032",
+        "CAST-028",
+        "CAST-027"
+      ],
+      "new": [
+        "Prestazione di Livia separata e non quantificata.",
+        "Scrittoio desiderato: due ali, incavo per calamaio, bordo comodo; nessun acquisto, prenotazione o credito.",
+        "Dama ed Elren mostrano familiarità e attrito concreto, senza nuovo segreto.",
+        "Livia sceglie di ballare anche una seconda melodia e scrive a una persona privata non identificata."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/203_una-sera-pagata.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/203_una-sera-pagata.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/203_an-evening-paid-for.md",
+      "url": "novel-volume-02-capitolo-203.html",
+      "en_url": "novel-volume-02-chapter-203-en.html",
+      "id": "NOVEL-V02-C203",
+      "design_ability_ids": []
+    },
+    {
+      "n": 204,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il mestiere che rimane",
+      "date": "812-07-28",
+      "pov": "CAST-127",
+      "place": "Deren, servizio locale e città",
+      "scene": "Edith presta aiuto a una persona del turno con una lesione modesta e reale. Non pretende di essere una guaritrice e non promette di restare. Conosce il servizio che riceverà la persona dopo la sua partenza e legge la pagina del romanzo lasciata indietro.",
+      "turn": "L’assistenza ha un seguito locale e Edith mantiene il proprio limite dei tre giorni.",
+      "reader_question": "Che cosa vorrebbe imparare per scelta personale?",
+      "causal_predecessor": 203,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-127",
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il mestiere che rimane",
+      "en_title": "The Work That Remains",
+      "time": "giornata e tardo pomeriggio",
+      "citedIDs": [
+        "CAST-028"
+      ],
+      "summary": "Edith osserva e presta assistenza ordinaria al servizio locale. Una lavoratrice del bucato riceve trattamento per un taglio al braccio e un seguito affidato a personale locale. Edith apprende una modifica utile alla borsa, passeggia, legge il romanzo e prepara il ritorno del 29 e il servizio del 30.",
+      "new_facts": [
+        "Ferita modesta reale causata secondo il racconto da bordo del carretto; causa riferita distinta da lesione osservata.",
+        "Medico e infermiera locali dirigono cura e seguito, senza dipendenza dalla visitatrice.",
+        "Edith copia l’attacco laterale di una custodia da visite per provarlo a Lethorne.",
+        "Desiderio personale di maggiore capacità e riconoscimento resta aperto; Edith è ordinaria.",
+        "Biglietto per partenza del 29 mattina e ripresa del servizio il 30 confermati."
+      ],
+      "knowledge": "POV Edith. Non apprende i pensieri di Alexander, soltanto lo vede con una lettera. Materiali del servizio locale restano al servizio.",
+      "resources": {
+        "Elias_crowns": 12,
+        "Elias_stage": "Astrolabe II",
+        "Alexander": "Cinque Effigi IV",
+        "Edith": "Ordinaria"
+      },
+      "counts": {
+        "IT": {
+          "words": 2081,
+          "paragraphs": 23,
+          "sha256": "51cb944156e6319217e47dda3d8965cc627c9d4b87a812766a05c796ebd55f3d"
+        },
+        "EN": {
+          "words": 1907,
+          "paragraphs": 23,
+          "sha256": "1db6206af9a647d3cbcb8f32cf17074c54417990a9b5b290bace7218b5549228"
+        }
+      },
+      "cast": [
+        "CAST-127",
+        "CAST-001"
+      ],
+      "new": [
+        "Ferita modesta reale causata secondo il racconto da bordo del carretto; causa riferita distinta da lesione osservata.",
+        "Medico e infermiera locali dirigono cura e seguito, senza dipendenza dalla visitatrice.",
+        "Edith copia l’attacco laterale di una custodia da visite per provarlo a Lethorne.",
+        "Desiderio personale di maggiore capacità e riconoscimento resta aperto; Edith è ordinaria.",
+        "Biglietto per partenza del 29 mattina e ripresa del servizio il 30 confermati."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/204_il-mestiere-che-rimane.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/204_il-mestiere-che-rimane.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/204_the-work-that-remains.md",
+      "url": "novel-volume-02-capitolo-204.html",
+      "en_url": "novel-volume-02-chapter-204-en.html",
+      "id": "NOVEL-V02-C204",
+      "design_ability_ids": []
+    },
+    {
+      "n": 205,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Sotto un altro carico",
+      "date": "812-07-29",
+      "pov": "CAST-002",
+      "place": "Deren, circuito di drenaggio",
+      "scene": "Elias verifica distanze e carichi del circuito esistente con Dama. Local Fold e Directed Fall permettono un accesso di lavoro vero, non sostituiscono la diagnosi del materiale. Un componente sano viene preservato e il ramo incompatibile isolato.",
+      "turn": "La parte affidata nella prima commissione è conclusa e ripetibile nelle condizioni dichiarate.",
+      "reader_question": "Il committente accetterà una soluzione meno spettacolare?",
+      "causal_predecessor": 204,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-028",
+        "CAST-032"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il pezzo che poteva restare",
+      "en_title": "The Piece That Could Stay",
+      "time": "mattina",
+      "citedIDs": [],
+      "summary": "Elias raggiunge il percorso di estrazione di un collare sano e usa Local Fold e Directed Fall per conservarlo. Una seconda guarnizione dello stesso lotto conferma la condizione umida. Il ramo incompatibile resta isolato; il personale ripete il funzionamento sul percorso mantenuto.",
+      "new_facts": [
+        "Il pezzo umido già ritirato resta distinto dalla seconda guarnizione ancora sul montaggio.",
+        "Il collare della sede successiva esce e rientra attraverso una fascia circoscritta investita, con appoggio ordinario finale.",
+        "Il disegno finale include le mani del manutentore oltre alla traiettoria del pezzo.",
+        "La sequenza ordinaria è ripetuta dal personale senza mantenimento soprannaturale di Elias."
+      ],
+      "knowledge": "Local Fold su spazio effettivamente raggiunto; Directed Fall sul piccolo carico raggiunto. Nessuna diagnosi della resina dal potere. Nessun pagamento ancora.",
+      "resources": {
+        "Elias_crowns": 12,
+        "Elias_stage": "Astrolabe II",
+        "Edith": "Ordinaria; ritorno a Lethorne nel 206",
+        "first_commission": "Pagamento non ancora ricevuto"
+      },
+      "counts": {
+        "IT": {
+          "words": 1971,
+          "paragraphs": 21,
+          "sha256": "4a4be837083a6683969943e2dce4e1825faf79fd2b91b49b57242b6665cd0fd5"
+        },
+        "EN": {
+          "words": 1943,
+          "paragraphs": 21,
+          "sha256": "e86452f82b4790919ebea760385ae531f36ea178cdac627a3a46e6ed60f642d7"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-028",
+        "CAST-032"
+      ],
+      "new": [
+        "Il pezzo umido già ritirato resta distinto dalla seconda guarnizione ancora sul montaggio.",
+        "Il collare della sede successiva esce e rientra attraverso una fascia circoscritta investita, con appoggio ordinario finale.",
+        "Il disegno finale include le mani del manutentore oltre alla traiettoria del pezzo.",
+        "La sequenza ordinaria è ripetuta dal personale senza mantenimento soprannaturale di Elias."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/205_il-pezzo-che-poteva-restare.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/205_il-pezzo-che-poteva-restare.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/205_the-piece-that-could-stay.md",
+      "url": "novel-volume-02-capitolo-205.html",
+      "en_url": "novel-volume-02-chapter-205-en.html",
+      "id": "NOVEL-V02-C205",
+      "design_ability_ids": [
+        "EFF-09-II-M01",
+        "EFF-09-II-M02"
+      ]
+    },
+    {
+      "n": 206,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il treno di ritorno",
+      "date": "812-07-29",
+      "pov": "CAST-127",
+      "place": "Deren, treno e Lethorne",
+      "scene": "Edith parte nella mattina del 29. Il viaggio prende quasi undici ore di movimento e le attese necessarie. Rientra la sera, con ripresa del servizio il 30. La sua impressione su Deren è raccontata a una collega, non a una sala misteriosa.",
+      "turn": "La promessa di tornare viene rispettata; non resta come infermiera disponibile per il futuro assalto.",
+      "reader_question": "Vorrà chiedere un periodo formativo diverso?",
+      "causal_predecessor": 205,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-127",
+        "CAST-032",
+        "CAST-002",
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il posto accanto al ritorno",
+      "en_title": "The Seat Beside the Return",
+      "time": "mattina fino a sera",
+      "citedIDs": [
+        "CAST-028"
+      ],
+      "summary": "Edith parte da Deren la mattina del 29 e torna a Lethorne dopo quasi undici ore di movimento più attese. Parla con una ragazza che porta federe per un lavoro, legge e corregge il proprio disegno della borsa. Conferma il rientro al servizio per il turno del 30.",
+      "new_facts": [
+        "Il ritorno ferroviario avviene davvero e occupa la giornata.",
+        "Il disegno della custodia resta un progetto da provare con cinghia provvisoria, non una modifica già eseguita.",
+        "Racconto della visita locale e ripresa del romanzo condivisi con una collega a Lethorne.",
+        "Edith non è più a Deren dopo il ritorno."
+      ],
+      "knowledge": "POV Edith, ordinaria. Non riceve notizie immediate del lavoro di Elias e non conosce le diagnosi private di Alexander.",
+      "resources": {
+        "Elias_crowns": 12,
+        "Elias_stage": "Astrolabe II",
+        "Edith": "Ordinaria; ritorno a Lethorne nel 206",
+        "first_commission": "Pagamento non ancora ricevuto"
+      },
+      "counts": {
+        "IT": {
+          "words": 1901,
+          "paragraphs": 20,
+          "sha256": "ddf77b7d0d7f280ba0c9e3897cd18763f0a3af3b4f935f08f98e98ee8a035370"
+        },
+        "EN": {
+          "words": 1901,
+          "paragraphs": 20,
+          "sha256": "666c2b2dc21dd6e370ca3389fda08006ac5e60f4d351c05a8f3e8fcfad3e66d1"
+        }
+      },
+      "cast": [
+        "CAST-127",
+        "CAST-032",
+        "CAST-002",
+        "CAST-001"
+      ],
+      "new": [
+        "Il ritorno ferroviario avviene davvero e occupa la giornata.",
+        "Il disegno della custodia resta un progetto da provare con cinghia provvisoria, non una modifica già eseguita.",
+        "Racconto della visita locale e ripresa del romanzo condivisi con una collega a Lethorne.",
+        "Edith non è più a Deren dopo il ritorno."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/206_il-posto-accanto-al-ritorno.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/206_il-posto-accanto-al-ritorno.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/206_the-seat-beside-the-return.md",
+      "url": "novel-volume-02-capitolo-206.html",
+      "en_url": "novel-volume-02-chapter-206-en.html",
+      "id": "NOVEL-V02-C206",
+      "design_ability_ids": []
+    },
+    {
+      "n": 207,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Cinque corone nuove",
+      "date": "812-07-29",
+      "pov": "CAST-002",
+      "place": "Deren, laboratorio e circuito",
+      "scene": "La consegna viene provata dal destinatario e accettata. Cinque corone pagate secondo l’accordo 200 portano Elias a diciassette. La scena si concentra sul fatto di vedere un altro usare il risultato, non su un elenco di quietanze.",
+      "turn": "Il primo incarico non viene trattenuto aperto per finanziare la trama seguente.",
+      "reader_question": "Può scegliere il lavoro successivo senza dipendere dal primo?",
+      "causal_predecessor": 206,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-028",
+        "CAST-032",
+        "CAST-027"
+      ],
+      "cited_is_not_present": true,
+      "title": "Cinque sul tavolo",
+      "en_title": "Five on the Table",
+      "time": "pomeriggio e sera",
+      "citedIDs": [
+        "CAST-127"
+      ],
+      "summary": "La destinataria tecnica legge i risultati e ripete i riscontri, poi verifica sul montaggio il percorso mantenuto. Accetta il lavoro delimitato; cinque corone vengono pagate a Elias, che passa da dodici a diciassette. Una breve notizia per Edith entra nella posta ordinaria.",
+      "new_facts": [
+        "Condizione asciutta certificata e impiego umido aggiunto rimangono distinti nella consegna.",
+        "Consegna accettata dopo ripetizione del controllo con personale locale.",
+        "Prima commissione conclusa e cinque corone effettivamente pagate.",
+        "Lettera per Edith preparata e lasciata da inoltrare, non recapitata in simultanea."
+      ],
+      "knowledge": "POV Elias. La destinataria e i manutentori anonimi operano nel circuito civile; non viene introdotta scorta criminale.",
+      "resources": {
+        "Elias_crowns": 17,
+        "Elias_stage": "Astrolabe II",
+        "Edith": "Ordinaria; ritorno a Lethorne nel 206",
+        "first_commission": "Conclusa e pagata"
+      },
+      "counts": {
+        "IT": {
+          "words": 1879,
+          "paragraphs": 20,
+          "sha256": "ebbeac4455bf653724184abc10b0bc0efc09652ea820930ce0f139d724fa419e"
+        },
+        "EN": {
+          "words": 1823,
+          "paragraphs": 20,
+          "sha256": "8374c6932479a658ab69fc00b0152585e43c2802591d06435af5176351e2560e"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-028",
+        "CAST-032",
+        "CAST-027"
+      ],
+      "new": [
+        "Condizione asciutta certificata e impiego umido aggiunto rimangono distinti nella consegna.",
+        "Consegna accettata dopo ripetizione del controllo con personale locale.",
+        "Prima commissione conclusa e cinque corone effettivamente pagate.",
+        "Lettera per Edith preparata e lasciata da inoltrare, non recapitata in simultanea."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/207_cinque-sul-tavolo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/207_cinque-sul-tavolo.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/207_five-on-the-table.md",
+      "url": "novel-volume-02-capitolo-207.html",
+      "en_url": "novel-volume-02-chapter-207-en.html",
+      "id": "NOVEL-V02-C207",
+      "design_ability_ids": []
+    },
+    {
+      "n": 208,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il contenitore di Helia",
+      "date": "812-07-30",
+      "pov": "CAST-243",
+      "place": "Deren, officina e recapito del laboratorio",
+      "scene": "Helia riconosce in una consegna un contenitore a cui ha lavorato. Lo scopo dichiarato non corrisponde alla conversione progettata. Il ricordo della collaborazione non è una confessione dell’intera rete: sceglie di trattenere un riscontro relativo al proprio lavoro.",
+      "turn": "Helia ha una ragione concreta per cercare un confronto, e rischia una propria responsabilità.",
+      "reader_question": "A chi può mostrare ciò che riconosce?",
+      "causal_predecessor": 207,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-243"
+      ],
+      "cited_is_not_present": true,
+      "title": "Sotto il labbro",
+      "en_title": "Beneath the Lip",
+      "time": "mattina e pomeriggio",
+      "citedIDs": [
+        "CAST-028"
+      ],
+      "summary": "Helia riconosce una semicamiciatura rientrata per correzione grazie alla configurazione e alla propria tacca. Conosce già la falsa destinazione civile e il rischio ai soccorritori. Trattiene il riscontro al banco affidato, con documento e quaderno, e chiede a Dama un confronto per il 31.",
+      "new_facts": [
+        "Semicamiciatura cilindrica in acciaio scuro, doppio bordo ripiegato e tre sedi asimmetriche, centrale più profonda.",
+        "Tacca obliqua sotto il labbro come riferimento personale di lavorazione, non emblema universale.",
+        "Rientro vuoto per correzione; destinazione dichiarata protezione per strumenti mobili falsa rispetto alle cariche di conversione.",
+        "Richiesta spedita e risposta locale ricevuta il 30; primo confronto concordato al banco esterno il 31, spazio libero fino a mezzogiorno.",
+        "Documento di rientro e pagina originale del quaderno conservati; nessuna scorta intera sottratta.",
+        "Integrazioni ordinarie: apprendista anonimo, incaricato della consegna anonimo, riparazione di una chiusura e richiesta professionale al recapito del laboratorio."
+      ],
+      "knowledge": "POV Helia, Crucible III. Riconosce il proprio lavoro e sa la frode; non conosce il club o le identità segrete. Nessun incontro con Dama prima del 211.",
+      "resources": {
+        "Elias_crowns": 17,
+        "Elias_stage": "Astrolabe II",
+        "second_fee": {
+          "promised": 0,
+          "paid": 0
+        },
+        "Helia": "Crucible III, oggetto della compagnia affidato per correzione",
+        "Alexander": "Cinque Effigi IV, finanze invariate"
+      },
+      "counts": {
+        "IT": {
+          "words": 1914,
+          "paragraphs": 20,
+          "sha256": "02bf59144fd958e932fe6d9faa789b68c8016d3e20a6482deb40ff3cf4ff0f33"
+        },
+        "EN": {
+          "words": 1862,
+          "paragraphs": 20,
+          "sha256": "3d4de81d86ae26f83b2ed31ae33a5ea046710e92648b62e02f15896293cae97f"
+        }
+      },
+      "cast": [
+        "CAST-243"
+      ],
+      "new": [
+        "Semicamiciatura cilindrica in acciaio scuro, doppio bordo ripiegato e tre sedi asimmetriche, centrale più profonda.",
+        "Tacca obliqua sotto il labbro come riferimento personale di lavorazione, non emblema universale.",
+        "Rientro vuoto per correzione; destinazione dichiarata protezione per strumenti mobili falsa rispetto alle cariche di conversione.",
+        "Richiesta spedita e risposta locale ricevuta il 30; primo confronto concordato al banco esterno il 31, spazio libero fino a mezzogiorno.",
+        "Documento di rientro e pagina originale del quaderno conservati; nessuna scorta intera sottratta.",
+        "Integrazioni ordinarie: apprendista anonimo, incaricato della consegna anonimo, riparazione di una chiusura e richiesta professionale al recapito del laboratorio."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/208_sotto-il-labbro.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/208_sotto-il-labbro.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/208_beneath-the-lip.md",
+      "url": "novel-volume-02-capitolo-208.html",
+      "en_url": "novel-volume-02-chapter-208-en.html",
+      "id": "NOVEL-V02-C208",
+      "design_ability_ids": []
+    },
+    {
+      "n": 209,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Un secondo incarico",
+      "date": "812-07-30",
+      "pov": "CAST-002",
+      "place": "Deren, laboratorio e cortile",
+      "scene": "Dama propone il seguito, tre corone a consegna e spese definite, fino al 7 agosto. Elias e Livia decidono separatamente se accettare. Elren vuole pubblicare la riserva senza rinnegare la validità del proprio campione.",
+      "turn": "Il nuovo lavoro è scelto e finanziato, non imposto dalla precedente lettera.",
+      "reader_question": "Chi perde qualcosa quando la riserva diventa pubblica?",
+      "causal_predecessor": 208,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-028",
+        "CAST-032",
+        "CAST-027"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il margine da firmare",
+      "en_title": "The Margin to Sign",
+      "time": "mattina e seguito della giornata",
+      "citedIDs": [
+        "CAST-031",
+        "CAST-126"
+      ],
+      "summary": "Elren rivede e rende disponibile una riserva sul campo umido, mantenendo valido il confronto asciutto. Dama propone due verifiche fino al 7 agosto per tre corone alla consegna. Elias e Livia leggono e accettano separatamente; un assistente conserva la parte valida del proprio modello dopo un confronto concreto.",
+      "new_facts": [
+        "Secondo incarico: due verifiche, finestra fino al 7 agosto, tre corone non ancora pagate.",
+        "Ospitalita e trasporti per il lavoro mantenuti secondo accordi del laboratorio.",
+        "Prestazione e compenso di Livia separati, disponibilità non estesa a ogni corrispondenza futura.",
+        "Testo pubblico al banco del laboratorio con allegati: campione asciutto autentico, riserva sulla estensione all'umido, controllo misure firmato Dama.",
+        "Assistente anonimo chiede se debba abbandonare il modello; Elren distingue relazione ancora valida e dato aggiuntivo necessario."
+      ],
+      "knowledge": "POV Elias. Nessuna presenza di polizia o incarico a tempo pieno imposto; non conosce ancora la richiesta di Helia.",
+      "resources": {
+        "Elias_crowns": 17,
+        "Elias_stage": "Astrolabe II",
+        "second_fee": {
+          "promised": 3,
+          "paid": 0
+        },
+        "Helia": "Crucible III, oggetto della compagnia affidato per correzione",
+        "Alexander": "Cinque Effigi IV, finanze invariate"
+      },
+      "counts": {
+        "IT": {
+          "words": 1947,
+          "paragraphs": 21,
+          "sha256": "eb969069d851569c0b66551c05ed1562801f361a7d4d667a9d5bf667104a081d"
+        },
+        "EN": {
+          "words": 1860,
+          "paragraphs": 21,
+          "sha256": "255202aa53ff637d14b19112e6354fda8ab514c0993ef51d35a55f6b19f6ac6b"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-028",
+        "CAST-032",
+        "CAST-027"
+      ],
+      "new": [
+        "Secondo incarico: due verifiche, finestra fino al 7 agosto, tre corone non ancora pagate.",
+        "Ospitalita e trasporti per il lavoro mantenuti secondo accordi del laboratorio.",
+        "Prestazione e compenso di Livia separati, disponibilità non estesa a ogni corrispondenza futura.",
+        "Testo pubblico al banco del laboratorio con allegati: campione asciutto autentico, riserva sulla estensione all'umido, controllo misure firmato Dama.",
+        "Assistente anonimo chiede se debba abbandonare il modello; Elren distingue relazione ancora valida e dato aggiuntivo necessario."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/209_il-margine-da-firmare.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/209_il-margine-da-firmare.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/209_the-margin-to-sign.md",
+      "url": "novel-volume-02-capitolo-209.html",
+      "en_url": "novel-volume-02-chapter-209-en.html",
+      "id": "NOVEL-V02-C209",
+      "design_ability_ids": []
+    },
+    {
+      "n": 210,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "La risposta per Lise",
+      "date": "812-07-31",
+      "pov": "CAST-002",
+      "place": "Deren, alloggio e posta",
+      "scene": "Una lettera inoltrata da casa porta la risposta positiva alla domanda di Lise. Adrien e lei hanno già discusso orari e lavoro senza aspettare che Elias li organizzi. Elias risponde con un consiglio richiesto e con una notizia che vorrebbe condividere.",
+      "turn": "L’attesa del primo volume termina e Lise comincia un percorso proprio.",
+      "reader_question": "Che cosa succede se la famiglia cresce mentre lui è lontano?",
+      "causal_predecessor": 209,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "La risposta per Lise",
+      "en_title": "The Answer for Lise",
+      "time": "giornata e cena",
+      "citedIDs": [
+        "CAST-124",
+        "CAST-126"
+      ],
+      "summary": "La lettera spedita da casa il 30 arriva il 31 e conferma l'ammissione di Lise alla scuola. Adrien e Lise hanno già organizzato ore e lavoro. Elias risponde al consiglio richiesto sui quaderni, racconta il collare conservato e il proprio compenso, comunica il termine del seguito e spedisce per via ordinaria.",
+      "new_facts": [
+        "Ammissione scolastica di Lise confermata dalla comunicazione ricevuta a casa; nessuna borsa o avanzamento magico.",
+        "Orari e aiuto in bottega discussi da Adrien e Lise senza aspettare l'organizzazione di Elias.",
+        "Lise ha finito il libro lasciato a casa e contesta un'opinione del fratello, senza rivelare il finale.",
+        "Consiglio richiesto: tenere esercizio e correzione insieme, senza cancellare il procedimento sotto una copia pulita.",
+        "Risposta preparata e affidata alla posta il 31; consegna futura non rappresentata come immediata."
+      ],
+      "knowledge": "POV Elias. Livia e Alexander apprendono la buona notizia da lui; Adrien e Lise compaiono tramite la lettera, non in scena.",
+      "resources": {
+        "Elias_crowns": 17,
+        "Elias_stage": "Astrolabe II",
+        "second_fee": {
+          "promised": 3,
+          "paid": 0
+        },
+        "Helia": "Crucible III, oggetto della compagnia affidato per correzione",
+        "Alexander": "Cinque Effigi IV, finanze invariate"
+      },
+      "counts": {
+        "IT": {
+          "words": 2030,
+          "paragraphs": 21,
+          "sha256": "34f26cdd0a39cc8b5f26296b41ac80fd38dcb2e4112056aa0a6fae603e77cc99"
+        },
+        "EN": {
+          "words": 1893,
+          "paragraphs": 21,
+          "sha256": "243b4c1d5021dfd1214a720db112cd42eadfd244898592395ce3360e4664f69c"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-001"
+      ],
+      "new": [
+        "Ammissione scolastica di Lise confermata dalla comunicazione ricevuta a casa; nessuna borsa o avanzamento magico.",
+        "Orari e aiuto in bottega discussi da Adrien e Lise senza aspettare l'organizzazione di Elias.",
+        "Lise ha finito il libro lasciato a casa e contesta un'opinione del fratello, senza rivelare il finale.",
+        "Consiglio richiesto: tenere esercizio e correzione insieme, senza cancellare il procedimento sotto una copia pulita.",
+        "Risposta preparata e affidata alla posta il 31; consegna futura non rappresentata come immediata."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/210_la-risposta-per-lise.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/210_la-risposta-per-lise.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/210_the-answer-for-lise.md",
+      "url": "novel-volume-02-capitolo-210.html",
+      "en_url": "novel-volume-02-chapter-210-en.html",
+      "id": "NOVEL-V02-C210",
+      "design_ability_ids": []
+    },
+    {
+      "n": 211,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il pezzo firmato",
+      "date": "812-07-31",
+      "pov": "CAST-243",
+      "place": "Deren, banco esterno dell'officina di Helia",
+      "scene": "Helia chiede una verifica a Dama e distingue il proprio intervento da quello di altri. Crucible III permette di riconoscere una configurazione che sa produrre, non il committente remoto. Viene indicata una scorta specifica da confrontare.",
+      "turn": "Un nesso reale fra manufatto e impiego sostituisce il sospetto generico sul marchio.",
+      "reader_question": "L’officina consentirà il confronto?",
+      "causal_predecessor": 210,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-243",
+        "CAST-028"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il pezzo firmato",
+      "en_title": "The Signed Piece",
+      "time": "mattina",
+      "summary": "Primo confronto reale fra Helia e Dama sul pezzo rientrato del 208. Helia riconosce il proprio lavoro e dichiara di averlo preparato per un uso diverso dalla protezione passiva dichiarata. Una dimostrazione separata mostra organizzazione e cascata di conversione; Dama delimita il riscontro, distinto dalla resina civile. Helia indica una partita consegnata al magazzino di servizio e inoltra richiesta di confronto.",
+      "new_facts": [
+        "Semicamiciatura in acciaio scuro invariata: bordo doppio, tre sedi interne asimmetriche, tacca obliqua sotto labbro; rientro legittimo per correzione, non carica attiva.",
+        "Provino separato da scarti propri di Helia; ingresso reale di calore da piastra scaldata al fornello, conversione in movimento e passaggio successivo in calore alla massa ricevente.",
+        "Helia ammette parte del proprio coinvolgimento senza rivelare ancora tutta la rete; il POV conserva la sua conoscenza della frode e del rischio per soccorritori.",
+        "Indicato un invio specifico al magazzino separato dal circuito civile; presenza attuale dell'intera scorta ancora da confrontare.",
+        "Documento originale e pezzo restano a Helia; Dama prende estratto circoscritto verificato."
+      ],
+      "knowledge": "Helia Crucible III conosce configurazione e lavoro che ha eseguito; Component Sense non identifica da sola il compratore remoto. Dama verifica misure, posizioni e risultati osservabili; non acquisisce conoscenze dei campioni attraverso potere altrui. Resina asciutto/umido e camiciatura criminale restano problemi distinti.",
+      "resources": "Component Sense, Composite Binding e Conversion Cascade cumulativi di Crucible III, con materiale e ingresso finiti. Nessun Medium ART003 trasferito, rango nuovo o carica attivata sul pezzo rientrato. Saldi personali non movimentati; Helia non ottiene assoluzione o ingresso nel club.",
+      "counts": {
+        "IT": {
+          "words": 1995,
+          "paragraphs": 22,
+          "sha256": "e4cfd14aea11d4848c3ef23b15054aa788e392acd9d70b79b38f3447366dd218"
+        },
+        "EN": {
+          "words": 2049,
+          "paragraphs": 22,
+          "sha256": "2be195f462f334f684bab67f9da405ecd381e84cefaf3b1e0685fc656b102208"
+        }
+      },
+      "cast": [
+        "CAST-243",
+        "CAST-028"
+      ],
+      "new": [
+        "Semicamiciatura in acciaio scuro invariata: bordo doppio, tre sedi interne asimmetriche, tacca obliqua sotto labbro; rientro legittimo per correzione, non carica attiva.",
+        "Provino separato da scarti propri di Helia; ingresso reale di calore da piastra scaldata al fornello, conversione in movimento e passaggio successivo in calore alla massa ricevente.",
+        "Helia ammette parte del proprio coinvolgimento senza rivelare ancora tutta la rete; il POV conserva la sua conoscenza della frode e del rischio per soccorritori.",
+        "Indicato un invio specifico al magazzino separato dal circuito civile; presenza attuale dell'intera scorta ancora da confrontare.",
+        "Documento originale e pezzo restano a Helia; Dama prende estratto circoscritto verificato."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/211_il-pezzo-firmato.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/211_il-pezzo-firmato.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/211_the-signed-piece.md",
+      "url": "novel-volume-02-capitolo-211.html",
+      "en_url": "novel-volume-02-chapter-211-en.html",
+      "id": "NOVEL-V02-C211",
+      "design_ability_ids": []
+    },
+    {
+      "n": 212,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "La donna del pozzo",
+      "date": "812-08-01",
+      "pov": "CAST-002",
+      "place": "Deren, pozzo del quartiere e passaggio di servizio",
+      "scene": "Irma Kehl usa una propria pratica Crescent I nel lavoro del pozzo. Ha il fine di offrire acqua senza conversione religiosa. L’incontro mostra magia e ironia quotidiana; Elias non la scambia per una maga onnipotente o per una futura adesione già decisa.",
+      "turn": "La notte e il soprannaturale entrano anche attraverso un servizio utile.",
+      "reader_question": "Quante forme diverse può avere lo stesso bisogno?",
+      "causal_predecessor": 211,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-141"
+      ],
+      "cited_is_not_present": true,
+      "title": "La donna del pozzo",
+      "en_title": "The Woman at the Well",
+      "time": "tardo pomeriggio verso sera",
+      "summary": "Elias incontra Irma presso il servizio pubblico dell'acqua. La manutenzione ordinaria mostra Sigilcraft contro piccole schegge e Silver Witness su una superficie che riflette davvero il tratto nascosto dal bordo. Lavoro, canzoni e un dissenso su un invito al culto mostrano un servizio accessibile anche a chi vuole soltanto bere. Elias aiuta con Weight Shift e conserva il recapito per un futuro confronto.",
+      "new_facts": [
+        "Irma Kehl è donna Ossari, 58 anni secondo CORE366, Crescent I; reticolo vivente e attrezzi adattati a corpi diversi.",
+        "Pozzo pubblico con controlli ordinari dell'acqua: Crescent non sostituisce analisi o purifica automaticamente la risorsa.",
+        "Specchio ordinario vicino alla bocca offre accesso ottico reale al tratto di manutenzione; niente visione attraverso muri o profondità ignote.",
+        "Irma offre acqua prima di un invito religioso e mantiene il rapporto con un altro aderente anche nel dissenso.",
+        "Sigilcraft e Silver Witness qui; Waxing Spark e desiderio personale di ascesa lasciati al successivo 234."
+      ],
+      "knowledge": "Elias osserva azioni e riceve nomi delle pratiche; la lettura investita del riflesso appartiene a Irma, non gli conferisce Crescent. Nessun rapporto con Exchange o nuova affiliazione per Irma, nessuna Parentela Torrel o conoscenza di Helia dedotta dal servizio.",
+      "resources": "Irma sostiene e cessa una protezione I; investe un riflesso realmente raggiunto entro prossimità. Elias usa Weight Shift cumulativo su parte del bordo, senza Source o avanzamento. Beni del servizio restano del servizio; nessuna spesa o entrata personale fissata.",
+      "counts": {
+        "IT": {
+          "words": 1952,
+          "paragraphs": 21,
+          "sha256": "6720f129c37de30d36809965f52ec5e626b7cde19ba930839d76a2f317bfff26"
+        },
+        "EN": {
+          "words": 1943,
+          "paragraphs": 21,
+          "sha256": "0f1369a7146b981401c6b65e97f502952f011e0f976dd38629c6c2a383c300ad"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-141"
+      ],
+      "new": [
+        "Irma Kehl è donna Ossari, 58 anni secondo CORE366, Crescent I; reticolo vivente e attrezzi adattati a corpi diversi.",
+        "Pozzo pubblico con controlli ordinari dell'acqua: Crescent non sostituisce analisi o purifica automaticamente la risorsa.",
+        "Specchio ordinario vicino alla bocca offre accesso ottico reale al tratto di manutenzione; niente visione attraverso muri o profondità ignote.",
+        "Irma offre acqua prima di un invito religioso e mantiene il rapporto con un altro aderente anche nel dissenso.",
+        "Sigilcraft e Silver Witness qui; Waxing Spark e desiderio personale di ascesa lasciati al successivo 234."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/212_la-donna-del-pozzo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/212_la-donna-del-pozzo.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/212_the-woman-at-the-well.md",
+      "url": "novel-volume-02-capitolo-212.html",
+      "en_url": "novel-volume-02-chapter-212-en.html",
+      "id": "NOVEL-V02-C212",
+      "design_ability_ids": [
+        "EFF-23-I-M01",
+        "EFF-23-I-M02"
+      ]
+    },
+    {
+      "n": 213,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il centro e la lampada",
+      "date": "812-08-01",
+      "pov": "CAST-001",
+      "place": "Deren, alloggio e camera fisica di The Origin",
+      "scene": "Alexander prova a distinguere la propria continuità dalla luce emessa. Un esercizio troppo appoggiato all’organo ordinario viene ridotto volontariamente e riprogettato. Nessun prezzo di sangue o oggetto cosmico da cercare sostituisce il cambiamento necessario.",
+      "turn": "La diagnosi individua un passaggio fattibile verso V con mezzi già propri.",
+      "reader_question": "Può rinunciare all’effetto riuscito per cambiare chi lo sostiene?",
+      "causal_predecessor": 212,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il centro e la lampada",
+      "en_title": "The Center and the Lamp",
+      "time": "sera",
+      "summary": "Alexander riprende nella camera interna la lampada preparata nel 202, ristabilisce alimentazione delimitata e distingue emissione, supporto e propria continuità. Un tentativo torna a dipendere dal riferimento organico: lo riduce volontariamente e prepara una configurazione più precisa. Rientra corporalmente nel punto registrato, portando solo un foglio di riferimenti e l'orologio; quaderno, lampada e disegno restano nella camera.",
+      "new_facts": [
+        "Lampada di vetro e ceramica del 202 ripresa spenta, alimentazione limitata ristabilita e cessata durante il confronto.",
+        "Ingresso corporeo e rientro al medesimo punto O-ENTRY-01: una persona, tempo trascorso e beni trasferiti realmente.",
+        "Individuato un eccesso di appoggio al riferimento organico; esercizio ridotto senza ferita o perdita di capacità IV.",
+        "Disegno completo e quaderno lasciati dentro; una pagina staccata con due riferimenti viene ricopiata e portata fuori.",
+        "Sairen resta persona conosciuta della vita antica, ultimo stato noto angelico; Oriel appartiene al mondo successivo alla caduta. Titolo moderno e giudizio restano domande distinte."
+      ],
+      "knowledge": "First Testament è sapere innato consultabile, non altro interlocutore o libro trovato. La memoria di V consente progettazione e diagnosi, non esercizio angelico già ristabilito. Nessuna informazione sul mondo o colpa dei titolari moderni ricavata dalla lampada o dalla Root.",
+      "resources": "Alexander conserva cinque Effigi IV; nessun Radiant Transit, Avatar o recupero V anticipato. Origin offre ambiente fisico, alimentazione e confine operativo entro tenuta; non sospende tempo o genera un secondo corpo. Materiali della lampada indipendenti dall'emissione; quota luminosa limitata, nessuna lampada infinita. Finanze invariate, nessuna nuova Root o fonte esterna acquisita.",
+      "counts": {
+        "IT": {
+          "words": 1936,
+          "paragraphs": 21,
+          "sha256": "5f338828c9c7c8421aad56c766aeec8cfbdb6c98d3edb733fdf2b3687ea16976"
+        },
+        "EN": {
+          "words": 1920,
+          "paragraphs": 21,
+          "sha256": "c56c538cb4e1d25c82550bb768f21c933f18c1d4cb4cfcec149511fba9297e21"
+        }
+      },
+      "cast": [
+        "CAST-001"
+      ],
+      "new": [
+        "Lampada di vetro e ceramica del 202 ripresa spenta, alimentazione limitata ristabilita e cessata durante il confronto.",
+        "Ingresso corporeo e rientro al medesimo punto O-ENTRY-01: una persona, tempo trascorso e beni trasferiti realmente.",
+        "Individuato un eccesso di appoggio al riferimento organico; esercizio ridotto senza ferita o perdita di capacità IV.",
+        "Disegno completo e quaderno lasciati dentro; una pagina staccata con due riferimenti viene ricopiata e portata fuori.",
+        "Sairen resta persona conosciuta della vita antica, ultimo stato noto angelico; Oriel appartiene al mondo successivo alla caduta. Titolo moderno e giudizio restano domande distinte."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/213_il-centro-e-la-lampada.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/213_il-centro-e-la-lampada.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/213_the-center-and-the-lamp.md",
+      "url": "novel-volume-02-capitolo-213.html",
+      "en_url": "novel-volume-02-chapter-213-en.html",
+      "id": "NOVEL-V02-C213",
+      "design_ability_ids": []
+    },
+    {
+      "n": 214,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "La condotta isolata",
+      "date": "812-08-02",
+      "pov": "CAST-002",
+      "place": "Deren, sala pompe e deposito separato del servizio",
+      "scene": "Laurent Weyl isola la condotta effettivamente raggiunta con Tempest II mentre Elias apre un accesso breve per il pezzo da ritirare. Il guasto civile viene circoscritto. Amelie segnala una presenza investita pertinente e vuole che prima esca una persona.",
+      "turn": "Il servizio non resta in pericolo in attesa della soluzione del caso criminale.",
+      "reader_question": "Perché una scorta da consegnare non è più nel luogo annunciato?",
+      "causal_predecessor": 213,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-241",
+        "CAST-245"
+      ],
+      "cited_is_not_present": true,
+      "title": "La condotta isolata",
+      "en_title": "The Isolated Pipe",
+      "time": "mattina",
+      "summary": "Laurent isola il ramo umido incompatibile e sostiene il residuo mentre Elias trasferisce un solo componente fra estremità raggiunte. Il circuito civile prosegue sul bypass ridotto. Amelie rileva una presenza investita reale in una consegna separata; il responsabile ne dispone l'esame. La scorta pertinente ha cambiato luogo di ritiro.",
+      "new_facts": [
+        "Componente umido recuperato senza danneggiare quello sano; campioni asciutto e umido consegnati separatamente.",
+        "Amelie Torrel rappresentata come donna: integrazione autoriale397 su dettaglio individuale non definito nelle schede consultate; nessuna parentela con Edith.",
+        "L'uomo che Amelie fa arretrare le ha insegnato il lavoro; rapporto professionale sviluppato nella scena.",
+        "Il vettore ricevette il recapito cambiato quando era già sul posto. Nessuna aggressione avviene il2agosto."
+      ],
+      "knowledge": "Elias conosce l'estratto Dama/Helia; chiede confronto pertinente senza attribuire alla camiciatura il gonfiamento della resina. First Exposure individua la presenza sul supporto interno realmente esposto, non una storia o l'intenzione del vettore. La lettura di Current Sense appartiene a Laurent; Elias osserva investimento, corrente esposta e riscontro ordinario.",
+      "resources": "Laurent TempestII: Directed Current e Held Compression su acqua e confine raggiunti; chiusure e bypass ordinari. Elias AstrolabeII: Opened Threshold fra due estremità già raggiunte; passaggio di un componente piccolo, poi chiusura. Amelie HaloI; nessun rango o pagamento personale nuovo.",
+      "counts": {
+        "IT": {
+          "words": 1822,
+          "paragraphs": 20,
+          "sha256": "d4b5ca372efc4d9e36202d60c0e23e3bcc0794e51fa468b74330e59719f3ff5f"
+        },
+        "EN": {
+          "words": 1806,
+          "paragraphs": 20,
+          "sha256": "5ed944cf2103eab64aeb284749b1fdb9f8dc783c4dbcddd069e9b4cc5d036ae8"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-241",
+        "CAST-245"
+      ],
+      "new": [
+        "Componente umido recuperato senza danneggiare quello sano; campioni asciutto e umido consegnati separatamente.",
+        "Amelie Torrel rappresentata come donna: integrazione autoriale397 su dettaglio individuale non definito nelle schede consultate; nessuna parentela con Edith.",
+        "L'uomo che Amelie fa arretrare le ha insegnato il lavoro; rapporto professionale sviluppato nella scena.",
+        "Il vettore ricevette il recapito cambiato quando era già sul posto. Nessuna aggressione avviene il2agosto."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/214_la-condotta-isolata.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/214_la-condotta-isolata.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/214_the-isolated-pipe.md",
+      "url": "novel-volume-02-capitolo-214.html",
+      "en_url": "novel-volume-02-chapter-214-en.html",
+      "id": "NOVEL-V02-C214",
+      "design_ability_ids": [
+        "EFF-09-II-M04"
+      ]
+    },
+    {
+      "n": 215,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il denaro dell’altro compratore",
+      "date": "812-08-02",
+      "pov": "CAST-486",
+      "place": "Deren, nuovo magazzino di servizio separato dal circuito civile",
+      "scene": "Hadrik decide come coprire il controllo delle scorte e mantenere due consegne pagate con il medesimo anticipo. Eline non accetta di restare nel raggio della carica preparata. Il capo sceglie accessi, persone e un’azione attuabile, senza conoscere il club.",
+      "turn": "L’antagonista prende un’iniziativa circoscritta che espone la propria filiera.",
+      "reader_question": "Chi sarà presente quando il controllo raggiungerà il magazzino?",
+      "causal_predecessor": 214,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-486",
+        "CAST-487"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il denaro dell’altro compratore",
+      "en_title": "The Other Buyer's Money",
+      "time": "pomeriggio",
+      "summary": "Hadrik prova personalmente il primo contenitore e impedisce al rappresentante di ispezionare liberamente gli ultimi. Il denaro del secondo compratore ha finanziato la prima consegna e il trasloco. Saputo del confronto richiesto, incarica Eline di fermare Elias e quanto porta. Eline pretende che la via ovest resti aperta e rifiuta una carica alle proprie spalle.",
+      "new_facts": [
+        "Teatro fissato: porta di carico nord, corsia centrale, scorte e piccolo banco separati dalla corsia; banco presso pilastro di mattoni con traversa d'acciaio.",
+        "Passaggio di servizio ovest verso cortile, lasciato aperto da Hadrik per accordo con Eline.",
+        "Ponte metallico di comando fra due sedi del distributore; collegamento materiale preparato fra banco e gruppo di scorte, con ingresso e carico reali.",
+        "Difetto deliberato del sostegno in alcuni ultimi contenitori, distinto dalla resina civile.",
+        "Rappresentante e ragazzo delle cinghie anonimi; la loro presenza non assegna conoscenza dell'intera frode. Ritiro dei carri previsto dopo la conferma del3agosto."
+      ],
+      "knowledge": "Solo il POV Hadrik rende noto qui il finanziamento incrociato; nessuna conoscenza trasmessa automaticamente a Elias o al club. Hadrik conosce il lavoro affidato a Helia e sospetta l'origine del confronto; non conosce Edran, Origin o il club. Eline riceve bersaglio, punto e ora dell'aggressione; non acquisisce tutti i contratti segreti.",
+      "resources": "Hadrik CrucibleIV: Component Sense su sede raggiunta, Composition Lock sulle frazioni presenti, Somatic Transmutation locale della propria mano. Prova alimentata da carico/energia finiti; contenitore richiuso dopo esaurimento del flusso. Eline TempestII, nessun salto di rango; nessuno spostamento del denaro personale dei protagonisti.",
+      "counts": {
+        "IT": {
+          "words": 1879,
+          "paragraphs": 20,
+          "sha256": "d20bbe21cdba5c8195bf75e31156f795fec3eeff5c58cf007623072f06f00321"
+        },
+        "EN": {
+          "words": 1965,
+          "paragraphs": 20,
+          "sha256": "0a6d3be224aaab1ca69026be585cde8c9ae1ced7245a30ce1f3186451c240a04"
+        }
+      },
+      "cast": [
+        "CAST-486",
+        "CAST-487"
+      ],
+      "new": [
+        "Teatro fissato: porta di carico nord, corsia centrale, scorte e piccolo banco separati dalla corsia; banco presso pilastro di mattoni con traversa d'acciaio.",
+        "Passaggio di servizio ovest verso cortile, lasciato aperto da Hadrik per accordo con Eline.",
+        "Ponte metallico di comando fra due sedi del distributore; collegamento materiale preparato fra banco e gruppo di scorte, con ingresso e carico reali.",
+        "Difetto deliberato del sostegno in alcuni ultimi contenitori, distinto dalla resina civile.",
+        "Rappresentante e ragazzo delle cinghie anonimi; la loro presenza non assegna conoscenza dell'intera frode. Ritiro dei carri previsto dopo la conferma del3agosto."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/215_il-denaro-dellaltro-compratore.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/215_il-denaro-dellaltro-compratore.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/215_the-other-buyer-s-money.md",
+      "url": "novel-volume-02-capitolo-215.html",
+      "en_url": "novel-volume-02-chapter-215-en.html",
+      "id": "NOVEL-V02-C215",
+      "design_ability_ids": []
+    },
+    {
+      "n": 216,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Una direzione avversa",
+      "date": "812-08-03",
+      "pov": "CAST-002",
+      "place": "Deren, via di carico con rampa, parapetto e rimesse",
+      "scene": "Eline Tempest II tenta di respingere chi porta il riscontro della scorta. Elias risponde con le proprie operazioni II e ripari realmente raggiunti. Un alleato lo aiuta per una ragione propria; una ferita o un danno materiale riceve soccorso subito.",
+      "turn": "La disputa commerciale ha un’aggressione identificabile; non si rinvia l’intervento per un’altra perizia.",
+      "reader_question": "Dove si può raggiungere la persona che ordina?",
+      "causal_predecessor": 215,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-241",
+        "CAST-487",
+        "CAST-032"
+      ],
+      "cited_is_not_present": true,
+      "title": "Una direzione avversa",
+      "en_title": "An Adverse Direction",
+      "time": "mattina",
+      "summary": "Eline aggredisce Elias all'appuntamento con il vettore: lo spinge verso il parapetto investito e lo ferisce al polso con una scarica. Elias usa caduta diretta, distanza ripiegata e piccolo trasferimento per proteggere sé, un lavoratore e il quaderno. Laurent contende le correnti per consentire il riparo del vettore e del bambino. Livia arriva durante l'attacco e prepara la difesa del passaggio.",
+      "new_facts": [
+        "Primo attacco identificato il3agosto, non il2. Elias subisce ustione al polso, urto al ginocchio e alla spalla; Laurent è sbattuto contro un carro.",
+        "Vettore con figlio, lavoratore dei sacchi e donna della rimessa anonimi; civili raggiungono ripari ordinari.",
+        "Il nome Eline è udito da Elias quando una donna della rimessa la chiama; corretto in revisione un richiamo prematuro del narratore.",
+        "Quaderno recuperato e borsa danneggiata; Livia assiste soltanto alla parte finale vissuta personalmente."
+      ],
+      "knowledge": "Elias non conosce le intenzioni o il mandato segreto di Eline; ricava la minaccia dai gesti e dagli effetti. Near Coordinates restituisce posizioni e margini raggiunti, non contenuti dei sacchi o storia degli oggetti. La focalizzazione resta su Elias; il confronto difensivo con Laurent è condizionato dalla protezione dei civili.",
+      "resources": "Elias AstrolabeII: Directed Fall sul proprio carico e sul carico dei sacchi, Local Fold su tratto prossimo, Small Transfer del quaderno fra punti connessi accessibili. Eline TempestII: pressioni, correnti, compressione e carica sul parapetto effettivamente raggiunto. Laurent TempestII sostiene flussi per i civili. Nessun gradoIII oIV attribuito ai contendentiII.",
+      "counts": {
+        "IT": {
+          "words": 1884,
+          "paragraphs": 20,
+          "sha256": "aa7c3bb4eec9806b1262ba2a7f7dee0d50fdb4a0b0a3fe232b79b30291a97df3"
+        },
+        "EN": {
+          "words": 1875,
+          "paragraphs": 20,
+          "sha256": "6b98b93ab1212ac77a4fedb3e148c370566128052dd6665e0307d5f333ad04e0"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-241",
+        "CAST-487",
+        "CAST-032"
+      ],
+      "new": [
+        "Primo attacco identificato il3agosto, non il2. Elias subisce ustione al polso, urto al ginocchio e alla spalla; Laurent è sbattuto contro un carro.",
+        "Vettore con figlio, lavoratore dei sacchi e donna della rimessa anonimi; civili raggiungono ripari ordinari.",
+        "Il nome Eline è udito da Elias quando una donna della rimessa la chiama; corretto in revisione un richiamo prematuro del narratore.",
+        "Quaderno recuperato e borsa danneggiata; Livia assiste soltanto alla parte finale vissuta personalmente."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/216_una-direzione-avversa.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/216_una-direzione-avversa.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/216_an-adverse-direction.md",
+      "url": "novel-volume-02-capitolo-216.html",
+      "en_url": "novel-volume-02-chapter-216-en.html",
+      "id": "NOVEL-V02-C216",
+      "design_ability_ids": [
+        "EFF-09-II-M01",
+        "EFF-09-II-M02"
+      ]
+    },
+    {
+      "n": 217,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il colpo conservato",
+      "date": "812-08-03",
+      "pov": "CAST-032",
+      "place": "Deren, via di carico e recapito protetto del laboratorio associato",
+      "scene": "Livia usa Recorded Blow per proteggere una persona nella via d’uscita e conserva soltanto quanto ha vissuto. Il suo resoconto non conosce l’intenzione nella testa di Eline. Un messaggio raggiunge Alexander ed Elren nella stessa città.",
+      "turn": "I contatti diventano azione tempestiva, senza un giorno perso per il formato del rapporto.",
+      "reader_question": "Quale accesso possono usare senza esporre chi è appena uscito?",
+      "causal_predecessor": 216,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-241",
+        "CAST-487",
+        "CAST-001",
+        "CAST-027",
+        "CAST-028"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il colpo conservato",
+      "en_title": "The Preserved Blow",
+      "time": "seguito immediato dell'attacco e pomeriggio",
+      "summary": "Livia para una scheggia con Recorded Blow mentre Laurent contende il flusso maggiore, consentendo l'uscita del lavoratore. Eline si ritira fra le rimesse. Il messaggio raggiunge Alexander ed Elren in città lo stesso giorno: arrivano con soccorritore e guardie già presenti. Alexander cura le lesioni di Livia, Elias e Laurent. Al recapito protetto Livia attesta la parte di attacco vissuta; Dama annuncia l'arrivo imminente di Helia.",
+      "new_facts": [
+        "Recorded Blow devia il contatto compatibile della scheggia; LiviaI non annulla da sola l'intera aggressioneII. Mano lesionata poi guarita.",
+        "Messaggero ordinario inviato immediatamente al laboratorio; Alex ed Elren raggiungono fisicamente la strada il3agosto.",
+        "Feriti assistiti e guariti sul posto con HeartIV, poi trasportati normalmente; vettore, figlio e lavoratore liberi di partire dopo testimonianza e recupero sicuro.",
+        "Borsa di Elias con fibbia piegata, cucitura aperta e matita spezzata; decide di ripararla.",
+        "Dama convoca Helia e questa chiede di non rimandare; colloquio218 ancora da narrare."
+      ],
+      "knowledge": "Held Moment conserva l'esperienza effettiva di Livia e non la prima parte dell'aggressione appresa da Elias. True Mark attesta la relazione tra fatto osservato e testimone; non certifica le intenzioni dell'assalitrice. Livia non legge Eline né conosce per questo contratti e scorte di Hadrik.",
+      "resources": "Livia ArchiveI: Recorded Blow del repertorio incorporato, Held Moment, True Mark. Nessuna copia di TempestII. Alexander resta cinqueEffigiIV; Heart ripristina lesioni raggiunte senza condizionare la cura alla testimonianza. Elren OracleIV presente e osserva teatro/accessi; nessuna funzione di custodia ancora preparata. Denaro invariato.",
+      "counts": {
+        "IT": {
+          "words": 1968,
+          "paragraphs": 20,
+          "sha256": "910aedff26350c1f5a5c7456133c150565734731f223e6760b9c585a086bb5fb"
+        },
+        "EN": {
+          "words": 1940,
+          "paragraphs": 20,
+          "sha256": "321139e7f177f1d1b99b1044f57d658df08b57c848aa889aa44ea8941cdd5436"
+        }
+      },
+      "cast": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-241",
+        "CAST-487",
+        "CAST-001",
+        "CAST-027",
+        "CAST-028"
+      ],
+      "new": [
+        "Recorded Blow devia il contatto compatibile della scheggia; LiviaI non annulla da sola l'intera aggressioneII. Mano lesionata poi guarita.",
+        "Messaggero ordinario inviato immediatamente al laboratorio; Alex ed Elren raggiungono fisicamente la strada il3agosto.",
+        "Feriti assistiti e guariti sul posto con HeartIV, poi trasportati normalmente; vettore, figlio e lavoratore liberi di partire dopo testimonianza e recupero sicuro.",
+        "Borsa di Elias con fibbia piegata, cucitura aperta e matita spezzata; decide di ripararla.",
+        "Dama convoca Helia e questa chiede di non rimandare; colloquio218 ancora da narrare."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/217_il-colpo-conservato.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/217_il-colpo-conservato.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/217_the-preserved-blow.md",
+      "url": "novel-volume-02-capitolo-217.html",
+      "en_url": "novel-volume-02-chapter-217-en.html",
+      "id": "NOVEL-V02-C217",
+      "design_ability_ids": [
+        "EFF-17-I-M01",
+        "EFF-17-I-M05"
+      ]
+    },
+    {
+      "n": 218,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il conto di ciò che hai fatto",
+      "date": "812-08-03",
+      "pov": "CAST-243",
+      "place": "Deren, recapito protetto del laboratorio e alloggio sorvegliato vicino",
+      "scene": "Helia mostra il riscontro e la propria parte nell’officina; la protezione non promette di cancellarne la responsabilità. Indica il percorso per i contenitori e ciò che può ancora attivarsi. Chi la ascolta ottiene dati utili, non una lista di ogni complice del mondo.",
+      "turn": "La strada verso la scorta è concreta e la scelta di Helia ha un costo pubblico.",
+      "reader_question": "Può aiutare senza comandare l’operazione?",
+      "causal_predecessor": 217,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-243",
+        "CAST-028",
+        "CAST-002",
+        "CAST-032",
+        "CAST-241",
+        "CAST-001",
+        "CAST-027"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il conto di ciò che hai fatto",
+      "en_title": "The Account of What You've Done",
+      "time": "tardo pomeriggio e sera",
+      "summary": "Helia identifica Eline e Hadrik, dichiara il proprio lavoro consapevole sulle camiciature e accetta di mostrarne la responsabilità. Rivela la visita di misura alla nuova sede del2agosto e consegna chiave e percorso ovest. Spiega il ponte di comando e il carico residuo da trattare nei singoli pezzi. Le autorità organizzano ricognizione ed evacuazione per l'intervento del4; Helia riceve protezione senza amnistia.",
+      "new_facts": [
+        "Visita personale di Helia alla nuova sede nel pomeriggio del2agosto per prendere misure della correzione, dopo convocazione di Hadrik. La correzione non è stata eseguita; promessa di ritorno il4prima dei carri.",
+        "Chiave di servizio effettiva del fermo esterno ovest ricevuta da Hadrik per quel ritorno, ora consegnata al responsabile dell'intervento.",
+        "Percorso ovest, corsia, banco presso pilastro e scorte sull'altro lato riconosciuti da visita diretta; non inventari di stanze mai visitate.",
+        "Ponte di comando preparato in parte da Helia: rimozione corretta isola l'avvio collettivo, ma lascia da trattare il carico dei singoli pezzi.",
+        "Semicamiciatura rientrata e pagine pertinenti originali staccate sono affidate alla custodia del laboratorio con riscontro; Helia conserva il resto del quaderno e il fermaglio incompleto.",
+        "Notte del3in alloggio protetto nella stessa città; protezione chiesta per sé e lavoratori vicini, nessuna assoluzione concessa."
+      ],
+      "knowledge": "Alexander, Elren e gli altri ricevono ora nome Hadrik, ruolo Eline e racconto concreto del raccordo; le due consegne e l'anticipo segreto non sono rivelati da Helia senza fonte. Helia distingue ciò che ha visto dalla presenza attuale: nessuna persona trattenuta osservata nell'ultima visita; controllo attuale affidato a ricognizione e guardie. Elren esige accesso al nodo reale prima della formula; Elias propone soltanto trasferimento di pezzo piccolo dopo preparazione di entrambi i punti.",
+      "resources": "Modello ordinario con due scarti e striscia del fermaglio; nessuna carica investita attivata al colloquio. Helia CrucibleIII usa Component Sense su scarti realmente raggiunti per spiegare le interfacce. Ranghi e denaro dei protagonisti invariati; Edith assente a Lethorne. Nessun assalto anticipato al3agosto.",
+      "counts": {
+        "IT": {
+          "words": 1933,
+          "paragraphs": 20,
+          "sha256": "cd2119e7303d634e8a12f252308f5df8267f75f80632d67c8cd18db15f7bdd61"
+        },
+        "EN": {
+          "words": 1993,
+          "paragraphs": 20,
+          "sha256": "680a889e1fdda3ca151083a6f02e3e9639f3af1b5072457d7f5d31a1072a5edc"
+        }
+      },
+      "cast": [
+        "CAST-243",
+        "CAST-028",
+        "CAST-002",
+        "CAST-032",
+        "CAST-241",
+        "CAST-001",
+        "CAST-027"
+      ],
+      "new": [
+        "Visita personale di Helia alla nuova sede nel pomeriggio del2agosto per prendere misure della correzione, dopo convocazione di Hadrik. La correzione non è stata eseguita; promessa di ritorno il4prima dei carri.",
+        "Chiave di servizio effettiva del fermo esterno ovest ricevuta da Hadrik per quel ritorno, ora consegnata al responsabile dell'intervento.",
+        "Percorso ovest, corsia, banco presso pilastro e scorte sull'altro lato riconosciuti da visita diretta; non inventari di stanze mai visitate.",
+        "Ponte di comando preparato in parte da Helia: rimozione corretta isola l'avvio collettivo, ma lascia da trattare il carico dei singoli pezzi.",
+        "Semicamiciatura rientrata e pagine pertinenti originali staccate sono affidate alla custodia del laboratorio con riscontro; Helia conserva il resto del quaderno e il fermaglio incompleto.",
+        "Notte del3in alloggio protetto nella stessa città; protezione chiesta per sé e lavoratori vicini, nessuna assoluzione concessa."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/218_il-conto-di-cio-che-hai-fatto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/218_il-conto-di-cio-che-hai-fatto.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/218_the-account-of-what-you-ve-done.md",
+      "url": "novel-volume-02-capitolo-218.html",
+      "en_url": "novel-volume-02-chapter-218-en.html",
+      "id": "NOVEL-V02-C218",
+      "design_ability_ids": []
+    },
+    {
+      "n": 219,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Prima dell’ingresso",
+      "date": "812-08-04",
+      "pov": "CAST-001",
+      "place": "Deren, cortile ovest e ingresso del magazzino di servizio",
+      "scene": "Alexander ed Elren concordano il soccorso e il contenimento dei contatti raggiunti. Le guardie proteggono persone e accessi ordinari. Nessuno attribuisce alla firma del compratore una potenza che non è lì. Il varco viene guadagnato con mezzi effettivi.",
+      "turn": "Il confronto con Hadrik comincia nello stesso intervento, con un’uscita preparata.",
+      "reader_question": "Quale parte della scorta può ancora essere separata?",
+      "causal_predecessor": 218,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-027",
+        "CAST-243",
+        "CAST-002",
+        "CAST-032",
+        "CAST-487",
+        "CAST-486"
+      ],
+      "cited_is_not_present": true,
+      "title": "Prima dell’ingresso",
+      "en_title": "Before Entry",
+      "time": "tarda mattina, inizio dell'intervento continuo",
+      "summary": "Guardie e Helia fanno uscire gli addetti e tengono i carri fuori. La chiave consegnata apre il fermo ovest. Eline attacca con compressione e scarica sul supporto toccato; AlexanderIV la supera rapidamente, Elren le toglie il passo e la contiene nel cortile tramite un dispositivo preparato. Alexander ed Elren entrano contro Hadrik, mantenendo un margine protetto per Elias e Helia.",
+      "new_facts": [
+        "Personale civile contato fuori e percorso ordinario sorvegliato prima del confronto principale; Livia aiuta l'uscita senza entrare nel duello.",
+        "Eline viva, cosciente e seduta nel cortile ovest, con contusione al gomito verificata da Alexander. Guardia e responsabile ne assumono la sorveglianza entro presa investita di Elren, provata anche contro il suo tentativo TempestII.",
+        "Ruin usata a contatto con pressione e piastra raggiunte; nessuna ferita distruttiva inflitta al corpo di Eline.",
+        "Elren esamina la giunzione della traversa d'acciaio sopra il pilastro, tenuta fuori dallo scarico; referente disponibile per il seguito.",
+        "Cradle crea riparo materiale presso accesso/scorte; Elren tiene la sinistra, Alexander il fronte, Helia ed Elias il lato protetto."
+      ],
+      "knowledge": "Helia indica soltanto luoghi visitati e consegna la chiave reale; le presenze attuali sono verificate dal personale. Alexander riconosce la differenza di tenuta IV/II senza attribuire a Eline difese pari. Hadrik vede gli intervenuti e il fronte reale; nessun sapere sul ritorno di Edran o sul club.",
+      "resources": "Alexander cinqueEffigiIV: Ruin a contatto, Halo cumulativa LuminousEnvelope, Cradle per riparo reale. Elren OracleIV: VectorMantle e dispositivo FormalTool preparato, con fonte/tenuta proprie e costo ancora presente nel seguito. Eline TempestII; guardie ordinarie per accessi e sorveglianza, non sostituzione della presa soprannaturale. Denaro invariato.",
+      "counts": {
+        "IT": {
+          "words": 1979,
+          "paragraphs": 20,
+          "sha256": "bf4b9ceb535811eb6d2e6084c455bc083c367427f57f823faff891cefac07365"
+        },
+        "EN": {
+          "words": 1956,
+          "paragraphs": 20,
+          "sha256": "8c9a9ad67c8dee4f6d2f696366897885857ec309dbe51bfaf7d0b958826bb490"
+        }
+      },
+      "cast": [
+        "CAST-001",
+        "CAST-027",
+        "CAST-243",
+        "CAST-002",
+        "CAST-032",
+        "CAST-487",
+        "CAST-486"
+      ],
+      "new": [
+        "Personale civile contato fuori e percorso ordinario sorvegliato prima del confronto principale; Livia aiuta l'uscita senza entrare nel duello.",
+        "Eline viva, cosciente e seduta nel cortile ovest, con contusione al gomito verificata da Alexander. Guardia e responsabile ne assumono la sorveglianza entro presa investita di Elren, provata anche contro il suo tentativo TempestII.",
+        "Ruin usata a contatto con pressione e piastra raggiunte; nessuna ferita distruttiva inflitta al corpo di Eline.",
+        "Elren esamina la giunzione della traversa d'acciaio sopra il pilastro, tenuta fuori dallo scarico; referente disponibile per il seguito.",
+        "Cradle crea riparo materiale presso accesso/scorte; Elren tiene la sinistra, Alexander il fronte, Helia ed Elias il lato protetto."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/219_prima-dellingresso.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/219_prima-dellingresso.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/219_before-entry.md",
+      "url": "novel-volume-02-capitolo-219.html",
+      "en_url": "novel-volume-02-chapter-219-en.html",
+      "id": "NOVEL-V02-C219",
+      "design_ability_ids": []
+    },
+    {
+      "n": 220,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Materia che cambia",
+      "date": "812-08-04",
+      "pov": "CAST-001",
+      "place": "Deren, corsia e banco del magazzino",
+      "scene": "Hadrik IV usa Crucible su materia e impianti disponibili. Alexander IV oppone i propri rami senza inventare una contesa angelica o spegnere le difese per cortesia. Il potere ha corpo, calore, ostacoli e bersagli distinguibili.",
+      "turn": "Il capo perde il controllo dell’accesso alle persone; la scorta resta un rischio separato.",
+      "reader_question": "Chi riesce a raggiungere il comando materiale?",
+      "causal_predecessor": 219,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-027",
+        "CAST-486",
+        "CAST-243",
+        "CAST-002"
+      ],
+      "cited_is_not_present": true,
+      "title": "Materia che cambia",
+      "en_title": "Changing Matter",
+      "time": "seguito immediato219",
+      "summary": "Hadrik converte energia da masse e collegamenti preparati e trasforma materia e proprio corpo. Alexander gli nega l'accesso a persone e porte tramite corpo, ripari creati, luce e distruzione a contatto. Elren devia frammenti e libera il margine del banco. Hadrik viene portato fuori dalla presa diretta sul distributore mentre Elias ed Helia raggiungono il comando.",
+      "new_facts": [
+        "Carichi e sorgente termica finiti, uscite leggibili della ConversionCascade; parti create da Cradle diventano materia indipendente che Hadrik può realmente contendere.",
+        "CompositionLock oppone resistenza al primo impulso di Elren; il ricercatore modifica la scelta anziché dichiarare vittoria automatica.",
+        "Alexander subisce lesione breve al fianco da emissione residua e la tratta con Heart mentre sostiene il fronte; Hadrik ha inizialmente soltanto graffio superficiale, distinto dalla ferita successiva222.",
+        "Eline continua viva nel cortile, il dispositivo resta attivo e il costo di Elren è osservabile.",
+        "Banco e prima sede diventano accessibili dal margine protetto. Hadrik conserva difeseIV e materia vicina, ma perde la linea verso le persone fuori."
+      ],
+      "knowledge": "POV Alexander: riconosce effetti e modelli dal confronto e dai dati ricevuti, non leggendone la mente. Richiamo personale a Rovenne senza assimilare tutti gli impianti alla stessa causa. Il ponte è ancora presente alla fine220: nessuna rimozione anticipata o svuotamento globale delle scorte.",
+      "resources": "Hadrik CrucibleIV: ConversionCascade, CompositionLock, ConversionMantle e SomaticTransmutation con materia/energia disponibili. AlexanderIV: Cradle per cunei/ripari, Halo per fronte luminoso, Ruin soltanto al contatto reale, Heart sulla propria lesione. ElrenIV usa VectorMantle offensivo e difensivo, mantiene anche dispositivo esterno. Elias restaII. Denaro invariato.",
+      "counts": {
+        "IT": {
+          "words": 1961,
+          "paragraphs": 20,
+          "sha256": "621ca9c3c179646b4f7ddd1a79b52efa5e7fb2120938e9a85a7066d9be15bd31"
+        },
+        "EN": {
+          "words": 1829,
+          "paragraphs": 20,
+          "sha256": "94aa587a8a5ce0e6dae3c552e2248a22979b6b4940eee5c50a54653b47d7ff24"
+        }
+      },
+      "cast": [
+        "CAST-001",
+        "CAST-027",
+        "CAST-486",
+        "CAST-243",
+        "CAST-002"
+      ],
+      "new": [
+        "Carichi e sorgente termica finiti, uscite leggibili della ConversionCascade; parti create da Cradle diventano materia indipendente che Hadrik può realmente contendere.",
+        "CompositionLock oppone resistenza al primo impulso di Elren; il ricercatore modifica la scelta anziché dichiarare vittoria automatica.",
+        "Alexander subisce lesione breve al fianco da emissione residua e la tratta con Heart mentre sostiene il fronte; Hadrik ha inizialmente soltanto graffio superficiale, distinto dalla ferita successiva222.",
+        "Eline continua viva nel cortile, il dispositivo resta attivo e il costo di Elren è osservabile.",
+        "Banco e prima sede diventano accessibili dal margine protetto. Hadrik conserva difeseIV e materia vicina, ma perde la linea verso le persone fuori."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/220_materia-che-cambia.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/220_materia-che-cambia.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/220_changing-matter.md",
+      "url": "novel-volume-02-capitolo-220.html",
+      "en_url": "novel-volume-02-chapter-220-en.html",
+      "id": "NOVEL-V02-C220",
+      "design_ability_ids": [
+        "EFF-16-III-M04"
+      ]
+    },
+    {
+      "n": 221,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il pezzo oltre la soglia",
+      "date": "812-08-04",
+      "pov": "CAST-002",
+      "place": "Deren, margine protetto del comando e superficie di ricezione",
+      "scene": "Con le estremità verificate prima, Elias trasferisce un componente piccolo del dispositivo e lo separa dal circuito. La novità del II è decisiva ma non diventa una camera III o un teletrasporto di tutti. Helia gestisce ciò che riconosce davvero.",
+      "turn": "Una funzione pericolosa cessa e rimane separata; l’operazione non richiede un nuovo allarme.",
+      "reader_question": "Che cosa resta da fermare dopo l’ultimo carico?",
+      "causal_predecessor": 220,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-243",
+        "CAST-001",
+        "CAST-027",
+        "CAST-486"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il pezzo oltre la soglia",
+      "en_title": "The Piece Beyond the Threshold",
+      "time": "stessa operazione, dopo220",
+      "summary": "Helia distingue una modifica laterale reale, ne scarica la quota locale verso una massa ricevente e libera i fermi ordinari. Elias sostiene il piccolo pezzo senza sottrarre il riscontro necessario, poi apre fra due estremità già raggiunte e investite e trasferisce il ponte sul panno protetto. Helia verifica interruzione e residuo. L'avvio collettivo cessa; i carichi individuali restano da trattare.",
+      "new_facts": [
+        "Piccolo raccordo laterale aggiunto riconosciuto da Helia sul nodo reale, non dal disegno. Quota isolata dal fronte di Alexander, scarico termico limitato a massa/recipiente predisposti.",
+        "Due fermi rimossi materialmente prima del trasferimento: la soglia non taglia gratuitamente oggetti continui.",
+        "Ponte intero ricevuto sul panno, sedi vuote, soglia chiusa; componente affidato alla guardia in posto preciso e senza sostegno Astrolabe residuo.",
+        "Calore residuo trasferito da Helia dopo ricezione; componente separato quieto, singole cariche non dichiarate tutte inerti.",
+        "Elias lavora con il polso realmente guarito; ricordo di insegnamento di Ruy sul peso utile al gesto altrui. NessunaSourceIII."
+      ],
+      "knowledge": "Elias legge posizioni e accessi reali, non copia la competenza Crucible di Helia o Oracle di Elren. Helia interviene soltanto sulla parte riconosciuta e separata dalla presa attiva di Hadrik. Elias e Helia arretrano al termine; Elren comunica di avere il nodo del confronto successivo.",
+      "resources": "AstrolabeII: NearCoordinates, WeightShift locale e OpenedThreshold fra estremità effettivamente preparate; un solo componente piccolo. Helia CrucibleIII, repertorio cumulativo: ComponentSense e scambio termico locale su supporti raggiunti. Nessuna vittoriaIII controIV lasciata senza protezione. Alexander ed Elren mantengono fronte e margine; Eline resta sorvegliata fuori. Denaro invariato.",
+      "counts": {
+        "IT": {
+          "words": 1986,
+          "paragraphs": 20,
+          "sha256": "0cd96f2c9448de2cd65002ce1c2ba63cb05454627b3416ee9ae3f783d258ab3a"
+        },
+        "EN": {
+          "words": 1888,
+          "paragraphs": 20,
+          "sha256": "fcc48ae751b561d6a8d1aefe24c45dfd871566674bc648f78351ccc33c7604d9"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-243",
+        "CAST-001",
+        "CAST-027",
+        "CAST-486"
+      ],
+      "new": [
+        "Piccolo raccordo laterale aggiunto riconosciuto da Helia sul nodo reale, non dal disegno. Quota isolata dal fronte di Alexander, scarico termico limitato a massa/recipiente predisposti.",
+        "Due fermi rimossi materialmente prima del trasferimento: la soglia non taglia gratuitamente oggetti continui.",
+        "Ponte intero ricevuto sul panno, sedi vuote, soglia chiusa; componente affidato alla guardia in posto preciso e senza sostegno Astrolabe residuo.",
+        "Calore residuo trasferito da Helia dopo ricezione; componente separato quieto, singole cariche non dichiarate tutte inerti.",
+        "Elias lavora con il polso realmente guarito; ricordo di insegnamento di Ruy sul peso utile al gesto altrui. NessunaSourceIII."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/221_il-pezzo-oltre-la-soglia.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/221_il-pezzo-oltre-la-soglia.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/221_the-piece-beyond-the-threshold.md",
+      "url": "novel-volume-02-capitolo-221.html",
+      "en_url": "novel-volume-02-chapter-221-en.html",
+      "id": "NOVEL-V02-C221",
+      "design_ability_ids": [
+        "EFF-09-II-M04"
+      ]
+    },
+    {
+      "n": 222,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "La risposta del modello",
+      "date": "812-08-04",
+      "pov": "CAST-002",
+      "place": "Deren, magazzino e margine protetto ovest",
+      "scene": "Elren esercita una formula di disarticolazione sul nodo interpretato e ricompone la propria difesa durante l’esercizio. La sua magia è attacco e protezione autonomi, non una spiegazione scientifica senza effetto. Alexander non si appropria del risultato dell’alleato.",
+      "turn": "La presa operativa di Hadrik viene battuta da azioni coordinate e comprensibili.",
+      "reader_question": "Chi terrà il prigioniero quando il combattimento è finito?",
+      "causal_predecessor": 221,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-243",
+        "CAST-027",
+        "CAST-001",
+        "CAST-486"
+      ],
+      "cited_is_not_present": true,
+      "title": "La risposta del modello",
+      "en_title": "The Model's Answer",
+      "time": "stessa operazione, immediatamente prima223",
+      "summary": "Elren conserva la relazione interpretata attraverso variazioni d'uscita, aggredisce il nodo con formula propria e ricompone il proprio mantello senza abbandonare il passaggio. Alexander ne sostiene il fronte e impedisce a Hadrik di raggiungere banco e persone. L'operazione di Hadrik sulle scorte crolla; il suo frammento trasformato respinto lo ferisce al fianco. Vivo e ancoraIV, resta sotto presa attiva di Elren con Alexander presente, pronto alla cura223.",
+      "new_facts": [
+        "Formula offensiva e difesa di Elren hanno esiti reali e autonomi; nodo raggiunto esposto dalla risposta osservata, non vulnerabilità imposta dal nome.",
+        "Elren ricompone il proprio esercizio sotto carico, mantenendo componenti compatibili e scarico su zona vuota.",
+        "Presa operativa battuta, Effige e difesa incorporata di Hadrik conservate. Ferita aperta al fianco da frammentoIV trasformato, sangue e respiro corto; vivo in piedi, cura imminente nel223.",
+        "Traversa d'acciaio esaminata nel219 resta libera per l'ancoraggio di custodia che223 deve ancora attuare.",
+        "Tutti i civili fuori, Eline viva sotto sorveglianza nel cortile; ponte distinto dalle cariche. Due casse in fondo non collegate a quell'avvio, non per questo dichiarate innocue.",
+        "Fine222: Elren mantiene esercizio, Alexander davanti al ferito, Elias cede il passaggio e sente richiesta della mano aperta. Nessuna consegna di custodia anticipata."
+      ],
+      "knowledge": "POV Elias distingue effetti osservati e parole di Elren; una formula udita non gli insegna Oracle. ModelAnchorage conserva la presa sulla relazione effettiva attraverso variazioni superficiali, senza identificare ogni centro remoto. Responsabile e guardie ricevono indicazioni concrete per superfici/accessi, senza diventare custodiIV.",
+      "resources": "Elren OracleIV: ModelAnchorage, DisarticulationFormula, VectorMantle, ArcaneRecomposition; nessuna annullamento dell'Effige di Hadrik. Alexander cinqueEffigiIV mantiene fronte e contatto, non prende per sé il risultato dell'alleato; Heart sulla ferita di Hadrik avviene nel223. Comando fisicamente separato e cariche da trattare, dispositivo per Eline ancora sostenuto. Nessun nuovo rango, pagamento o trasporto remoto.",
+      "counts": {
+        "IT": {
+          "words": 1993,
+          "paragraphs": 20,
+          "sha256": "67dc1734629fe1c108549985e4c166d644b7a07186b9fc2095aea1cb8af5fcc1"
+        },
+        "EN": {
+          "words": 1819,
+          "paragraphs": 20,
+          "sha256": "0c7407a48e44dd4b192c8d80cf0037853dc192e35b7c499a6d45a61deb41575e"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-243",
+        "CAST-027",
+        "CAST-001",
+        "CAST-486"
+      ],
+      "new": [
+        "Formula offensiva e difesa di Elren hanno esiti reali e autonomi; nodo raggiunto esposto dalla risposta osservata, non vulnerabilità imposta dal nome.",
+        "Elren ricompone il proprio esercizio sotto carico, mantenendo componenti compatibili e scarico su zona vuota.",
+        "Presa operativa battuta, Effige e difesa incorporata di Hadrik conservate. Ferita aperta al fianco da frammentoIV trasformato, sangue e respiro corto; vivo in piedi, cura imminente nel223.",
+        "Traversa d'acciaio esaminata nel219 resta libera per l'ancoraggio di custodia che223 deve ancora attuare.",
+        "Tutti i civili fuori, Eline viva sotto sorveglianza nel cortile; ponte distinto dalle cariche. Due casse in fondo non collegate a quell'avvio, non per questo dichiarate innocue.",
+        "Fine222: Elren mantiene esercizio, Alexander davanti al ferito, Elias cede il passaggio e sente richiesta della mano aperta. Nessuna consegna di custodia anticipata."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/222_la-risposta-del-modello.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/222_la-risposta-del-modello.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/222_the-model-s-answer.md",
+      "url": "novel-volume-02-capitolo-222.html",
+      "en_url": "novel-volume-02-chapter-222-en.html",
+      "id": "NOVEL-V02-C222",
+      "design_ability_ids": [
+        "EFF-16-III-M02",
+        "EFF-16-IV-M04"
+      ]
+    },
+    {
+      "n": 223,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Restare alla porta",
+      "date": "812-08-04",
+      "pov": "CAST-001",
+      "place": "Deren, magazzino di servizio e custodia",
+      "scene": "Hadrik viene catturato vivo. Elren IV prepara un mezzo di contenimento di funzione modellizzata e guardie con compiti reali; Alexander rimane durante la prova della presa e del turno. Non bastano manette ordinarie. Elren assume la responsabilità di rango e resta a Deren.",
+      "turn": "La cattura ha una custodia effettiva, distinta dal soccorso e dall’accusa.",
+      "reader_question": "Quale lavoro Elren dovrà lasciare ad altri?",
+      "causal_predecessor": 222,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-027",
+        "CAST-486"
+      ],
+      "cited_is_not_present": true,
+      "title": "Restare alla porta",
+      "en_title": "Staying at the Door",
+      "time": "pomeriggio",
+      "summary": "Alexander resta fino alla verifica del contenimento di Elren; il primo cambio delle guardie e il ritiro graduale del fronte provano la consegna. Hadrik resta vivo e IV.",
+      "new_facts": [
+        "Elren resta responsabile di rango a Deren",
+        "Supporti Cradle materiali creati per il contenimento; funzione di Elren investita e contendibile",
+        "Heart restaura la lesione di Hadrik, non la sua innocuità"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-001",
+          "CAST-027",
+          "CAST-486"
+        ],
+        "citate": [
+          "CAST-028"
+        ],
+        "access": "Elren interpreta il referente esaminato; le guardie osservano segni e accessi, non ricevono la presa soprannaturale"
+      },
+      "resources": {
+        "money_changes": [],
+        "powers": [
+          "HeartIV",
+          "CradleIV",
+          "OracleIII Formal Tool",
+          "OracleIV Model Anchorage e Arcane Recomposition"
+        ],
+        "custody": "Elren con supporti e guardie; Alexander si ritira solo dopo prova"
+      },
+      "counts": {
+        "IT": {
+          "words": 1857,
+          "paragraphs": 19,
+          "sha256": "17c7f6e7aca0c30ac07fa161e8055d8b9c71e209e9a15bb4c340476d80bfab2a"
+        },
+        "EN": {
+          "words": 1893,
+          "paragraphs": 19,
+          "sha256": "b4f85dc49e1fd83f35262a1e06e2944b011c37dd609770b3537a9cddbf3f51bb"
+        }
+      },
+      "cast": [
+        "CAST-001",
+        "CAST-027",
+        "CAST-486"
+      ],
+      "new": [
+        "Elren resta responsabile di rango a Deren",
+        "Supporti Cradle materiali creati per il contenimento; funzione di Elren investita e contendibile",
+        "Heart restaura la lesione di Hadrik, non la sua innocuità"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/223_restare-alla-porta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/223_restare-alla-porta.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/223_staying-at-the-door.md",
+      "url": "novel-volume-02-capitolo-223.html",
+      "en_url": "novel-volume-02-chapter-223-en.html",
+      "id": "NOVEL-V02-C223",
+      "design_ability_ids": [
+        "EFF-16-III-M01",
+        "EFF-16-IV-M02"
+      ]
+    },
+    {
+      "n": 224,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il lavoro dopo il calore",
+      "date": "812-08-05",
+      "pov": "CAST-028",
+      "place": "Deren, circuito civile",
+      "scene": "Dama coordina l’uso dei pezzi sani e il controllo del circuito riparato. Chi aveva fermato il turno vede tornare il lavoro; chi non vuole rientrare può discutere il proprio accordo. Il lettore vede un beneficio del successo.",
+      "turn": "L’impianto civile è sicuro nelle condizioni provate e non viene sabotato di nuovo per prolungare l’arco.",
+      "reader_question": "Dama accetterà che il suo nome resti in seconda posizione?",
+      "causal_predecessor": 223,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-028"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il lavoro dopo il calore",
+      "en_title": "The Work After the Heat",
+      "time": "mattina–tardo pomeriggio",
+      "summary": "Dama dirige la ripresa del tratto provato, affronta rifiuti e pressioni di calendario e reclama attribuzione nel testo per il Collegium.",
+      "new_facts": [
+        "Riparte il solo settore verificato",
+        "Un lavoratore sceglie di lasciare; ore effettive riconosciute",
+        "Dama propone attribuzione distinta per verifica metrologica, interpretazione e squadra"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-028"
+        ],
+        "citate": [
+          "CAST-027",
+          "CAST-486"
+        ],
+        "access": "Dama riceve messaggio fisico dalla custodia e risponde; nessuna presenza simultanea di Elren"
+      },
+      "resources": {
+        "money_changes": [],
+        "publication": "bozza corretta da Dama, approvazione ancora richiesta",
+        "work": "turno ridotto; settore non verificato resta escluso"
+      },
+      "counts": {
+        "IT": {
+          "words": 1959,
+          "paragraphs": 20,
+          "sha256": "8db1315f170db51a2e00cd66a6629677898c7687720744bfeacb01d80cd8fd16"
+        },
+        "EN": {
+          "words": 2054,
+          "paragraphs": 20,
+          "sha256": "9738ecc7b01ac9527fd3317b294f79fe46be09fb1a7f724630eda245999f9df5"
+        }
+      },
+      "cast": [
+        "CAST-028"
+      ],
+      "new": [
+        "Riparte il solo settore verificato",
+        "Un lavoratore sceglie di lasciare; ore effettive riconosciute",
+        "Dama propone attribuzione distinta per verifica metrologica, interpretazione e squadra"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/224_il-lavoro-dopo-il-calore.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/224_il-lavoro-dopo-il-calore.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/224_the-work-after-the-heat.md",
+      "url": "novel-volume-02-capitolo-224.html",
+      "en_url": "novel-volume-02-chapter-224-en.html",
+      "id": "NOVEL-V02-C224",
+      "design_ability_ids": []
+    },
+    {
+      "n": 225,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Una dichiarazione propria",
+      "date": "812-08-05",
+      "pov": "CAST-243",
+      "place": "Deren, consulenza, deposito e laboratorio",
+      "scene": "Helia distingue ciò che ha preparato, ciò che sapeva e ciò che ha fatto dopo. Una contestazione reale non viene cancellata da Alexander. Ottiene assistenza indipendente e sceglie cosa rendere pubblico su di sé.",
+      "turn": "Aiutare il gruppo non la trasforma in proprietà del gruppo né in innocente retroattiva.",
+      "reader_question": "Desidera ancora uno scambio dopo averne visto il rischio?",
+      "causal_predecessor": 224,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-243",
+        "CAST-032"
+      ],
+      "cited_is_not_present": true,
+      "title": "Una dichiarazione propria",
+      "en_title": "A Statement of Her Own",
+      "time": "pomeriggio–sera",
+      "summary": "Helia rilegge e deposita dichiarazione con assistenza indipendente; distingue conoscenza, preparazione e azioni, poi incontra una richiesta di danno e torna a lavorare con Livia.",
+      "new_facts": [
+        "Consulente anonima indipendente, nessuna amnistia",
+        "Helia libera, recapito per notifiche e integrazioni",
+        "Richiesta civile supportata da futuro riscontro tecnico, nessun rimborso già concesso"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-243",
+          "CAST-032"
+        ],
+        "citate": [
+          "CAST-486",
+          "CAST-001"
+        ],
+        "access": "Livia apprende da Helia il deposito e il recapito; non riceve automaticamente intera dichiarazione",
+        "haloV": "ignoto a Helia, non ancora avvenuto"
+      },
+      "resources": {
+        "money_changes": [],
+        "legal": "dichiarazione depositata; responsabilità e richieste aperte",
+        "exchange": "nessuna adesione o alias assegnati"
+      },
+      "counts": {
+        "IT": {
+          "words": 1943,
+          "paragraphs": 20,
+          "sha256": "dc7503c890ca2073a5a729de1c5fab0c8d7e6095dd832425374e7c3e696bfafd"
+        },
+        "EN": {
+          "words": 2058,
+          "paragraphs": 20,
+          "sha256": "67993c9773117a9f4f48b2c2a724d7be63d40b48a07a9010650be16f356d64e8"
+        }
+      },
+      "cast": [
+        "CAST-243",
+        "CAST-032"
+      ],
+      "new": [
+        "Consulente anonima indipendente, nessuna amnistia",
+        "Helia libera, recapito per notifiche e integrazioni",
+        "Richiesta civile supportata da futuro riscontro tecnico, nessun rimborso già concesso"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/225_una-dichiarazione-propria.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/225_una-dichiarazione-propria.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/225_a-statement-of-her-own.md",
+      "url": "novel-volume-02-capitolo-225.html",
+      "en_url": "novel-volume-02-chapter-225-en.html",
+      "id": "NOVEL-V02-C225",
+      "design_ability_ids": []
+    },
+    {
+      "n": 226,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "La misura consegnata",
+      "date": "812-08-06",
+      "pov": "CAST-002",
+      "place": "Deren",
+      "scene": "Una persona del servizio esegue il percorso e usa il pezzo senza Elias al fianco. Il metodo indipendente funziona; lui corregge un limite che la prova mostra anziché salvarsi con un effetto più vistoso. Dama decide di includere il suo nome.",
+      "turn": "Il giovane lascia una competenza trasferibile e riconosciuta.",
+      "reader_question": "Che cosa desidera imparare dopo ciò che sa già fare?",
+      "causal_predecessor": 225,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-028"
+      ],
+      "cited_is_not_present": true,
+      "title": "La misura consegnata",
+      "en_title": "Handing Over the Measurement",
+      "time": "mattina–pomeriggio",
+      "summary": "Una persona del servizio esegue da sola percorso e riscontro, trovando un secondo appoggio stabile non distinto dalle istruzioni. Elias corregge consegna e limite da vibrazioni; Dama attribuisce i contributi.",
+      "new_facts": [
+        "Metodo ripetuto senza Elias accanto",
+        "Nessuna promozione o pagamento in questo capitolo",
+        "Elias conserva discordanza per futura conversazione con Ruy",
+        "Sagoma ordinaria ad anello della sede: calibro con asta di profondità misura quota del labbro resinato sotto la faccia piana",
+        "Orientamento rovesciato cambia altezza di appoggio: stabilità non basta a definire il riferimento",
+        "Base tecnica da specifica A/root su205/207, nessun Medium"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-002",
+          "CAST-028"
+        ],
+        "citate": [
+          "CAST-031"
+        ],
+        "limits": "Nessuna identitàEdran rivelata; nessun recuperoV ancora"
+      },
+      "resources": {
+        "money_changes": [],
+        "rank_changes": []
+      },
+      "counts": {
+        "IT": {
+          "words": 1916,
+          "paragraphs": 19,
+          "sha256": "ddcd04fd049bd53f6ba6358ffe3e1bfe01aa18b54b1a20985594e544cd57edf1"
+        },
+        "EN": {
+          "words": 2013,
+          "paragraphs": 19,
+          "sha256": "bba02ab1b853b14fb3461191b1f39f826d02a972862792bf57439b3eee2ef7a1"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-028"
+      ],
+      "new": [
+        "Metodo ripetuto senza Elias accanto",
+        "Nessuna promozione o pagamento in questo capitolo",
+        "Elias conserva discordanza per futura conversazione con Ruy",
+        "Sagoma ordinaria ad anello della sede: calibro con asta di profondità misura quota del labbro resinato sotto la faccia piana",
+        "Orientamento rovesciato cambia altezza di appoggio: stabilità non basta a definire il riferimento",
+        "Base tecnica da specifica A/root su205/207, nessun Medium"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/226_la-misura-consegnata.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/226_la-misura-consegnata.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/226_handing-over-the-measurement.md",
+      "url": "novel-volume-02-capitolo-226.html",
+      "en_url": "novel-volume-02-chapter-226-en.html",
+      "id": "NOVEL-V02-C226",
+      "design_ability_ids": []
+    },
+    {
+      "n": 227,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Una forma che resta",
+      "date": "812-08-06",
+      "pov": "CAST-001",
+      "place": "The Origin e alloggioDeren",
+      "scene": "La trasformazione viene preparata sul rapporto radiante e sul centro, con una schermatura di prova e residui separabili predisposti. Una sola persona opera e rientra; il corpo non resta anche nel letto come guardia di se stesso.",
+      "turn": "Il lavoro può passare dalla diagnosi alla costituzione angelica, senza missione per un ingrediente assente.",
+      "reader_question": "Che cosa distingue la propria presenza da un effetto mantenuto?",
+      "causal_predecessor": 226,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "Una forma che resta",
+      "en_title": "A Form That Remains",
+      "time": "sera",
+      "summary": "Alexander allestisce nella camera fisica della propria Origin le verifiche del centro radiante e dei quattro nuovi esercizi. Ritorna due volte sul punto registrato; la trasformazione non avviene ancora.",
+      "new_facts": [
+        "Un solo corpo attraversa soglia locale",
+        "Via ottica breve, schermo investito, contatti materiale/spirituale e residuo inerte predisposti",
+        "Tutte e cinque Effigi ancoraIV"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-001"
+        ],
+        "citate": [
+          "CAST-027"
+        ],
+        "limits": "Nessuna identitàEdran rivelata; nessun recuperoV ancora"
+      },
+      "resources": {
+        "money_changes": [],
+        "rank_changes": []
+      },
+      "counts": {
+        "IT": {
+          "words": 1861,
+          "paragraphs": 19,
+          "sha256": "1c5c43e9188ed8682201d39ef9dd5f072f242543116e27102c41069aa50c8d7a"
+        },
+        "EN": {
+          "words": 1911,
+          "paragraphs": 19,
+          "sha256": "f0d6220ff8bf586610323adf8e09141b7bcf02a4a467b37c838cbacaa4844caa"
+        }
+      },
+      "cast": [
+        "CAST-001"
+      ],
+      "new": [
+        "Un solo corpo attraversa soglia locale",
+        "Via ottica breve, schermo investito, contatti materiale/spirituale e residuo inerte predisposti",
+        "Tutte e cinque Effigi ancoraIV"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/227_una-forma-che-resta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/227_una-forma-che-resta.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/227_a-form-that-remains.md",
+      "url": "novel-volume-02-capitolo-227.html",
+      "en_url": "novel-volume-02-chapter-227-en.html",
+      "id": "NOVEL-V02-C227",
+      "design_ability_ids": []
+    },
+    {
+      "n": 228,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "L’ordine dei nomi",
+      "date": "812-08-07",
+      "pov": "CAST-032",
+      "place": "Deren",
+      "scene": "La pubblicazione circoscritta nomina Dama ed Elren secondo i contributi e rende consultabile il campo della prova. Livia non vince impadronendosi del lavoro altrui. Una scena personale successiva chiude la tensione senza ripetere un’altra udienza.",
+      "turn": "Il riconoscimento cambia realmente il rapporto di collaborazione.",
+      "reader_question": "Quale collaborazione vuole Livia per sé?",
+      "causal_predecessor": 227,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-028",
+        "CAST-027"
+      ],
+      "cited_is_not_present": true,
+      "title": "L’ordine dei nomi",
+      "en_title": "The Order of Names",
+      "time": "mattina–pomeriggio",
+      "summary": "Relazione diffusa con attribuzioni reali dopo precisazione di Elren nella custodia. Dama propone settimane regolari di collaborazione, Livia rifiuta la forma pur desiderando il lavoro; discutono richieste circoscritte e resta una contrarietà personale.",
+      "new_facts": [
+        "Dama ed Elren attribuiti secondo contributi",
+        "Elren resta responsabile nella custodia",
+        "Livia rifiuta presenza mensile regolare; nessun nuovo contratto, pagamento o disponibilità permanente",
+        "Possibile futura richiesta circoscritta da esaminare, non ancora accettata"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-032",
+          "CAST-028",
+          "CAST-027"
+        ],
+        "citate": [],
+        "limits": "Nessuna identitàEdran rivelata; nessun recuperoV ancora"
+      },
+      "resources": {
+        "money_changes": [],
+        "rank_changes": []
+      },
+      "counts": {
+        "IT": {
+          "words": 1911,
+          "paragraphs": 20,
+          "sha256": "cda89038bcc551df23b4089a5b7eda2e074d9df62dffb15f00afc1a8bf057cd7"
+        },
+        "EN": {
+          "words": 1891,
+          "paragraphs": 20,
+          "sha256": "c59d764485c940d35ab98aedaebecd5e9e95a8173664320354c1ead9755e7de4"
+        }
+      },
+      "cast": [
+        "CAST-032",
+        "CAST-028",
+        "CAST-027"
+      ],
+      "new": [
+        "Dama ed Elren attribuiti secondo contributi",
+        "Elren resta responsabile nella custodia",
+        "Livia rifiuta presenza mensile regolare; nessun nuovo contratto, pagamento o disponibilità permanente",
+        "Possibile futura richiesta circoscritta da esaminare, non ancora accettata"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/228_lordine-dei-nomi.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/228_lordine-dei-nomi.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/228_the-order-of-names.md",
+      "url": "novel-volume-02-capitolo-228.html",
+      "en_url": "novel-volume-02-chapter-228-en.html",
+      "id": "NOVEL-V02-C228",
+      "design_ability_ids": []
+    },
+    {
+      "n": 229,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il seguito è finito",
+      "date": "812-08-07",
+      "pov": "CAST-002",
+      "place": "Deren",
+      "scene": "Il seguito concordato viene ricevuto e le tre corone pagate: Elias ha venti. Non acquista una Source III sul posto e non firma una consulenza perpetua. Sceglie il ritorno e scrive a Ruy prima di promettere un nuovo lavoro.",
+      "turn": "L’incarico di Deren è chiuso, non soltanto sospeso fino alla prossima crisi.",
+      "reader_question": "Può pensare alla crescita senza usarla come ricompensa?",
+      "causal_predecessor": 228,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-028",
+        "CAST-032"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il seguito è finito",
+      "en_title": "The Follow-up Is Finished",
+      "time": "pomeriggio–sera",
+      "summary": "Ultima verifica e pagamento delle tre corone; Elias conserva il margine per scegliere la formazione, scrive a famiglia e Ruy e ritrova un tempo libero dal lavoro.",
+      "new_facts": [
+        "Saldo trecorone,17→20",
+        "Lettere inviate fisicamente a famiglia e Ruy",
+        "Nessuna SourceIII comprata o formazione concordata"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-002",
+          "CAST-028",
+          "CAST-032"
+        ],
+        "identity": "IdentitàEdran non rivelata; nessun sapere moderno automatico",
+        "citate": [
+          "CAST-031",
+          "CAST-001",
+          "CAST-243"
+        ],
+        "channels": "Elias riceve da Livia il racconto del rifiuto della collaborazione regolare; lettere tecniche pubblicabili a Ruy, nessuna risposta già arrivata"
+      },
+      "resources": {
+        "money_changes": [
+          {
+            "person": "CAST-002",
+            "reason": "saldo seguito209",
+            "amount": 3,
+            "before": 17,
+            "after": 20
+          }
+        ],
+        "rank_changes": [],
+        "hinge": "nessunuso",
+        "alex_finances": "immutate"
+      },
+      "counts": {
+        "IT": {
+          "words": 1839,
+          "paragraphs": 18,
+          "sha256": "b7d96111ae315a0a697bef84fff6306df50f603985ee4654af317e727da2394b"
+        },
+        "EN": {
+          "words": 1847,
+          "paragraphs": 18,
+          "sha256": "7053a7e8190109539bc7cd97a31c4231f1cf0e248db5c1380006c2e0707fe1bb"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-028",
+        "CAST-032"
+      ],
+      "new": [
+        "Saldo trecorone,17→20",
+        "Lettere inviate fisicamente a famiglia e Ruy",
+        "Nessuna SourceIII comprata o formazione concordata"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/229_il-seguito-e-finito.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/229_il-seguito-e-finito.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/229_the-follow-up-is-finished.md",
+      "url": "novel-volume-02-capitolo-229.html",
+      "en_url": "novel-volume-02-chapter-229-en.html",
+      "id": "NOVEL-V02-C229",
+      "design_ability_ids": []
+    },
+    {
+      "n": 230,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il pellegrino radiante",
+      "date": "812-08-08",
+      "pov": "CAST-001",
+      "place": "The Origin fisica e alloggioDeren",
+      "scene": "Alexander ristabilisce Halo V: centro angelico proprio, continuità radiante, distacco dal sostegno biologico ordinario e rientro coerente. Prova le quattro nuove funzioni su allestimenti realmente predisposti, con cessazione e ripetizione autonome. Nessun’altra Effige sale con Halo.",
+      "turn": "È Radiant Pilgrim, una sola persona. Le funzioni I–IV crescono; le altre quattro restano IV.",
+      "reader_question": "Che cosa sceglierà di mostrare di questa nuova condizione?",
+      "causal_predecessor": 229,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il pellegrino radiante",
+      "en_title": "The Radiant Pilgrim",
+      "time": "mattina",
+      "summary": "RecuperoHaloV: centro radiante autonomo con deliberazione senza sostegno organico, quattro funzioni provate separatamente e ripetute dopo interruzione, ritorno al punto esterno registrato.",
+      "new_facts": [
+        "HaloV RadiantPilgrim incorporato",
+        "RadiantTransit personale pochi metri; percorso ottico, avvio e ricostituzione deliberati",
+        "UnveilingAperture parziale mantenendo il velo",
+        "DualInterface della stessa presenza materiale/spirituale, separate nel termine",
+        "PurifiedQuarantine propria per residuo inerte separato; conclusione a contattoRuinIV",
+        "Altre quattroEffigiIV"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-001"
+        ],
+        "identity": "IdentitàEdran non rivelata; nessun sapere moderno automatico",
+        "citate": [],
+        "channels": "Tentativo privato nella propriaOrigin; nessun osservatore esterno informato da questo capitolo"
+      },
+      "resources": {
+        "money_changes": [],
+        "rank_changes": [
+          {
+            "person": "CAST-001",
+            "effigy": "Halo",
+            "before": 4,
+            "after": 5,
+            "other_effigies": 4
+          }
+        ],
+        "hinge": "nessunuso",
+        "alex_finances": "immutate"
+      },
+      "counts": {
+        "IT": {
+          "words": 1876,
+          "paragraphs": 19,
+          "sha256": "d8fdac4cacf8e38fd9e359cefa6e13e8665aa2fe9c0b1a70af3f0d9aa3e9043c"
+        },
+        "EN": {
+          "words": 1861,
+          "paragraphs": 19,
+          "sha256": "e5f11426f7eec57c05d1a8d41bda6de415415916012f804acbc12b5e00422c36"
+        }
+      },
+      "cast": [
+        "CAST-001"
+      ],
+      "new": [
+        "HaloV RadiantPilgrim incorporato",
+        "RadiantTransit personale pochi metri; percorso ottico, avvio e ricostituzione deliberati",
+        "UnveilingAperture parziale mantenendo il velo",
+        "DualInterface della stessa presenza materiale/spirituale, separate nel termine",
+        "PurifiedQuarantine propria per residuo inerte separato; conclusione a contattoRuinIV",
+        "Altre quattroEffigiIV"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/230_il-pellegrino-radiante.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/230_il-pellegrino-radiante.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/230_the-radiant-pilgrim.md",
+      "url": "novel-volume-02-capitolo-230.html",
+      "en_url": "novel-volume-02-chapter-230-en.html",
+      "id": "NOVEL-V02-C230",
+      "design_ability_ids": [
+        "EFF-04-V-M01",
+        "EFF-04-V-M02",
+        "EFF-04-V-M03",
+        "EFF-04-V-M04"
+      ]
+    },
+    {
+      "n": 231,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Arrivare nella luce",
+      "date": "812-08-08",
+      "pov": "CAST-001",
+      "place": "Deren",
+      "scene": "Il primo transito personale di luce mostra partenza, tragitto e ricostituzione, senza lasciare un duplicato. Gli osservatori possono apprendere una capacità, non il nome di Edran. La geometria ottica del 144 resta il limite, non una distanza ferroviaria ignorata per tutti.",
+      "turn": "La mobilità personale cambia concretamente, mentre gli altri devono ancora viaggiare.",
+      "reader_question": "Come si vive accanto a qualcuno che può arrivare prima?",
+      "causal_predecessor": 230,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032"
+      ],
+      "cited_is_not_present": true,
+      "title": "Arrivare nella luce",
+      "en_title": "Arriving in Light",
+      "time": "pomeriggio",
+      "summary": "Primi transiti esterni, via ottica autorizzata e raggiunta di poco oltre200m. Elias e Livia osservano a turno e apprendono dichiarazioneHaloV; Alexander promette ritorno insieme.",
+      "new_facts": [
+        "Percorso corretto per tetto e imposta, due transiti dopo pausa",
+        "Elias e Livia informati HaloV; Helia assente",
+        "Nessun carico o passeggero convertito con lui; viaggio finale resta comune"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-001",
+          "CAST-002",
+          "CAST-032"
+        ],
+        "identity": "IdentitàEdran non rivelata; nessun sapere moderno automatico",
+        "citate": [],
+        "channels": "Elias/Livia ricevono dichiarazione diretta; addettoanonimo può ascoltare fattoattuale; Helia nonpresente",
+        "halo_limit": "RiferimentoV5kmurbaniDemanding, provaesterna~200m; nonVI5000km e nonpensiero/pugniluminali",
+        "public_rank": "Halo V dichiarato anche in presenza dell’addetto anonimo, che può riferirlo; non riservato ai soli Elias/Livia"
+      },
+      "resources": {
+        "money_changes": [],
+        "rank_changes": [],
+        "hinge": "nessunuso",
+        "alex_finances": "immutate"
+      },
+      "counts": {
+        "IT": {
+          "words": 1835,
+          "paragraphs": 19,
+          "sha256": "8aa63d838b0282f4fa684c246fa971e082d40c3d360818bbe50a5a97b57445e9"
+        },
+        "EN": {
+          "words": 1807,
+          "paragraphs": 19,
+          "sha256": "d903766f10f68884c64c7c0bce779bcfab994009ac41a0ee9d7bfe96a6a41c17"
+        }
+      },
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032"
+      ],
+      "new": [
+        "Percorso corretto per tetto e imposta, due transiti dopo pausa",
+        "Elias e Livia informati HaloV; Helia assente",
+        "Nessun carico o passeggero convertito con lui; viaggio finale resta comune"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/231_arrivare-nella-luce.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/231_arrivare-nella-luce.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/231_arriving-in-light.md",
+      "url": "novel-volume-02-capitolo-231.html",
+      "en_url": "novel-volume-02-chapter-231-en.html",
+      "id": "NOVEL-V02-C231",
+      "design_ability_ids": [
+        "EFF-04-V-M01"
+      ]
+    },
+    {
+      "n": 232,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il tempo degli altri",
+      "date": "812-08-09",
+      "pov": "CAST-001",
+      "place": "Deren",
+      "scene": "Una questione di Celine e Aurelie richiede ascolto e risposta, non un ordine di Will. Il nuovo rango non permette di riscrivere ciò che esse vogliono. Alexander concorda un incontro e un recapito; non dichiara di essersi già recato in due città nella stessa scena.",
+      "turn": "Il recupero non cancella gli obblighi civili e la richiesta di un tempo proprio.",
+      "reader_question": "Quale presenza gli viene chiesta, oltre al miracolo?",
+      "causal_predecessor": 231,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il tempo degli altri",
+      "en_title": "Other People's Time",
+      "time": "mattina",
+      "summary": "Alexander legge posta fisica di Celine,Aurelie,Albin e risponde. Chiede pomeriggio a Celine e appuntamento adAurelie con conferma dei recapiti; ascolto e tempi personali restano da rispettare.",
+      "new_facts": [
+        "Nessuna data13/14 fissata: giorni e ore da concordare",
+        "Nessun nuovo accordo matrimoniale,paternale o patrimoniale",
+        "Inoltro ordinario verso recapitoLethorne per risposta futura",
+        "Fineprima del tavolo233"
+      ],
+      "knowledge": {
+        "presenti": [
+          "CAST-001"
+        ],
+        "identity": "IdentitàEdran non rivelata; nessun sapere moderno automatico",
+        "citate": [
+          "CAST-003",
+          "CAST-464",
+          "CAST-069",
+          "CAST-027",
+          "CAST-243",
+          "CAST-002",
+          "CAST-032"
+        ],
+        "channels": "Lettere ordinarie: persone citate non presenti aDeren; nessunainformazione istantanea alle destinatarie"
+      },
+      "resources": {
+        "money_changes": [],
+        "rank_changes": [],
+        "hinge": "nessunuso",
+        "alex_finances": "immutate"
+      },
+      "counts": {
+        "IT": {
+          "words": 1839,
+          "paragraphs": 19,
+          "sha256": "79f85dc19ff6bffe9b40237f55589e9e809d836f497177af28d1e9647c63a5be"
+        },
+        "EN": {
+          "words": 1804,
+          "paragraphs": 19,
+          "sha256": "3f5cf29484cb6ca2f96ca2ad780fed8263194fa171d810d72e08eb417137c3dc"
+        }
+      },
+      "cast": [
+        "CAST-001"
+      ],
+      "new": [
+        "Nessuna data13/14 fissata: giorni e ore da concordare",
+        "Nessun nuovo accordo matrimoniale,paternale o patrimoniale",
+        "Inoltro ordinario verso recapitoLethorne per risposta futura",
+        "Fineprima del tavolo233"
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/232_il-tempo-degli-altri.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/232_il-tempo-degli-altri.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/232_other-people-s-time.md",
+      "url": "novel-volume-02-capitolo-232.html",
+      "en_url": "novel-volume-02-chapter-232-en.html",
+      "id": "NOVEL-V02-C232",
+      "design_ability_ids": []
+    },
+    {
+      "n": 233,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "L’invito di Helia",
+      "date": "812-08-09",
+      "pov": "CAST-243",
+      "place": "Deren, alloggio, consulente e cortile",
+      "scene": "Helia ascolta che cosa offre lo scambio e che cosa non può promettere. Edith deve ancora esprimersi al rientro. Helia sceglie di andare a Lethorne per decidere in presenza: nessuna sedia occupata da un gesto di gratitudine.",
+      "turn": "La candidatura nasce da un rapporto e rimane distinta dalle procedure che la riguardano.",
+      "reader_question": "Che cosa vuole costruire sotto il proprio nome?",
+      "causal_predecessor": 232,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-243",
+        "CAST-002",
+        "CAST-032",
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il pezzo che voleva fare",
+      "en_title": "The Piece She Wanted to Make",
+      "time": "mattino–pomeriggio",
+      "summary": "Helia realizza un fermaglio proprio, mantiene il contatto della consulente e accetta di recarsi a Lethorne per valutare lo scambio, senza ingresso anticipato.",
+      "new_facts": [
+        "Fermaglio da bottone di ottone personale, trasformazione di materia nota, non Medium.",
+        "Consulente indipendente già introdotta225; nessuna detenzione o amnistia.",
+        "Recapito postale di appoggio di Livia condiviso volontariamente."
+      ],
+      "knowledge": "Helia conosce la proposta di incontrare la quarta partecipante. Non apprende Origin, First Testament o Edran.",
+      "resources": "Nessuna spesa personale di Elias. CrucibleIII invariato.",
+      "counts": {
+        "IT": {
+          "words": 1951,
+          "paragraphs": 27,
+          "sha256": "e36403d927cba8092575f1145fd268250f737322666a4464580507e3d04deae2"
+        },
+        "EN": {
+          "words": 2055,
+          "paragraphs": 27,
+          "sha256": "51ed6666d2706a860f59b035bfb9e190a48fe08029af2cf90fe1ff5983412dc4"
+        }
+      },
+      "cast": [
+        "CAST-243",
+        "CAST-002",
+        "CAST-032",
+        "CAST-001"
+      ],
+      "new": [
+        "Fermaglio da bottone di ottone personale, trasformazione di materia nota, non Medium.",
+        "Consulente indipendente già introdotta225; nessuna detenzione o amnistia.",
+        "Recapito postale di appoggio di Livia condiviso volontariamente."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/233_il-pezzo-che-voleva-fare.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/233_il-pezzo-che-voleva-fare.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/233_the-piece-she-wanted-to-make.md",
+      "url": "novel-volume-02-capitolo-233.html",
+      "en_url": "novel-volume-02-chapter-233-en.html",
+      "id": "NOVEL-V02-C233",
+      "design_ability_ids": []
+    },
+    {
+      "n": 234,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il servizio e la fede",
+      "date": "812-08-09",
+      "pov": "CAST-002",
+      "place": "Deren, pozzo pubblico e cortile",
+      "scene": "Irma mantiene accessibile il proprio servizio mentre persone di culti diversi lo usano. Una pratica Crescent ha limiti comprensibili e un effetto reale. La serata non annuncia una setta dietro ogni simbolo lunare.",
+      "turn": "Un legame con Irma viene conservato senza adesione o promozione obbligatoria.",
+      "reader_question": "A chi scriverà Elias quando non capirà quel tipo di magia?",
+      "causal_predecessor": 233,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-141"
+      ],
+      "cited_is_not_present": true,
+      "title": "La forza che desiderava",
+      "en_title": "The Strength She Wanted",
+      "time": "tardo pomeriggio",
+      "summary": "Irma libera una leva con Waxing Spark, parla del desiderio personale di crescere e prepara una richiesta di colloquio formativo.",
+      "new_facts": [
+        "Irma è Ossari secondoCORE366; la classificazione umana generica precedente non viene riutilizzata.",
+        "Lettera a scuola locale non nominata: solo richiesta, nessuna acquisizioneII.",
+        "Local FoldII sostenuto da Elias per due attraversamenti brevi in area controllata."
+      ],
+      "knowledge": "Elias osserva la tecnica del ciclo e apprende il desiderio di Irma dalle sue parole.",
+      "resources": "EliasAstrolabeII, IrmaCrescentI invariati. Nessun costo didattico o ingressoExchange.",
+      "counts": {
+        "IT": {
+          "words": 1904,
+          "paragraphs": 25,
+          "sha256": "2704f6fc487b4d6164ac006d8361de6d2a08d1d472642fe400d8739bbb768ab5"
+        },
+        "EN": {
+          "words": 2011,
+          "paragraphs": 25,
+          "sha256": "4f52d0fb2b25195f0bf1e9a10d8a64ce9fc4772e7e0361fd69f678f4ff5bef50"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-141"
+      ],
+      "new": [
+        "Irma è Ossari secondoCORE366; la classificazione umana generica precedente non viene riutilizzata.",
+        "Lettera a scuola locale non nominata: solo richiesta, nessuna acquisizioneII.",
+        "Local FoldII sostenuto da Elias per due attraversamenti brevi in area controllata."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/234_la-forza-che-desiderava.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/234_la-forza-che-desiderava.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/234_the-strength-she-wanted.md",
+      "url": "novel-volume-02-capitolo-234.html",
+      "en_url": "novel-volume-02-chapter-234-en.html",
+      "id": "NOVEL-V02-C234",
+      "design_ability_ids": []
+    },
+    {
+      "n": 235,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Un corpo diverso",
+      "date": "812-08-10",
+      "pov": "CAST-028",
+      "place": "Deren, laboratorio",
+      "scene": "Una richiesta di Namar riguarda l’uso clinico di un componente realmente collegato alla fornitura. Dama ne delimita il nesso: non sa di un ramo criminale mai osservato e non trasforma il controllo del campione in diagnosi di un paziente assente.",
+      "turn": "Si apre una domanda nuova, con mittente e oggetto reali, dopo la chiusura di Deren.",
+      "reader_question": "Chi deve essere ascoltato prima di accettare?",
+      "causal_predecessor": 234,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-028",
+        "CAST-002",
+        "CAST-032"
+      ],
+      "cited_is_not_present": true,
+      "title": "Un corpo diverso",
+      "en_title": "A Different Body",
+      "time": "mattino–mezzogiorno",
+      "summary": "Dama riceve la richiesta clinica e un campione spediti da Namar il22luglio e inoltrati daLethorne; distingue controllo del componente e compatibilità con un paziente assente.",
+      "new_facts": [
+        "Spedizione e consegna distano19giorni.",
+        "Iven ha sospeso l’impiego proposto e conserva un’assistenza diversa: nessun paziente lasciato in urgenza per attendere gli eroi.",
+        "Invito formativo per collega qualificata, Edith non impegnata.",
+        "Dama conclude una descrizione ripetibile, includendo la posizione del sostegno."
+      ],
+      "knowledge": "Dama,Elias,Livia leggono la richiesta; Edith riceve la pagina intera entro238. Nessuna conoscenza automatica del fronte futuroRedOrchard.",
+      "resources": "ElrenrimaneDeren per custodiaHadrikIV. Nessuna diagnosi a distanza o spesaElias.",
+      "counts": {
+        "IT": {
+          "words": 1865,
+          "paragraphs": 23,
+          "sha256": "5386592b4980272b7d7e9515a74dde7ea00e77879e0f8c88c6e7beeefe55cdf9"
+        },
+        "EN": {
+          "words": 1992,
+          "paragraphs": 23,
+          "sha256": "7ae38ad3afd392960163fd3dc48ac357dd23f955f7a00cdaeeff5b65db7669a7"
+        }
+      },
+      "cast": [
+        "CAST-028",
+        "CAST-002",
+        "CAST-032"
+      ],
+      "new": [
+        "Spedizione e consegna distano19giorni.",
+        "Iven ha sospeso l’impiego proposto e conserva un’assistenza diversa: nessun paziente lasciato in urgenza per attendere gli eroi.",
+        "Invito formativo per collega qualificata, Edith non impegnata.",
+        "Dama conclude una descrizione ripetibile, includendo la posizione del sostegno."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/235_un-corpo-diverso.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/235_un-corpo-diverso.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/235_a-different-body.md",
+      "url": "novel-volume-02-capitolo-235.html",
+      "en_url": "novel-volume-02-chapter-235-en.html",
+      "id": "NOVEL-V02-C235",
+      "design_ability_ids": []
+    },
+    {
+      "n": 236,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Le borse sullo stesso treno",
+      "date": "812-08-10",
+      "pov": "CAST-002",
+      "place": "trenoDeren–Lethorne, stazioni",
+      "scene": "Elias, Livia e Helia tornano in ferrovia, quasi undici ore di movimento più attese. Alexander li accompagna sul treno: Halo V ha riferimento urbano 5 km, Demanding, non una scorciatoia continentale e non trasporta gli altri. Elren rimane a Deren per la custodia.",
+      "turn": "Il ritorno ha tempo e persone effettivi; il gruppo non porta con sé il capo catturato.",
+      "reader_question": "Quali notizie troveranno a casa?",
+      "causal_predecessor": 235,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-243",
+        "CAST-001"
+      ],
+      "cited_is_not_present": true,
+      "title": "Le borse sullo stesso treno",
+      "en_title": "Bags on the Same Train",
+      "time": "viaggio diurno e arrivo serale",
+      "summary": "I quattro tornano sullo stesso treno. Il gioco di costruzioni di Helia produce un incontro e nuove abitudini quotidiane.",
+      "new_facts": [
+        "Quasi11ore di movimento oltre attese e soste.",
+        "Helia possiede un gioco ordinario di12listelli, uno blu senza intagli; nessun potere nell’oggetto.",
+        "Pernottamento diHelia concordato aLethorne, non ospitalitàautomatica diRuy."
+      ],
+      "knowledge": "Elias racconta aHelia l’ammissione scolastica diLise. Nessun nuovo segreto cosmico.",
+      "resources": "Elias20corone. AlexanderHaloV non è usato come trasporto continentale o collettivo. Elren/HadrikrestanoDeren.",
+      "counts": {
+        "IT": {
+          "words": 1809,
+          "paragraphs": 22,
+          "sha256": "2b9f27256cd686e88506b2278f74016d5a9967937b884ee32dd28660ce212837"
+        },
+        "EN": {
+          "words": 1836,
+          "paragraphs": 22,
+          "sha256": "c052104c63615aba729b0dd042aaa6430e8a2e3f03556ba699259997fe59ff91"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-243",
+        "CAST-001"
+      ],
+      "new": [
+        "Quasi11ore di movimento oltre attese e soste.",
+        "Helia possiede un gioco ordinario di12listelli, uno blu senza intagli; nessun potere nell’oggetto.",
+        "Pernottamento diHelia concordato aLethorne, non ospitalitàautomatica diRuy."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/236_le-borse-sullo-stesso-treno.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/236_le-borse-sullo-stesso-treno.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/236_bags-on-the-same-train.md",
+      "url": "novel-volume-02-capitolo-236.html",
+      "en_url": "novel-volume-02-chapter-236-en.html",
+      "id": "NOVEL-V02-C236",
+      "design_ability_ids": []
+    },
+    {
+      "n": 237,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il banco del maestro",
+      "date": "812-08-11",
+      "pov": "CAST-002",
+      "place": "Lethorne, casaVeyne e laboratorioRuy",
+      "scene": "Elias racconta a Ruy il lavoro e una scelta che avrebbe fatto diversamente. Ruy II può riconoscere i limiti del proprio insegnamento senza perdere valore. La possibilità di formazione III viene cercata in una controparte moderna, non in un morto antico.",
+      "turn": "Ruy rimane un rapporto vivo; la formazione successiva diventa un progetto assunto.",
+      "reader_question": "Che cosa è disposto a investire per imparare?",
+      "causal_predecessor": 236,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-124",
+        "CAST-126",
+        "CAST-031"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il banco del maestro",
+      "en_title": "The Teacher’s Bench",
+      "time": "mattino",
+      "summary": "Elias ritrova i progetti diLise e lavora conRuy; riceve il recapito diVeraTelmont per una futura richiesta di formazioneIII.",
+      "new_facts": [
+        "Ruyha chiesto soltanto seVera riceve richieste di preparazione; nessun corso o pagamento concluso.",
+        "VeraTelmont è modernaAstrolabeIII diLethorne, NOV-396-01 delpiano. Non è presente in scena.",
+        "Eliasvuole inviare domanda propria senza sostituire il rapporto con il maestro."
+      ],
+      "knowledge": "Eliasconosce nome, recapito e qualifica didattica diVera tramiteRuy. Adrien apprende esito delmontaggio e correzione delleistruzioni dalfiglio.",
+      "resources": "EliasII, RuyII invariati;20coroneEliasinvariate. FonteIII nonacquisita;6corone future nonspese.",
+      "counts": {
+        "IT": {
+          "words": 1842,
+          "paragraphs": 22,
+          "sha256": "63b201a430c5b490660a781be107f0ec92bc1cb4909a0c12ada05ad04a2698e4"
+        },
+        "EN": {
+          "words": 1942,
+          "paragraphs": 22,
+          "sha256": "8447964da3924d54901875b849c62ce41b6f23dc9ddf2186df8310ba0264d5af"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-124",
+        "CAST-126",
+        "CAST-031"
+      ],
+      "new": [
+        "Ruyha chiesto soltanto seVera riceve richieste di preparazione; nessun corso o pagamento concluso.",
+        "VeraTelmont è modernaAstrolabeIII diLethorne, NOV-396-01 delpiano. Non è presente in scena.",
+        "Eliasvuole inviare domanda propria senza sostituire il rapporto con il maestro."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/237_il-banco-del-maestro.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/237_il-banco-del-maestro.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/237_the-teachers-bench.md",
+      "url": "novel-volume-02-capitolo-237.html",
+      "en_url": "novel-volume-02-chapter-237-en.html",
+      "id": "NOVEL-V02-C237",
+      "design_ability_ids": []
+    },
+    {
+      "n": 238,
+      "status": "INTEGRALE_IT_EN_397",
+      "title_provisional": "Il quinto posto scelto",
+      "date": "812-08-11",
+      "pov": "CAST-032",
+      "place": "Lethorne, RoomSix",
+      "scene": "I quattro e Helia sono fisicamente presenti. Edith può porre condizioni e Helia può rifiutarle. L’ingresso viene deciso; Cinder è il suo alias, non un ordine cosmico. Si fissa una visita a Namar solo dopo coperture e viaggio. Hinge rimane inutilizzata.",
+      "turn": "L’Exchange ha cinque membri effettivi nella futura stesura, con un risultato di volume precedente conservato.",
+      "reader_question": "Come cambierà lo scambio quando i suoi membri non saranno nella stessa città?",
+      "causal_predecessor": 237,
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "draft_written": true,
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-127",
+        "CAST-001",
+        "CAST-243"
+      ],
+      "cited_is_not_present": true,
+      "title": "Il quinto posto scelto",
+      "en_title": "The Chosen Fifth Place",
+      "time": "sera",
+      "summary": "Dopo un confronto reale conEdith e i quattro,Helia accetta l’Exchange comeCinder:cinquemembri. Vengono preparate domande e disponibilità, non promesse cliniche.",
+      "new_facts": [
+        "Assensoindividuale dei4 e accettazioneHelia.",
+        "Riservatezza nonimpedisce difermare/segnalare un’aggressione. Nessuna amnistia o vincolo magico.",
+        "Edithnon ha ancora accettato ilperiodo formativo.",
+        "Veraè nominata daElias, non universalmenteconosciuta."
+      ],
+      "knowledge": "Helia conosce pseudonimi e identità condivise nelcircolo; non scopreEdran/Origin/Testament. Liviaconosce ilprogetto formativo diElias.",
+      "resources": "Hinge1apertura, nonusata. Cinquemembri:Northbound,Footnote,Steadyhand,Hearth,Cinder. Nessun nuovo rango o trasferimento Seat.",
+      "counts": {
+        "IT": {
+          "words": 1896,
+          "paragraphs": 23,
+          "sha256": "46b19713cd9c71cb92449d43d395eea4a4d090a9523eb8e60f04634467dd9b92"
+        },
+        "EN": {
+          "words": 2005,
+          "paragraphs": 23,
+          "sha256": "cf2b265cd2782e9359eec6b81d4f54fb2d572498d3f978d2e4972ec47d272b9e"
+        }
+      },
+      "cast": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-127",
+        "CAST-001",
+        "CAST-243"
+      ],
+      "new": [
+        "Assensoindividuale dei4 e accettazioneHelia.",
+        "Riservatezza nonimpedisce difermare/segnalare un’aggressione. Nessuna amnistia o vincolo magico.",
+        "Edithnon ha ancora accettato ilperiodo formativo.",
+        "Veraè nominata daElias, non universalmenteconosciuta."
+      ],
+      "volume": 2,
+      "arc": 6,
+      "file": "EDIZIONE_020/IT/Volume_02/238_il-quinto-posto-scelto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_020/IT/Volume_02/238_il-quinto-posto-scelto.md",
+      "english_source": "NOVEL/EDIZIONE_020/EN/Volume_02/238_the-chosen-fifth-place.md",
+      "url": "novel-volume-02-capitolo-238.html",
+      "en_url": "novel-volume-02-chapter-238-en.html",
+      "id": "NOVEL-V02-C238",
+      "design_ability_ids": []
+    }
+  ],
+  "resources_end": {
+    "date": "812-08-11 sera, Lethorne, dopo Room Six",
+    "elias": "Astrolabe II. Venti corone: dodici iniziali, cinque per la prima commissione, tre per la seconda. Nessuna Fonte III o spesa di sei corone. Ha il recapito di Vera Telmont per chiedere una formazione, non il grado III.",
+    "alexander": "Halo V dal capitolo 230; Cradle, Ruin, Scroll e Heart IV. Una sola persona, Edran nel corpo di Alexander, nessun avatar. Origin e Testament propri; Seats Cradle/Ruin non trasferite. Finanze: 67.700 lordi, 7.500 impegnati, 60.200 liberi.",
+    "exchange": "Cinque membri dal capitolo 238: Northbound, Footnote, Steadyhand, Hearth e Cinder. Edith ordinaria, Helia Crucible III. Room Six fisica a Lethorne. Hinge: una apertura, non usata.",
+    "hadrik": "Catturato vivo nel capitolo 223, Crucible IV ancora posseduto. Custodia a Deren garantita da funzione Oracle IV di Elren e sorveglianza preparata; non semplici manette.",
+    "irma": "Ossari, Crescent I, come CORE-366; desidera formazione propria e chiede un colloquio. Non avanza e non diventa membro del club.",
+    "namar": "Richiesta clinica con campione ricevuta il 10 agosto, spedita il 22 luglio. Proposta in discussione; nessun viaggio o cura ancora avvenuti.",
+    "next": "Arco 7 dal capitolo 239 non scritto. Date e progressioni del piano 396 sono futuro autoriale, non storia già avvenuta."
+  },
+  "novel_only_people": [
+    {
+      "id": "NOV-396-01",
+      "name": "Vera Telmont",
+      "role": "Praticante AstrolabeIII diLethorne; nominata daRuy237, non presente o incaricata in scena.",
+      "first_mention": 237,
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_02/RISERVATO_04_Personaggi_poteri_risorse.json"
+    }
+  ]
+}

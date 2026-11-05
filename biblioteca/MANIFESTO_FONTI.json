@@ -30383,8 +30383,8 @@
       "group": "Novel — secondo arco 389",
       "url": "66658b0b3496be11.html",
       "raw": "fonti/66658b0b3496be11.md",
-      "sha256": "0aa474d7d1c335d489d48f2d71ed6c59ea3d5a9310ddaf953bdf5a2946a82f88",
-      "bytes": 11528
+      "sha256": "28c4699f52a8b72a792418670a169bc8156e9443634673af42c243a64baf1d8c",
+      "bytes": 11513
     },
     {
       "source": "NOVEL/01_Bibbia_narrativa.md",
@@ -30392,8 +30392,8 @@
       "group": "Novel — secondo arco 389",
       "url": "e810145c9e3d046d.html",
       "raw": "fonti/e810145c9e3d046d.md",
-      "sha256": "df02d6ea9cbdd6a5b0b3865c8fdd300b5b38a48db3ffe1cdb23e8342eaf5c010",
-      "bytes": 11409
+      "sha256": "4db7523c70b9f45dd45876cc21f7a06fa1d324d5a3dc3a0e882c41d7dd05d787",
+      "bytes": 11394
     },
     {
       "source": "NOVEL/EDIZIONE_013/LEGGIMI.md",
@@ -35317,6 +35317,816 @@
       "raw": "fonti/ac8f476ee8ab9340.md",
       "sha256": "564a2046d460324645b2844cf01ac38760854de02d0437f4b2416b3af413cc0f",
       "bytes": 2258128
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/199_la-citta-dopo-il-vetro.md",
+      "title": "199 la-citta-dopo-il-vetro",
+      "group": "Novel — sesto arco 397",
+      "url": "b891d6f536f6aabe.html",
+      "raw": "fonti/b891d6f536f6aabe.md",
+      "sha256": "bdf3285fe110771cecda5f09031c0af111cbb89e09087758710c073cabe9ccff",
+      "bytes": 12895
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/199_the-city-beyond-the-glass.md",
+      "title": "199 the-city-beyond-the-glass",
+      "group": "Novel — sesto arco 397",
+      "url": "3eb1d604e34c4a14.html",
+      "raw": "fonti/3eb1d604e34c4a14.md",
+      "sha256": "329cead2f2d372406f1f3c383aac1665c6d980fa6c81189b250488a4a1d1f695",
+      "bytes": 11500
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/200_chi-firma-la-misura.md",
+      "title": "200 chi-firma-la-misura",
+      "group": "Novel — sesto arco 397",
+      "url": "e4baf7c0a0e25175.html",
+      "raw": "fonti/e4baf7c0a0e25175.md",
+      "sha256": "45e62b80cdba121dc517461638d7987b0f3435df7ed8e0edf0383a4124fd6a6f",
+      "bytes": 12324
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/200_who-signs-the-measurement.md",
+      "title": "200 who-signs-the-measurement",
+      "group": "Novel — sesto arco 397",
+      "url": "98051ce2e70fa9d6.html",
+      "raw": "fonti/98051ce2e70fa9d6.md",
+      "sha256": "1acaf7e11950f304401cc1e56137e3f38ef8b04a60f2b8552e166a5c174578e6",
+      "bytes": 11335
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/201_una-formula-che-tiene.md",
+      "title": "201 una-formula-che-tiene",
+      "group": "Novel — sesto arco 397",
+      "url": "603e31223ddc9cb3.html",
+      "raw": "fonti/603e31223ddc9cb3.md",
+      "sha256": "fdb6d0096d3bf3e3faa02916d277651c248b5684ddad911abc0601600f76b170",
+      "bytes": 12721
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/201_a-formula-that-holds.md",
+      "title": "201 a-formula-that-holds",
+      "group": "Novel — sesto arco 397",
+      "url": "e7688a6c13108b57.html",
+      "raw": "fonti/e7688a6c13108b57.md",
+      "sha256": "a8757bc5c089f673674b7fc03d89a1c21378d5d0b3804644053920b48add0122",
+      "bytes": 11371
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/202_nomi-di-questo-secolo.md",
+      "title": "202 nomi-di-questo-secolo",
+      "group": "Novel — sesto arco 397",
+      "url": "7d555ac7ad27a17a.html",
+      "raw": "fonti/7d555ac7ad27a17a.md",
+      "sha256": "537e8ce07085e64b94b39c78f3c8832b9568940bd653cda571897a20de35953b",
+      "bytes": 13087
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/202_names-of-this-century.md",
+      "title": "202 names-of-this-century",
+      "group": "Novel — sesto arco 397",
+      "url": "08c2bda791b098b4.html",
+      "raw": "fonti/08c2bda791b098b4.md",
+      "sha256": "0d42750a97419a9f08076f26c693d57dd71d213923004b7fee1b569137d6f29b",
+      "bytes": 11672
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/203_una-sera-pagata.md",
+      "title": "203 una-sera-pagata",
+      "group": "Novel — sesto arco 397",
+      "url": "559f3021956c8de2.html",
+      "raw": "fonti/559f3021956c8de2.md",
+      "sha256": "394316795a58e96fb141cac2da89cf6eab66492fae344db7d9a6ab850350e4f4",
+      "bytes": 13151
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/203_an-evening-paid-for.md",
+      "title": "203 an-evening-paid-for",
+      "group": "Novel — sesto arco 397",
+      "url": "cbc75b50923fbf6d.html",
+      "raw": "fonti/cbc75b50923fbf6d.md",
+      "sha256": "213de3ff5633a60ec12b08ef7c48ed156b28b5d9b56bddc48fd77acaef4e4d17",
+      "bytes": 11312
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/204_il-mestiere-che-rimane.md",
+      "title": "204 il-mestiere-che-rimane",
+      "group": "Novel — sesto arco 397",
+      "url": "b1a1c3a05cf10fc4.html",
+      "raw": "fonti/b1a1c3a05cf10fc4.md",
+      "sha256": "51cb944156e6319217e47dda3d8965cc627c9d4b87a812766a05c796ebd55f3d",
+      "bytes": 13058
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/204_the-work-that-remains.md",
+      "title": "204 the-work-that-remains",
+      "group": "Novel — sesto arco 397",
+      "url": "12b6af156096b2ff.html",
+      "raw": "fonti/12b6af156096b2ff.md",
+      "sha256": "1db6206af9a647d3cbcb8f32cf17074c54417990a9b5b290bace7218b5549228",
+      "bytes": 11286
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/205_il-pezzo-che-poteva-restare.md",
+      "title": "205 il-pezzo-che-poteva-restare",
+      "group": "Novel — sesto arco 397",
+      "url": "a557ceecbb676506.html",
+      "raw": "fonti/a557ceecbb676506.md",
+      "sha256": "4a4be837083a6683969943e2dce4e1825faf79fd2b91b49b57242b6665cd0fd5",
+      "bytes": 12749
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/205_the-piece-that-could-stay.md",
+      "title": "205 the-piece-that-could-stay",
+      "group": "Novel — sesto arco 397",
+      "url": "19690f10695b2514.html",
+      "raw": "fonti/19690f10695b2514.md",
+      "sha256": "e86452f82b4790919ebea760385ae531f36ea178cdac627a3a46e6ed60f642d7",
+      "bytes": 11626
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/206_il-posto-accanto-al-ritorno.md",
+      "title": "206 il-posto-accanto-al-ritorno",
+      "group": "Novel — sesto arco 397",
+      "url": "51f7fcf31158d560.html",
+      "raw": "fonti/51f7fcf31158d560.md",
+      "sha256": "ddf77b7d0d7f280ba0c9e3897cd18763f0a3af3b4f935f08f98e98ee8a035370",
+      "bytes": 11889
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/206_the-seat-beside-the-return.md",
+      "title": "206 the-seat-beside-the-return",
+      "group": "Novel — sesto arco 397",
+      "url": "8e130179ca389c5c.html",
+      "raw": "fonti/8e130179ca389c5c.md",
+      "sha256": "666c2b2dc21dd6e370ca3389fda08006ac5e60f4d351c05a8f3e8fcfad3e66d1",
+      "bytes": 10993
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/207_cinque-sul-tavolo.md",
+      "title": "207 cinque-sul-tavolo",
+      "group": "Novel — sesto arco 397",
+      "url": "f9bb2c49958a007a.html",
+      "raw": "fonti/f9bb2c49958a007a.md",
+      "sha256": "ebbeac4455bf653724184abc10b0bc0efc09652ea820930ce0f139d724fa419e",
+      "bytes": 11957
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/207_five-on-the-table.md",
+      "title": "207 five-on-the-table",
+      "group": "Novel — sesto arco 397",
+      "url": "2af5a2d852926e9d.html",
+      "raw": "fonti/2af5a2d852926e9d.md",
+      "sha256": "8374c6932479a658ab69fc00b0152585e43c2802591d06435af5176351e2560e",
+      "bytes": 10854
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/208_sotto-il-labbro.md",
+      "title": "208 sotto-il-labbro",
+      "group": "Novel — sesto arco 397",
+      "url": "9a216d6b55dedefe.html",
+      "raw": "fonti/9a216d6b55dedefe.md",
+      "sha256": "02bf59144fd958e932fe6d9faa789b68c8016d3e20a6482deb40ff3cf4ff0f33",
+      "bytes": 12195
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/208_beneath-the-lip.md",
+      "title": "208 beneath-the-lip",
+      "group": "Novel — sesto arco 397",
+      "url": "5d117b95105a4f97.html",
+      "raw": "fonti/5d117b95105a4f97.md",
+      "sha256": "3d4de81d86ae26f83b2ed31ae33a5ea046710e92648b62e02f15896293cae97f",
+      "bytes": 10963
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/209_il-margine-da-firmare.md",
+      "title": "209 il-margine-da-firmare",
+      "group": "Novel — sesto arco 397",
+      "url": "3642c17f0514b7f0.html",
+      "raw": "fonti/3642c17f0514b7f0.md",
+      "sha256": "eb969069d851569c0b66551c05ed1562801f361a7d4d667a9d5bf667104a081d",
+      "bytes": 12491
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/209_the-margin-to-sign.md",
+      "title": "209 the-margin-to-sign",
+      "group": "Novel — sesto arco 397",
+      "url": "7b16b37e6837a8c3.html",
+      "raw": "fonti/7b16b37e6837a8c3.md",
+      "sha256": "255202aa53ff637d14b19112e6354fda8ab514c0993ef51d35a55f6b19f6ac6b",
+      "bytes": 11227
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/210_la-risposta-per-lise.md",
+      "title": "210 la-risposta-per-lise",
+      "group": "Novel — sesto arco 397",
+      "url": "9160442adfd05182.html",
+      "raw": "fonti/9160442adfd05182.md",
+      "sha256": "34f26cdd0a39cc8b5f26296b41ac80fd38dcb2e4112056aa0a6fae603e77cc99",
+      "bytes": 12782
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/210_the-answer-for-lise.md",
+      "title": "210 the-answer-for-lise",
+      "group": "Novel — sesto arco 397",
+      "url": "6cd18386889a525a.html",
+      "raw": "fonti/6cd18386889a525a.md",
+      "sha256": "243b4c1d5021dfd1214a720db112cd42eadfd244898592395ce3360e4664f69c",
+      "bytes": 11064
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/211_il-pezzo-firmato.md",
+      "title": "211 il-pezzo-firmato",
+      "group": "Novel — sesto arco 397",
+      "url": "1145f487d99924c7.html",
+      "raw": "fonti/1145f487d99924c7.md",
+      "sha256": "e4cfd14aea11d4848c3ef23b15054aa788e392acd9d70b79b38f3447366dd218",
+      "bytes": 13092
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/211_the-signed-piece.md",
+      "title": "211 the-signed-piece",
+      "group": "Novel — sesto arco 397",
+      "url": "481fc8e9ea441ae3.html",
+      "raw": "fonti/481fc8e9ea441ae3.md",
+      "sha256": "2be195f462f334f684bab67f9da405ecd381e84cefaf3b1e0685fc656b102208",
+      "bytes": 12148
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/212_la-donna-del-pozzo.md",
+      "title": "212 la-donna-del-pozzo",
+      "group": "Novel — sesto arco 397",
+      "url": "cbba84955d143e71.html",
+      "raw": "fonti/cbba84955d143e71.md",
+      "sha256": "6720f129c37de30d36809965f52ec5e626b7cde19ba930839d76a2f317bfff26",
+      "bytes": 12277
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/212_the-woman-at-the-well.md",
+      "title": "212 the-woman-at-the-well",
+      "group": "Novel — sesto arco 397",
+      "url": "f8772957e012ed05.html",
+      "raw": "fonti/f8772957e012ed05.md",
+      "sha256": "0f1369a7146b981401c6b65e97f502952f011e0f976dd38629c6c2a383c300ad",
+      "bytes": 11127
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/213_il-centro-e-la-lampada.md",
+      "title": "213 il-centro-e-la-lampada",
+      "group": "Novel — sesto arco 397",
+      "url": "c02728796227e586.html",
+      "raw": "fonti/c02728796227e586.md",
+      "sha256": "5f338828c9c7c8421aad56c766aeec8cfbdb6c98d3edb733fdf2b3687ea16976",
+      "bytes": 12777
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/213_the-center-and-the-lamp.md",
+      "title": "213 the-center-and-the-lamp",
+      "group": "Novel — sesto arco 397",
+      "url": "d346edfb877b4a4b.html",
+      "raw": "fonti/d346edfb877b4a4b.md",
+      "sha256": "c56c538cb4e1d25c82550bb768f21c933f18c1d4cb4cfcec149511fba9297e21",
+      "bytes": 11336
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/214_la-condotta-isolata.md",
+      "title": "214 la-condotta-isolata",
+      "group": "Novel — sesto arco 397",
+      "url": "2f4b3b03f06e458c.html",
+      "raw": "fonti/2f4b3b03f06e458c.md",
+      "sha256": "d4b5ca372efc4d9e36202d60c0e23e3bcc0794e51fa468b74330e59719f3ff5f",
+      "bytes": 11944
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/214_the-isolated-pipe.md",
+      "title": "214 the-isolated-pipe",
+      "group": "Novel — sesto arco 397",
+      "url": "4f955edf6b5eb29e.html",
+      "raw": "fonti/4f955edf6b5eb29e.md",
+      "sha256": "5ed944cf2103eab64aeb284749b1fdb9f8dc783c4dbcddd069e9b4cc5d036ae8",
+      "bytes": 10845
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/215_il-denaro-dellaltro-compratore.md",
+      "title": "215 il-denaro-dellaltro-compratore",
+      "group": "Novel — sesto arco 397",
+      "url": "ce096ec802839255.html",
+      "raw": "fonti/ce096ec802839255.md",
+      "sha256": "d20bbe21cdba5c8195bf75e31156f795fec3eeff5c58cf007623072f06f00321",
+      "bytes": 12198
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/215_the-other-buyer-s-money.md",
+      "title": "215 the-other-buyer-s-money",
+      "group": "Novel — sesto arco 397",
+      "url": "d994922665f6adf0.html",
+      "raw": "fonti/d994922665f6adf0.md",
+      "sha256": "0a6d3be224aaab1ca69026be585cde8c9ae1ced7245a30ce1f3186451c240a04",
+      "bytes": 11556
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/216_una-direzione-avversa.md",
+      "title": "216 una-direzione-avversa",
+      "group": "Novel — sesto arco 397",
+      "url": "4ee3448c1ecfff03.html",
+      "raw": "fonti/4ee3448c1ecfff03.md",
+      "sha256": "aa7c3bb4eec9806b1262ba2a7f7dee0d50fdb4a0b0a3fe232b79b30291a97df3",
+      "bytes": 11579
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/216_an-adverse-direction.md",
+      "title": "216 an-adverse-direction",
+      "group": "Novel — sesto arco 397",
+      "url": "0b244e6b7deebd03.html",
+      "raw": "fonti/0b244e6b7deebd03.md",
+      "sha256": "6b98b93ab1212ac77a4fedb3e148c370566128052dd6665e0307d5f333ad04e0",
+      "bytes": 10592
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/217_il-colpo-conservato.md",
+      "title": "217 il-colpo-conservato",
+      "group": "Novel — sesto arco 397",
+      "url": "8fe7cfe50a369aee.html",
+      "raw": "fonti/8fe7cfe50a369aee.md",
+      "sha256": "910aedff26350c1f5a5c7456133c150565734731f223e6760b9c585a086bb5fb",
+      "bytes": 12262
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/217_the-preserved-blow.md",
+      "title": "217 the-preserved-blow",
+      "group": "Novel — sesto arco 397",
+      "url": "328a285c362385ca.html",
+      "raw": "fonti/328a285c362385ca.md",
+      "sha256": "321139e7f177f1d1b99b1044f57d658df08b57c848aa889aa44ea8941cdd5436",
+      "bytes": 11309
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/218_il-conto-di-cio-che-hai-fatto.md",
+      "title": "218 il-conto-di-cio-che-hai-fatto",
+      "group": "Novel — sesto arco 397",
+      "url": "dc675c32ca2c95b4.html",
+      "raw": "fonti/dc675c32ca2c95b4.md",
+      "sha256": "cd2119e7303d634e8a12f252308f5df8267f75f80632d67c8cd18db15f7bdd61",
+      "bytes": 12499
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/218_the-account-of-what-you-ve-done.md",
+      "title": "218 the-account-of-what-you-ve-done",
+      "group": "Novel — sesto arco 397",
+      "url": "7d44e9d31aad09f0.html",
+      "raw": "fonti/7d44e9d31aad09f0.md",
+      "sha256": "680a889e1fdda3ca151083a6f02e3e9639f3af1b5072457d7f5d31a1072a5edc",
+      "bytes": 11804
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/219_prima-dellingresso.md",
+      "title": "219 prima-dellingresso",
+      "group": "Novel — sesto arco 397",
+      "url": "f3764b1c04395c4f.html",
+      "raw": "fonti/f3764b1c04395c4f.md",
+      "sha256": "bf4b9ceb535811eb6d2e6084c455bc083c367427f57f823faff891cefac07365",
+      "bytes": 12783
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/219_before-entry.md",
+      "title": "219 before-entry",
+      "group": "Novel — sesto arco 397",
+      "url": "67e594f2b67450ff.html",
+      "raw": "fonti/67e594f2b67450ff.md",
+      "sha256": "8c9a9ad67c8dee4f6d2f696366897885857ec309dbe51bfaf7d0b958826bb490",
+      "bytes": 11722
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/220_materia-che-cambia.md",
+      "title": "220 materia-che-cambia",
+      "group": "Novel — sesto arco 397",
+      "url": "27e9202b3cc86fcf.html",
+      "raw": "fonti/27e9202b3cc86fcf.md",
+      "sha256": "621ca9c3c179646b4f7ddd1a79b52efa5e7fb2120938e9a85a7066d9be15bd31",
+      "bytes": 12562
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/220_changing-matter.md",
+      "title": "220 changing-matter",
+      "group": "Novel — sesto arco 397",
+      "url": "7e0070849d251489.html",
+      "raw": "fonti/7e0070849d251489.md",
+      "sha256": "94aa587a8a5ce0e6dae3c552e2248a22979b6b4940eee5c50a54653b47d7ff24",
+      "bytes": 11104
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/221_il-pezzo-oltre-la-soglia.md",
+      "title": "221 il-pezzo-oltre-la-soglia",
+      "group": "Novel — sesto arco 397",
+      "url": "0edc2788035cf92f.html",
+      "raw": "fonti/0edc2788035cf92f.md",
+      "sha256": "0cd96f2c9448de2cd65002ce1c2ba63cb05454627b3416ee9ae3f783d258ab3a",
+      "bytes": 12539
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/221_the-piece-beyond-the-threshold.md",
+      "title": "221 the-piece-beyond-the-threshold",
+      "group": "Novel — sesto arco 397",
+      "url": "b39ba7412466c133.html",
+      "raw": "fonti/b39ba7412466c133.md",
+      "sha256": "fcc48ae751b561d6a8d1aefe24c45dfd871566674bc648f78351ccc33c7604d9",
+      "bytes": 11160
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/222_la-risposta-del-modello.md",
+      "title": "222 la-risposta-del-modello",
+      "group": "Novel — sesto arco 397",
+      "url": "32279445bd06a51c.html",
+      "raw": "fonti/32279445bd06a51c.md",
+      "sha256": "67dc1734629fe1c108549985e4c166d644b7a07186b9fc2095aea1cb8af5fcc1",
+      "bytes": 12785
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/222_the-model-s-answer.md",
+      "title": "222 the-model-s-answer",
+      "group": "Novel — sesto arco 397",
+      "url": "3f959ed75ce1851a.html",
+      "raw": "fonti/3f959ed75ce1851a.md",
+      "sha256": "0c7407a48e44dd4b192c8d80cf0037853dc192e35b7c499a6d45a61deb41575e",
+      "bytes": 11307
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/223_restare-alla-porta.md",
+      "title": "223 restare-alla-porta",
+      "group": "Novel — sesto arco 397",
+      "url": "88feb5a6351e244d.html",
+      "raw": "fonti/88feb5a6351e244d.md",
+      "sha256": "17c7f6e7aca0c30ac07fa161e8055d8b9c71e209e9a15bb4c340476d80bfab2a",
+      "bytes": 12416
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/223_staying-at-the-door.md",
+      "title": "223 staying-at-the-door",
+      "group": "Novel — sesto arco 397",
+      "url": "7dd2372e3a9c9fb7.html",
+      "raw": "fonti/7dd2372e3a9c9fb7.md",
+      "sha256": "b4f85dc49e1fd83f35262a1e06e2944b011c37dd609770b3537a9cddbf3f51bb",
+      "bytes": 11701
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/224_il-lavoro-dopo-il-calore.md",
+      "title": "224 il-lavoro-dopo-il-calore",
+      "group": "Novel — sesto arco 397",
+      "url": "4803616f0985ff71.html",
+      "raw": "fonti/4803616f0985ff71.md",
+      "sha256": "8db1315f170db51a2e00cd66a6629677898c7687720744bfeacb01d80cd8fd16",
+      "bytes": 12571
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/224_the-work-after-the-heat.md",
+      "title": "224 the-work-after-the-heat",
+      "group": "Novel — sesto arco 397",
+      "url": "b2f0f46a3380ff64.html",
+      "raw": "fonti/b2f0f46a3380ff64.md",
+      "sha256": "9738ecc7b01ac9527fd3317b294f79fe46be09fb1a7f724630eda245999f9df5",
+      "bytes": 11886
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/225_una-dichiarazione-propria.md",
+      "title": "225 una-dichiarazione-propria",
+      "group": "Novel — sesto arco 397",
+      "url": "bbb56ef1188a383d.html",
+      "raw": "fonti/bbb56ef1188a383d.md",
+      "sha256": "dc7503c890ca2073a5a729de1c5fab0c8d7e6095dd832425374e7c3e696bfafd",
+      "bytes": 12704
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/225_a-statement-of-her-own.md",
+      "title": "225 a-statement-of-her-own",
+      "group": "Novel — sesto arco 397",
+      "url": "31206f7aca9fdb0b.html",
+      "raw": "fonti/31206f7aca9fdb0b.md",
+      "sha256": "67993c9773117a9f4f48b2c2a724d7be63d40b48a07a9010650be16f356d64e8",
+      "bytes": 12156
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/226_la-misura-consegnata.md",
+      "title": "226 la-misura-consegnata",
+      "group": "Novel — sesto arco 397",
+      "url": "8fd7f491f8871ed8.html",
+      "raw": "fonti/8fd7f491f8871ed8.md",
+      "sha256": "ddcd04fd049bd53f6ba6358ffe3e1bfe01aa18b54b1a20985594e544cd57edf1",
+      "bytes": 12315
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/226_handing-over-the-measurement.md",
+      "title": "226 handing-over-the-measurement",
+      "group": "Novel — sesto arco 397",
+      "url": "418ea537c5546d3b.html",
+      "raw": "fonti/418ea537c5546d3b.md",
+      "sha256": "bba02ab1b853b14fb3461191b1f39f826d02a972862792bf57439b3eee2ef7a1",
+      "bytes": 11717
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/227_una-forma-che-resta.md",
+      "title": "227 una-forma-che-resta",
+      "group": "Novel — sesto arco 397",
+      "url": "0c077b554facfd3a.html",
+      "raw": "fonti/0c077b554facfd3a.md",
+      "sha256": "1c5c43e9188ed8682201d39ef9dd5f072f242543116e27102c41069aa50c8d7a",
+      "bytes": 12340
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/227_a-form-that-remains.md",
+      "title": "227 a-form-that-remains",
+      "group": "Novel — sesto arco 397",
+      "url": "c0068b158ac04251.html",
+      "raw": "fonti/c0068b158ac04251.md",
+      "sha256": "f0d6220ff8bf586610323adf8e09141b7bcf02a4a467b37c838cbacaa4844caa",
+      "bytes": 11593
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/228_lordine-dei-nomi.md",
+      "title": "228 lordine-dei-nomi",
+      "group": "Novel — sesto arco 397",
+      "url": "0b671ece9ab85c5d.html",
+      "raw": "fonti/0b671ece9ab85c5d.md",
+      "sha256": "cda89038bcc551df23b4089a5b7eda2e074d9df62dffb15f00afc1a8bf057cd7",
+      "bytes": 12394
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/228_the-order-of-names.md",
+      "title": "228 the-order-of-names",
+      "group": "Novel — sesto arco 397",
+      "url": "3cdbd728aafd39ee.html",
+      "raw": "fonti/3cdbd728aafd39ee.md",
+      "sha256": "c59d764485c940d35ab98aedaebecd5e9e95a8173664320354c1ead9755e7de4",
+      "bytes": 11428
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/229_il-seguito-e-finito.md",
+      "title": "229 il-seguito-e-finito",
+      "group": "Novel — sesto arco 397",
+      "url": "83f42fa00ba04bd3.html",
+      "raw": "fonti/83f42fa00ba04bd3.md",
+      "sha256": "b7d96111ae315a0a697bef84fff6306df50f603985ee4654af317e727da2394b",
+      "bytes": 11646
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/229_the-follow-up-is-finished.md",
+      "title": "229 the-follow-up-is-finished",
+      "group": "Novel — sesto arco 397",
+      "url": "43b7603d81cfa4c1.html",
+      "raw": "fonti/43b7603d81cfa4c1.md",
+      "sha256": "7053a7e8190109539bc7cd97a31c4231f1cf0e248db5c1380006c2e0707fe1bb",
+      "bytes": 10704
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/230_il-pellegrino-radiante.md",
+      "title": "230 il-pellegrino-radiante",
+      "group": "Novel — sesto arco 397",
+      "url": "0c7c152cbadfcdcf.html",
+      "raw": "fonti/0c7c152cbadfcdcf.md",
+      "sha256": "d8fdac4cacf8e38fd9e359cefa6e13e8665aa2fe9c0b1a70af3f0d9aa3e9043c",
+      "bytes": 12608
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/230_the-radiant-pilgrim.md",
+      "title": "230 the-radiant-pilgrim",
+      "group": "Novel — sesto arco 397",
+      "url": "0fe75c03eb34892c.html",
+      "raw": "fonti/0fe75c03eb34892c.md",
+      "sha256": "e5f11426f7eec57c05d1a8d41bda6de415415916012f804acbc12b5e00422c36",
+      "bytes": 11689
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/231_arrivare-nella-luce.md",
+      "title": "231 arrivare-nella-luce",
+      "group": "Novel — sesto arco 397",
+      "url": "5e122d828fc68441.html",
+      "raw": "fonti/5e122d828fc68441.md",
+      "sha256": "8aa63d838b0282f4fa684c246fa971e082d40c3d360818bbe50a5a97b57445e9",
+      "bytes": 11892
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/231_arriving-in-light.md",
+      "title": "231 arriving-in-light",
+      "group": "Novel — sesto arco 397",
+      "url": "e0142be2873f7a1a.html",
+      "raw": "fonti/e0142be2873f7a1a.md",
+      "sha256": "d903766f10f68884c64c7c0bce779bcfab994009ac41a0ee9d7bfe96a6a41c17",
+      "bytes": 10885
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/232_il-tempo-degli-altri.md",
+      "title": "232 il-tempo-degli-altri",
+      "group": "Novel — sesto arco 397",
+      "url": "f9a060afd3913d05.html",
+      "raw": "fonti/f9a060afd3913d05.md",
+      "sha256": "79f85dc19ff6bffe9b40237f55589e9e809d836f497177af28d1e9647c63a5be",
+      "bytes": 11842
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/232_other-people-s-time.md",
+      "title": "232 other-people-s-time",
+      "group": "Novel — sesto arco 397",
+      "url": "0d1b9d458afe1263.html",
+      "raw": "fonti/0d1b9d458afe1263.md",
+      "sha256": "3f5cf29484cb6ca2f96ca2ad780fed8263194fa171d810d72e08eb417137c3dc",
+      "bytes": 10791
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/233_il-pezzo-che-voleva-fare.md",
+      "title": "233 il-pezzo-che-voleva-fare",
+      "group": "Novel — sesto arco 397",
+      "url": "dfd31dd145f9ca00.html",
+      "raw": "fonti/dfd31dd145f9ca00.md",
+      "sha256": "e36403d927cba8092575f1145fd268250f737322666a4464580507e3d04deae2",
+      "bytes": 12360
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/233_the-piece-she-wanted-to-make.md",
+      "title": "233 the-piece-she-wanted-to-make",
+      "group": "Novel — sesto arco 397",
+      "url": "ce3f3cae88f61091.html",
+      "raw": "fonti/ce3f3cae88f61091.md",
+      "sha256": "51ed6666d2706a860f59b035bfb9e190a48fe08029af2cf90fe1ff5983412dc4",
+      "bytes": 11926
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/234_la-forza-che-desiderava.md",
+      "title": "234 la-forza-che-desiderava",
+      "group": "Novel — sesto arco 397",
+      "url": "49cce2ea28501bfa.html",
+      "raw": "fonti/49cce2ea28501bfa.md",
+      "sha256": "2704f6fc487b4d6164ac006d8361de6d2a08d1d472642fe400d8739bbb768ab5",
+      "bytes": 11866
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/234_the-strength-she-wanted.md",
+      "title": "234 the-strength-she-wanted",
+      "group": "Novel — sesto arco 397",
+      "url": "64785e84c11046f6.html",
+      "raw": "fonti/64785e84c11046f6.md",
+      "sha256": "4f52d0fb2b25195f0bf1e9a10d8a64ce9fc4772e7e0361fd69f678f4ff5bef50",
+      "bytes": 11525
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/235_un-corpo-diverso.md",
+      "title": "235 un-corpo-diverso",
+      "group": "Novel — sesto arco 397",
+      "url": "79a9a33a6eecbbe2.html",
+      "raw": "fonti/79a9a33a6eecbbe2.md",
+      "sha256": "5386592b4980272b7d7e9515a74dde7ea00e77879e0f8c88c6e7beeefe55cdf9",
+      "bytes": 11823
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/235_a-different-body.md",
+      "title": "235 a-different-body",
+      "group": "Novel — sesto arco 397",
+      "url": "616c8cf92e499bf5.html",
+      "raw": "fonti/616c8cf92e499bf5.md",
+      "sha256": "7ae38ad3afd392960163fd3dc48ac357dd23f955f7a00cdaeeff5b65db7669a7",
+      "bytes": 11506
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/236_le-borse-sullo-stesso-treno.md",
+      "title": "236 le-borse-sullo-stesso-treno",
+      "group": "Novel — sesto arco 397",
+      "url": "6a004bcbe2a1ed2c.html",
+      "raw": "fonti/6a004bcbe2a1ed2c.md",
+      "sha256": "2b9f27256cd686e88506b2278f74016d5a9967937b884ee32dd28660ce212837",
+      "bytes": 11297
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/236_bags-on-the-same-train.md",
+      "title": "236 bags-on-the-same-train",
+      "group": "Novel — sesto arco 397",
+      "url": "c68c5a1ceea50fd4.html",
+      "raw": "fonti/c68c5a1ceea50fd4.md",
+      "sha256": "c052104c63615aba729b0dd042aaa6430e8a2e3f03556ba699259997fe59ff91",
+      "bytes": 10689
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/237_il-banco-del-maestro.md",
+      "title": "237 il-banco-del-maestro",
+      "group": "Novel — sesto arco 397",
+      "url": "d72ba9e579d1b623.html",
+      "raw": "fonti/d72ba9e579d1b623.md",
+      "sha256": "63b201a430c5b490660a781be107f0ec92bc1cb4909a0c12ada05ad04a2698e4",
+      "bytes": 11413
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/237_the-teachers-bench.md",
+      "title": "237 the-teachers-bench",
+      "group": "Novel — sesto arco 397",
+      "url": "2378dccdcca54c0c.html",
+      "raw": "fonti/2378dccdcca54c0c.md",
+      "sha256": "8447964da3924d54901875b849c62ce41b6f23dc9ddf2186df8310ba0264d5af",
+      "bytes": 10991
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/IT/Volume_02/238_il-quinto-posto-scelto.md",
+      "title": "238 il-quinto-posto-scelto",
+      "group": "Novel — sesto arco 397",
+      "url": "d8ad052aa595dffb.html",
+      "raw": "fonti/d8ad052aa595dffb.md",
+      "sha256": "46b19713cd9c71cb92449d43d395eea4a4d090a9523eb8e60f04634467dd9b92",
+      "bytes": 12131
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/EN/Volume_02/238_the-chosen-fifth-place.md",
+      "title": "238 the-chosen-fifth-place",
+      "group": "Novel — sesto arco 397",
+      "url": "b945fa14465ea1d4.html",
+      "raw": "fonti/b945fa14465ea1d4.md",
+      "sha256": "cf2b265cd2782e9359eec6b81d4f54fb2d572498d3f978d2e4972ec47d272b9e",
+      "bytes": 11660
+    },
+    {
+      "source": "CANONE_VIGENTE/Continuita_letteraria_397.json",
+      "title": "Continuita letteraria 397",
+      "group": "Novel — sesto arco397",
+      "url": "f5e21233f69edd74.html",
+      "raw": "fonti/f5e21233f69edd74.json",
+      "sha256": "5c74e839146e2c3662d90cf170edb242f23835d371ab21ff14626a57ef031875",
+      "bytes": 954970
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/MANIFEST_NOVEL_020.json",
+      "title": "MANIFEST NOVEL 020",
+      "group": "Novel — sesto arco397",
+      "url": "b2f38c74603fa95b.html",
+      "raw": "fonti/b2f38c74603fa95b.json",
+      "sha256": "61418fd97948b89a53d2764138529b46ebc93bf22dbd22b1e6f7a18779ebdd18",
+      "bytes": 29031
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/REGISTRO_NOVEL_397.json",
+      "title": "REGISTRO NOVEL 397",
+      "group": "Novel — sesto arco397",
+      "url": "0a84b7778eb15039.html",
+      "raw": "fonti/0a84b7778eb15039.json",
+      "sha256": "dbc16757ebd19c32ea5949aa3f9c085dca9388a6ac70e60072712e04806fdad8",
+      "bytes": 156685
+    },
+    {
+      "source": "397_Registro_di_precedenza.md",
+      "title": "397 Registro di precedenza",
+      "group": "Novel — sesto arco397",
+      "url": "8cb5c627316c4c6e.html",
+      "raw": "fonti/8cb5c627316c4c6e.md",
+      "sha256": "8b712ed779baa448d6837df2422164ffc130d48d52040034e2257b9571725b51",
+      "bytes": 462
+    },
+    {
+      "source": "RISERVATO_397_Regia_sesto_arco.md",
+      "title": "RISERVATO 397 Regia sesto arco",
+      "group": "Novel — sesto arco397",
+      "url": "216227d5021038e3.html",
+      "raw": "fonti/216227d5021038e3.md",
+      "sha256": "b020ef5cb9d6c9117067e5d98cf95f6380c1fa26d0ea0ca285abfff60eda7d37",
+      "bytes": 11361
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/LEGGIMI.md",
+      "title": "LEGGIMI",
+      "group": "Novel — sesto arco397",
+      "url": "adbbc69b88e1e4d7.html",
+      "raw": "fonti/adbbc69b88e1e4d7.md",
+      "sha256": "13f95022906248aaf3831929a2db1eb6857aceb752aa506ed469d065123d8ce2",
+      "bytes": 335
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/LETTURA_Arco_06_IT.md",
+      "title": "LETTURA Arco 06 IT",
+      "group": "Novel — sesto arco397",
+      "url": "fe294eeca3d47f64.html",
+      "raw": "fonti/fe294eeca3d47f64.md",
+      "sha256": "d6d11cec801cb1cb567e3dc5ae0800c40c020e23ac0c0458f8b8a3e967d682ef",
+      "bytes": 491243
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/LETTURA_Arco_06_EN.md",
+      "title": "LETTURA Arco 06 EN",
+      "group": "Novel — sesto arco397",
+      "url": "96ccd37228424b53.html",
+      "raw": "fonti/96ccd37228424b53.md",
+      "sha256": "2749e20d773a270504bcd635a991071c98fb3f7878d3e8891e78cf64c8bc08dc",
+      "bytes": 451045
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/PUBBLICAZIONE/IT/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — sesto arco397",
+      "url": "9bd0bf333480e82a.html",
+      "raw": "fonti/9bd0bf333480e82a.csv",
+      "sha256": "148a1680a7b80dfc75bca981d5a85bdd276d2af7ff2248fa4262376be58206f9",
+      "bytes": 1636
+    },
+    {
+      "source": "NOVEL/EDIZIONE_020/PUBBLICAZIONE/EN/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — sesto arco397",
+      "url": "096c1648b1546a59.html",
+      "raw": "fonti/096c1648b1546a59.csv",
+      "sha256": "5a59af6d1a090c17cc66a304bdad2a80c012f56d3db8856665e6349d5e4391cf",
+      "bytes": 1622
     }
   ],
   "precedence": "REGISTRO_PRECEDENZA_328.txt",
@@ -35330,7 +36140,7 @@
   "practical_faq_revision": "349",
   "operational_revision": "350",
   "current_topic_register": "350_Fonti_vigenti_per_argomento.md",
-  "current_revision": 395,
+  "current_revision": 397,
   "revision_373_scope": "Culti, legalità locale e pratiche biologiche; nessuna modifica delle progressioni.",
   "revision_374_scope": "Consolidamento, 24 rapporti, 48 reti, culture, fede, scene e risposta alle crisi. Progressioni e fatti protetti invariati.",
   "revision_376_scope": "Rappresentazione e applicazioni dell’orrore generativo, intimità aliena e scala ambientale e divina; nessuna progressione modificata.",
@@ -35341,9 +36151,9 @@
   "revision_381_scope": "Trentotto capitoli IT/EN; aggiornamenti letterari distinti dalla campagna.",
   "revision_382_scope": "58 capitoli, testo integrale italiano nella wiki e Biblioteca; secondo arco concluso, continuità della campagna distinta.",
   "revision_383_scope": "78 testi italiani integrali; terzo arco concluso, campagna distinta.",
-  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_395.json",
-  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019",
-  "current_novel_precedence_source": "395_Registro_di_precedenza.md",
+  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_397.json",
+  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019_ARCO06_ED020",
+  "current_novel_precedence_source": "397_Registro_di_precedenza.md",
   "revision_384_scope": "Ricomposizione in 25 capitoli, superata e conservata solo come archivio.",
   "revision_385_scope": "Primo arco italiano ampliato e revisionato, 38 capitoli separati. Inglese da riallineare; archi 2 e 3 non revisionati. Nessun accorpamento.",
   "english_novel_revision_385": false,
