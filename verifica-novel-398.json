@@ -4,15 +4,15 @@
   "first_238_wiki_bodies_unchanged": true,
   "protected_files_checked": 1015,
   "source_hashes_checked": 4084,
-  "it_words": 77925,
-  "en_words": 76072,
+  "it_words": 77790,
+  "en_words": 76227,
   "word_ranges": {
     "it": [
       1809,
-      2118
+      2110
     ],
     "en": [
-      1810,
+      1813,
       2247
     ]
   },
@@ -29,17 +29,21 @@
     "method": "Revisione di regia su continuità, punto di vista, tempi, poteri e scene decisive, con controllo bilingue dei passaggi corretti. Le letture indipendenti effettivamente svolte sono descritte nei rapporti allegati a questa revisione",
     "peer_reports": [
       "PEER_273_278.md",
-      "peer_notes398_root_final.md"
+      "peer_notes398_root_final.md",
+      "PEER_239_250_EN.md",
+      "PEER_251_258_EN.md",
+      "PEER_259_265_EN.md",
+      "PEER_266_272_EN.md"
     ],
     "corrections": [
-      "256 riscritto per avanzamento esterno autonomo rispetto a255, senza ritardo artificiale dei soccorsi.",
+      "Il capitolo 256 riprende dall’evacuazione. Edith stabilizza il recipiente su un appoggio separato e libera il percorso. I capitoli 257–258 riprendono la stessa disposizione.",
       "CustodiaArvenIII affidata aIvenIV con esercizio spirituale e sorveglianza reale; nessuna cancellazione dell’Effige.",
       "247 distingue derivazioni cittadine e UpperWorks a38km.",
       "267 distingue offerta prima partenza da accettazioneEdith spedita17agosto;268 raccordato alle preparazioniVera già svolte e al preventivo noto.",
       "259 chiarito il referente delpolsoJacques/Sela;271 richiamoArchive interno non proiezione esterna.",
       "273 corretta fuga dalPOVEdith e lavoro/formazione;277 chiarito l’ascolto dalla seconda fila.",
       "278 reazione reale alla dichiarazione di tre Effigi angeliche: domanda operativa, riserva condivisa e storia non rivelata; non conoscenza automatica dei segretiEdran.",
-      "Altri rilievi linguistici e semantici nei rapporti indipendenti applicati prima delle impronte finali."
+      "Rilettura inglese dei capitoli 251–272. I rilievi applicati sono documentati nei rapporti di revisione."
     ],
     "scope_limits": "Revisione editoriale, non garanzia di perfezione letteraria o successo commerciale. Il conteggio non sostituisce la lettura narrativa. Campagna e novel indipendenti.",
     "counts": [
@@ -106,62 +110,62 @@
       {
         "chapter": 251,
         "IT": 2059,
-        "EN": 1863
+        "EN": 1883
       },
       {
         "chapter": 252,
         "IT": 2006,
-        "EN": 1945
+        "EN": 1946
       },
       {
         "chapter": 253,
         "IT": 1985,
-        "EN": 1898
+        "EN": 1905
       },
       {
         "chapter": 254,
         "IT": 2046,
-        "EN": 1884
+        "EN": 1894
       },
       {
         "chapter": 255,
         "IT": 2075,
-        "EN": 1840
+        "EN": 1844
       },
       {
         "chapter": 256,
-        "IT": 2118,
-        "EN": 1810
+        "IT": 1981,
+        "EN": 1839
       },
       {
         "chapter": 257,
-        "IT": 2030,
-        "EN": 1815
+        "IT": 2032,
+        "EN": 1822
       },
       {
         "chapter": 258,
         "IT": 2036,
-        "EN": 1813
+        "EN": 1822
       },
       {
         "chapter": 259,
         "IT": 2049,
-        "EN": 1862
+        "EN": 1836
       },
       {
         "chapter": 260,
         "IT": 2042,
-        "EN": 1876
+        "EN": 1892
       },
       {
         "chapter": 261,
         "IT": 2024,
-        "EN": 1892
+        "EN": 1915
       },
       {
         "chapter": 262,
         "IT": 2109,
-        "EN": 1919
+        "EN": 1915
       },
       {
         "chapter": 263,
@@ -171,47 +175,47 @@
       {
         "chapter": 264,
         "IT": 1815,
-        "EN": 1894
+        "EN": 1897
       },
       {
         "chapter": 265,
         "IT": 1847,
-        "EN": 1927
+        "EN": 1934
       },
       {
         "chapter": 266,
         "IT": 1854,
-        "EN": 1963
+        "EN": 1946
       },
       {
         "chapter": 267,
         "IT": 1842,
-        "EN": 1919
+        "EN": 1915
       },
       {
         "chapter": 268,
         "IT": 1860,
-        "EN": 1919
+        "EN": 1933
       },
       {
         "chapter": 269,
         "IT": 1814,
-        "EN": 1840
+        "EN": 1862
       },
       {
         "chapter": 270,
         "IT": 1865,
-        "EN": 1885
+        "EN": 1898
       },
       {
         "chapter": 271,
         "IT": 1901,
-        "EN": 1875
+        "EN": 1888
       },
       {
         "chapter": 272,
         "IT": 1904,
-        "EN": 1892
+        "EN": 1900
       },
       {
         "chapter": 273,
