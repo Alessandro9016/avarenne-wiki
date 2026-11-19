@@ -1,0 +1,279 @@
+{
+  "revision": 398,
+  "chapter_pairs": 40,
+  "first_238_wiki_bodies_unchanged": true,
+  "protected_files_checked": 1015,
+  "source_hashes_checked": 4084,
+  "it_words": 77925,
+  "en_words": 76072,
+  "word_ranges": {
+    "it": [
+      1809,
+      2118
+    ],
+    "en": [
+      1810,
+      2247
+    ]
+  },
+  "errors": [],
+  "editorial": {
+    "revision": 398,
+    "date": "2026-11-19",
+    "whole_arc_reviewed": true,
+    "chapter_range": [
+      239,
+      278
+    ],
+    "manuscripts": 80,
+    "method": "Revisione di regia su continuità, punto di vista, tempi, poteri e scene decisive, con controllo bilingue dei passaggi corretti. Le letture indipendenti effettivamente svolte sono descritte nei rapporti allegati a questa revisione",
+    "peer_reports": [
+      "PEER_273_278.md",
+      "peer_notes398_root_final.md"
+    ],
+    "corrections": [
+      "256 riscritto per avanzamento esterno autonomo rispetto a255, senza ritardo artificiale dei soccorsi.",
+      "CustodiaArvenIII affidata aIvenIV con esercizio spirituale e sorveglianza reale; nessuna cancellazione dell’Effige.",
+      "247 distingue derivazioni cittadine e UpperWorks a38km.",
+      "267 distingue offerta prima partenza da accettazioneEdith spedita17agosto;268 raccordato alle preparazioniVera già svolte e al preventivo noto.",
+      "259 chiarito il referente delpolsoJacques/Sela;271 richiamoArchive interno non proiezione esterna.",
+      "273 corretta fuga dalPOVEdith e lavoro/formazione;277 chiarito l’ascolto dalla seconda fila.",
+      "278 reazione reale alla dichiarazione di tre Effigi angeliche: domanda operativa, riserva condivisa e storia non rivelata; non conoscenza automatica dei segretiEdran.",
+      "Altri rilievi linguistici e semantici nei rapporti indipendenti applicati prima delle impronte finali."
+    ],
+    "scope_limits": "Revisione editoriale, non garanzia di perfezione letteraria o successo commerciale. Il conteggio non sostituisce la lettura narrativa. Campagna e novel indipendenti.",
+    "counts": [
+      {
+        "chapter": 239,
+        "IT": 1983,
+        "EN": 1893
+      },
+      {
+        "chapter": 240,
+        "IT": 1969,
+        "EN": 1847
+      },
+      {
+        "chapter": 241,
+        "IT": 2054,
+        "EN": 1869
+      },
+      {
+        "chapter": 242,
+        "IT": 2110,
+        "EN": 1899
+      },
+      {
+        "chapter": 243,
+        "IT": 2012,
+        "EN": 1883
+      },
+      {
+        "chapter": 244,
+        "IT": 1985,
+        "EN": 1830
+      },
+      {
+        "chapter": 245,
+        "IT": 1846,
+        "EN": 1894
+      },
+      {
+        "chapter": 246,
+        "IT": 1809,
+        "EN": 1845
+      },
+      {
+        "chapter": 247,
+        "IT": 1907,
+        "EN": 1927
+      },
+      {
+        "chapter": 248,
+        "IT": 1864,
+        "EN": 1906
+      },
+      {
+        "chapter": 249,
+        "IT": 1880,
+        "EN": 1961
+      },
+      {
+        "chapter": 250,
+        "IT": 1816,
+        "EN": 1813
+      },
+      {
+        "chapter": 251,
+        "IT": 2059,
+        "EN": 1863
+      },
+      {
+        "chapter": 252,
+        "IT": 2006,
+        "EN": 1945
+      },
+      {
+        "chapter": 253,
+        "IT": 1985,
+        "EN": 1898
+      },
+      {
+        "chapter": 254,
+        "IT": 2046,
+        "EN": 1884
+      },
+      {
+        "chapter": 255,
+        "IT": 2075,
+        "EN": 1840
+      },
+      {
+        "chapter": 256,
+        "IT": 2118,
+        "EN": 1810
+      },
+      {
+        "chapter": 257,
+        "IT": 2030,
+        "EN": 1815
+      },
+      {
+        "chapter": 258,
+        "IT": 2036,
+        "EN": 1813
+      },
+      {
+        "chapter": 259,
+        "IT": 2049,
+        "EN": 1862
+      },
+      {
+        "chapter": 260,
+        "IT": 2042,
+        "EN": 1876
+      },
+      {
+        "chapter": 261,
+        "IT": 2024,
+        "EN": 1892
+      },
+      {
+        "chapter": 262,
+        "IT": 2109,
+        "EN": 1919
+      },
+      {
+        "chapter": 263,
+        "IT": 2010,
+        "EN": 2157
+      },
+      {
+        "chapter": 264,
+        "IT": 1815,
+        "EN": 1894
+      },
+      {
+        "chapter": 265,
+        "IT": 1847,
+        "EN": 1927
+      },
+      {
+        "chapter": 266,
+        "IT": 1854,
+        "EN": 1963
+      },
+      {
+        "chapter": 267,
+        "IT": 1842,
+        "EN": 1919
+      },
+      {
+        "chapter": 268,
+        "IT": 1860,
+        "EN": 1919
+      },
+      {
+        "chapter": 269,
+        "IT": 1814,
+        "EN": 1840
+      },
+      {
+        "chapter": 270,
+        "IT": 1865,
+        "EN": 1885
+      },
+      {
+        "chapter": 271,
+        "IT": 1901,
+        "EN": 1875
+      },
+      {
+        "chapter": 272,
+        "IT": 1904,
+        "EN": 1892
+      },
+      {
+        "chapter": 273,
+        "IT": 1862,
+        "EN": 1931
+      },
+      {
+        "chapter": 274,
+        "IT": 1849,
+        "EN": 1864
+      },
+      {
+        "chapter": 275,
+        "IT": 1886,
+        "EN": 1890
+      },
+      {
+        "chapter": 276,
+        "IT": 1886,
+        "EN": 1895
+      },
+      {
+        "chapter": 277,
+        "IT": 1829,
+        "EN": 1990
+      },
+      {
+        "chapter": 278,
+        "IT": 2087,
+        "EN": 2247
+      }
+    ]
+  },
+  "style_signals": {
+    "IT": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    },
+    "EN": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    }
+  },
+  "wiki_articles": 2303,
+  "html_files_checked": 6390,
+  "local_links_checked": 194320,
+  "local_link_errors": 0,
+  "current_editions": {
+    "arc1": "EDIZIONE_012",
+    "arc2": "EDIZIONE_014",
+    "arc3": "EDIZIONE_016",
+    "arc4": "EDIZIONE_018",
+    "arc5": "EDIZIONE_019",
+    "arc6": "EDIZIONE_020",
+    "arc7": "EDIZIONE_021"
+  },
+  "current_novel_chapters": 278,
+  "volume1_complete": true,
+  "volume2_complete": false,
+  "volume2_written_chapters": 80,
+  "novel_campaign_independent": true,
+  "zip_created": false,
+  "push_performed": false,
+  "publication_pending_user_push": true
+}
