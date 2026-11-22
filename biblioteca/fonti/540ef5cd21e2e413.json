@@ -1,0 +1,2857 @@
+{
+  "chapters": [
+    {
+      "n": 279,
+      "scene": "Elias torna da Ruy il 4 ottobre con il disegno di Namar. La domanda sulla stanza nasce da un errore concreto emerso al ritorno, non da un riepilogo dei poteri.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-04",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-002",
+      "place": "Lethorne, officina Ruy, casa e recapito Vera",
+      "citedIDs": [
+        "CAST-127"
+      ],
+      "summary": "Al ritorno a Lethorne, Elias aiuta Ruy e la signora Noll a provare un trasporto che aveva misurato senza considerare le mani di chi lo esegue. Porta a Vera il disegno di una propria uscita imperfetta e concorda un colloquio per la mattina seguente.",
+      "new_facts": [
+        "4 ottobre: Elias ha 24 corone; le sei del corso non sono ancora state pagate.",
+        "Colloquio Vera fissato per il5ottobre, non acquisizione del rangoIII.",
+        "Signora Noll cliente ordinaria; nessuna nuova identità occulta."
+      ],
+      "knowledge": "Il segno della caduta è leggibile sul foglio portato da Elias: Ruy non conosce il fatto senza una fonte. Jacques è donna come già stabilito nel settimo arco.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Elias_effigy": "AstrolabeII",
+        "change": 0
+      },
+      "counts": {
+        "IT": {
+          "words": 1815,
+          "paragraphs": 44,
+          "sha256": "f8a9dc08d71d4964ed05a7dc73d05af834c4b8222eea6cbf7e75fde9f8ff1d59"
+        },
+        "EN": {
+          "words": 2000,
+          "paragraphs": 44,
+          "sha256": "e2d2c3cacdac4a3be68a03d44cf33f9019146c118b95c9d0270f8d8b259158c7"
+        }
+      },
+      "title": "Il posto del secondo uomo",
+      "en_title": "Where the Second Person Stands",
+      "review": {
+        "status": "ROOT_BILINGUAL_READ",
+        "coverage": "Lettura integrale di entrambe le lingue, confronto dei paragrafi, viaggi e sapere iniziale; controlli finali dell’arco ancora separati."
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-031",
+        "NOV-396-01"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-031",
+        "NOV-396-01"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "4 ottobre: Elias ha 24 corone; le sei del corso non sono ancora state pagate.",
+        "Colloquio Vera fissato per il5ottobre, non acquisizione del rangoIII.",
+        "Signora Noll cliente ordinaria; nessuna nuova identità occulta."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/279_il-posto-del-secondo-uomo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/279_il-posto-del-secondo-uomo.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/279_where-the-second-person-stands.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-279.html",
+      "en_url": "novel-volume-02-chapter-279-en.html",
+      "id": "NOVEL-V02-C279"
+    },
+    {
+      "n": 280,
+      "scene": "Silas arriva da Port Auvrel dopo il viaggio effettivo. La sua scelta di tornare si vede attraverso il lavoro cui rinuncia e la richiesta circoscritta che porta.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-04",
+      "time": "giornata di viaggio e sera",
+      "pov": "CAST-035",
+      "place": "Treno Port Auvrel–Lethorne, stazione e alloggio ordinario",
+      "citedIDs": [
+        "CAST-006",
+        "CAST-032"
+      ],
+      "summary": "Silas viaggia verso Lethorne dopo avere ricevuto la richiesta di Doria. Un piccolo incidente con una consegna gli impone di scegliere come aiutare senza inventare un’autorità. Verifica il recapito professionale e pernotta vicino alla stazione, ancora esterno al circolo.",
+      "new_facts": [
+        "Lettera Doria spedita30settembre, ricevutaSilas3ottobre; viaggio4ottobre.",
+        "Nove ore e ventiquattro minuti di movimento oltre alle attese, nessun accesso aRoomSix.",
+        "Rifiutata precedente offerta di impersonare la moglie morta di un debitore; committente anonimo ordinario.",
+        "Nessuna somma pagata daSilas per il supplemento del ragazzo; spese ordinarie non quantificate.",
+        "Custodia personale per carte distinta dalla letteraDoria, materiale affidato non identificato in questo capitolo."
+      ],
+      "knowledge": "Silas conosce soltanto l’incarico circoscritto nella propria lettera e il recapitoLivia. Non conosce Alise né i membri del circolo.",
+      "resources": {
+        "Silas_effigy": "MaskIII",
+        "new_quantified_payments": 0,
+        "club_membership": false
+      },
+      "counts": {
+        "IT": {
+          "words": 1877,
+          "paragraphs": 27,
+          "sha256": "9e5c67ae71cdbba35140e3ed27382296e0c45c32b38bfa8904a9a1a4e1b16f7a"
+        },
+        "EN": {
+          "words": 2032,
+          "paragraphs": 27,
+          "sha256": "615f0fd22cc31489c4e2f1fab6200f49d9ead568daef89f20b45061246f2b604"
+        }
+      },
+      "title": "Il nome sul biglietto",
+      "en_title": "The Name on the Ticket",
+      "review": {
+        "status": "ROOT_BILINGUAL_READ",
+        "coverage": "Lettura integrale di entrambe le lingue, confronto dei paragrafi, viaggi e sapere iniziale; controlli finali dell’arco ancora separati."
+      },
+      "cast": [
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Lettera Doria spedita30settembre, ricevutaSilas3ottobre; viaggio4ottobre.",
+        "Nove ore e ventiquattro minuti di movimento oltre alle attese, nessun accesso aRoomSix.",
+        "Rifiutata precedente offerta di impersonare la moglie morta di un debitore; committente anonimo ordinario.",
+        "Nessuna somma pagata daSilas per il supplemento del ragazzo; spese ordinarie non quantificate.",
+        "Custodia personale per carte distinta dalla letteraDoria, materiale affidato non identificato in questo capitolo."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/280_il-nome-sul-biglietto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/280_il-nome-sul-biglietto.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/280_the-name-on-the-ticket.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-280.html",
+      "en_url": "novel-volume-02-chapter-280-en.html",
+      "id": "NOVEL-V02-C280"
+    },
+    {
+      "n": 281,
+      "scene": "Livia riceve il 5 ottobre la lettera partita da Veldane il 1°. Riconosce quale versione del documento Doria ha potuto leggere.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-05",
+      "pov": "CAST-032",
+      "place": "Lethorne, casa e recapito professionale Livia",
+      "citedIDs": [
+        "CAST-006",
+        "CAST-497",
+        "CAST-002",
+        "CAST-001",
+        "CAST-127"
+      ],
+      "summary": "Livia riceve il 5 ottobre la lettera di Doria del primo e riconosce il campo preliminare della propria comunicazione. Incontra Silas al recapito professionale e distingue il permesso tecnico dal suo uso in un dossier di tutela.",
+      "new_facts": [
+        "Preliminare spedita da Namar il 6 settembre e ricevuta da Doria il 24; relazione finale rientrata con Livia il 3 ottobre, non ancora ricevuta da Doria.",
+        "Doria scrisse a Silas il 30 settembre. La ricezione a Port Auvrel il 3 ottobre viene confermata da lui a voce, non conosciuta nella lettera di Doria del primo.",
+        "Silas ha viaggiato il 4, 9,4 ore di movimento: 9 ore e 24 minuti più attese; notte presso la stazione. Nessun accesso a Room Six.",
+        "Difetto della carta come indizio di confronto, non prova operativa di autenticità. Richiesta personale di Silas sul materiale affidato distinta da Alise."
+      ],
+      "knowledge": "POV limitato, nessuna conoscenza postale futura. Atti A preliminare tecnica, B mandato originale, C estratto selettivo distinti.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Livia": "ArchiveI; sei corone ricevute271, saldo totale non quantificato",
+        "Silas": "MaskIII, consulente esterno",
+        "Alise": "ArchiveII",
+        "new_payments_quantified": 0
+      },
+      "counts": {
+        "IT": {
+          "words": 1827,
+          "paragraphs": 18,
+          "sha256": "2cb40155d747abc07d20d4c4c414ae18579a71ff631acbe412e9bec680cbd4cc"
+        },
+        "EN": {
+          "words": 1852,
+          "paragraphs": 18,
+          "sha256": "71ca3215e2c34a368b0fc4ed889e94a95c4105a4761449862760db08c04b7fb4"
+        }
+      },
+      "title": "La pagina che Doria aveva letto",
+      "en_title": "The Page Doria Had Read",
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "cast": [
+        "CAST-032",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Preliminare spedita da Namar il 6 settembre e ricevuta da Doria il 24; relazione finale rientrata con Livia il 3 ottobre, non ancora ricevuta da Doria.",
+        "Doria scrisse a Silas il 30 settembre. La ricezione a Port Auvrel il 3 ottobre viene confermata da lui a voce, non conosciuta nella lettera di Doria del primo.",
+        "Silas ha viaggiato il 4, 9,4 ore di movimento: 9 ore e 24 minuti più attese; notte presso la stazione. Nessun accesso a Room Six.",
+        "Difetto della carta come indizio di confronto, non prova operativa di autenticità. Richiesta personale di Silas sul materiale affidato distinta da Alise."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/281_la-pagina-che-doria-aveva-letto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/281_la-pagina-che-doria-aveva-letto.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/281_the-page-doria-had-read.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-281.html",
+      "en_url": "novel-volume-02-chapter-281-en.html",
+      "id": "NOVEL-V02-C281"
+    },
+    {
+      "n": 282,
+      "scene": "Verifica dell’estratto e primo riscontro discordante. Mostrare insieme il dettaglio fedele e il limite scomparso.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-05",
+      "pov": "CAST-497",
+      "place": "Veldane, sede di tutela e bottega",
+      "citedIDs": [
+        "CAST-480",
+        "CAST-006"
+      ],
+      "summary": "Alise trova in un foglio di servizi una prima frase fedele del mandato, senza il termine. Confronta la propria registrazione e chiede chi deciderà l’uscita dell’8. Anche l’acquisto di filo richiede accompagnamento.",
+      "new_facts": [
+        "Alise Reth 61, donna umana Archive II, arrivata da Teren il 24 settembre; testimone della consegna il 25.",
+        "Mandato originario: tutela e custodia presso la sede, scadenza 8 ottobre ore 12, nuovo provvedimento necessario per ulteriore custodia. Estratto selettivo con prima frase e contrassegni, senza le due frasi limitanti.",
+        "Tavoletta di legno scuro con lastrina crema e scheggiatura inferiore destra; Memory Inscription della scena autentica e Preservation Audit sul riferimento proprio.",
+        "Materiale originario depositato distinto dalla registrazione della consegna. Richiesta per Doria spedita il 5 e ricevuta il 6, non ricevuta istantaneamente dai viaggiatori."
+      ],
+      "knowledge": "POV limitato, nessuna conoscenza postale futura. Atti A preliminare tecnica, B mandato originale, C estratto selettivo distinti.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Livia": "ArchiveI; sei corone ricevute271, saldo totale non quantificato",
+        "Silas": "MaskIII, consulente esterno",
+        "Alise": "ArchiveII",
+        "new_payments_quantified": 0
+      },
+      "counts": {
+        "IT": {
+          "words": 1830,
+          "paragraphs": 18,
+          "sha256": "93f57ac17a502e3ab1b850277c197bccfe40e82ff63320b0ecad7d3e980913d8"
+        },
+        "EN": {
+          "words": 1812,
+          "paragraphs": 18,
+          "sha256": "5f46f18ae139ca75c8a86a0fc49301b309a8ffc285a2e80939238a0649d4fd69"
+        }
+      },
+      "title": "La frase che non c'era",
+      "en_title": "The Missing Sentence",
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "cast": [
+        "CAST-497"
+      ],
+      "on_scene_ids": [
+        "CAST-497"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Alise Reth 61, donna umana Archive II, arrivata da Teren il 24 settembre; testimone della consegna il 25.",
+        "Mandato originario: tutela e custodia presso la sede, scadenza 8 ottobre ore 12, nuovo provvedimento necessario per ulteriore custodia. Estratto selettivo con prima frase e contrassegni, senza le due frasi limitanti.",
+        "Tavoletta di legno scuro con lastrina crema e scheggiatura inferiore destra; Memory Inscription della scena autentica e Preservation Audit sul riferimento proprio.",
+        "Materiale originario depositato distinto dalla registrazione della consegna. Richiesta per Doria spedita il 5 e ricevuta il 6, non ricevuta istantaneamente dai viaggiatori."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/282_la-frase-che-non-c-era.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/282_la-frase-che-non-c-era.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/282_the-missing-sentence.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-282.html",
+      "en_url": "novel-volume-02-chapter-282-en.html",
+      "id": "NOVEL-V02-C282"
+    },
+    {
+      "n": 283,
+      "scene": "Decisione di partire, incarichi separati e persone lasciate a Lethorne. Nessun nuovo membro assegnato d’ufficio.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-05",
+      "time": "giornata",
+      "pov": "CAST-002",
+      "place": "Lethorne",
+      "summary": "Elias incontra Vera e partecipa alla decisione di partire il 6. Helia ed Edith restano con impegni propri. Egli prepara il viaggio con il padre e Lise senza promettere una formazione seguita a distanza.",
+      "new_facts": [
+        "Colloquio con Vera il 5, non corso III completo o pagamento. Elias conserva 24 corone; cibo preso da casa.",
+        "Riunione nel locale professionale di Livia, non Room Six; Silas non riceve chiavi, alias del circolo o adesione.",
+        "Quattro viaggiatori il 6: Elias, Livia, Silas, Alexander. Spese documentate secondo l’incarico, nessun nuovo compenso quantificato.",
+        "Ritorno pianificato il 19, non garantito per onniscienza. Messaggio a Vera sulla nuova assenza."
+      ],
+      "knowledge": "POV limitato; date future come progetti, non cronaca giàavvenuta.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Elias_stage": "II",
+        "Livia_stage": "I",
+        "Silas_stage": "III",
+        "Alise_stage": "II",
+        "new_payments_quantified": 0
+      },
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "counts": {
+        "IT": {
+          "words": 1864,
+          "paragraphs": 17,
+          "sha256": "8a5ff67a479dd1dc6ba69c47f3801be9c900b3bd4f26f2452a47ae94945a6f21"
+        },
+        "EN": {
+          "words": 1824,
+          "paragraphs": 17,
+          "sha256": "0228a4cfc34283cd835ea02fe02ad6c8623c9825fbfcca0822c93a76754f6f72"
+        }
+      },
+      "title": "Chi partiva il giorno dopo",
+      "en_title": "Who Was Leaving Tomorrow",
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001",
+        "CAST-243",
+        "CAST-127",
+        "CAST-124",
+        "CAST-126",
+        "NOV-396-01"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001",
+        "CAST-243",
+        "CAST-127",
+        "CAST-124",
+        "CAST-126",
+        "NOV-396-01"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Colloquio con Vera il 5, non corso III completo o pagamento. Elias conserva 24 corone; cibo preso da casa.",
+        "Riunione nel locale professionale di Livia, non Room Six; Silas non riceve chiavi, alias del circolo o adesione.",
+        "Quattro viaggiatori il 6: Elias, Livia, Silas, Alexander. Spese documentate secondo l’incarico, nessun nuovo compenso quantificato.",
+        "Ritorno pianificato il 19, non garantito per onniscienza. Messaggio a Vera sulla nuova assenza."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/283_chi-partiva-il-giorno-dopo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/283_chi-partiva-il-giorno-dopo.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/283_who-was-leaving-tomorrow.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-283.html",
+      "en_url": "novel-volume-02-chapter-283-en.html",
+      "id": "NOVEL-V02-C283"
+    },
+    {
+      "n": 284,
+      "scene": "Viaggio e arrivo a Veldane. La richiesta di ospitalità acquista un indirizzo preciso.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-06",
+      "time": "giornata",
+      "pov": "CAST-001",
+      "place": "TrenoLethorne–Veldane e Veldane",
+      "summary": "Viaggio ferroviario reale il 6 e arrivo a Veldane. Contatto locale con le Concordanze, appuntamento per il 7 e visita alla persona che usa il recapito proposto per ospitalità.",
+      "new_facts": [
+        "TR396-06: 7,88 ore di movimento più soste e attese; quattro viaggiatori, nessun trasporto del gruppo con Halo.",
+        "Doria avvisata localmente dopo l’arrivo, non per conoscenza anticipata. La risposta fissa incontro il 7.",
+        "Via dei Tintori 6, ingresso cortile legatoria, scala comune e stanza sopra; uscita disponibile anche a bottega chiusa. Legatrice adulta ordinaria anonima, incontrata di persona.",
+        "Disponibilità solo a discutere ospitalità con l’interessata. Alloggio dei quattro distinto; indirizzo condiviso con C per il 315."
+      ],
+      "knowledge": "POV limitato; date future come progetti, non cronaca giàavvenuta.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Elias_stage": "II",
+        "Livia_stage": "I",
+        "Silas_stage": "III",
+        "Alise_stage": "II",
+        "new_payments_quantified": 0
+      },
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "counts": {
+        "IT": {
+          "words": 1912,
+          "paragraphs": 19,
+          "sha256": "b86e630539fcdc5106d6d6932af2bd5c59a072c6b2f8282dd30d53fa7c98da07"
+        },
+        "EN": {
+          "words": 1854,
+          "paragraphs": 19,
+          "sha256": "aaca0366a7b5dd68cafefbd148ff198436d453064e2664ccbe5dd115f4a2bd3a"
+        }
+      },
+      "title": "Il portone dal cortile",
+      "en_title": "The Door Through the Yard",
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "TR396-06: 7,88 ore di movimento più soste e attese; quattro viaggiatori, nessun trasporto del gruppo con Halo.",
+        "Doria avvisata localmente dopo l’arrivo, non per conoscenza anticipata. La risposta fissa incontro il 7.",
+        "Via dei Tintori 6, ingresso cortile legatoria, scala comune e stanza sopra; uscita disponibile anche a bottega chiusa. Legatrice adulta ordinaria anonima, incontrata di persona.",
+        "Disponibilità solo a discutere ospitalità con l’interessata. Alloggio dei quattro distinto; indirizzo condiviso con C per il 315."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/284_il-portone-dal-cortile.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/284_il-portone-dal-cortile.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/284_the-door-through-the-yard.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-284.html",
+      "en_url": "novel-volume-02-chapter-284-en.html",
+      "id": "NOVEL-V02-C284"
+    },
+    {
+      "n": 285,
+      "scene": "Doria mostra il circuito delle autorizzazioni e cosa comporta per chi si presenta al recapito.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-07",
+      "time": "giornata",
+      "pov": "CAST-006",
+      "place": "Veldane,Concordanze/cancelleria e banco",
+      "summary": "Doria mostra il circuito delle autorizzazioni, riceve la relazione finale e riconosce l’accesso dato dal proprio ufficio. Fa trasmettere una contestazione alla prosecuzione agli operatori, senza fingere che sia già una liberazione eseguita.",
+      "new_facts": [
+        "Doria 49, ordinaria. Finale Namar ricevuta di persona il 7 e non già letta per intero.",
+        "Permesso tecnico A, mandato originario B ed estratto selettivo C distinti. Copia della cancelleria conserva la scadenza 8 ottobre ore 12.",
+        "Deposito protetto relativo a contestazione dell’uso di una ricevuta come rinuncia; fonti private non rivelate.",
+        "Richiesta Alise partita il 5 e ricevuta il 6; contestazione del 7 indirizzata alla parte operativa, ricevuta distinta dall’esecuzione.",
+        "Marwen responsabile della pretesa prosecuzione; Elisa responsabile di squadra e turni. Un servizio utile ad altri ospiti non legittima la proroga su Alise."
+      ],
+      "knowledge": "POV limitato; date future come progetti, non cronaca giàavvenuta.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Elias_stage": "II",
+        "Livia_stage": "I",
+        "Silas_stage": "III",
+        "Alise_stage": "II",
+        "new_payments_quantified": 0
+      },
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "counts": {
+        "IT": {
+          "words": 1942,
+          "paragraphs": 18,
+          "sha256": "cf74fd8881bfffbca6df7a3ab5403a494d47b82488f2e6c73901631172db64de"
+        },
+        "EN": {
+          "words": 1867,
+          "paragraphs": 18,
+          "sha256": "0dd80741e788144c1f606d3904c6d7fe969f87f8efb7b96127bbfa616f7eca10"
+        }
+      },
+      "title": "A chi apriva quella firma",
+      "en_title": "Whom That Signature Let In",
+      "cast": [
+        "CAST-006",
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-006",
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Doria 49, ordinaria. Finale Namar ricevuta di persona il 7 e non già letta per intero.",
+        "Permesso tecnico A, mandato originario B ed estratto selettivo C distinti. Copia della cancelleria conserva la scadenza 8 ottobre ore 12.",
+        "Deposito protetto relativo a contestazione dell’uso di una ricevuta come rinuncia; fonti private non rivelate.",
+        "Richiesta Alise partita il 5 e ricevuta il 6; contestazione del 7 indirizzata alla parte operativa, ricevuta distinta dall’esecuzione.",
+        "Marwen responsabile della pretesa prosecuzione; Elisa responsabile di squadra e turni. Un servizio utile ad altri ospiti non legittima la proroga su Alise."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/285_a-chi-apriva-quella-firma.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/285_a-chi-apriva-quella-firma.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/285_whom-that-signature-let-in.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-285.html",
+      "en_url": "novel-volume-02-chapter-285-en.html",
+      "id": "NOVEL-V02-C285"
+    },
+    {
+      "n": 286,
+      "scene": "Alise precisa che cosa vide il 25 settembre e restringe ciò che autorizza a diffondere. La scadenza dell’8 ottobre rende urgente una scelta concreta.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-07",
+      "time": "pomeriggio",
+      "pov": "CAST-497",
+      "place": "Veldane,sede tutela/stanzaAlise",
+      "summary": "Alise consente una consultazione limitata della registrazione e restringe la diffusione. Livia registra solo la propria esperienza del confronto. Uscita e restituzione vengono chieste senza consegnare l’intera fonte privata o la tavoletta personale.",
+      "new_facts": [
+        "Consultazione avviata e fermata su Memory Inscription II, lasciando integra la registrazione: nessuna Memory Partition V.",
+        "Held Moment di Livia I riguarda ciò che vede il 7, non la sua presenza alla consegna del 25. Witness Seal di Alise riguarda il rapporto al supporto proprio, non una legge Crown.",
+        "Alise legge la copia prima di firmare e fa rimuovere una frase che renderebbe identificabile una fonte. Diffusione limitata a durata e distinzione fra mandato ed estratto.",
+        "Ospitalità ancora da discutere direttamente. Elias esamina il solo passaggio autorizzato senza lasciarvi un accesso dopo il congedo.",
+        "Restituzione di materiale autorizzato da chiedere al deposito; consenso a visitare o confrontare non vale consenso alla proroga."
+      ],
+      "knowledge": "POV limitato; date future come progetti, non cronaca giàavvenuta.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Elias_stage": "II",
+        "Livia_stage": "I",
+        "Silas_stage": "III",
+        "Alise_stage": "II",
+        "new_payments_quantified": 0
+      },
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "counts": {
+        "IT": {
+          "words": 1826,
+          "paragraphs": 18,
+          "sha256": "abe4990d7ae1e3efba71c352880a970fc31ff5f1ab0a84bd3e1f769a0e3d11e2"
+        },
+        "EN": {
+          "words": 1829,
+          "paragraphs": 18,
+          "sha256": "bb4011146d2715d0576eb9203f058a5ed84ae70e56ca0403e73c6aabcda86218"
+        }
+      },
+      "title": "La parte che potevano vedere",
+      "en_title": "What They Could See",
+      "cast": [
+        "CAST-497",
+        "CAST-006",
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-497",
+        "CAST-006",
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Consultazione avviata e fermata su Memory Inscription II, lasciando integra la registrazione: nessuna Memory Partition V.",
+        "Held Moment di Livia I riguarda ciò che vede il 7, non la sua presenza alla consegna del 25. Witness Seal di Alise riguarda il rapporto al supporto proprio, non una legge Crown.",
+        "Alise legge la copia prima di firmare e fa rimuovere una frase che renderebbe identificabile una fonte. Diffusione limitata a durata e distinzione fra mandato ed estratto.",
+        "Ospitalità ancora da discutere direttamente. Elias esamina il solo passaggio autorizzato senza lasciarvi un accesso dopo il congedo.",
+        "Restituzione di materiale autorizzato da chiedere al deposito; consenso a visitare o confrontare non vale consenso alla proroga."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/286_la-parte-che-potevano-vedere.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/286_la-parte-che-potevano-vedere.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/286_what-they-could-see.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-286.html",
+      "en_url": "novel-volume-02-chapter-286-en.html",
+      "id": "NOVEL-V02-C286"
+    },
+    {
+      "n": 287,
+      "scene": "Alise prepara uno spostamento che ha scelto personalmente e individua un elemento che la protezione promessa le toglierebbe.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-07",
+      "time": "sera",
+      "pov": "CAST-497",
+      "place": "Veldane, stanza nella sede di tutela",
+      "citedIDs": [
+        "CAST-006",
+        "CAST-035"
+      ],
+      "summary": "Alise parla direttamente con la legatrice, prepara il bagaglio e rifiuta una condizione della prosecuzione che consegnerebbe alla custodia centrale la propria tavoletta. Il supporto viene soltanto descritto in inventario; lei lo conserva.",
+      "new_facts": [
+        "La legatrice di via dei Tintori 6 incontra Alise. Condizioni e disponibilità vengono discusse fra le due donne, con risposta attesa entro la sera dell’8; ospitalità ancora non irrevocabilmente accettata.",
+        "Il modulo di prosecuzione richiede di dichiarare e affidare i supporti pertinenti alla custodia centrale. Alise rifiuta quella riga e chiede che il rifiuto non venga trasformato in rinuncia a ogni assistenza.",
+        "Tavoletta mostrata senza consegnarla: descrizione di legno, lastrina chiara e angolo scheggiato, con registrazione della custodia personale.",
+        "Il pacco grigio con cartella rigida e due legacci contiene COPIE AUTORIZZATE alla restituzione. Il deposito originale sensibile e la fonte privata restano separati.",
+        "Nota per Doria e indicazioni per l’incontro scritte; nessuna ricezione futura narrata come già avvenuta. Borsa sulla spalla destra, sinistra libera."
+      ],
+      "knowledge": "Una coscienza per capitolo; esperienze e documenti realmente accessibili. Progetti successivi distinti dagli eventi mostrati.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Elias_stage": "Astrolabe II",
+        "Livia_stage": "Archive I",
+        "Silas_stage": "Mask III, esterno al circolo",
+        "Alise_stage": "Archive II",
+        "Elisa_stage": "Banner III",
+        "new_quantified_payments": 0
+      },
+      "counts": {
+        "IT": {
+          "words": 1937,
+          "paragraphs": 18,
+          "sha256": "050968cc06e4eb93cdb50ba1cb15c2af9e2b3c408055030b2ba109ea79e34169"
+        },
+        "EN": {
+          "words": 1877,
+          "paragraphs": 18,
+          "sha256": "09a48ca3a63c1a876582403d5d289228ef950fff696fa6a1a52a9b20cb1a0b97"
+        }
+      },
+      "title": "La tasca cucita",
+      "en_title": "The Sewn Pocket",
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "cast": [
+        "CAST-497"
+      ],
+      "on_scene_ids": [
+        "CAST-497"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "La legatrice di via dei Tintori 6 incontra Alise. Condizioni e disponibilità vengono discusse fra le due donne, con risposta attesa entro la sera dell’8; ospitalità ancora non irrevocabilmente accettata.",
+        "Il modulo di prosecuzione richiede di dichiarare e affidare i supporti pertinenti alla custodia centrale. Alise rifiuta quella riga e chiede che il rifiuto non venga trasformato in rinuncia a ogni assistenza.",
+        "Tavoletta mostrata senza consegnarla: descrizione di legno, lastrina chiara e angolo scheggiato, con registrazione della custodia personale.",
+        "Il pacco grigio con cartella rigida e due legacci contiene COPIE AUTORIZZATE alla restituzione. Il deposito originale sensibile e la fonte privata restano separati.",
+        "Nota per Doria e indicazioni per l’incontro scritte; nessuna ricezione futura narrata come già avvenuta. Borsa sulla spalla destra, sinistra libera."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/287_la-tasca-cucita.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/287_la-tasca-cucita.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/287_the-sewn-pocket.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-287.html",
+      "en_url": "novel-volume-02-chapter-287-en.html",
+      "id": "NOVEL-V02-C287"
+    },
+    {
+      "n": 288,
+      "scene": "Elisa prepara la sua squadra e verifica una via per la quale ha persone e accesso reali.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-08",
+      "time": "mattina prima del cambio di mezzogiorno",
+      "pov": "CAST-481",
+      "place": "Veldane, sede e passaggio di servizio",
+      "citedIDs": [
+        "CAST-006",
+        "CAST-480"
+      ],
+      "summary": "Elisa confronta la durata originaria con il diciotto sul foglio operativo, chiede la nuova autorità e prepara la propria squadra e le vie reali. Verifica con Alise il percorso consentito e tiene libera un’addetta ai recapiti.",
+      "new_facts": [
+        "Elisa Vorn 45, donna umana Banner III; uomo col polso fasciato escluso dal turno operativo. Quattro persone ordinarie disponibili oltre a lei: donna di accompagnamento, due uomini ai passaggi e distinta donna addetta ai recapiti.",
+        "Copia integrale tramite Doria: scadenza 8 ottobre ore 12. Il foglio operativo pretende 18 ottobre senza esibire un nuovo conferimento equivalente. Nessuna conoscenza onnisciente dell’intenzione segreta di Marwen.",
+        "Via principale da corridoio stanze a ingresso; secondaria dal deposito al cortile consegne, con due ante, chiave e personale realmente disponibili. Sopralluogo limitato, non destinazione remota inventata.",
+        "Muster Reserve richiamata sullo scudo corto reale; Alternative Plan predispone risposta frontale e deviazione laterale con dati locali. Rally Signal sostiene coordinamento di persone presenti, non obbedienza assoluta.",
+        "Alise verifica il tratto consentito e conserva la propria borsa. Il pacco di copie resta distinto dalla tavoletta personale."
+      ],
+      "knowledge": "Una coscienza per capitolo; esperienze e documenti realmente accessibili. Progetti successivi distinti dagli eventi mostrati.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Elias_stage": "Astrolabe II",
+        "Livia_stage": "Archive I",
+        "Silas_stage": "Mask III, esterno al circolo",
+        "Alise_stage": "Archive II",
+        "Elisa_stage": "Banner III",
+        "new_quantified_payments": 0
+      },
+      "counts": {
+        "IT": {
+          "words": 1834,
+          "paragraphs": 18,
+          "sha256": "443e4739455040d3233cf085153cf3b8970b426481728851c4f7850e941c7ba9"
+        },
+        "EN": {
+          "words": 1816,
+          "paragraphs": 18,
+          "sha256": "45031215ba15b26f669d46a355a433e36222b5651154acf013ceb0c9b3bc99e3"
+        }
+      },
+      "title": "La squadra che aveva",
+      "en_title": "The Team She Had",
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "cast": [
+        "CAST-481",
+        "CAST-035",
+        "CAST-002",
+        "CAST-032",
+        "CAST-497"
+      ],
+      "on_scene_ids": [
+        "CAST-481",
+        "CAST-035",
+        "CAST-002",
+        "CAST-032",
+        "CAST-497"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Elisa Vorn 45, donna umana Banner III; uomo col polso fasciato escluso dal turno operativo. Quattro persone ordinarie disponibili oltre a lei: donna di accompagnamento, due uomini ai passaggi e distinta donna addetta ai recapiti.",
+        "Copia integrale tramite Doria: scadenza 8 ottobre ore 12. Il foglio operativo pretende 18 ottobre senza esibire un nuovo conferimento equivalente. Nessuna conoscenza onnisciente dell’intenzione segreta di Marwen.",
+        "Via principale da corridoio stanze a ingresso; secondaria dal deposito al cortile consegne, con due ante, chiave e personale realmente disponibili. Sopralluogo limitato, non destinazione remota inventata.",
+        "Muster Reserve richiamata sullo scudo corto reale; Alternative Plan predispone risposta frontale e deviazione laterale con dati locali. Rally Signal sostiene coordinamento di persone presenti, non obbedienza assoluta.",
+        "Alise verifica il tratto consentito e conserva la propria borsa. Il pacco di copie resta distinto dalla tavoletta personale."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/288_la-squadra-che-aveva.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/288_la-squadra-che-aveva.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/288_the-team-she-had.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-288.html",
+      "en_url": "novel-volume-02-chapter-288-en.html",
+      "id": "NOVEL-V02-C288"
+    },
+    {
+      "n": 289,
+      "scene": "Silas studia la rappresentazione che può rendere credibile, con attenzione a chi dovrà pagare il costo della copertura.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-08",
+      "time": "mattina, preparazione prima di mezzogiorno",
+      "pov": "CAST-035",
+      "place": "Veldane, stanza autorizzata e corridoio della sede",
+      "citedIDs": [
+        "CAST-006"
+      ],
+      "summary": "Silas prepara una figura professionale sotto il proprio nome Merrow e una lettera di presentazione autentica. Studia la ricezione della parte, ne mostra la differenza a due osservatrici e accetta che documento e nome possano subire un costo reale.",
+      "new_facts": [
+        "Lettera autentica relativa al lavoro portuale pregresso, distinta dal modulo attuale di consegna. Nessuna carica della corte ottenuta dalla vecchia presentazione.",
+        "Embodied Disguise II rimodella moderatamente la superficie del volto; Sensory Partition III fa ricevere aspetti distinti a Livia e a una messaggera interna ordinaria realmente raggiunte. Una sola persona, nessun Avatar.",
+        "Una cicatrice d’apparenza è ricevuta da un solo canale e rimossa; la visitatrice osserva che attira troppo l’attenzione. Il costo di concentrazione è sentito e il sostegno superfluo viene fatto cessare.",
+        "Alise sente la parte e fa correggere trasporto in riscontro: persona, tavoletta e pacco di copie non hanno la medesima presa in carico.",
+        "Rischio esplicito di ritiro e registrazione della lettera, ma non già accaduto: il costo verrà prodotto nel 293. L’involucro viene provato con una mano occupata per rendere praticabile la conservazione della ricevuta."
+      ],
+      "knowledge": "Una coscienza per capitolo; esperienze e documenti realmente accessibili. Progetti successivi distinti dagli eventi mostrati.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Elias_stage": "Astrolabe II",
+        "Livia_stage": "Archive I",
+        "Silas_stage": "Mask III, esterno al circolo",
+        "Alise_stage": "Archive II",
+        "Elisa_stage": "Banner III",
+        "new_quantified_payments": 0
+      },
+      "counts": {
+        "IT": {
+          "words": 1886,
+          "paragraphs": 17,
+          "sha256": "c46a362311a5a8504b677c2aaf8ca73ffe6b2c4fb795900ce8cf01ccb0ba6cd0"
+        },
+        "EN": {
+          "words": 1811,
+          "paragraphs": 17,
+          "sha256": "62d831110a630f8a2111bba3bfee3e15ec3b92402188298d2f46c235b830490f"
+        }
+      },
+      "title": "Merrow, per la consegna",
+      "en_title": "Merrow, for the Delivery",
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "cast": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-497",
+        "CAST-481"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-497",
+        "CAST-481"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Lettera autentica relativa al lavoro portuale pregresso, distinta dal modulo attuale di consegna. Nessuna carica della corte ottenuta dalla vecchia presentazione.",
+        "Embodied Disguise II rimodella moderatamente la superficie del volto; Sensory Partition III fa ricevere aspetti distinti a Livia e a una messaggera interna ordinaria realmente raggiunte. Una sola persona, nessun Avatar.",
+        "Una cicatrice d’apparenza è ricevuta da un solo canale e rimossa; la visitatrice osserva che attira troppo l’attenzione. Il costo di concentrazione è sentito e il sostegno superfluo viene fatto cessare.",
+        "Alise sente la parte e fa correggere trasporto in riscontro: persona, tavoletta e pacco di copie non hanno la medesima presa in carico.",
+        "Rischio esplicito di ritiro e registrazione della lettera, ma non già accaduto: il costo verrà prodotto nel 293. L’involucro viene provato con una mano occupata per rendere praticabile la conservazione della ricevuta."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/289_merrow-per-la-consegna.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/289_merrow-per-la-consegna.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/289_merrow-for-the-delivery.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-289.html",
+      "en_url": "novel-volume-02-chapter-289-en.html",
+      "id": "NOVEL-V02-C289"
+    },
+    {
+      "n": 290,
+      "scene": "La sede tenta di far valere la proroga. Una persona esegue l’ordine e un’altra chiede quale sia la sua autorità.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-08",
+      "time": "pochi istanti prima di mezzogiorno",
+      "pov": "CAST-032",
+      "place": "Veldane, banco restituzioni e ingresso principale",
+      "citedIDs": [
+        "CAST-480",
+        "CAST-006",
+        "CAST-001"
+      ],
+      "summary": "Il nuovo foglio operativo viene consegnato al banco e pretende il diciotto. Livia attesta ciò che è stato presentato, Elisa chiede l’autorità e Alise rivendica la restituzione delle copie. Il cambio turno abbassa il fermo del percorso principale, raccordando il 291.",
+      "new_facts": [
+        "La falsificazione della durata è concreta: foglio operativo con 18 ottobre contro originale 8 ottobre ore 12. L’estratto fedele e selettivo non diventa un nuovo conferimento legittimo.",
+        "Livia conserva la sequenza osservata con Held Moment e produce True Mark della propria testimonianza sulla presentazione attuale, non una Witness Seal II o un verdetto legale.",
+        "Pacco con copie autorizzate già al banco; originale riservato custodito separatamente; tavoletta personale nella borsa di Alise.",
+        "Addetta ai recapiti DONNA adulta distinta dalla donna di accompagnamento. Resta libera e conosce riferimento e percorso; parte nel 291 appena il rifiuto registrato oltre termine è ostacolato.",
+        "Doria e Alexander raggiungibili nel distretto Concordanze, con accessi reali ricogniti il 7; nessuna notizia interurbana o attesa artificiale di altri capitoli.",
+        "Fine sul fermo che cade pochi istanti prima delle 12; il 291 del coordinatore prosegue il medesimo istante e il rifiuto concreto."
+      ],
+      "knowledge": "Una coscienza per capitolo; esperienze e documenti realmente accessibili. Progetti successivi distinti dagli eventi mostrati.",
+      "resources": {
+        "Elias_crowns": 24,
+        "Elias_stage": "Astrolabe II",
+        "Livia_stage": "Archive I",
+        "Silas_stage": "Mask III, esterno al circolo",
+        "Alise_stage": "Archive II",
+        "Elisa_stage": "Banner III",
+        "new_quantified_payments": 0
+      },
+      "counts": {
+        "IT": {
+          "words": 1908,
+          "paragraphs": 18,
+          "sha256": "28ad806de0243b6b20e1325dddaeba186408194b73b62e72a2c43bd1ddf047e6"
+        },
+        "EN": {
+          "words": 1861,
+          "paragraphs": 18,
+          "sha256": "3871ad9a9652413ae1bc871603928a99cf05cce420fcc4917487240a2f31acd7"
+        }
+      },
+      "title": "La data del turno",
+      "en_title": "The Shift's Date",
+      "review": "IT/EN letti integralmente nelle tranche dichiarate nel rapporto; correzioni locali seguite da verifica del passaggio.",
+      "cast": [
+        "CAST-032",
+        "CAST-497",
+        "CAST-481",
+        "CAST-002",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-497",
+        "CAST-481",
+        "CAST-002",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "La falsificazione della durata è concreta: foglio operativo con 18 ottobre contro originale 8 ottobre ore 12. L’estratto fedele e selettivo non diventa un nuovo conferimento legittimo.",
+        "Livia conserva la sequenza osservata con Held Moment e produce True Mark della propria testimonianza sulla presentazione attuale, non una Witness Seal II o un verdetto legale.",
+        "Pacco con copie autorizzate già al banco; originale riservato custodito separatamente; tavoletta personale nella borsa di Alise.",
+        "Addetta ai recapiti DONNA adulta distinta dalla donna di accompagnamento. Resta libera e conosce riferimento e percorso; parte nel 291 appena il rifiuto registrato oltre termine è ostacolato.",
+        "Doria e Alexander raggiungibili nel distretto Concordanze, con accessi reali ricogniti il 7; nessuna notizia interurbana o attesa artificiale di altri capitoli.",
+        "Fine sul fermo che cade pochi istanti prima delle 12; il 291 del coordinatore prosegue il medesimo istante e il rifiuto concreto."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/290_la-data-del-turno.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/290_la-data-del-turno.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/290_the-shift-s-date.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-290.html",
+      "en_url": "novel-volume-02-chapter-290-en.html",
+      "id": "NOVEL-V02-C290"
+    },
+    {
+      "n": 291,
+      "scene": "Il percorso concordato diventa impraticabile. Alise mantiene una decisione sul materiale che porta.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-08",
+      "time": "mezzogiorno e minuti immediatamente successivi",
+      "pov": "CAST-497",
+      "place": "Veldane, banco restituzioni e vano del deposito",
+      "summary": "Il cambio turno chiude l’uscita principale e pretende di proseguire la custodia fino al18. Alise ribadisce e fa registrare il rifiuto di lasciarla andare. Elisa invia immediatamente la notizia al recapito diAlexander e prende la via di servizio; una strettoia obbliga a preparare un passaggio diverso senza farle abbandonare la borsa personale.",
+      "new_facts": [
+        "Pacco tela grigia/cartella duelegacci: soltanto copie autorizzate alla restituzione. Tavoletta testimonianza personale nella borsa; deposito riservato distinto ancora in sede.",
+        "Barriera abbassata prima delle12, rifiuto registrato appena scaduto titoloB. Addetta al recapito parte subito dopo la registrazione con fatto/luogo/ora, non attende la fine dello scontro.",
+        "Accesso secondario reale con chiave della squadra; una anta impedita da nuovo carico ordinario, non già porta magica invalicabile.",
+        "Elias raggiunge a piedi lo spazio oltre il vano e ritorna prima di preparare il passaggioII."
+      ],
+      "resources": {
+        "Elias_effigy": "AstrolabeII",
+        "Alise_effigy": "ArchiveII",
+        "Elisa_effigy": "BannerIII",
+        "Elias_crowns": 24,
+        "change": 0
+      },
+      "knowledge": "POVAlise. Nessuna certezza che il messaggio sia già ricevuto o Alexander sia partito. Il titolo18 contestato non è il termine originarioB.",
+      "counts": {
+        "IT": {
+          "words": 1828,
+          "paragraphs": 18,
+          "sha256": "978feae9d5a60b6bbe9c9df97538704b6267f57e24db5f4094d1cbc111b97275"
+        },
+        "EN": {
+          "words": 1915,
+          "paragraphs": 18,
+          "sha256": "203f30c3b8c56a36d45ea169726bb76ef053aa2e199d9fa934f53c85f0e1ee80"
+        }
+      },
+      "review": {
+        "status": "ROOT_BILINGUAL_READ",
+        "coverage": "Stesura e lettura integraleITEN, confronto con288–290e293–295, distinzionepacchi e invioimmediatoallarme. Seconda lettura esterna distinta."
+      },
+      "title": "L'uscita che aveva scelto",
+      "en_title": "The Exit She Had Chosen",
+      "cast": [
+        "CAST-497",
+        "CAST-481",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-497",
+        "CAST-481",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Pacco tela grigia/cartella duelegacci: soltanto copie autorizzate alla restituzione. Tavoletta testimonianza personale nella borsa; deposito riservato distinto ancora in sede.",
+        "Barriera abbassata prima delle12, rifiuto registrato appena scaduto titoloB. Addetta al recapito parte subito dopo la registrazione con fatto/luogo/ora, non attende la fine dello scontro.",
+        "Accesso secondario reale con chiave della squadra; una anta impedita da nuovo carico ordinario, non già porta magica invalicabile.",
+        "Elias raggiunge a piedi lo spazio oltre il vano e ritorna prima di preparare il passaggioII."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/291_l-uscita-che-aveva-scelto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/291_l-uscita-che-aveva-scelto.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/291_the-exit-she-had-chosen.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-291.html",
+      "en_url": "novel-volume-02-chapter-291-en.html",
+      "id": "NOVEL-V02-C291"
+    },
+    {
+      "n": 292,
+      "scene": "Elias usa il repertorio II per conservare un passaggio a portata. L’uscita dipende anche dalla squadra.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-08",
+      "time": "primo pomeriggio, subito dopo291; consegna della notizia294 in parallelo",
+      "pov": "CAST-002",
+      "place": "Veldane, vano secondario e deposito verso cortile consegne",
+      "summary": "Elisa mantiene aperto il vano con la squadra mentre Elias prepara una sogliaII fra due punti personalmente raggiunti. Una componente della squadra si ferisce il labbro sgombrando l’arrivo. Alise attraversa con la borsa; Silas porta le copie autorizzate al banco. Tutti raggiungono il deposito, ma il controllo esterno rimane da affrontare.",
+      "new_facts": [
+        "Messaggera già partita, visibile all’incipit di292: nessun’attesa programmata prima di avvertireAlexander.",
+        "Pile scaricate dopo il sopralluogo288 spiegano perché una via prima percorribile è ora stretta.",
+        "SecuredAccessIII Elisasostiene vano contro chiusura ordinaria; RallySignalIIcoordina persone riceventi senza appropriarsi della loro volontà.",
+        "Elias usa soltanto proprie funzioniII: riferimenti raggiunti fisicamente, soglia breve, riserva e persone per tenere libero l’arrivo. Non acquisisceIII né depositaunaHeldChamber.",
+        "Ferita labbro: urto contro traversa durante lo sgombero. Nessuna guarigione daLiviaArchiveI; trattamento successivo295.",
+        "La soglia viene chiusa dopo il passaggio dello stessoElias; nessunReturnMarkIII già presente.",
+        "Uscita finale non ancora ottenuta: deposito/cortile/checkpoint restano distinti."
+      ],
+      "resources": {
+        "Elias_effigy": "AstrolabeII",
+        "Elias_crowns": 24,
+        "change": 0,
+        "injury": "Componente ordinaria della squadra, labbro tagliato; ancora ferita al termine."
+      },
+      "knowledge": "POVElias. Silas inizia il confronto che293 segue dal proprio punto di vista; le parti sovrapposte raccontano la medesima breve finestra temporale.",
+      "counts": {
+        "IT": {
+          "words": 1828,
+          "paragraphs": 18,
+          "sha256": "04a876dbd4d1042a82ff110689d044be8b4ebaea318b7db7903ec666cd65bd7b"
+        },
+        "EN": {
+          "words": 1910,
+          "paragraphs": 18,
+          "sha256": "52a3b25a770edbd35c7b2dc66700e6f3fb23b68c45c2cd974c453a2e825b7643"
+        }
+      },
+      "review": {
+        "status": "ROOT_BILINGUAL_READ",
+        "coverage": "Stesura e lettura integraleITEN, confronto con288–290e293–295, distinzionepacchi e invioimmediatoallarme. Seconda lettura esterna distinta."
+      },
+      "title": "Dall'altra parte delle mani",
+      "en_title": "Beyond Their Hands",
+      "cast": [
+        "CAST-002",
+        "CAST-497",
+        "CAST-481",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-497",
+        "CAST-481",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "design_ability_ids": [
+        "EFF-15-III-M04",
+        "EFF-15-II-M02"
+      ],
+      "new": [
+        "Messaggera già partita, visibile all’incipit di292: nessun’attesa programmata prima di avvertireAlexander.",
+        "Pile scaricate dopo il sopralluogo288 spiegano perché una via prima percorribile è ora stretta.",
+        "SecuredAccessIII Elisasostiene vano contro chiusura ordinaria; RallySignalIIcoordina persone riceventi senza appropriarsi della loro volontà.",
+        "Elias usa soltanto proprie funzioniII: riferimenti raggiunti fisicamente, soglia breve, riserva e persone per tenere libero l’arrivo. Non acquisisceIII né depositaunaHeldChamber.",
+        "Ferita labbro: urto contro traversa durante lo sgombero. Nessuna guarigione daLiviaArchiveI; trattamento successivo295.",
+        "La soglia viene chiusa dopo il passaggio dello stessoElias; nessunReturnMarkIII già presente.",
+        "Uscita finale non ancora ottenuta: deposito/cortile/checkpoint restano distinti."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/292_dall-altra-parte-delle-mani.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/292_dall-altra-parte-delle-mani.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/292_beyond-their-hands.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-292.html",
+      "en_url": "novel-volume-02-chapter-292-en.html",
+      "id": "NOVEL-V02-C292"
+    },
+    {
+      "n": 293,
+      "scene": "La copertura di Silas regge a un primo controllo e produce un costo osservabile.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Il nome sul registro",
+      "en_title": "The Name in the Register",
+      "date": "812-10-08",
+      "time": "primo pomeriggio",
+      "pov": "CAST-035",
+      "place": "Veldane, deposito e controllo del cortile consegne",
+      "summary": "La copertura professionale di Silas supera il primo controllo. Sottoscrive la presa in carico del solo pacco di copie e ottiene ricevuta per la lettera professionale trattenuta. Alise conserva tavoletta e iniziativa; la squadra resta dentro la contesa locale.",
+      "new_facts": [
+        "La messaggera è già partita al primo impedimento concreto, prima del controllo narrato. Nessun secondo invio o attesa di esito della soglia."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Silas resta Mask III e non cambia nome; lettera trattenuta, garanzia e ricevuta attribuite a Merrow. Pacco copie distinto dal deposito sensibile."
+      },
+      "counts": {
+        "IT": {
+          "words": 2077,
+          "paragraphs": 19,
+          "sha256": "a5d83a35e8dc79e3f73617a97575c917cf3240bba0eafe4034c6c17cf9133ebc"
+        },
+        "EN": {
+          "words": 2099,
+          "paragraphs": 19,
+          "sha256": "b0aa0c639cbb99d3e133718be81a020e4b3924a5ce59143ec7ac161d86d658d4"
+        }
+      },
+      "sha256": {
+        "IT": "a5d83a35e8dc79e3f73617a97575c917cf3240bba0eafe4034c6c17cf9133ebc",
+        "EN": "b0aa0c639cbb99d3e133718be81a020e4b3924a5ce59143ec7ac161d86d658d4"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-035",
+        "CAST-002",
+        "CAST-032",
+        "CAST-497",
+        "CAST-481"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-002",
+        "CAST-032",
+        "CAST-497",
+        "CAST-481"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "La messaggera è già partita al primo impedimento concreto, prima del controllo narrato. Nessun secondo invio o attesa di esito della soglia."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/293_il-nome-sul-registro.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/293_il-nome-sul-registro.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/293_the-name-in-the-register.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-293.html",
+      "en_url": "novel-volume-02-chapter-293-en.html",
+      "id": "NOVEL-V02-C293"
+    },
+    {
+      "n": 294,
+      "scene": "La testimonianza sulla situazione raggiunge chi può intervenire, con data, luogo e fatto pertinente.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Prima della seconda copia",
+      "en_title": "Before the Second Copy",
+      "date": "812-10-08",
+      "time": "primo pomeriggio, in parallelo al passaggio della squadra",
+      "pov": "CAST-006",
+      "place": "Veldane, alloggio di Alexander e strada verso ufficio revisione",
+      "summary": "La messaggera reca a Doria e Alexander l’impedimento osservato dopo il termine e l’ultimo luogo visto. Alexander parte subito dalla finestra dell’alloggio; Doria avvia separatamente un avviso ordinario alla revisione.",
+      "new_facts": [
+        "La preliminare tecnica è di Livia, spedita6settembre e ricevuta da Doria24. Il recapito dell’allarme e la partenza di Alexander sono lo stesso alloggio; punto esterno predisposto7."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Halo V locale, un solo corpo; Doria non conosce a distanza l’esito del cortile e la messaggera non certifica spostamenti successivi alla propria partenza."
+      },
+      "counts": {
+        "IT": {
+          "words": 1994,
+          "paragraphs": 19,
+          "sha256": "d3febaa58bab33a00dcbe4ebcb05414c34fbe1c467fe35b722abec9f8a00af8d"
+        },
+        "EN": {
+          "words": 2064,
+          "paragraphs": 19,
+          "sha256": "744b105dc98aa948b497fd34e5c5ed18a697d22eb56939a340b8131f0e5f44ab"
+        }
+      },
+      "sha256": {
+        "IT": "d3febaa58bab33a00dcbe4ebcb05414c34fbe1c467fe35b722abec9f8a00af8d",
+        "EN": "744b105dc98aa948b497fd34e5c5ed18a697d22eb56939a340b8131f0e5f44ab"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-006",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-006",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "La preliminare tecnica è di Livia, spedita6settembre e ricevuta da Doria24. Il recapito dell’allarme e la partenza di Alexander sono lo stesso alloggio; punto esterno predisposto7."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/294_prima-della-seconda-copia.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/294_prima-della-seconda-copia.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/294_before-the-second-copy.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-294.html",
+      "en_url": "novel-volume-02-chapter-294-en.html",
+      "id": "NOVEL-V02-C294"
+    },
+    {
+      "n": 295,
+      "scene": "Alexander parte appena riceve la notizia utile. Halo V segue una via reale, senza trasportare il gruppo.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "La finestra e il cortile",
+      "en_title": "The Window and the Yard",
+      "date": "812-10-08",
+      "time": "stesso episodio, subito dopo la ricezione della notizia",
+      "pov": "CAST-001",
+      "place": "Veldane, accesso esterno e controllo del cortile consegne",
+      "summary": "Alexander arriva mediante Radiant Transit locale, libera una presa ordinaria e cura la donna ferita con Heart IV. Rivela la componente raggiunta del raccordo, poi separa con Ruin V la coesione metallo/funzione del primo controllo. Alise e squadra entrano nel cortile.",
+      "new_facts": [
+        "Il sostegno materiale creato resta ordinario e intero. La rivelazione è Selective Revelation, non una penetrazione di un velo Crown inventato. Proroga18ottobre distinta da scadenza8alle12."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Alexander: Halo/Cradle/Ruin V, Heart/Scroll IV; riserva condivisa fra esercizi. Finanze senza movimenti espliciti."
+      },
+      "counts": {
+        "IT": {
+          "words": 1977,
+          "paragraphs": 19,
+          "sha256": "eb279c82c823c88a6111eb072e63a0ce4321cbc9eaad4f026a6586ced2823ebe"
+        },
+        "EN": {
+          "words": 2029,
+          "paragraphs": 19,
+          "sha256": "955677a9d4c90410a66e7dd2be8207d0026cbe353c4fbd8b82c431b23f6f7941"
+        }
+      },
+      "sha256": {
+        "IT": "eb279c82c823c88a6111eb072e63a0ce4321cbc9eaad4f026a6586ced2823ebe",
+        "EN": "955677a9d4c90410a66e7dd2be8207d0026cbe353c4fbd8b82c431b23f6f7941"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-497",
+        "CAST-480",
+        "CAST-481"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-497",
+        "CAST-480",
+        "CAST-481"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Il sostegno materiale creato resta ordinario e intero. La rivelazione è Selective Revelation, non una penetrazione di un velo Crown inventato. Proroga18ottobre distinta da scadenza8alle12."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/295_la-finestra-e-il-cortile.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/295_la-finestra-e-il-cortile.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/295_the-window-and-the-yard.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-295.html",
+      "en_url": "novel-volume-02-chapter-295-en.html",
+      "id": "NOVEL-V02-C295"
+    },
+    {
+      "n": 296,
+      "scene": "Marwen usa Crown V entro il mandato che riesce a sostenere. La forza della presa deve avere un oggetto preciso.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "La funzione richiamata",
+      "en_title": "The Recalled Function",
+      "date": "812-10-08",
+      "time": "secondi successivi nel medesimo cortile",
+      "pov": "CAST-480",
+      "place": "Veldane, cortile consegne",
+      "summary": "Marwen richiama al mezzo sotto il polsino una funzione delegata ancora sostenuta; separa Elisa dalla funzione investita dell’ufficio e assume il comando registrato. Organizza priorità selettiva sulle uscite e concentra giudizio contro l’intervento di Alexander.",
+      "new_facts": [
+        "Mandate Recall, Office Separation e Normative Priority sono distinti. Elisa conserva Banner III e guida la squadra con capacità proprie. Il dominio è locale e le norme richiedono rapporti effettivi."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Marwen resta Crown V; nessuna cancellazione di persona o trasferimento di Effige. L’interfaccia al polso resta contesa al termine."
+      },
+      "counts": {
+        "IT": {
+          "words": 1969,
+          "paragraphs": 19,
+          "sha256": "57a6bf369c3b760d056c75c866bf96cc95853a926df75b5f4ff2235f7b874849"
+        },
+        "EN": {
+          "words": 1961,
+          "paragraphs": 19,
+          "sha256": "aa18c6eb2d9d928013523f19ef1b76bec9ce11dc3e39bad0fc615ffc79d6ab02"
+        }
+      },
+      "sha256": {
+        "IT": "57a6bf369c3b760d056c75c866bf96cc95853a926df75b5f4ff2235f7b874849",
+        "EN": "aa18c6eb2d9d928013523f19ef1b76bec9ce11dc3e39bad0fc615ffc79d6ab02"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-480",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-497",
+        "CAST-481"
+      ],
+      "on_scene_ids": [
+        "CAST-480",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-497",
+        "CAST-481"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Mandate Recall, Office Separation e Normative Priority sono distinti. Elisa conserva Banner III e guida la squadra con capacità proprie. Il dominio è locale e le norme richiedono rapporti effettivi."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/296_la-funzione-richiamata.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/296_la-funzione-richiamata.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/296_the-recalled-function.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-296.html",
+      "en_url": "novel-volume-02-chapter-296-en.html",
+      "id": "NOVEL-V02-C296"
+    },
+    {
+      "n": 297,
+      "scene": "Alexander contende il punto raggiunto e protegge chi sta uscendo. Conservare iniziativa di Alise ed Elisa.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Il punto che lascia passare",
+      "en_title": "The Point That Lets Them Pass",
+      "date": "812-10-08",
+      "time": "prosecuzione immediata",
+      "pov": "CAST-001",
+      "place": "Veldane, cortile e uscita della sede",
+      "summary": "Alexander distingue le interfacce della funzione al mezzo, ne separa al contatto la coesione e conclude l’impiego sul percorso. Protegge l’uscita della squadra; Alise oltrepassa la sede per scelta propria. La lesione limitata dell’avambraccio del duca è curata con Heart IV.",
+      "new_facts": [
+        "Marwen conserva centro e Crown V; non è trasformato in un detenuto ordinario. Elisa non riottiene automaticamente la funzione d’ufficio separata. Copie, deposito sensibile e tavoletta restano distinti."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Supporto materiale superstite e raccordi separati verificabili. Nessun nuovo rango o movimento monetario."
+      },
+      "counts": {
+        "IT": {
+          "words": 2029,
+          "paragraphs": 19,
+          "sha256": "6e134a614a17e5fce5587591229b70668f5ee2b94c13098540ddbf84d29f1b9c"
+        },
+        "EN": {
+          "words": 1959,
+          "paragraphs": 19,
+          "sha256": "3d0c17df2bbbaae9d7bf58c6c1921956bae611adad21a3be2516699ff821a24d"
+        }
+      },
+      "sha256": {
+        "IT": "6e134a614a17e5fce5587591229b70668f5ee2b94c13098540ddbf84d29f1b9c",
+        "EN": "3d0c17df2bbbaae9d7bf58c6c1921956bae611adad21a3be2516699ff821a24d"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-497",
+        "CAST-480",
+        "CAST-481"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-497",
+        "CAST-480",
+        "CAST-481"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Marwen conserva centro e Crown V; non è trasformato in un detenuto ordinario. Elisa non riottiene automaticamente la funzione d’ufficio separata. Copie, deposito sensibile e tavoletta restano distinti."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/297_il-punto-che-lascia-passare.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/297_il-punto-che-lascia-passare.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/297_the-point-that-lets-them-pass.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-297.html",
+      "en_url": "novel-volume-02-chapter-297-en.html",
+      "id": "NOVEL-V02-C297"
+    },
+    {
+      "n": 298,
+      "scene": "Termine della custodia materiale. La persona liberata sceglie dove andare attraverso una via disponibile.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "La chiave della stanza sopra",
+      "en_title": "The Key to the Upstairs Room",
+      "date": "812-10-08",
+      "time": "pomeriggio dopo l’uscita",
+      "pov": "CAST-497",
+      "place": "Veldane, via dei Tintori6, legatoria e stanza sopra",
+      "summary": "Alise sceglie l’ospitalità già proposta presso la legatrice del numero6 e concorda limiti, accessi e permanenza fino19. Mantiene tavoletta personale; il pacco contiene sole copie autorizzate. Decide autonomamente di proseguire a Lethorne per confronto di copie e contatti professionali.",
+      "new_facts": [
+        "Legatrice ordinaria adulta già incontrata6ottobre, accesso cortile/scala comune. Nessuna stanza assegnata prima del consenso. Deposito sensibile rimasto nel seguito separato alla sede."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Accordo ordinario tramite recapito Concordanze; nessun costo personale fittizio di Elias. Tavoletta legno scuro/lastrina crema/scheggiatura inferiore destra conservata da Alise."
+      },
+      "counts": {
+        "IT": {
+          "words": 1973,
+          "paragraphs": 19,
+          "sha256": "09c316f79da93a03a193fef72b6c51d8693ba170a6a51b6b3d07cfd07a742375"
+        },
+        "EN": {
+          "words": 1968,
+          "paragraphs": 19,
+          "sha256": "bb0a341395551c07ee042dcd558acdbe7451e3340ae6962515137b64370df9fc"
+        }
+      },
+      "sha256": {
+        "IT": "09c316f79da93a03a193fef72b6c51d8693ba170a6a51b6b3d07cfd07a742375",
+        "EN": "bb0a341395551c07ee042dcd558acdbe7451e3340ae6962515137b64370df9fc"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-497",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-481"
+      ],
+      "on_scene_ids": [
+        "CAST-497",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-481"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Legatrice ordinaria adulta già incontrata6ottobre, accesso cortile/scala comune. Nessuna stanza assegnata prima del consenso. Deposito sensibile rimasto nel seguito separato alla sede."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/298_la-chiave-della-stanza-sopra.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/298_la-chiave-della-stanza-sopra.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/298_the-key-to-the-upstairs-room.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-298.html",
+      "en_url": "novel-volume-02-chapter-298-en.html",
+      "id": "NOVEL-V02-C298"
+    },
+    {
+      "n": 299,
+      "scene": "Consegna verificabile delle prove. L’autorizzazione originaria e la proroga hanno sorti distinte.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "La copia che cambia mano",
+      "en_title": "The Copy That Changes Hands",
+      "date": "812-10-09",
+      "time": "mattina",
+      "pov": "CAST-032",
+      "place": "Veldane, ufficio di revisione",
+      "summary": "Consegna volontaria e inventariata delle copie di lavoro alla revisione. Sono confrontate preliminare tecnica, mandato completo25settembre, registrazione personale, estratto selettivo e foglio operativo18ottobre. Alise usa Witness Seal sul rapporto della consegna; Livia attesta con il solo repertorio I.",
+      "new_facts": [
+        "Le prove bastano a identificare la contestazione; nessuna caccia ad altre copie. Il deposito sensibile richiede accesso separato e non è nel pacco. Alise trattiene tavoletta personale e ricevute; originali e fonti private non diventano pubblici."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Copie alla revisione, ricevute alle persone. Livia resta Archive I. Competenze e dichiarazioni di Silas restano sottoposte ad accertamento distinto."
+      },
+      "counts": {
+        "IT": {
+          "words": 1985,
+          "paragraphs": 19,
+          "sha256": "8a7fef0549e6c484fecccf6df8cb9fb27e4cf64e81a4584a6b0837196946207a"
+        },
+        "EN": {
+          "words": 1978,
+          "paragraphs": 19,
+          "sha256": "a3ffa5e3d88f8bd2564ce5765f5fd90b9057f5f22a1391b20a03e06be643815f"
+        }
+      },
+      "sha256": {
+        "IT": "8a7fef0549e6c484fecccf6df8cb9fb27e4cf64e81a4584a6b0837196946207a",
+        "EN": "a3ffa5e3d88f8bd2564ce5765f5fd90b9057f5f22a1391b20a03e06be643815f"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-032",
+        "CAST-497",
+        "CAST-006",
+        "CAST-481",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-497",
+        "CAST-006",
+        "CAST-481",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Le prove bastano a identificare la contestazione; nessuna caccia ad altre copie. Il deposito sensibile richiede accesso separato e non è nel pacco. Alise trattiene tavoletta personale e ricevute; originali e fonti private non diventano pubblici."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/299_la-copia-che-cambia-mano.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/299_la-copia-che-cambia-mano.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/299_the-copy-that-changes-hands.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-299.html",
+      "en_url": "novel-volume-02-chapter-299-en.html",
+      "id": "NOVEL-V02-C299"
+    },
+    {
+      "n": 300,
+      "scene": "Prima conseguenza per l’operazione e per Marwen. Crown resta posseduta.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Il comando scritto accanto",
+      "en_title": "The Name Beside Command",
+      "date": "812-10-11",
+      "time": "giornata",
+      "pov": "CAST-481",
+      "place": "Veldane, sede competente e controllo sospeso",
+      "summary": "È eseguita una sospensione cautelare dell’uso della proroga e della direzione locale di Marwen sulle custodie/testimoni dell’operazione. Marwen termina investimenti ancora sostenuti; supporti e accessi sono verificati. Elisa conserva Banner III e ricompone compiti e tempo dei quattro ordinari della squadra.",
+      "new_facts": [
+        "Non è condanna definitiva o esito311. Marwen conserva Crown V e può contestare il provvedimento; non è tenuto da manette ordinarie. Il deposito sensibile resta separato dalle copie del9."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Elisa resta priva della precedente funzione investita d’ufficio, senza perdere capacità personali. Lettera di Silas ancora nel seguito distinto; nessuna assoluzione o confisca collettiva."
+      },
+      "counts": {
+        "IT": {
+          "words": 1962,
+          "paragraphs": 19,
+          "sha256": "3df222c6f900bdf8f260bdb1a65fa35da67005758d7745df3f2afff27ebc7b6b"
+        },
+        "EN": {
+          "words": 1880,
+          "paragraphs": 19,
+          "sha256": "ffd25554c15939a180947a4210ab401223d7470d6e737a62224786b4a7dbcf70"
+        }
+      },
+      "sha256": {
+        "IT": "3df222c6f900bdf8f260bdb1a65fa35da67005758d7745df3f2afff27ebc7b6b",
+        "EN": "ffd25554c15939a180947a4210ab401223d7470d6e737a62224786b4a7dbcf70"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-481",
+        "CAST-480",
+        "CAST-006"
+      ],
+      "on_scene_ids": [
+        "CAST-481",
+        "CAST-480",
+        "CAST-006"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Non è condanna definitiva o esito311. Marwen conserva Crown V e può contestare il provvedimento; non è tenuto da manette ordinarie. Il deposito sensibile resta separato dalle copie del9."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/300_il-comando-scritto-accanto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/300_il-comando-scritto-accanto.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/300_the-name-beside-command.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-300.html",
+      "en_url": "novel-volume-02-chapter-300-en.html",
+      "id": "NOVEL-V02-C300"
+    },
+    {
+      "n": 301,
+      "scene": "Livia prepara l’accesso ad Archive II confrontando ciò che sa fare ora con cinque compiti distinti.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Cinque cose diverse",
+      "en_title": "Five Different Things",
+      "date": "812-10-16",
+      "time": "mattina e pranzo",
+      "pov": "CAST-032",
+      "place": "Veldane, stanza di lavoro e bottega",
+      "summary": "Alise mostra separatamente cinque compiti Archive II e verifica il repertorio iniziale di Livia. Predispone un Medium autentico di impulso/protezione; Livia resta I e prepara il modello per18. Desiderio professionale, impazienza e tempo personale restano parte della scena.",
+      "new_facts": [
+        "Memory Inscription non è ricordo interno; Relic Trigger usa residuo pertinente; Witness Seal differisce da Preservation Audit; Relic Activation esercita il deposito senza gesto attuale. Viaggio19 già scelto da Alise."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Nessun avanzamento anticipato o pagamento nuovo quantificato. Totale personale Livia non ricostruito arbitrariamente."
+      },
+      "counts": {
+        "IT": {
+          "words": 2047,
+          "paragraphs": 19,
+          "sha256": "ebe92bab36411a063f478c8d9865b4fb82d9ad1155f9df6ecc061dd59c9191c4"
+        },
+        "EN": {
+          "words": 2132,
+          "paragraphs": 19,
+          "sha256": "c15acf00230a8aae8797033f3d37f8bb6b479f8e551337393f52b0304059f746"
+        }
+      },
+      "sha256": {
+        "IT": "ebe92bab36411a063f478c8d9865b4fb82d9ad1155f9df6ecc061dd59c9191c4",
+        "EN": "c15acf00230a8aae8797033f3d37f8bb6b479f8e551337393f52b0304059f746"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-032",
+        "CAST-497"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-497"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Memory Inscription non è ricordo interno; Relic Trigger usa residuo pertinente; Witness Seal differisce da Preservation Audit; Relic Activation esercita il deposito senza gesto attuale. Viaggio19 già scelto da Alise."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/301_cinque-cose-diverse.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/301_cinque-cose-diverse.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/301_five-different-things.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-301.html",
+      "en_url": "novel-volume-02-chapter-301-en.html",
+      "id": "NOVEL-V02-C301"
+    },
+    {
+      "n": 302,
+      "scene": "Acquisizione e cinque prove effettive di Archive II. La procedura non cambia retroattivamente l’esito della liberazione.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Dove resta il colpo",
+      "en_title": "Where the Blow Remains",
+      "date": "812-10-18",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-032",
+      "place": "Veldane, stanza di lavoro",
+      "summary": "Livia incorpora Archive II attraverso Medium autentico e assimilazione personale. Dopo distacco prova tutte cinque funzioni, interrompe e riprende; ripete dopo riposo. Registra consumo e ricarica del supporto d’urto.",
+      "new_facts": [
+        "Memory Inscription, Relic Trigger, Witness Seal, Preservation Audit, Relic Activation effettive e distinte. Nessun effetto retroattivo sulla liberazione; nessuna fonte perpetua nascosta."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Livia Chronicler II dal18ottobre. Lastra lettura e prove didattiche sue; battente restituito ad Alise; supporto d’urto scarico per trasporto; pane personale non quantificato."
+      },
+      "counts": {
+        "IT": {
+          "words": 1990,
+          "paragraphs": 19,
+          "sha256": "6ea33f2528b45018c635e314dd209b89c24ae4837ce4c656d72efd1536cf517e"
+        },
+        "EN": {
+          "words": 2103,
+          "paragraphs": 19,
+          "sha256": "39285d73baeb60eac69d276c61bf981029bc63226ee56b18eaadc41f2c57ca8b"
+        }
+      },
+      "sha256": {
+        "IT": "6ea33f2528b45018c635e314dd209b89c24ae4837ce4c656d72efd1536cf517e",
+        "EN": "39285d73baeb60eac69d276c61bf981029bc63226ee56b18eaadc41f2c57ca8b"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-032",
+        "CAST-497"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-497"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Memory Inscription, Relic Trigger, Witness Seal, Preservation Audit, Relic Activation effettive e distinte. Nessun effetto retroattivo sulla liberazione; nessuna fonte perpetua nascosta."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/302_dove-resta-il-colpo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/302_dove-resta-il-colpo.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/302_where-the-blow-remains.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-302.html",
+      "en_url": "novel-volume-02-chapter-302-en.html",
+      "id": "NOVEL-V02-C302"
+    },
+    {
+      "n": 303,
+      "scene": "Rientro del 19 ottobre secondo il calendario di viaggio. Elias concorda il corso e paga sei corone alla persona che lo conduce.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Sei corone sul tavolo",
+      "en_title": "Six Crowns on the Table",
+      "date": "812-10-19",
+      "time": "viaggio, tardo pomeriggio e sera",
+      "pov": "CAST-002",
+      "place": "Veldane–Lethorne, casa e locale Vera",
+      "summary": "Rientro ferroviario reale con quasi8ore di movimento più fermate/attese. Alise viaggia per scelta professionale autonoma. Dopo arrivo e visita a casa Elias concorda corso con Vera Telmont e paga6corone; primo incontro20, verifiche24/29.",
+      "new_facts": [
+        "Non è primo incontro con Vera né acquisto garantito di rango. Alise, Adrien e Lise hanno tempo proprio; Elias resta Astrolabe II."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Elias24→18, pagamento effettivo a Vera, nessun altro esborso inventato. Livia già Archive II; Silas ancora consulente Mask III, non membro aggiunto."
+      },
+      "counts": {
+        "IT": {
+          "words": 2064,
+          "paragraphs": 19,
+          "sha256": "bb2473627d6acb1157ece0d2c4dd9033d14b8696194dbb983760df493aa0f285"
+        },
+        "EN": {
+          "words": 2143,
+          "paragraphs": 19,
+          "sha256": "eb33025925672ec18bd3719ba89bc80a4bfff13d304686c9cc8a9350878f53ad"
+        }
+      },
+      "sha256": {
+        "IT": "bb2473627d6acb1157ece0d2c4dd9033d14b8696194dbb983760df493aa0f285",
+        "EN": "eb33025925672ec18bd3719ba89bc80a4bfff13d304686c9cc8a9350878f53ad"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001",
+        "CAST-497",
+        "CAST-124",
+        "CAST-126",
+        "NOV-396-01"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001",
+        "CAST-497",
+        "CAST-124",
+        "CAST-126",
+        "NOV-396-01"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Non è primo incontro con Vera né acquisto garantito di rango. Alise, Adrien e Lise hanno tempo proprio; Elias resta Astrolabe II."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/303_sei-corone-sul-tavolo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/303_sei-corone-sul-tavolo.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/303_six-crowns-on-the-table.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-303.html",
+      "en_url": "novel-volume-02-chapter-303-en.html",
+      "id": "NOVEL-V02-C303"
+    },
+    {
+      "n": 304,
+      "scene": "Prove preparatorie con Vera. Una capacità desiderata ha un costo e un uso che Elias deve poter interrompere.",
+      "status": "INTEGRALE_IT_EN_399",
+      "date": "812-10-20",
+      "time": "mattina",
+      "pov": "NOV-396-01",
+      "place": "Lethorne, stanza formativa di Vera",
+      "citedIDs": [],
+      "summary": "Un errore nell’agenda di Vera sovrappone il corso a una riparazione della finestra. Lo spostamento del carico mette alla prova le capacità II di Elias; è Vera a custodire il telaio in Held Chamber. Recuperata l’ora persa senza maggiorazione, la preparazione distingue ciò che Elias sa esercitare dal modello III osservato.",
+      "new_facts": [
+        "20ottobre, prima lezione successiva al pagamento303. Elias mantieneAstrolabeII e18corone.",
+        "Vera offre e mantiene personalmente HeldChamberIII; cavalletti e ripiani sono ordinari e trasferiti fisicamente. Recupero integrale prima di cessare il volume.",
+        "Finestra riparata soltanto provvisoriamente; lavoro residuo concordato con vetraio anonimo.",
+        "Tempo didattico perso per errore dell’agenda restituito dentro le sei corone, nessun nuovo pagamento.",
+        "Elias sperimenta un disagio lieve all’esposizione prematura al modello, si ferma e recupera; nessuna acquisizione o lesione permanente.",
+        "L’ora recuperata non cancella un accordo personale conLise, ancora futuro e non descritto come già svolto."
+      ],
+      "knowledge": "POV Vera limitato alle proprie percezioni, risposte ed esperienze. Il saldo Elias è registrato in continuità, non percepito telepaticamente dalla docente.",
+      "resources": {
+        "Elias_crowns": 18,
+        "Elias_effigy": "AstrolabeII",
+        "Vera_effigy": "AstrolabeIII",
+        "change": 0
+      },
+      "review": {
+        "status": "ROOT_BILINGUAL_READ",
+        "coverage": "Lettura di entrambe le versioni, confronto paragrafi, limite maestro/allievo, materiali trasferiti e riserva; controllo completo ancora separato."
+      },
+      "counts": {
+        "IT": {
+          "words": 1841,
+          "paragraphs": 17,
+          "sha256": "07a0acc097be1d92370cef0ded605c1e97c4542ba6ade5a1eae187bd0b102df6"
+        },
+        "EN": {
+          "words": 1970,
+          "paragraphs": 17,
+          "sha256": "f477b2801c8938eb5b9bcbb5cbe37ec2fa1c7261f7afda1b1b78162ffb06b0bc"
+        }
+      },
+      "title": "Il carico dall'altra parte",
+      "en_title": "The Load on the Other Side",
+      "cast": [
+        "NOV-396-01",
+        "CAST-002"
+      ],
+      "on_scene_ids": [
+        "NOV-396-01",
+        "CAST-002"
+      ],
+      "design_ability_ids": [
+        "EFF-09-III-M01"
+      ],
+      "new": [
+        "20ottobre, prima lezione successiva al pagamento303. Elias mantieneAstrolabeII e18corone.",
+        "Vera offre e mantiene personalmente HeldChamberIII; cavalletti e ripiani sono ordinari e trasferiti fisicamente. Recupero integrale prima di cessare il volume.",
+        "Finestra riparata soltanto provvisoriamente; lavoro residuo concordato con vetraio anonimo.",
+        "Tempo didattico perso per errore dell’agenda restituito dentro le sei corone, nessun nuovo pagamento.",
+        "Elias sperimenta un disagio lieve all’esposizione prematura al modello, si ferma e recupera; nessuna acquisizione o lesione permanente.",
+        "L’ora recuperata non cancella un accordo personale conLise, ancora futuro e non descritto come già svolto."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/304_il-carico-dall-altra-parte.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/304_il-carico-dall-altra-parte.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/304_the-load-on-the-other-side.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-304.html",
+      "en_url": "novel-volume-02-chapter-304-en.html",
+      "id": "NOVEL-V02-C304"
+    },
+    {
+      "n": 305,
+      "scene": "Alexander recupera separatamente Heart V e Scroll V con verifiche e unico centro personale. Nessun VI o trasferimento di Seat.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Dopo la parola",
+      "en_title": "After the Word",
+      "date": "812-10-21",
+      "time": "mattina e tempo di lavoro nell’Origin",
+      "pov": "CAST-001",
+      "place": "Lethorne, stanza e accesso corporeo all’Origin",
+      "summary": "Alexander recupera Heart V e Scroll V separatamente, attraverso fonte propria nell’Origin e modelli del First Testament. Verifica Vital Redistribution e Spirit Anchorage su di sé; Continuity Recovery è incorporata ma senza applicazione clinica in assenza di caso reale. Tre prove Scroll V effettive e ripetizione dopo distacco/riposo.",
+      "new_facts": [
+        "First Testament è catalogo/modello, non fonte energetica. Scroll: Operational Encryption, Semantic Exception, Assent Partition sulla propria deliberazione. Un solo centro personale e corpo; nessun VI, nuova Seat o Fulfilment completo."
+      ],
+      "knowledge": {
+        "scope": "Fatti visti o ricevuti nei canali dichiarati. Nessuna onniscienza postale o lettura delle fonti private per prossimità."
+      },
+      "resources": {
+        "state": "Tutte cinque Effigi V al termine. Quote di riserva condivise; strutture di prova chiuse e dotazioni scaricate. Oggetti indipendenti rimangono nell’Origin. Finanze67580lordi/7500impegnati/60080liberi invariate; nessun nuovo sapere automatico ad altri personaggi."
+      },
+      "counts": {
+        "IT": {
+          "words": 1986,
+          "paragraphs": 19,
+          "sha256": "e4c3f7633653b0a18fac03e5063d1136a649557635baf83a414726441c37cbd5"
+        },
+        "EN": {
+          "words": 1981,
+          "paragraphs": 19,
+          "sha256": "879ef38d0eaf490ee6e6d7205abc7fbcc2aa9b4b6fc813249cf0a90d298421f3"
+        }
+      },
+      "sha256": {
+        "IT": "e4c3f7633653b0a18fac03e5063d1136a649557635baf83a414726441c37cbd5",
+        "EN": "879ef38d0eaf490ee6e6d7205abc7fbcc2aa9b4b6fc813249cf0a90d298421f3"
+      },
+      "review": {
+        "IT": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate.",
+        "EN": "Lettura integrale dopo stesura; correzioni finali locali ricontrollate."
+      },
+      "cast": [
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "First Testament è catalogo/modello, non fonte energetica. Scroll: Operational Encryption, Semantic Exception, Assent Partition sulla propria deliberazione. Un solo centro personale e corpo; nessun VI, nuova Seat o Fulfilment completo."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/305_dopo-la-parola.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/305_dopo-la-parola.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/305_after-the-word.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-305.html",
+      "en_url": "novel-volume-02-chapter-305-en.html",
+      "id": "NOVEL-V02-C305"
+    },
+    {
+      "n": 306,
+      "scene": "Le persone rimaste a Veldane portano avanti il procedimento tramite accessi locali. Nessuna omniscienza postale.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "La copia resta vera",
+      "en_title": "The Copy Is Still True",
+      "date": "812-10-22",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-006",
+      "place": "Veldane, ufficio locale",
+      "summary": "Il copista difende il lavoro eseguito sull’estratto. Doria corregge con la collaboratrice un avviso che cancellava impropriamente il mandato originario. Il confronto conserva atto, copia e uso contestato distinti. Parte una lettera ordinaria per Livia.",
+      "new_facts": [
+        "Lettera Doria22ottobre spedita; ricezione non sceneggiata.",
+        "Originale25settembre valido fino8ottobre12; estratto fedele distinto da uso e proroga."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 18,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1817,
+          "paragraphs": 18,
+          "sha256": "754b63e9cca3bae88651e3c1b8569afc86b64191127a19464710e268c890355a"
+        },
+        "EN": {
+          "words": 1817,
+          "paragraphs": 18,
+          "sha256": "b8eba6c937430942ab10cb6173a574e2c0e15f685e499ea83ffc35bda72d5c74"
+        }
+      },
+      "sha256": {
+        "IT": "754b63e9cca3bae88651e3c1b8569afc86b64191127a19464710e268c890355a",
+        "EN": "b8eba6c937430942ab10cb6173a574e2c0e15f685e499ea83ffc35bda72d5c74"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-006"
+      ],
+      "on_scene_ids": [
+        "CAST-006"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Lettera Doria22ottobre spedita; ricezione non sceneggiata.",
+        "Originale25settembre valido fino8ottobre12; estratto fedele distinto da uso e proroga."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/306_la-copia-resta-vera.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/306_la-copia-resta-vera.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/306_the-copy-is-still-true.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-306.html",
+      "en_url": "novel-volume-02-chapter-306-en.html",
+      "id": "NOVEL-V02-C306"
+    },
+    {
+      "n": 307,
+      "scene": "Elias affronta la differenza fra riferimento di ritorno e semplice apertura.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Il punto non è la porta",
+      "en_title": "The Point Is Not the Door",
+      "date": "812-10-24",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-002",
+      "place": "Lethorne, formazione Vera e banco Ruy",
+      "summary": "Elias distingue il riferimento di destinazione da un ritorno mantenuto. Ripete Opened ThresholdII raggiungendo gli accessi, osserva Return MarkIII di Vera e porta a Ruy una domanda più precisa. Rinuncia a una consegna per rispettare il rientro promesso.",
+      "new_facts": [
+        "Nessuna capacitàIII propria prima309.",
+        "Il marchio è letto sul punto investito, non usato come tracciamento universale di un oggetto mobile.",
+        "DimostrazioneIII diVera;RuyII lavora solo sul repertorioII."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 18,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1887,
+          "paragraphs": 18,
+          "sha256": "bc628dc83669e966d0a23291c9eb941fc2638b179dc39d054ab38cf6e87b5c90"
+        },
+        "EN": {
+          "words": 1932,
+          "paragraphs": 18,
+          "sha256": "9fb7295468773712399a685b8a2e4b5a43564521b5e82d82eeb2f6f18ddd92f2"
+        }
+      },
+      "sha256": {
+        "IT": "bc628dc83669e966d0a23291c9eb941fc2638b179dc39d054ab38cf6e87b5c90",
+        "EN": "9fb7295468773712399a685b8a2e4b5a43564521b5e82d82eeb2f6f18ddd92f2"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-002",
+        "NOV-396-01",
+        "CAST-031"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "NOV-396-01",
+        "CAST-031"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Nessuna capacitàIII propria prima309.",
+        "Il marchio è letto sul punto investito, non usato come tracciamento universale di un oggetto mobile.",
+        "DimostrazioneIII diVera;RuyII lavora solo sul repertorioII."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/307_il-punto-non-e-la-porta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/307_il-punto-non-e-la-porta.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/307_the-point-is-not-the-door.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-307.html",
+      "en_url": "novel-volume-02-chapter-307-en.html",
+      "id": "NOVEL-V02-C307"
+    },
+    {
+      "n": 308,
+      "scene": "Corregge una prova di tenuta e decide quali funzioni è pronto a esercitare.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Quanto resta aperto",
+      "en_title": "What Stays Open",
+      "date": "812-10-29",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-002",
+      "place": "Lethorne, formazione Vera",
+      "summary": "Elias corregge una prova di tenuta che aveva cambiato posizione senza ricominciare il confronto. Una rilegatrice propone una custodia temporanea di carta per tre corone il3novembre. Elias darà risposta dopo la verifica autonoma del2.",
+      "new_facts": [
+        "Incarico proposto3corone, senza anticipo, risposta dopo2novembre."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 18,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1871,
+          "paragraphs": 18,
+          "sha256": "a612f2991ef5b6e19915bd850d8066a37f906f38b202efdc93b778d2128bfcdd"
+        },
+        "EN": {
+          "words": 1933,
+          "paragraphs": 18,
+          "sha256": "000f296e25746f1c5750291caf8d788f6048cd3f153985b65055da4097647440"
+        }
+      },
+      "sha256": {
+        "IT": "a612f2991ef5b6e19915bd850d8066a37f906f38b202efdc93b778d2128bfcdd",
+        "EN": "000f296e25746f1c5750291caf8d788f6048cd3f153985b65055da4097647440"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-002",
+        "NOV-396-01"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "NOV-396-01"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Incarico proposto3corone, senza anticipo, risposta dopo2novembre."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/308_quanto-resta-aperto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/308_quanto-resta-aperto.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/308_what-stays-open.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-308.html",
+      "en_url": "novel-volume-02-chapter-308-en.html",
+      "id": "NOVEL-V02-C308"
+    },
+    {
+      "n": 309,
+      "scene": "Astrolabe III. Held Chamber, Gravity Well, Route Reading e Return Mark svolgono compiti distinti, con esame dopo la separazione.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Una stanza da riaprire",
+      "en_title": "A Room to Open Again",
+      "date": "812-11-02",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-002",
+      "place": "Lethorne, Vera, laboratorio e Ruy",
+      "summary": "Elias incorpora AstrolabeIII attraverso la configurazione autentica e prova quattro funzioni autonome dopo il distacco. Trasferisce e recupera anche i sostegni ordinari della camera. Dopo riposo e sopralluogo concorda un incarico limitato per l’indomani.",
+      "new_facts": [
+        "AstrolabeIII Chamberlain incorporato2novembre.",
+        "HeldChamber:volume reale, oggetti e ripiano ordinario trasferiti e recuperati.",
+        "GravityWell:centro attrattivo locale con pesi da lati diversi.",
+        "RouteReading:via interrotta/transitabile raggiunta, poi verifica a piedi.",
+        "ReturnMark:rientro distinto dopo chiusura via andata, corpo unico; ripetizione."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 18,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1999,
+          "paragraphs": 18,
+          "sha256": "5004c0105bb8fff25058a06a53f11d029894fe58e5073ac6b7bd2d850b2309cd"
+        },
+        "EN": {
+          "words": 2118,
+          "paragraphs": 18,
+          "sha256": "b860e4cd51c59c2dc3723e3528be89ae6d3f0c6b73bf486dc292895e758b0b1c"
+        }
+      },
+      "sha256": {
+        "IT": "5004c0105bb8fff25058a06a53f11d029894fe58e5073ac6b7bd2d850b2309cd",
+        "EN": "b860e4cd51c59c2dc3723e3528be89ae6d3f0c6b73bf486dc292895e758b0b1c"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-002",
+        "NOV-396-01",
+        "CAST-031"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "NOV-396-01",
+        "CAST-031"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "AstrolabeIII Chamberlain incorporato2novembre.",
+        "HeldChamber:volume reale, oggetti e ripiano ordinario trasferiti e recuperati.",
+        "GravityWell:centro attrattivo locale con pesi da lati diversi.",
+        "RouteReading:via interrotta/transitabile raggiunta, poi verifica a piedi.",
+        "ReturnMark:rientro distinto dopo chiusura via andata, corpo unico; ripetizione."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/309_una-stanza-da-riaprire.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/309_una-stanza-da-riaprire.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/309_a-room-to-open-again.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-309.html",
+      "en_url": "novel-volume-02-chapter-309-en.html",
+      "id": "NOVEL-V02-C309"
+    },
+    {
+      "n": 310,
+      "scene": "Elias usa il nuovo repertorio in un’applicazione circoscritta e ne scopre il costo pratico.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Il bordo della carta",
+      "en_title": "The Edge of the Paper",
+      "date": "812-11-03",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-002",
+      "place": "Lethorne, laboratorio di rilegatura",
+      "summary": "L’incarico di custodia incontra un ritardo nei lavori sopra le scaffalature. Elias conserva il limite pattuito; la rilegatrice cambia il lavoro e l’apprendista sgombera un banco. Recuperi progressivi alleggeriscono il carico. Alise arriva per una cartella da modificare.",
+      "new_facts": [
+        "Mantenimento proprioIII finito e soggetto a carico; soluzione del banco cambia organizzazione ordinaria."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 18,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1907,
+          "paragraphs": 18,
+          "sha256": "0bb77d991b9d0a5f71c59efc5e58280e1739b196f17876c80c4d2e114aa3c2e5"
+        },
+        "EN": {
+          "words": 1996,
+          "paragraphs": 18,
+          "sha256": "45e1771d4cccb8050fdcd924bd50c5957c7684eea52e6eec011ac73dd6234db9"
+        }
+      },
+      "sha256": {
+        "IT": "0bb77d991b9d0a5f71c59efc5e58280e1739b196f17876c80c4d2e114aa3c2e5",
+        "EN": "45e1771d4cccb8050fdcd924bd50c5957c7684eea52e6eec011ac73dd6234db9"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-497"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-497"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Mantenimento proprioIII finito e soggetto a carico; soluzione del banco cambia organizzazione ordinaria."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/310_il-bordo-della-carta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/310_il-bordo-della-carta.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/310_the-edge-of-the-paper.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-310.html",
+      "en_url": "novel-volume-02-chapter-310-en.html",
+      "id": "NOVEL-V02-C310"
+    },
+    {
+      "n": 311,
+      "scene": "Si precisa che cosa del mandato può circolare dopo la decisione e per quale campo.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Il titolo sul muro",
+      "en_title": "The Heading on the Wall",
+      "date": "812-11-03",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-006",
+      "place": "Veldane, ufficio e sede locale di revisione tramite consegna",
+      "summary": "La decisione competente successiva alla cautelare11ottobre dichiara illegittima la continuazione oltre12dell’8 e chiude la pretesa di custodia sul mandato. Determina confronto documentato e circolazione contestualizzata, escludendo fonti private. Doria lascia alla collaboratrice un seguito effettivo.",
+      "new_facts": [
+        "Atto3novembre distinto dalla cautelare300dell11ottobre.",
+        "Fine della pretesa di custodia per quel titolo, documenti contestualizzati consultabili, responsabilità personali e pene non definite qui."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 18,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1959,
+          "paragraphs": 18,
+          "sha256": "e98c2e1aab3f4e631a5dd0c1b8f8d0f4c7dc7aaac6ee1ab1a7985981084b9bbd"
+        },
+        "EN": {
+          "words": 2002,
+          "paragraphs": 18,
+          "sha256": "422dc3b19ae6c4f23baa86263b53c633edef83dfea64e20692059050631592a6"
+        }
+      },
+      "sha256": {
+        "IT": "e98c2e1aab3f4e631a5dd0c1b8f8d0f4c7dc7aaac6ee1ab1a7985981084b9bbd",
+        "EN": "422dc3b19ae6c4f23baa86263b53c633edef83dfea64e20692059050631592a6"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-006"
+      ],
+      "on_scene_ids": [
+        "CAST-006"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Atto3novembre distinto dalla cautelare300dell11ottobre.",
+        "Fine della pretesa di custodia per quel titolo, documenti contestualizzati consultabili, responsabilità personali e pene non definite qui."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/311_il-titolo-sul-muro.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/311_il-titolo-sul-muro.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/311_the-heading-on-the-wall.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-311.html",
+      "en_url": "novel-volume-02-chapter-311-en.html",
+      "id": "NOVEL-V02-C311"
+    },
+    {
+      "n": 312,
+      "scene": "Alise decide quale traccia lasciare e chi può raggiungerla.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Il lembo chiuso",
+      "en_title": "The Closed Flap",
+      "date": "812-11-03",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-497",
+      "place": "Lethorne, laboratorio, recapito Livia e posta",
+      "summary": "Alise assiste alla restituzione completa e alle tre corone pagate a Elias. Conserva la propria tavoletta personale, distinta dagli originali consegnati. Concorda con Livia ricezione circoscritta delle richieste e una traccia pertinente; scrive a Doria senza attribuirsi notizie non ricevute.",
+      "new_facts": [
+        "Compenso3corone lavoro concluso,Elias18→21.",
+        "Tavoletta personaleAlise:legno scuro/lastrina crema/scheggiatura basso destra; non originali consegnati9ottobre.",
+        "Nuovo recapito per sole richieste pertinenti; lettera3novembre aDoria in viaggio."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 3,
+        "Elias_crowns": 21,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1894,
+          "paragraphs": 18,
+          "sha256": "70b2499dab4b4ae0ec4e4a7412a3854e742ad800517b5e7dcf5aee167fe494b6"
+        },
+        "EN": {
+          "words": 1937,
+          "paragraphs": 18,
+          "sha256": "66d30eb150c6c8bf24c353f482b2b98b95684eb582070e275115cb8c9e917fa4"
+        }
+      },
+      "sha256": {
+        "IT": "70b2499dab4b4ae0ec4e4a7412a3854e742ad800517b5e7dcf5aee167fe494b6",
+        "EN": "66d30eb150c6c8bf24c353f482b2b98b95684eb582070e275115cb8c9e917fa4"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-497",
+        "CAST-002",
+        "CAST-032"
+      ],
+      "on_scene_ids": [
+        "CAST-497",
+        "CAST-002",
+        "CAST-032"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Compenso3corone lavoro concluso,Elias18→21.",
+        "Tavoletta personaleAlise:legno scuro/lastrina crema/scheggiatura basso destra; non originali consegnati9ottobre.",
+        "Nuovo recapito per sole richieste pertinenti; lettera3novembre aDoria in viaggio."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/312_il-lembo-chiuso.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/312_il-lembo-chiuso.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/312_the-closed-flap.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-312.html",
+      "en_url": "novel-volume-02-chapter-312-en.html",
+      "id": "NOVEL-V02-C312"
+    },
+    {
+      "n": 313,
+      "scene": "Silas affronta la conseguenza concreta della copertura abbandonata.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "La lettera mancante",
+      "en_title": "The Missing Letter",
+      "date": "812-11-04",
+      "time": "mattina→primo pomeriggio",
+      "pov": "CAST-035",
+      "place": "Lethorne, ufficio commerciale, alloggio e posta",
+      "summary": "Silas perde una candidatura perché non può fornire in tempo la presentazione ritirata8ottobre. Aiuta il candidato scelto e scrive all’autore della lettera distinguendo il campo originario dal proprio uso. Verso mezzogiorno incontra Livia; colloquio comune fissato per quel pomeriggio.",
+      "new_facts": [
+        "Lettera all’autore della presentazione spedita4novembre; nessuna risposta giàavuta.",
+        "Candidatura mattina, posta eLivia verso mezzogiorno, incontro314stesso pomeriggio."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 21,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1892,
+          "paragraphs": 18,
+          "sha256": "ee11cab1e07e5d68823d7a287c609c38fb7f5bf6dde07cb5fd620e26486190a4"
+        },
+        "EN": {
+          "words": 2007,
+          "paragraphs": 18,
+          "sha256": "e8e17ff8e715cbf69699d02650f03b1375fd044ace60e8db948a4f058667ac02"
+        }
+      },
+      "sha256": {
+        "IT": "ee11cab1e07e5d68823d7a287c609c38fb7f5bf6dde07cb5fd620e26486190a4",
+        "EN": "e8e17ff8e715cbf69699d02650f03b1375fd044ace60e8db948a4f058667ac02"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-035",
+        "CAST-032"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-032"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Lettera all’autore della presentazione spedita4novembre; nessuna risposta giàavuta.",
+        "Candidatura mattina, posta eLivia verso mezzogiorno, incontro314stesso pomeriggio."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/313_la-lettera-mancante.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/313_la-lettera-mancante.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/313_the-missing-letter.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-313.html",
+      "en_url": "novel-volume-02-chapter-313-en.html",
+      "id": "NOVEL-V02-C313"
+    },
+    {
+      "n": 314,
+      "scene": "Il gruppo negozia un lavoro successivo con persone che possono rifiutare.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Prima di promettere il viaggio",
+      "en_title": "Before Promising the Journey",
+      "date": "812-11-04",
+      "time": "pomeriggio",
+      "pov": "CAST-035",
+      "place": "Lethorne, saletta ordinaria",
+      "summary": "La commissionaria commerciale porta un resoconto limitato di un ex ospite già uscito da Corten. Il gruppo negozia una richiesta di confronto, non un incarico o una partenza già accettati. Alloggio indipendente, accessi e spese restano condizioni da definire. Il testo resta alla commissionaria.",
+      "new_facts": [
+        "Interlocutrice anonima ordinaria; nessun nuovoEffigy o nome proprio.",
+        "Autore resoconto giàfuori dalla casa, nessun ostaggio noto lasciato in attesa.",
+        "Nessuna partenza/compenso deciso4nov."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 21,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1933,
+          "paragraphs": 18,
+          "sha256": "18d337b3ed098059999c69325cab9bcac7c7b16f426f82c006b12b9303aa88ef"
+        },
+        "EN": {
+          "words": 1976,
+          "paragraphs": 18,
+          "sha256": "8be3e3bb5bc0e23a7456c2ad51bb92749e6502ee3bbc3eded5cdc1ae07aeb12d"
+        }
+      },
+      "sha256": {
+        "IT": "18d337b3ed098059999c69325cab9bcac7c7b16f426f82c006b12b9303aa88ef",
+        "EN": "8be3e3bb5bc0e23a7456c2ad51bb92749e6502ee3bbc3eded5cdc1ae07aeb12d"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-002",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-002",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Interlocutrice anonima ordinaria; nessun nuovoEffigy o nome proprio.",
+        "Autore resoconto giàfuori dalla casa, nessun ostaggio noto lasciato in attesa.",
+        "Nessuna partenza/compenso deciso4nov."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/314_prima-di-promettere-il-viaggio.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/314_prima-di-promettere-il-viaggio.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/314_before-promising-the-journey.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-314.html",
+      "en_url": "novel-volume-02-chapter-314-en.html",
+      "id": "NOVEL-V02-C314"
+    },
+    {
+      "n": 315,
+      "scene": "Verifica dell’indirizzo di ospitalità tramite chi lo usa.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Chi tiene la chiave",
+      "en_title": "Who Holds the Key",
+      "date": "812-11-05",
+      "time": "giorno",
+      "pov": "CAST-006",
+      "place": "Veldane, via dei Tintori6 e ufficio",
+      "summary": "Doria verifica di persona l’uso continuato della legatoria, ingresso dal cortile e scala comune. L’ospitalità di Alise è finita19ottobre. La legatrice conserva il lavoro e la scelta su ospiti futuri; le domande sul procedimento vengono indirizzate al banco competente. Doria scrive a Livia per posta ordinaria.",
+      "new_facts": [
+        "Host legatrice ordinaria identica a284/298, verificata fisicamente5nov.",
+        "Lettera5novembre perLivia non ancora ricevuta entro318."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 21,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1909,
+          "paragraphs": 18,
+          "sha256": "538a137a18e5809e94ba37a96d179703030e84fbf08beb65982d728671534f20"
+        },
+        "EN": {
+          "words": 1933,
+          "paragraphs": 18,
+          "sha256": "7fa0faa61d4661d9237c128ee7cbd884543b9d54542eeb7651622b5eb5f3cc92"
+        }
+      },
+      "sha256": {
+        "IT": "538a137a18e5809e94ba37a96d179703030e84fbf08beb65982d728671534f20",
+        "EN": "7fa0faa61d4661d9237c128ee7cbd884543b9d54542eeb7651622b5eb5f3cc92"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-006"
+      ],
+      "on_scene_ids": [
+        "CAST-006"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Host legatrice ordinaria identica a284/298, verificata fisicamente5nov.",
+        "Lettera5novembre perLivia non ancora ricevuta entro318."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/315_chi-tiene-la-chiave.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/315_chi-tiene-la-chiave.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/315_who-holds-the-key.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-315.html",
+      "en_url": "novel-volume-02-chapter-315-en.html",
+      "id": "NOVEL-V02-C315"
+    },
+    {
+      "n": 316,
+      "scene": "Silas parla al circolo delle sue scelte e dei propri limiti. L’offerta di partecipare nasce da quanto avvenuto.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Quando il pubblico se ne va",
+      "en_title": "When the Audience Leaves",
+      "date": "812-11-05",
+      "time": "giorno e sera",
+      "pov": "CAST-035",
+      "place": "Lethorne, banco Helia e luogo ordinario d’incontro",
+      "summary": "I cinque parlano a Silas del circolo prima dell’invito effettivo. Silas distingue scelta, conseguenza professionale e responsabilità propria; racconta il costo di una rappresentazione civile senza esporre depositi affidatigli. Confermano incontroRoomSix6nov. Porta al recapito locale la domandaCorten da inoltrare.",
+      "new_facts": [
+        "Incontro fuoriRoomSix5nov; ingresso ancora da decidere6nov.",
+        "Edith giànota da283, non prima presentazione ripetuta.",
+        "Helia lavora aLethorne, nessuna trasferta inventataDeren.",
+        "RichiestaCorten consegnata localmente5nov per inoltro, nessuna rispostaestera6nov."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 21,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1950,
+          "paragraphs": 18,
+          "sha256": "085305d99c527ba526cd012e3ee28fd3df3fdfabb667544d781310ee65973821"
+        },
+        "EN": {
+          "words": 1921,
+          "paragraphs": 18,
+          "sha256": "9ab63e9f87af7cd94dc213521fb0db593de053cbb01377abf03f790e5307472e"
+        }
+      },
+      "sha256": {
+        "IT": "085305d99c527ba526cd012e3ee28fd3df3fdfabb667544d781310ee65973821",
+        "EN": "9ab63e9f87af7cd94dc213521fb0db593de053cbb01377abf03f790e5307472e"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-035",
+        "CAST-243",
+        "CAST-032",
+        "CAST-002",
+        "CAST-127",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-243",
+        "CAST-032",
+        "CAST-002",
+        "CAST-127",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Incontro fuoriRoomSix5nov; ingresso ancora da decidere6nov.",
+        "Edith giànota da283, non prima presentazione ripetuta.",
+        "Helia lavora aLethorne, nessuna trasferta inventataDeren.",
+        "RichiestaCorten consegnata localmente5nov per inoltro, nessuna rispostaestera6nov."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/316_quando-il-pubblico-se-ne-va.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/316_quando-il-pubblico-se-ne-va.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/316_when-the-audience-leaves.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-316.html",
+      "en_url": "novel-volume-02-chapter-316-en.html",
+      "id": "NOVEL-V02-C316"
+    },
+    {
+      "n": 317,
+      "scene": "Ingresso effettivo di Silas dopo confronto e decisione. Sei membri.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "Understudy",
+      "en_title": "Understudy",
+      "date": "812-11-06",
+      "time": "pomeriggio",
+      "pov": "CAST-127",
+      "place": "Lethorne, RoomSix fisica",
+      "summary": "Tutti i cinque e Silas sono presenti. Dopo consenso espresso reciproco Silas entra comeUnderstudy:sei membri. Sono condivisi AstrolabeIII,ArchiveII e recuperiHeartVScrollV con reazione concreta alla rarità di cinqueV nella stessa persona. La storia privata di Alex resta riservata.",
+      "new_facts": [
+        "Understudy/Silas sesto membro6nov per scelta esplicita dei presenti.",
+        "Alex comunicaHeartVScrollV e cinqueV compatibili, stessa riserva/unico centro.",
+        "Nessuna rivelazioneEdran/Origin/Testament;Hinge1intatta."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 21,
+        "Hinge_remaining_openings": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1947,
+          "paragraphs": 18,
+          "sha256": "cc27d28135395fcce1691ce1646151bdd4fd5650f930db9c6234a06fc91950ca"
+        },
+        "EN": {
+          "words": 1975,
+          "paragraphs": 18,
+          "sha256": "738a7395e48baf05563cb42e5874562acb259dc7251a0f8853705b9476c203ae"
+        }
+      },
+      "sha256": {
+        "IT": "cc27d28135395fcce1691ce1646151bdd4fd5650f930db9c6234a06fc91950ca",
+        "EN": "738a7395e48baf05563cb42e5874562acb259dc7251a0f8853705b9476c203ae"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-127",
+        "CAST-243",
+        "CAST-032",
+        "CAST-002",
+        "CAST-001",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-127",
+        "CAST-243",
+        "CAST-032",
+        "CAST-002",
+        "CAST-001",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Understudy/Silas sesto membro6nov per scelta esplicita dei presenti.",
+        "Alex comunicaHeartVScrollV e cinqueV compatibili, stessa riserva/unico centro.",
+        "Nessuna rivelazioneEdran/Origin/Testament;Hinge1intatta."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/317_understudy.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/317_understudy.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/317_understudy.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-317.html",
+      "en_url": "novel-volume-02-chapter-317-en.html",
+      "id": "NOVEL-V02-C317"
+    },
+    {
+      "n": 318,
+      "scene": "Chiusura al 6 novembre. L’apertura verso Corten nasce dalla collaborazione portuale, con partenza futura.",
+      "status": "INTEGRALE_IT_EN_399",
+      "title": "La strada fino al mare",
+      "en_title": "The Road to the Sea",
+      "date": "812-11-06",
+      "time": "tardo pomeriggio e sera",
+      "pov": "CAST-001",
+      "place": "Lethorne, alloggio Alex e banco prenotazioni",
+      "summary": "La letteraEren spedita25ottobre arriva6nov tramiteMara e vettore. Quattro scelgono autonomamente partenza7versoBelanne e poiNeressa, senza rispostaCorten. Banco locale assegna posti e camere convenzionate; pagamento7ancora futuro. Alex osserva il lavoroIII proprio diElias e prepara contatti e borsa. La partenza non avviene qui.",
+      "new_facts": [
+        "LetteraEren25ott→6nov, due vie locali con carico/marea, incontroNeressa possibile non giàconfermato.",
+        "Prenotati primo tratto e alloggioBelanne tramite quota convenzionata del banco; nessuna conferma estera istantanea.",
+        "Pagamento e partenza7futuri;Alex offre quota indipendente se necessario, nessun costo liquidato qui.",
+        "PartirannoElias/Livia/Silas/Alex;Edith/Helia restanoLethorne.",
+        "Livia concorda con collega la ricezione sigillataAlise durante assenza e informaAlise.",
+        "Edran citato soltanto nel POV interioreAlex."
+      ],
+      "knowledge": {
+        "channel": "POV limitato; fatti altrui tramite dialoghi, documenti o osservazione.",
+        "private_limits": "Nessuna conoscenzaEdran/Origin/Testament assegnata al gruppo;318Edran soltanto pensieroAlex."
+      },
+      "resources": {
+        "money_change": 0,
+        "Elias_crowns": 21,
+        "Hinge_remaining_openings": 1,
+        "future_unpaid_travel": "7novembre; nessuna sottrazione presente"
+      },
+      "counts": {
+        "IT": {
+          "words": 2066,
+          "paragraphs": 18,
+          "sha256": "e264ce687cf1fa56aa04dcfe1f23424e1e82dc8243903c57f2de47d269f75c44"
+        },
+        "EN": {
+          "words": 2034,
+          "paragraphs": 18,
+          "sha256": "0a33622dfccf71a5132a13f2889430fdce85a8dba1dae0bed5fff9f30e275c02"
+        }
+      },
+      "sha256": {
+        "IT": "e264ce687cf1fa56aa04dcfe1f23424e1e82dc8243903c57f2de47d269f75c44",
+        "EN": "0a33622dfccf71a5132a13f2889430fdce85a8dba1dae0bed5fff9f30e275c02"
+      },
+      "review": {
+        "status": "FULL_READ_IT_EN_AND_LOCAL_CORRECTIONS",
+        "coverage": "Entrambe le versioni lette integralmente; controlli semantici, POV, poteri, raccordi, resaEN, paragrafi e conteggi."
+      },
+      "cast": [
+        "CAST-001",
+        "CAST-032",
+        "CAST-002",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-032",
+        "CAST-002",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "LetteraEren25ott→6nov, due vie locali con carico/marea, incontroNeressa possibile non giàconfermato.",
+        "Prenotati primo tratto e alloggioBelanne tramite quota convenzionata del banco; nessuna conferma estera istantanea.",
+        "Pagamento e partenza7futuri;Alex offre quota indipendente se necessario, nessun costo liquidato qui.",
+        "PartirannoElias/Livia/Silas/Alex;Edith/Helia restanoLethorne.",
+        "Livia concorda con collega la ricezione sigillataAlise durante assenza e informaAlise.",
+        "Edran citato soltanto nel POV interioreAlex."
+      ],
+      "volume": 2,
+      "arc": 8,
+      "file": "EDIZIONE_022/IT/Volume_02/318_la-strada-fino-al-mare.md",
+      "manuscript_source": "NOVEL/EDIZIONE_022/IT/Volume_02/318_la-strada-fino-al-mare.md",
+      "english_source": "NOVEL/EDIZIONE_022/EN/Volume_02/318_the-road-to-the-sea.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-318.html",
+      "en_url": "novel-volume-02-chapter-318-en.html",
+      "id": "NOVEL-V02-C318"
+    }
+  ],
+  "resources_end": {
+    "date": "812-11-06 sera, Lethorne",
+    "elias": "Astrolabe III, Chamberlain, dal capitolo309. Quattro funzioni III incorporate e verificate dopo il distacco dal Medium formativo. Ventuno corone:24 iniziali meno6 per il corso303 più3 per il lavoro312. Nessuna acquisizione IV.",
+    "livia": "Archive II, Chronicler, dal302. Cinque funzioni II distinte verificate su fonti e mezzi effettivi. Formazione da Alise a Veldane; rientro19ottobre. Sei corone guadagnate nell’arco precedente restano un dato storico, non il saldo totale ricostruito arbitrariamente.",
+    "alexander": "Halo V, Cradle V, Ruin V; Heart V e Scroll V recuperate separatamente nel305. Un solo centro personale, nessun avatar o Seat trasferita. The Origin e The First Testament propri. Finanze:67.580 lordi,7.500 impegnati,60.080 liberi; nessuna nuova variazione quantificata in questo arco.",
+    "exchange": "Sei membri dal317: Northbound,Footnote,Steadyhand,Hearth,Cinder e Understudy (Silas Merrow). Incontri fisici a Room Six,Lethorne. Hinge conserva una apertura, non usata né ricaricata.",
+    "silas": "Mask III. Consulente esterno sino all’ingresso nel317. Ha usato la propria presentazione professionale oltre il campo attestato durante la copertura293; documento ritirato e ricevuta conservata. Perde una candidatura313. Richiesta all’autore della presentazione spedita4novembre, senza risposta già ricevuta.",
+    "alise": "Archive II. Liberata dalla prosecuzione contestata8ottobre; sceglie ospitalità temporanea alla legatoria di via dei Tintori6,Veldane, poi parte autonomamente19ottobre per Lethorne. Conserva la tavoletta personale della registrazione25settembre. Il recapito presso Livia concordato312 riceve soltanto richieste pertinenti, non dà accesso illimitato alla sua persona o alle fonti private.",
+    "marwen": "Crown V ancora posseduta. Perde la presa operativa sulla custodia8ottobre. Sospensione cautelare della proroga11ottobre e successiva decisione locale3novembre; non dichiarato ordinario, morto o detenuto da semplici manette. Responsabilità personali ulteriori rimangono da accertare.",
+    "elisa": "Elisa Vorn,Banner III,resta a Veldane. Guida la propria squadra per liberare Alise. La funzione d’ufficio sottratta da Marwen è distinta dal proprio repertorio e dalla fedeltà effettiva delle persone.",
+    "documents": "A: preliminare tecnica Livia6settembre ricevutaDoria24. B: mandato tutela/custodia25settembre, termine8ottobreore12. C: estratto selettivo con contrassegni e frase autentici ma senza termine; foglio operativo di prosecuzione distinto. Consegna e consultazione9ottobre, sospensione11 e decisione3novembre non sono un unico atto.",
+    "travel": "SilasPortAuvrel–Lethorne4ottobre; gruppoLethorne–Veldane6; ritorno19 conAlise per scelta propria. HaloV soltanto trasferimento personale locale su tragitto effettivo predisposto7: non trasporto intercontinentale del gruppo.",
+    "letters": "Doria1ottobre→Livia5; invitoSilas30settembre→ricezione3ottobre; Doria→Livia spedita22ottobre; Alise→Doria spedita3novembre; Silas→autorepresentazione4novembre. Nessuna lettera è conoscenza del destinatario prima dell’arrivo mostrato. LetteraEren spedita25ottobre e ricevuta6novembre tramiteMara.",
+    "travel_budget": "Prenotazioni del primo tratto confermate6novembre; pagamento all’emissione7novembre ancora futuro. Alexander garantisce la quota indipendente se necessaria. Nessun nuovo movimento di cassa liquidato nel318.",
+    "next": "Proposta di verifica aCorten negoziata come incarico futuro distinto dalla corrispondenzaEren. Partenza prevista7novembre; archi9–10 e viaggio successivo non sono eventi già avvenuti.",
+    "edith": "HeartI dal269; proprio avanzamento formativo daIven, non SpiritoII. Ritorna con il gruppo; vita privata e servizio non cancellati.",
+    "helia": "CrucibleIII. È rimasta aLethorne per lavoro proprio presso banco condiviso. Richieste integrativeDeren via consulente ancora aperte; non automaticamente assolta.",
+    "iven": "HeartIV; resta alservizioNamar, garantisce custodiaArven con funzione spirituale e presidio preparato, non solo manette. Non accompagna ilgruppo nel ritorno o nell’Origin.",
+    "arven": "HeartIII catturato vivo258; non reso ordinario oprivato dell’Effige. CustodiaNamar sostenuta daIvenIV.",
+    "sela": "CAST293, donna umana56anni. Lesione mano19agosto; R2 applicato30agosto aNamar da équipe arrivata29. Beneficio iniziale reale con dipendenza nascosta, separazione/cura259 mediante funzioniIV già possedute. Guarita mantiene opinioni e voto non acquistati dallacura.",
+    "sevra": "SeedIV, rimaneElven; POV262 non conosce l’esito9settembre per assenza di recapito già giunto. Nessun telecomando delgraft dalcontinente o partenza perNamar.",
+    "hadrik": "CrucibleIV in custodiaDeren con ElrenOracleIV; non trasferito/morto per effetto dell’altro fronte."
+  },
+  "novel_only_people": [
+    {
+      "id": "NOV-399-01",
+      "name": "Signora Noll",
+      "role": "Cliente adulta ordinaria del bancoRuy; trasporto per la sorella nel279. Nessuna Effige assegnata.",
+      "first_mention": 279
+    },
+    {
+      "id": "NOV-399-02",
+      "name": "Legatrice di via dei Tintori6",
+      "role": "Adulta ordinaria,anonima; ospitalità temporanea diAlise scelta e negoziata aVeldane. Non è la rilegatrice incontrata aLethorne nei308–312.",
+      "first_mention": 284
+    },
+    {
+      "id": "NOV-399-03",
+      "name": "Rilegatrice di Lethorne",
+      "role": "Adulta ordinaria,anonima; cliente del lavoro di custodia diElias308–312,trecorone pagate312. Persona distinta dall’ospite diAlise aVeldane.",
+      "first_mention": 308
+    }
+  ]
+}

@@ -108,7 +108,7 @@
     "title": "Adrien Veyne",
     "kind": "Personaggi",
     "url": "cast-124-adrien-veyne.html",
-    "bytes": 32065,
+    "bytes": 32863,
     "image_count": 2
   },
   {
@@ -212,7 +212,7 @@
     "title": "Alexander Valcienne",
     "kind": "Personaggi",
     "url": "cast-001-alexander-valcienne.html",
-    "bytes": 145078,
+    "bytes": 150708,
     "image_count": 7
   },
   {
@@ -268,7 +268,7 @@
     "title": "Alise Reth",
     "kind": "Personaggi",
     "url": "cast-497-alise-reth.html",
-    "bytes": 19393,
+    "bytes": 26026,
     "image_count": 2
   },
   {
@@ -492,7 +492,7 @@
     "title": "Archive",
     "kind": "Effigi",
     "url": "archive.html",
-    "bytes": 132046,
+    "bytes": 132760,
     "image_count": 2
   },
   {
@@ -524,7 +524,7 @@
     "title": "Archive: acquisizione e avanzamento",
     "kind": "Approfondimenti",
     "url": "avanzamento-archive.html",
-    "bytes": 49249,
+    "bytes": 49963,
     "image_count": 0
   },
   {
@@ -912,6 +912,14 @@
     "image_count": 1
   },
   {
+    "id": "NOVEL-ARC-08",
+    "title": "Arco 8 — Copies That Cost",
+    "kind": "Archi della novel",
+    "url": "novel-arco-08-copies-that-cost.html",
+    "bytes": 14801,
+    "image_count": 1
+  },
+  {
     "id": "NOVEL-ARC-03",
     "title": "Arco3 — The Fourth Chair",
     "kind": "Archi della novel",
@@ -1172,7 +1180,7 @@
     "title": "Astrolabe",
     "kind": "Effigi",
     "url": "astrolabe.html",
-    "bytes": 112157,
+    "bytes": 113231,
     "image_count": 2
   },
   {
@@ -1196,7 +1204,7 @@
     "title": "Astrolabe: acquisizione e avanzamento",
     "kind": "Approfondimenti",
     "url": "avanzamento-astrolabe.html",
-    "bytes": 43784,
+    "bytes": 44538,
     "image_count": 0
   },
   {
@@ -1320,6 +1328,14 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-READING-ED022-EN",
+    "title": "AVARENNE — Eighth arc in English",
+    "kind": "Testo integrale della novel",
+    "url": "novel-ed022-arco08-reading-en.html",
+    "bytes": 482350,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-READING-ED019-EN",
     "title": "AVARENNE — Fifth arc in English",
     "kind": "Testo integrale della novel",
@@ -1348,7 +1364,7 @@
     "title": "AVARENNE — La novel integrale, IT / EN",
     "kind": "Opera",
     "url": "novel.html",
-    "bytes": 63351,
+    "bytes": 71570,
     "image_count": 0
   },
   {
@@ -1365,6 +1381,14 @@
     "kind": "Testo integrale della novel",
     "url": "novel-lettura-integrale-001-078.html",
     "bytes": 395714,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-READING-ED022-IT",
+    "title": "AVARENNE — Ottavo arco integrale in italiano",
+    "kind": "Testo integrale della novel",
+    "url": "novel-ed022-arco08-lettura.html",
+    "bytes": 518304,
     "image_count": 0
   },
   {
@@ -1484,7 +1508,7 @@
     "title": "AVARENNE — The complete novel text, IT / EN",
     "kind": "Opera",
     "url": "novel-en.html",
-    "bytes": 63381,
+    "bytes": 71600,
     "image_count": 0
   },
   {
@@ -4636,7 +4660,15 @@
     "title": "Capitolo 278 — Una firma sul fondo",
     "kind": "Capitoli della novel",
     "url": "novel-volume-02-capitolo-278.html",
-    "bytes": 20267,
+    "bytes": 20439,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C279",
+    "title": "Capitolo 279 — Il posto del secondo uomo",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-279.html",
+    "bytes": 18606,
     "image_count": 0
   },
   {
@@ -4648,11 +4680,171 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V02-C280",
+    "title": "Capitolo 280 — Il nome sul biglietto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-280.html",
+    "bytes": 19179,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C281",
+    "title": "Capitolo 281 — La pagina che Doria aveva letto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-281.html",
+    "bytes": 18927,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C282",
+    "title": "Capitolo 282 — La frase che non c'era",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-282.html",
+    "bytes": 19237,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C283",
+    "title": "Capitolo 283 — Chi partiva il giorno dopo",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-283.html",
+    "bytes": 18913,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C284",
+    "title": "Capitolo 284 — Il portone dal cortile",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-284.html",
+    "bytes": 19426,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C285",
+    "title": "Capitolo 285 — A chi apriva quella firma",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-285.html",
+    "bytes": 19996,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C286",
+    "title": "Capitolo 286 — La parte che potevano vedere",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-286.html",
+    "bytes": 19327,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C287",
+    "title": "Capitolo 287 — La tasca cucita",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-287.html",
+    "bytes": 19582,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C288",
+    "title": "Capitolo 288 — La squadra che aveva",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-288.html",
+    "bytes": 19165,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C289",
+    "title": "Capitolo 289 — Merrow, per la consegna",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-289.html",
+    "bytes": 19322,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C029",
     "title": "Capitolo 29 — Il giorno delle paghe",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-capitolo-029.html",
     "bytes": 19557,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C290",
+    "title": "Capitolo 290 — La data del turno",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-290.html",
+    "bytes": 19770,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C291",
+    "title": "Capitolo 291 — L'uscita che aveva scelto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-291.html",
+    "bytes": 19014,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C292",
+    "title": "Capitolo 292 — Dall'altra parte delle mani",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-292.html",
+    "bytes": 18838,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C293",
+    "title": "Capitolo 293 — Il nome sul registro",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-293.html",
+    "bytes": 20763,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C294",
+    "title": "Capitolo 294 — Prima della seconda copia",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-294.html",
+    "bytes": 20273,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C295",
+    "title": "Capitolo 295 — La finestra e il cortile",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-295.html",
+    "bytes": 20298,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C296",
+    "title": "Capitolo 296 — La funzione richiamata",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-296.html",
+    "bytes": 20078,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C297",
+    "title": "Capitolo 297 — Il punto che lascia passare",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-297.html",
+    "bytes": 20443,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C298",
+    "title": "Capitolo 298 — La chiave della stanza sopra",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-298.html",
+    "bytes": 19864,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C299",
+    "title": "Capitolo 299 — La copia che cambia mano",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-299.html",
+    "bytes": 20347,
     "image_count": 0
   },
   {
@@ -4672,11 +4864,163 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V02-C300",
+    "title": "Capitolo 300 — Il comando scritto accanto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-300.html",
+    "bytes": 20293,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C301",
+    "title": "Capitolo 301 — Cinque cose diverse",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-301.html",
+    "bytes": 20418,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C302",
+    "title": "Capitolo 302 — Dove resta il colpo",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-302.html",
+    "bytes": 20440,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C303",
+    "title": "Capitolo 303 — Sei corone sul tavolo",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-303.html",
+    "bytes": 20284,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C304",
+    "title": "Capitolo 304 — Il carico dall'altra parte",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-304.html",
+    "bytes": 19069,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C305",
+    "title": "Capitolo 305 — Dopo la parola",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-305.html",
+    "bytes": 20932,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C306",
+    "title": "Capitolo 306 — La copia resta vera",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-306.html",
+    "bytes": 19207,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C307",
+    "title": "Capitolo 307 — Il punto non è la porta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-307.html",
+    "bytes": 19218,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C308",
+    "title": "Capitolo 308 — Quanto resta aperto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-308.html",
+    "bytes": 19216,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C309",
+    "title": "Capitolo 309 — Una stanza da riaprire",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-309.html",
+    "bytes": 20265,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C031",
     "title": "Capitolo 31 — Dall'altra parte della porta",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-capitolo-031.html",
     "bytes": 19675,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C310",
+    "title": "Capitolo 310 — Il bordo della carta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-310.html",
+    "bytes": 19537,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C311",
+    "title": "Capitolo 311 — Il titolo sul muro",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-311.html",
+    "bytes": 20220,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C312",
+    "title": "Capitolo 312 — Il lembo chiuso",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-312.html",
+    "bytes": 19354,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C313",
+    "title": "Capitolo 313 — La lettera mancante",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-313.html",
+    "bytes": 19562,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C314",
+    "title": "Capitolo 314 — Prima di promettere il viaggio",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-314.html",
+    "bytes": 19936,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C315",
+    "title": "Capitolo 315 — Chi tiene la chiave",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-315.html",
+    "bytes": 19441,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C316",
+    "title": "Capitolo 316 — Quando il pubblico se ne va",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-316.html",
+    "bytes": 19852,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C317",
+    "title": "Capitolo 317 — Understudy",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-317.html",
+    "bytes": 19778,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C318",
+    "title": "Capitolo 318 — La strada fino al mare",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-capitolo-318.html",
+    "bytes": 20364,
     "image_count": 0
   },
   {
@@ -7068,7 +7412,15 @@
     "title": "Chapter 278 — A Signature Underneath",
     "kind": "Capitoli della novel",
     "url": "novel-volume-02-chapter-278-en.html",
-    "bytes": 20143,
+    "bytes": 20319,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C279-EN",
+    "title": "Chapter 279 — Where the Second Person Stands",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-279-en.html",
+    "bytes": 18359,
     "image_count": 0
   },
   {
@@ -7080,11 +7432,171 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V02-C280-EN",
+    "title": "Chapter 280 — The Name on the Ticket",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-280-en.html",
+    "bytes": 18452,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C281-EN",
+    "title": "Chapter 281 — The Page Doria Had Read",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-281-en.html",
+    "bytes": 18231,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C282-EN",
+    "title": "Chapter 282 — The Missing Sentence",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-282-en.html",
+    "bytes": 18043,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C283-EN",
+    "title": "Chapter 283 — Who Was Leaving Tomorrow",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-283-en.html",
+    "bytes": 17944,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C284-EN",
+    "title": "Chapter 284 — The Door Through the Yard",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-284-en.html",
+    "bytes": 18511,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C285-EN",
+    "title": "Chapter 285 — Whom That Signature Let In",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-285-en.html",
+    "bytes": 18910,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C286-EN",
+    "title": "Chapter 286 — What They Could See",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-286-en.html",
+    "bytes": 18327,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C287-EN",
+    "title": "Chapter 287 — The Sewn Pocket",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-287-en.html",
+    "bytes": 18198,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C288-EN",
+    "title": "Chapter 288 — The Team She Had",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-288-en.html",
+    "bytes": 18222,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C289-EN",
+    "title": "Chapter 289 — Merrow, for the Delivery",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-289-en.html",
+    "bytes": 18000,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C029-EN",
     "title": "Chapter 29 — Payday",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-chapter-029-en.html",
     "bytes": 18644,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C290-EN",
+    "title": "Chapter 290 — The Shift's Date",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-290-en.html",
+    "bytes": 18707,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C291-EN",
+    "title": "Chapter 291 — The Exit She Had Chosen",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-291-en.html",
+    "bytes": 18051,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C292-EN",
+    "title": "Chapter 292 — Beyond Their Hands",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-292-en.html",
+    "bytes": 18073,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C293-EN",
+    "title": "Chapter 293 — The Name in the Register",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-293-en.html",
+    "bytes": 19644,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C294-EN",
+    "title": "Chapter 294 — Before the Second Copy",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-294-en.html",
+    "bytes": 19393,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C295-EN",
+    "title": "Chapter 295 — The Window and the Yard",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-295-en.html",
+    "bytes": 19671,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C296-EN",
+    "title": "Chapter 296 — The Recalled Function",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-296-en.html",
+    "bytes": 19035,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C297-EN",
+    "title": "Chapter 297 — The Point That Lets Them Pass",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-297-en.html",
+    "bytes": 19133,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C298-EN",
+    "title": "Chapter 298 — The Key to the Upstairs Room",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-298-en.html",
+    "bytes": 18899,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C299-EN",
+    "title": "Chapter 299 — The Copy That Changes Hands",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-299-en.html",
+    "bytes": 19374,
     "image_count": 0
   },
   {
@@ -7104,11 +7616,163 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V02-C300-EN",
+    "title": "Chapter 300 — The Name Beside Command",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-300-en.html",
+    "bytes": 18942,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C301-EN",
+    "title": "Chapter 301 — Five Different Things",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-301-en.html",
+    "bytes": 19829,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C302-EN",
+    "title": "Chapter 302 — Where the Blow Remains",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-302-en.html",
+    "bytes": 19974,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C303-EN",
+    "title": "Chapter 303 — Six Crowns on the Table",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-303-en.html",
+    "bytes": 19631,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C304-EN",
+    "title": "Chapter 304 — The Load on the Other Side",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-304-en.html",
+    "bytes": 18429,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C305-EN",
+    "title": "Chapter 305 — After the Word",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-305-en.html",
+    "bytes": 19757,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C306-EN",
+    "title": "Chapter 306 — The Copy Is Still True",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-306-en.html",
+    "bytes": 18249,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C307-EN",
+    "title": "Chapter 307 — The Point Is Not the Door",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-307-en.html",
+    "bytes": 18373,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C308-EN",
+    "title": "Chapter 308 — What Stays Open",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-308-en.html",
+    "bytes": 18365,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C309-EN",
+    "title": "Chapter 309 — A Room to Open Again",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-309-en.html",
+    "bytes": 19672,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C031-EN",
     "title": "Chapter 31 — On the Other Side of the Door",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-chapter-031-en.html",
     "bytes": 18579,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C310-EN",
+    "title": "Chapter 310 — The Edge of the Paper",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-310-en.html",
+    "bytes": 18949,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C311-EN",
+    "title": "Chapter 311 — The Heading on the Wall",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-311-en.html",
+    "bytes": 19467,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C312-EN",
+    "title": "Chapter 312 — The Closed Flap",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-312-en.html",
+    "bytes": 18620,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C313-EN",
+    "title": "Chapter 313 — The Missing Letter",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-313-en.html",
+    "bytes": 18762,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C314-EN",
+    "title": "Chapter 314 — Before Promising the Journey",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-314-en.html",
+    "bytes": 18929,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C315-EN",
+    "title": "Chapter 315 — Who Holds the Key",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-315-en.html",
+    "bytes": 18659,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C316-EN",
+    "title": "Chapter 316 — When the Audience Leaves",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-316-en.html",
+    "bytes": 18633,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C317-EN",
+    "title": "Chapter 317 — Understudy",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-317-en.html",
+    "bytes": 18931,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V02-C318-EN",
+    "title": "Chapter 318 — The Road to the Sea",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-02-chapter-318-en.html",
+    "bytes": 19373,
     "image_count": 0
   },
   {
@@ -8100,7 +8764,7 @@
     "title": "Copies That Cost",
     "kind": "Archi narrativi",
     "url": "arc-08-copies-that-cost.html",
-    "bytes": 15064,
+    "bytes": 15536,
     "image_count": 1
   },
   {
@@ -8405,6 +9069,14 @@
     "kind": "Cronologia della novel",
     "url": "novel-cronologia-ed008.html",
     "bytes": 56088,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-CHRONOLOGY-399",
+    "title": "Cronologia dell’ottavo arco — 399",
+    "kind": "Cronologia della novel",
+    "url": "novel-cronologia-399.html",
+    "bytes": 32403,
     "image_count": 0
   },
   {
@@ -8860,7 +9532,7 @@
     "title": "Doria Seln",
     "kind": "Personaggi",
     "url": "cast-006-doria-seln.html",
-    "bytes": 20259,
+    "bytes": 23236,
     "image_count": 4
   },
   {
@@ -9052,7 +9724,7 @@
     "title": "Edith Torrel",
     "kind": "Personaggi",
     "url": "cast-127-edith-torrel.html",
-    "bytes": 62163,
+    "bytes": 63395,
     "image_count": 4
   },
   {
@@ -9380,7 +10052,7 @@
     "title": "Elias Veyne",
     "kind": "Personaggi",
     "url": "elias-veyne.html",
-    "bytes": 129250,
+    "bytes": 137970,
     "image_count": 7
   },
   {
@@ -9412,7 +10084,7 @@
     "title": "Elisa Vorn",
     "kind": "Personaggi",
     "url": "cast-481-elisa-vorn.html",
-    "bytes": 19596,
+    "bytes": 24056,
     "image_count": 2
   },
   {
@@ -10164,7 +10836,7 @@
     "title": "Guida decisionale del Narratore",
     "kind": "Consultazione",
     "url": "guida-decisionale-narratore.html",
-    "bytes": 13186,
+    "bytes": 13172,
     "image_count": 0
   },
   {
@@ -10244,7 +10916,7 @@
     "title": "Heart",
     "kind": "Effigi",
     "url": "heart.html",
-    "bytes": 101906,
+    "bytes": 102556,
     "image_count": 2
   },
   {
@@ -10364,7 +11036,7 @@
     "title": "Helia Welren",
     "kind": "Personaggi",
     "url": "cast-243-helia-welren.html",
-    "bytes": 22999,
+    "bytes": 24228,
     "image_count": 3
   },
   {
@@ -10676,7 +11348,7 @@
     "title": "Indice generale A–Z",
     "kind": "Indici",
     "url": "indice-generale.html",
-    "bytes": 235602,
+    "bytes": 245898,
     "image_count": 0
   },
   {
@@ -10740,7 +11412,7 @@
     "title": "Informazioni sulla wiki",
     "kind": "Enciclopedia",
     "url": "informazioni.html",
-    "bytes": 8976,
+    "bytes": 8962,
     "image_count": 0
   },
   {
@@ -11348,7 +12020,7 @@
     "title": "La novel — dettagli, fonti e precedenza",
     "kind": "Opera",
     "url": "novel-dettagli-e-fonti.html",
-    "bytes": 6711,
+    "bytes": 6729,
     "image_count": 0
   },
   {
@@ -11636,7 +12308,7 @@
     "title": "Lise Veyne",
     "kind": "Personaggi",
     "url": "cast-126-lise-veyne.html",
-    "bytes": 31158,
+    "bytes": 31956,
     "image_count": 2
   },
   {
@@ -11644,7 +12316,7 @@
     "title": "Livia Varn",
     "kind": "Personaggi",
     "url": "cast-032-livia-varn.html",
-    "bytes": 77412,
+    "bytes": 86092,
     "image_count": 5
   },
   {
@@ -11804,7 +12476,7 @@
     "title": "L’opera",
     "kind": "Indici tematici",
     "url": "opera.html",
-    "bytes": 27566,
+    "bytes": 27552,
     "image_count": 48
   },
   {
@@ -11972,7 +12644,7 @@
     "title": "Marcel Ruy",
     "kind": "Personaggi",
     "url": "cast-031-marcel-ruy.html",
-    "bytes": 64880,
+    "bytes": 66067,
     "image_count": 4
   },
   {
@@ -12108,7 +12780,7 @@
     "title": "Marwen Kael",
     "kind": "Personaggi",
     "url": "cast-480-marwen-kael.html",
-    "bytes": 20842,
+    "bytes": 22463,
     "image_count": 2
   },
   {
@@ -13312,6 +13984,14 @@
     "image_count": 4
   },
   {
+    "id": "NOVEL-REVISION-399",
+    "title": "Ottavo arco — revisione399",
+    "kind": "Opera",
+    "url": "novel-revisione-399.html",
+    "bytes": 10890,
+    "image_count": 0
+  },
+  {
     "id": "DOC-146",
     "title": "Otto Roots fisiche — consolidamento",
     "kind": "Approfondimenti",
@@ -13348,7 +14028,7 @@
     "title": "Pagina principale",
     "kind": "Enciclopedia",
     "url": "index.html",
-    "bytes": 24245,
+    "bytes": 24231,
     "image_count": 33
   },
   {
@@ -13492,7 +14172,7 @@
     "title": "Personaggi",
     "kind": "Indici tematici",
     "url": "personaggi.html",
-    "bytes": 217106,
+    "bytes": 217092,
     "image_count": 330
   },
   {
@@ -13676,7 +14356,7 @@
     "title": "Protocollo operativo del Narratore",
     "kind": "Consegna",
     "url": "protocollo-narratore.html",
-    "bytes": 34823,
+    "bytes": 34809,
     "image_count": 0
   },
   {
@@ -14188,7 +14868,7 @@
     "title": "Room Six",
     "kind": "Luoghi soprannaturali",
     "url": "room-six.html",
-    "bytes": 20019,
+    "bytes": 20651,
     "image_count": 3
   },
   {
@@ -14524,7 +15204,7 @@
     "title": "Scroll",
     "kind": "Effigi",
     "url": "scroll.html",
-    "bytes": 146994,
+    "bytes": 147644,
     "image_count": 2
   },
   {
@@ -14932,7 +15612,7 @@
     "title": "Silas Merrow",
     "kind": "Personaggi",
     "url": "cast-035-silas-merrow.html",
-    "bytes": 21234,
+    "bytes": 29264,
     "image_count": 5
   },
   {
@@ -16132,7 +16812,7 @@
     "title": "The First Testament",
     "kind": "Cosmologia",
     "url": "testament-the-first-testament.html",
-    "bytes": 18180,
+    "bytes": 18830,
     "image_count": 2
   },
   {
@@ -16572,7 +17252,7 @@
     "title": "The Origin",
     "kind": "Roots",
     "url": "root-01-the-origin.html",
-    "bytes": 83844,
+    "bytes": 84494,
     "image_count": 5
   },
   {
@@ -16972,7 +17652,7 @@
     "title": "The Unbound Exchange",
     "kind": "Organizzazioni",
     "url": "group-unbound-the-unbound-exchange.html",
-    "bytes": 47715,
+    "bytes": 48347,
     "image_count": 3
   },
   {
@@ -16980,7 +17660,7 @@
     "title": "The Unbound Exchange — dossier completo",
     "kind": "Approfondimenti",
     "url": "doc-154-the-unbound-exchange.html",
-    "bytes": 47716,
+    "bytes": 48348,
     "image_count": 3
   },
   {

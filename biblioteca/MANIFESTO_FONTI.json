@@ -30383,8 +30383,8 @@
       "group": "Novel — secondo arco 389",
       "url": "66658b0b3496be11.html",
       "raw": "fonti/66658b0b3496be11.md",
-      "sha256": "3c16a12d7e22d0a041736308c78198f48018a1c49f4ebac4ae16599f35206d0b",
-      "bytes": 11513
+      "sha256": "0ebf9ae81ef496b6f006a9cc856e6f9641b5758c49800251ef7a157aab595f12",
+      "bytes": 11515
     },
     {
       "source": "NOVEL/01_Bibbia_narrativa.md",
@@ -30392,8 +30392,8 @@
       "group": "Novel — secondo arco 389",
       "url": "e810145c9e3d046d.html",
       "raw": "fonti/e810145c9e3d046d.md",
-      "sha256": "5727bb6bbde86eef2b0a69cd9774ad8b1ebd3747bb67cbe2f202226a4e579e50",
-      "bytes": 11394
+      "sha256": "9b686a599e3ee151dc7e533d6f28731b05e6958e35aeb5a3f6478c23cddd53df",
+      "bytes": 11396
     },
     {
       "source": "NOVEL/EDIZIONE_013/LEGGIMI.md",
@@ -36937,6 +36937,816 @@
       "raw": "fonti/a3955a7ea44f7b56.csv",
       "sha256": "7ad92a88666f0f661342b34b98b21a70c21698f05d1f1bc8de4d3ec52ebd1758",
       "bytes": 1636
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/279_il-posto-del-secondo-uomo.md",
+      "title": "279 il-posto-del-secondo-uomo",
+      "group": "Novel — ottavo arco 399",
+      "url": "246635af76f81026.html",
+      "raw": "fonti/246635af76f81026.md",
+      "sha256": "f8a9dc08d71d4964ed05a7dc73d05af834c4b8222eea6cbf7e75fde9f8ff1d59",
+      "bytes": 11336
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/279_where-the-second-person-stands.md",
+      "title": "279 where-the-second-person-stands",
+      "group": "Novel — ottavo arco 399",
+      "url": "2082dbaa5d08dfd2.html",
+      "raw": "fonti/2082dbaa5d08dfd2.md",
+      "sha256": "e2d2c3cacdac4a3be68a03d44cf33f9019146c118b95c9d0270f8d8b259158c7",
+      "bytes": 10949
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/280_il-nome-sul-biglietto.md",
+      "title": "280 il-nome-sul-biglietto",
+      "group": "Novel — ottavo arco 399",
+      "url": "385e11d1c527c9e9.html",
+      "raw": "fonti/385e11d1c527c9e9.md",
+      "sha256": "9e5c67ae71cdbba35140e3ed27382296e0c45c32b38bfa8904a9a1a4e1b16f7a",
+      "bytes": 11924
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/280_the-name-on-the-ticket.md",
+      "title": "280 the-name-on-the-ticket",
+      "group": "Novel — ottavo arco 399",
+      "url": "64b060f2ecac6387.html",
+      "raw": "fonti/64b060f2ecac6387.md",
+      "sha256": "615f0fd22cc31489c4e2f1fab6200f49d9ead568daef89f20b45061246f2b604",
+      "bytes": 11253
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/281_la-pagina-che-doria-aveva-letto.md",
+      "title": "281 la-pagina-che-doria-aveva-letto",
+      "group": "Novel — ottavo arco 399",
+      "url": "1a11b00a46ce1e3e.html",
+      "raw": "fonti/1a11b00a46ce1e3e.md",
+      "sha256": "2cb40155d747abc07d20d4c4c414ae18579a71ff631acbe412e9bec680cbd4cc",
+      "bytes": 11570
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/281_the-page-doria-had-read.md",
+      "title": "281 the-page-doria-had-read",
+      "group": "Novel — ottavo arco 399",
+      "url": "be7564cbe70b3356.html",
+      "raw": "fonti/be7564cbe70b3356.md",
+      "sha256": "71ca3215e2c34a368b0fc4ed889e94a95c4105a4761449862760db08c04b7fb4",
+      "bytes": 10939
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/282_la-frase-che-non-c-era.md",
+      "title": "282 la-frase-che-non-c-era",
+      "group": "Novel — ottavo arco 399",
+      "url": "80cee94ddd1ed908.html",
+      "raw": "fonti/80cee94ddd1ed908.md",
+      "sha256": "93f57ac17a502e3ab1b850277c197bccfe40e82ff63320b0ecad7d3e980913d8",
+      "bytes": 11815
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/282_the-missing-sentence.md",
+      "title": "282 the-missing-sentence",
+      "group": "Novel — ottavo arco 399",
+      "url": "1dd2a4fde00f7a50.html",
+      "raw": "fonti/1dd2a4fde00f7a50.md",
+      "sha256": "5f46f18ae139ca75c8a86a0fc49301b309a8ffc285a2e80939238a0649d4fd69",
+      "bytes": 10796
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/283_chi-partiva-il-giorno-dopo.md",
+      "title": "283 chi-partiva-il-giorno-dopo",
+      "group": "Novel — ottavo arco 399",
+      "url": "62ef922962919086.html",
+      "raw": "fonti/62ef922962919086.md",
+      "sha256": "8a5ff67a479dd1dc6ba69c47f3801be9c900b3bd4f26f2452a47ae94945a6f21",
+      "bytes": 11634
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/283_who-was-leaving-tomorrow.md",
+      "title": "283 who-was-leaving-tomorrow",
+      "group": "Novel — ottavo arco 399",
+      "url": "0ee9ada3c773331e.html",
+      "raw": "fonti/0ee9ada3c773331e.md",
+      "sha256": "0228a4cfc34283cd835ea02fe02ad6c8623c9825fbfcca0822c93a76754f6f72",
+      "bytes": 10635
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/284_il-portone-dal-cortile.md",
+      "title": "284 il-portone-dal-cortile",
+      "group": "Novel — ottavo arco 399",
+      "url": "208d2e764c18fe8c.html",
+      "raw": "fonti/208d2e764c18fe8c.md",
+      "sha256": "b86e630539fcdc5106d6d6932af2bd5c59a072c6b2f8282dd30d53fa7c98da07",
+      "bytes": 12146
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/284_the-door-through-the-yard.md",
+      "title": "284 the-door-through-the-yard",
+      "group": "Novel — ottavo arco 399",
+      "url": "8b881ae1ebb1d5c8.html",
+      "raw": "fonti/8b881ae1ebb1d5c8.md",
+      "sha256": "aaca0366a7b5dd68cafefbd148ff198436d453064e2664ccbe5dd115f4a2bd3a",
+      "bytes": 11206
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/285_a-chi-apriva-quella-firma.md",
+      "title": "285 a-chi-apriva-quella-firma",
+      "group": "Novel — ottavo arco 399",
+      "url": "02f3cd28255c2f9d.html",
+      "raw": "fonti/02f3cd28255c2f9d.md",
+      "sha256": "cf74fd8881bfffbca6df7a3ab5403a494d47b82488f2e6c73901631172db64de",
+      "bytes": 12634
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/285_whom-that-signature-let-in.md",
+      "title": "285 whom-that-signature-let-in",
+      "group": "Novel — ottavo arco 399",
+      "url": "e5a302a18d61c887.html",
+      "raw": "fonti/e5a302a18d61c887.md",
+      "sha256": "0dd80741e788144c1f606d3904c6d7fe969f87f8efb7b96127bbfa616f7eca10",
+      "bytes": 11593
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/286_la-parte-che-potevano-vedere.md",
+      "title": "286 la-parte-che-potevano-vedere",
+      "group": "Novel — ottavo arco 399",
+      "url": "e2edf3e207b324cb.html",
+      "raw": "fonti/e2edf3e207b324cb.md",
+      "sha256": "abe4990d7ae1e3efba71c352880a970fc31ff5f1ab0a84bd3e1f769a0e3d11e2",
+      "bytes": 11925
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/286_what-they-could-see.md",
+      "title": "286 what-they-could-see",
+      "group": "Novel — ottavo arco 399",
+      "url": "ae7dd54a8656c723.html",
+      "raw": "fonti/ae7dd54a8656c723.md",
+      "sha256": "bb4011146d2715d0576eb9203f058a5ed84ae70e56ca0403e73c6aabcda86218",
+      "bytes": 11100
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/287_la-tasca-cucita.md",
+      "title": "287 la-tasca-cucita",
+      "group": "Novel — ottavo arco 399",
+      "url": "c936e782ebaa32ba.html",
+      "raw": "fonti/c936e782ebaa32ba.md",
+      "sha256": "050968cc06e4eb93cdb50ba1cb15c2af9e2b3c408055030b2ba109ea79e34169",
+      "bytes": 12325
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/287_the-sewn-pocket.md",
+      "title": "287 the-sewn-pocket",
+      "group": "Novel — ottavo arco 399",
+      "url": "cb5bbd949a9d7ab4.html",
+      "raw": "fonti/cb5bbd949a9d7ab4.md",
+      "sha256": "09a48ca3a63c1a876582403d5d289228ef950fff696fa6a1a52a9b20cb1a0b97",
+      "bytes": 10986
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/288_la-squadra-che-aveva.md",
+      "title": "288 la-squadra-che-aveva",
+      "group": "Novel — ottavo arco 399",
+      "url": "72c0c3ed56f239ba.html",
+      "raw": "fonti/72c0c3ed56f239ba.md",
+      "sha256": "443e4739455040d3233cf085153cf3b8970b426481728851c4f7850e941c7ba9",
+      "bytes": 11813
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/288_the-team-she-had.md",
+      "title": "288 the-team-she-had",
+      "group": "Novel — ottavo arco 399",
+      "url": "786c24c8d9c6db6f.html",
+      "raw": "fonti/786c24c8d9c6db6f.md",
+      "sha256": "45031215ba15b26f669d46a355a433e36222b5651154acf013ceb0c9b3bc99e3",
+      "bytes": 10960
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/289_merrow-per-la-consegna.md",
+      "title": "289 merrow-per-la-consegna",
+      "group": "Novel — ottavo arco 399",
+      "url": "9aa5ee6593429b7d.html",
+      "raw": "fonti/9aa5ee6593429b7d.md",
+      "sha256": "c46a362311a5a8504b677c2aaf8ca73ffe6b2c4fb795900ce8cf01ccb0ba6cd0",
+      "bytes": 12028
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/289_merrow-for-the-delivery.md",
+      "title": "289 merrow-for-the-delivery",
+      "group": "Novel — ottavo arco 399",
+      "url": "809635f5201c31cd.html",
+      "raw": "fonti/809635f5201c31cd.md",
+      "sha256": "62d831110a630f8a2111bba3bfee3e15ec3b92402188298d2f46c235b830490f",
+      "bytes": 10766
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/290_la-data-del-turno.md",
+      "title": "290 la-data-del-turno",
+      "group": "Novel — ottavo arco 399",
+      "url": "ab7b194ed054a818.html",
+      "raw": "fonti/ab7b194ed054a818.md",
+      "sha256": "28ad806de0243b6b20e1325dddaeba186408194b73b62e72a2c43bd1ddf047e6",
+      "bytes": 12343
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/290_the-shift-s-date.md",
+      "title": "290 the-shift-s-date",
+      "group": "Novel — ottavo arco 399",
+      "url": "6f12723007cfba7e.html",
+      "raw": "fonti/6f12723007cfba7e.md",
+      "sha256": "3871ad9a9652413ae1bc871603928a99cf05cce420fcc4917487240a2f31acd7",
+      "bytes": 11385
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/291_l-uscita-che-aveva-scelto.md",
+      "title": "291 l-uscita-che-aveva-scelto",
+      "group": "Novel — ottavo arco 399",
+      "url": "12aefbb0b3d4c94d.html",
+      "raw": "fonti/12aefbb0b3d4c94d.md",
+      "sha256": "978feae9d5a60b6bbe9c9df97538704b6267f57e24db5f4094d1cbc111b97275",
+      "bytes": 11552
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/291_the-exit-she-had-chosen.md",
+      "title": "291 the-exit-she-had-chosen",
+      "group": "Novel — ottavo arco 399",
+      "url": "d029d74a118dcdd0.html",
+      "raw": "fonti/d029d74a118dcdd0.md",
+      "sha256": "203f30c3b8c56a36d45ea169726bb76ef053aa2e199d9fa934f53c85f0e1ee80",
+      "bytes": 10834
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/292_dall-altra-parte-delle-mani.md",
+      "title": "292 dall-altra-parte-delle-mani",
+      "group": "Novel — ottavo arco 399",
+      "url": "069b31a32651de43.html",
+      "raw": "fonti/069b31a32651de43.md",
+      "sha256": "04a876dbd4d1042a82ff110689d044be8b4ebaea318b7db7903ec666cd65bd7b",
+      "bytes": 11401
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/292_beyond-their-hands.md",
+      "title": "292 beyond-their-hands",
+      "group": "Novel — ottavo arco 399",
+      "url": "59dbe7e4e3ed2148.html",
+      "raw": "fonti/59dbe7e4e3ed2148.md",
+      "sha256": "52a3b25a770edbd35c7b2dc66700e6f3fb23b68c45c2cd974c453a2e825b7643",
+      "bytes": 10856
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/293_il-nome-sul-registro.md",
+      "title": "293 il-nome-sul-registro",
+      "group": "Novel — ottavo arco 399",
+      "url": "3b8825f5c274cf2d.html",
+      "raw": "fonti/3b8825f5c274cf2d.md",
+      "sha256": "a5d83a35e8dc79e3f73617a97575c917cf3240bba0eafe4034c6c17cf9133ebc",
+      "bytes": 13347
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/293_the-name-in-the-register.md",
+      "title": "293 the-name-in-the-register",
+      "group": "Novel — ottavo arco 399",
+      "url": "7f65854fe2581a8f.html",
+      "raw": "fonti/7f65854fe2581a8f.md",
+      "sha256": "b0aa0c639cbb99d3e133718be81a020e4b3924a5ce59143ec7ac161d86d658d4",
+      "bytes": 12353
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/294_prima-della-seconda-copia.md",
+      "title": "294 prima-della-seconda-copia",
+      "group": "Novel — ottavo arco 399",
+      "url": "83167f224838dde8.html",
+      "raw": "fonti/83167f224838dde8.md",
+      "sha256": "d3febaa58bab33a00dcbe4ebcb05414c34fbe1c467fe35b722abec9f8a00af8d",
+      "bytes": 12857
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/294_before-the-second-copy.md",
+      "title": "294 before-the-second-copy",
+      "group": "Novel — ottavo arco 399",
+      "url": "1fe26f39f7953475.html",
+      "raw": "fonti/1fe26f39f7953475.md",
+      "sha256": "744b105dc98aa948b497fd34e5c5ed18a697d22eb56939a340b8131f0e5f44ab",
+      "bytes": 12117
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/295_la-finestra-e-il-cortile.md",
+      "title": "295 la-finestra-e-il-cortile",
+      "group": "Novel — ottavo arco 399",
+      "url": "5f9e1b95bfa414fb.html",
+      "raw": "fonti/5f9e1b95bfa414fb.md",
+      "sha256": "eb279c82c823c88a6111eb072e63a0ce4321cbc9eaad4f026a6586ced2823ebe",
+      "bytes": 12847
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/295_the-window-and-the-yard.md",
+      "title": "295 the-window-and-the-yard",
+      "group": "Novel — ottavo arco 399",
+      "url": "342567846beccded.html",
+      "raw": "fonti/342567846beccded.md",
+      "sha256": "955677a9d4c90410a66e7dd2be8207d0026cbe353c4fbd8b82c431b23f6f7941",
+      "bytes": 12365
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/296_la-funzione-richiamata.md",
+      "title": "296 la-funzione-richiamata",
+      "group": "Novel — ottavo arco 399",
+      "url": "b6d6f4f9e5579de7.html",
+      "raw": "fonti/b6d6f4f9e5579de7.md",
+      "sha256": "57a6bf369c3b760d056c75c866bf96cc95853a926df75b5f4ff2235f7b874849",
+      "bytes": 12672
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/296_the-recalled-function.md",
+      "title": "296 the-recalled-function",
+      "group": "Novel — ottavo arco 399",
+      "url": "a046a5e78ff2ee54.html",
+      "raw": "fonti/a046a5e78ff2ee54.md",
+      "sha256": "aa18c6eb2d9d928013523f19ef1b76bec9ce11dc3e39bad0fc615ffc79d6ab02",
+      "bytes": 11744
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/297_il-punto-che-lascia-passare.md",
+      "title": "297 il-punto-che-lascia-passare",
+      "group": "Novel — ottavo arco 399",
+      "url": "009f89904e83ca12.html",
+      "raw": "fonti/009f89904e83ca12.md",
+      "sha256": "6e134a614a17e5fce5587591229b70668f5ee2b94c13098540ddbf84d29f1b9c",
+      "bytes": 12993
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/297_the-point-that-lets-them-pass.md",
+      "title": "297 the-point-that-lets-them-pass",
+      "group": "Novel — ottavo arco 399",
+      "url": "1d0a97bf6fe530ef.html",
+      "raw": "fonti/1d0a97bf6fe530ef.md",
+      "sha256": "3d0c17df2bbbaae9d7bf58c6c1921956bae611adad21a3be2516699ff821a24d",
+      "bytes": 11773
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/298_la-chiave-della-stanza-sopra.md",
+      "title": "298 la-chiave-della-stanza-sopra",
+      "group": "Novel — ottavo arco 399",
+      "url": "a40d4818eddb2eb2.html",
+      "raw": "fonti/a40d4818eddb2eb2.md",
+      "sha256": "09c316f79da93a03a193fef72b6c51d8693ba170a6a51b6b3d07cfd07a742375",
+      "bytes": 12463
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/298_the-key-to-the-upstairs-room.md",
+      "title": "298 the-key-to-the-upstairs-room",
+      "group": "Novel — ottavo arco 399",
+      "url": "c7ff30f8a200fdd0.html",
+      "raw": "fonti/c7ff30f8a200fdd0.md",
+      "sha256": "bb0a341395551c07ee042dcd558acdbe7451e3340ae6962515137b64370df9fc",
+      "bytes": 11543
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/299_la-copia-che-cambia-mano.md",
+      "title": "299 la-copia-che-cambia-mano",
+      "group": "Novel — ottavo arco 399",
+      "url": "adb8e86254771f22.html",
+      "raw": "fonti/adb8e86254771f22.md",
+      "sha256": "8a7fef0549e6c484fecccf6df8cb9fb27e4cf64e81a4584a6b0837196946207a",
+      "bytes": 12921
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/299_the-copy-that-changes-hands.md",
+      "title": "299 the-copy-that-changes-hands",
+      "group": "Novel — ottavo arco 399",
+      "url": "b43de6d049d84b39.html",
+      "raw": "fonti/b43de6d049d84b39.md",
+      "sha256": "a3ffa5e3d88f8bd2564ce5765f5fd90b9057f5f22a1391b20a03e06be643815f",
+      "bytes": 11993
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/300_il-comando-scritto-accanto.md",
+      "title": "300 il-comando-scritto-accanto",
+      "group": "Novel — ottavo arco 399",
+      "url": "c0eb6173b3f544d0.html",
+      "raw": "fonti/c0eb6173b3f544d0.md",
+      "sha256": "3df222c6f900bdf8f260bdb1a65fa35da67005758d7745df3f2afff27ebc7b6b",
+      "bytes": 12833
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/300_the-name-beside-command.md",
+      "title": "300 the-name-beside-command",
+      "group": "Novel — ottavo arco 399",
+      "url": "26df0d22cbbbe418.html",
+      "raw": "fonti/26df0d22cbbbe418.md",
+      "sha256": "ffd25554c15939a180947a4210ab401223d7470d6e737a62224786b4a7dbcf70",
+      "bytes": 11627
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/301_cinque-cose-diverse.md",
+      "title": "301 cinque-cose-diverse",
+      "group": "Novel — ottavo arco 399",
+      "url": "1d0dc1b9a5da71c4.html",
+      "raw": "fonti/1d0dc1b9a5da71c4.md",
+      "sha256": "ebe92bab36411a063f478c8d9865b4fb82d9ad1155f9df6ecc061dd59c9191c4",
+      "bytes": 13087
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/301_five-different-things.md",
+      "title": "301 five-different-things",
+      "group": "Novel — ottavo arco 399",
+      "url": "336dc4d875dd4079.html",
+      "raw": "fonti/336dc4d875dd4079.md",
+      "sha256": "c15acf00230a8aae8797033f3d37f8bb6b479f8e551337393f52b0304059f746",
+      "bytes": 12563
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/302_dove-resta-il-colpo.md",
+      "title": "302 dove-resta-il-colpo",
+      "group": "Novel — ottavo arco 399",
+      "url": "3fce40a27fe3c431.html",
+      "raw": "fonti/3fce40a27fe3c431.md",
+      "sha256": "6ea33f2528b45018c635e314dd209b89c24ae4837ce4c656d72efd1536cf517e",
+      "bytes": 13014
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/302_where-the-blow-remains.md",
+      "title": "302 where-the-blow-remains",
+      "group": "Novel — ottavo arco 399",
+      "url": "cf04dd4fd70a993f.html",
+      "raw": "fonti/cf04dd4fd70a993f.md",
+      "sha256": "39285d73baeb60eac69d276c61bf981029bc63226ee56b18eaadc41f2c57ca8b",
+      "bytes": 12718
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/303_sei-corone-sul-tavolo.md",
+      "title": "303 sei-corone-sul-tavolo",
+      "group": "Novel — ottavo arco 399",
+      "url": "4b54f301045e5e66.html",
+      "raw": "fonti/4b54f301045e5e66.md",
+      "sha256": "bb2473627d6acb1157ece0d2c4dd9033d14b8696194dbb983760df493aa0f285",
+      "bytes": 12963
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/303_six-crowns-on-the-table.md",
+      "title": "303 six-crowns-on-the-table",
+      "group": "Novel — ottavo arco 399",
+      "url": "d51c3beb24dfe916.html",
+      "raw": "fonti/d51c3beb24dfe916.md",
+      "sha256": "eb33025925672ec18bd3719ba89bc80a4bfff13d304686c9cc8a9350878f53ad",
+      "bytes": 12375
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/304_il-carico-dall-altra-parte.md",
+      "title": "304 il-carico-dall-altra-parte",
+      "group": "Novel — ottavo arco 399",
+      "url": "f0240b1eaf8df981.html",
+      "raw": "fonti/f0240b1eaf8df981.md",
+      "sha256": "07a0acc097be1d92370cef0ded605c1e97c4542ba6ade5a1eae187bd0b102df6",
+      "bytes": 11635
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/304_the-load-on-the-other-side.md",
+      "title": "304 the-load-on-the-other-side",
+      "group": "Novel — ottavo arco 399",
+      "url": "c0a67d15ecff66b3.html",
+      "raw": "fonti/c0a67d15ecff66b3.md",
+      "sha256": "f477b2801c8938eb5b9bcbb5cbe37ec2fa1c7261f7afda1b1b78162ffb06b0bc",
+      "bytes": 11170
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/305_dopo-la-parola.md",
+      "title": "305 dopo-la-parola",
+      "group": "Novel — ottavo arco 399",
+      "url": "bdb89500d7da5f86.html",
+      "raw": "fonti/bdb89500d7da5f86.md",
+      "sha256": "e4c3f7633653b0a18fac03e5063d1136a649557635baf83a414726441c37cbd5",
+      "bytes": 13506
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/305_after-the-word.md",
+      "title": "305 after-the-word",
+      "group": "Novel — ottavo arco 399",
+      "url": "3319bf638faa1762.html",
+      "raw": "fonti/3319bf638faa1762.md",
+      "sha256": "879ef38d0eaf490ee6e6d7205abc7fbcc2aa9b4b6fc813249cf0a90d298421f3",
+      "bytes": 12531
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/306_la-copia-resta-vera.md",
+      "title": "306 la-copia-resta-vera",
+      "group": "Novel — ottavo arco 399",
+      "url": "3e28617f80986239.html",
+      "raw": "fonti/3e28617f80986239.md",
+      "sha256": "754b63e9cca3bae88651e3c1b8569afc86b64191127a19464710e268c890355a",
+      "bytes": 12045
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/306_the-copy-is-still-true.md",
+      "title": "306 the-copy-is-still-true",
+      "group": "Novel — ottavo arco 399",
+      "url": "5c8d64fcaffcca13.html",
+      "raw": "fonti/5c8d64fcaffcca13.md",
+      "sha256": "b8eba6c937430942ab10cb6173a574e2c0e15f685e499ea83ffc35bda72d5c74",
+      "bytes": 11077
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/307_il-punto-non-e-la-porta.md",
+      "title": "307 il-punto-non-e-la-porta",
+      "group": "Novel — ottavo arco 399",
+      "url": "7101e513aceb86f0.html",
+      "raw": "fonti/7101e513aceb86f0.md",
+      "sha256": "bc628dc83669e966d0a23291c9eb941fc2638b179dc39d054ab38cf6e87b5c90",
+      "bytes": 12031
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/307_the-point-is-not-the-door.md",
+      "title": "307 the-point-is-not-the-door",
+      "group": "Novel — ottavo arco 399",
+      "url": "e84b66fa8dfe7326.html",
+      "raw": "fonti/e84b66fa8dfe7326.md",
+      "sha256": "9fb7295468773712399a685b8a2e4b5a43564521b5e82d82eeb2f6f18ddd92f2",
+      "bytes": 11186
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/308_quanto-resta-aperto.md",
+      "title": "308 quanto-resta-aperto",
+      "group": "Novel — ottavo arco 399",
+      "url": "a3927baa4adc7bf6.html",
+      "raw": "fonti/a3927baa4adc7bf6.md",
+      "sha256": "a612f2991ef5b6e19915bd850d8066a37f906f38b202efdc93b778d2128bfcdd",
+      "bytes": 12015
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/308_what-stays-open.md",
+      "title": "308 what-stays-open",
+      "group": "Novel — ottavo arco 399",
+      "url": "e83f2e4f3de4c2d8.html",
+      "raw": "fonti/e83f2e4f3de4c2d8.md",
+      "sha256": "000f296e25746f1c5750291caf8d788f6048cd3f153985b65055da4097647440",
+      "bytes": 11228
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/309_una-stanza-da-riaprire.md",
+      "title": "309 una-stanza-da-riaprire",
+      "group": "Novel — ottavo arco 399",
+      "url": "b9aa48f7eae9bb92.html",
+      "raw": "fonti/b9aa48f7eae9bb92.md",
+      "sha256": "5004c0105bb8fff25058a06a53f11d029894fe58e5073ac6b7bd2d850b2309cd",
+      "bytes": 13088
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/309_a-room-to-open-again.md",
+      "title": "309 a-room-to-open-again",
+      "group": "Novel — ottavo arco 399",
+      "url": "aff18dc92b05bd63.html",
+      "raw": "fonti/aff18dc92b05bd63.md",
+      "sha256": "b860e4cd51c59c2dc3723e3528be89ae6d3f0c6b73bf486dc292895e758b0b1c",
+      "bytes": 12510
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/310_il-bordo-della-carta.md",
+      "title": "310 il-bordo-della-carta",
+      "group": "Novel — ottavo arco 399",
+      "url": "ed836dc96592fee2.html",
+      "raw": "fonti/ed836dc96592fee2.md",
+      "sha256": "0bb77d991b9d0a5f71c59efc5e58280e1739b196f17876c80c4d2e114aa3c2e5",
+      "bytes": 12370
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/310_the-edge-of-the-paper.md",
+      "title": "310 the-edge-of-the-paper",
+      "group": "Novel — ottavo arco 399",
+      "url": "8ffd3df55a7326e3.html",
+      "raw": "fonti/8ffd3df55a7326e3.md",
+      "sha256": "45e1771d4cccb8050fdcd924bd50c5957c7684eea52e6eec011ac73dd6234db9",
+      "bytes": 11782
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/311_il-titolo-sul-muro.md",
+      "title": "311 il-titolo-sul-muro",
+      "group": "Novel — ottavo arco 399",
+      "url": "435158a6b58f2d53.html",
+      "raw": "fonti/435158a6b58f2d53.md",
+      "sha256": "e98c2e1aab3f4e631a5dd0c1b8f8d0f4c7dc7aaac6ee1ab1a7985981084b9bbd",
+      "bytes": 13063
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/311_the-heading-on-the-wall.md",
+      "title": "311 the-heading-on-the-wall",
+      "group": "Novel — ottavo arco 399",
+      "url": "0e8a378a41135899.html",
+      "raw": "fonti/0e8a378a41135899.md",
+      "sha256": "422dc3b19ae6c4f23baa86263b53c633edef83dfea64e20692059050631592a6",
+      "bytes": 12290
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/312_il-lembo-chiuso.md",
+      "title": "312 il-lembo-chiuso",
+      "group": "Novel — ottavo arco 399",
+      "url": "5b7768ce8625c8f3.html",
+      "raw": "fonti/5b7768ce8625c8f3.md",
+      "sha256": "70b2499dab4b4ae0ec4e4a7412a3854e742ad800517b5e7dcf5aee167fe494b6",
+      "bytes": 12212
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/312_the-closed-flap.md",
+      "title": "312 the-closed-flap",
+      "group": "Novel — ottavo arco 399",
+      "url": "c63932be3512cd72.html",
+      "raw": "fonti/c63932be3512cd72.md",
+      "sha256": "66d30eb150c6c8bf24c353f482b2b98b95684eb582070e275115cb8c9e917fa4",
+      "bytes": 11483
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/313_la-lettera-mancante.md",
+      "title": "313 la-lettera-mancante",
+      "group": "Novel — ottavo arco 399",
+      "url": "b795afd4def20d8a.html",
+      "raw": "fonti/b795afd4def20d8a.md",
+      "sha256": "ee11cab1e07e5d68823d7a287c609c38fb7f5bf6dde07cb5fd620e26486190a4",
+      "bytes": 12400
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/313_the-missing-letter.md",
+      "title": "313 the-missing-letter",
+      "group": "Novel — ottavo arco 399",
+      "url": "b851c3eaab4c8970.html",
+      "raw": "fonti/b851c3eaab4c8970.md",
+      "sha256": "e8e17ff8e715cbf69699d02650f03b1375fd044ace60e8db948a4f058667ac02",
+      "bytes": 11610
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/314_prima-di-promettere-il-viaggio.md",
+      "title": "314 prima-di-promettere-il-viaggio",
+      "group": "Novel — ottavo arco 399",
+      "url": "81ded05045c7b7e3.html",
+      "raw": "fonti/81ded05045c7b7e3.md",
+      "sha256": "18d337b3ed098059999c69325cab9bcac7c7b16f426f82c006b12b9303aa88ef",
+      "bytes": 12719
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/314_before-promising-the-journey.md",
+      "title": "314 before-promising-the-journey",
+      "group": "Novel — ottavo arco 399",
+      "url": "0bc3aa1ff4fcd5bc.html",
+      "raw": "fonti/0bc3aa1ff4fcd5bc.md",
+      "sha256": "8be3e3bb5bc0e23a7456c2ad51bb92749e6502ee3bbc3eded5cdc1ae07aeb12d",
+      "bytes": 11727
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/315_chi-tiene-la-chiave.md",
+      "title": "315 chi-tiene-la-chiave",
+      "group": "Novel — ottavo arco 399",
+      "url": "10058ef3cc61e2ef.html",
+      "raw": "fonti/10058ef3cc61e2ef.md",
+      "sha256": "538a137a18e5809e94ba37a96d179703030e84fbf08beb65982d728671534f20",
+      "bytes": 12279
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/315_who-holds-the-key.md",
+      "title": "315 who-holds-the-key",
+      "group": "Novel — ottavo arco 399",
+      "url": "f725d5e174efe024.html",
+      "raw": "fonti/f725d5e174efe024.md",
+      "sha256": "7fa0faa61d4661d9237c128ee7cbd884543b9d54542eeb7651622b5eb5f3cc92",
+      "bytes": 11512
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/316_quando-il-pubblico-se-ne-va.md",
+      "title": "316 quando-il-pubblico-se-ne-va",
+      "group": "Novel — ottavo arco 399",
+      "url": "784c5048d3848457.html",
+      "raw": "fonti/784c5048d3848457.md",
+      "sha256": "085305d99c527ba526cd012e3ee28fd3df3fdfabb667544d781310ee65973821",
+      "bytes": 12650
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/316_when-the-audience-leaves.md",
+      "title": "316 when-the-audience-leaves",
+      "group": "Novel — ottavo arco 399",
+      "url": "28adbb238ba36d5e.html",
+      "raw": "fonti/28adbb238ba36d5e.md",
+      "sha256": "9ab63e9f87af7cd94dc213521fb0db593de053cbb01377abf03f790e5307472e",
+      "bytes": 11451
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/317_understudy.md",
+      "title": "317 understudy",
+      "group": "Novel — ottavo arco 399",
+      "url": "c0c40a68dc021ada.html",
+      "raw": "fonti/c0c40a68dc021ada.md",
+      "sha256": "cc27d28135395fcce1691ce1646151bdd4fd5650f930db9c6234a06fc91950ca",
+      "bytes": 12661
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/317_understudy.md",
+      "title": "317 understudy",
+      "group": "Novel — ottavo arco 399",
+      "url": "656ffcf2da8cd32b.html",
+      "raw": "fonti/656ffcf2da8cd32b.md",
+      "sha256": "738a7395e48baf05563cb42e5874562acb259dc7251a0f8853705b9476c203ae",
+      "bytes": 11819
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/IT/Volume_02/318_la-strada-fino-al-mare.md",
+      "title": "318 la-strada-fino-al-mare",
+      "group": "Novel — ottavo arco 399",
+      "url": "764655f9ca044e5a.html",
+      "raw": "fonti/764655f9ca044e5a.md",
+      "sha256": "e264ce687cf1fa56aa04dcfe1f23424e1e82dc8243903c57f2de47d269f75c44",
+      "bytes": 13359
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/EN/Volume_02/318_the-road-to-the-sea.md",
+      "title": "318 the-road-to-the-sea",
+      "group": "Novel — ottavo arco 399",
+      "url": "a09ac55c1f7faaab.html",
+      "raw": "fonti/a09ac55c1f7faaab.md",
+      "sha256": "0a33622dfccf71a5132a13f2889430fdce85a8dba1dae0bed5fff9f30e275c02",
+      "bytes": 12392
+    },
+    {
+      "source": "CANONE_VIGENTE/Continuita_letteraria_399.json",
+      "title": "Continuita letteraria 399",
+      "group": "Novel — ottavo arco399",
+      "url": "c0933b63fc3dd1f7.html",
+      "raw": "fonti/c0933b63fc3dd1f7.json",
+      "sha256": "58fc25930cab0b106c397cf8bfd96bc05628437af3dd18368b9ea9445c9477f0",
+      "bytes": 1303237
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/MANIFEST_NOVEL_022.json",
+      "title": "MANIFEST NOVEL 022",
+      "group": "Novel — ottavo arco399",
+      "url": "5ecc5a3caf74770d.html",
+      "raw": "fonti/5ecc5a3caf74770d.json",
+      "sha256": "7749f790fb62c1a38d4c6b7664efd480754a77cca1628afb0b9511066f1f60ab",
+      "bytes": 30239
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/REGISTRO_NOVEL_399.json",
+      "title": "REGISTRO NOVEL 399",
+      "group": "Novel — ottavo arco399",
+      "url": "540ef5cd21e2e413.html",
+      "raw": "fonti/540ef5cd21e2e413.json",
+      "sha256": "557fdac251e8e54e3814f303f3bb37a9513e376ca6724d65edb93ec4beab927c",
+      "bytes": 139965
+    },
+    {
+      "source": "399_Registro_di_precedenza.md",
+      "title": "399 Registro di precedenza",
+      "group": "Novel — ottavo arco399",
+      "url": "e64f091f2b67e1f2.html",
+      "raw": "fonti/e64f091f2b67e1f2.md",
+      "sha256": "668879764f54c2f535e19e3087a73fa434be1024b4a0d294d07cc47e7d3c6924",
+      "bytes": 243
+    },
+    {
+      "source": "RISERVATO_399_Regia_ottavo_arco.md",
+      "title": "RISERVATO 399 Regia ottavo arco",
+      "group": "Novel — ottavo arco399",
+      "url": "ab98b2b8797b71da.html",
+      "raw": "fonti/ab98b2b8797b71da.md",
+      "sha256": "f42f11223020bcf1981e9526ccef5e04635716a0015f0e1016dc04abea2bfd9e",
+      "bytes": 6661
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/LEGGIMI.md",
+      "title": "LEGGIMI",
+      "group": "Novel — ottavo arco399",
+      "url": "30869e92fb7ee3aa.html",
+      "raw": "fonti/30869e92fb7ee3aa.md",
+      "sha256": "b6ad5ea561dc5bf2708d7519a5113ae1062b686ffefa4ae46bffa4d218e9a3b6",
+      "bytes": 302
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/LETTURA_Arco_08_IT.md",
+      "title": "LETTURA Arco 08 IT",
+      "group": "Novel — ottavo arco399",
+      "url": "a925cd5a232f6704.html",
+      "raw": "fonti/a925cd5a232f6704.md",
+      "sha256": "c1127d589a4a3d615fcccfc9d44c0e2300ea5e3142a2f40fa06bfba7c01ee247",
+      "bytes": 493454
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/LETTURA_Arco_08_EN.md",
+      "title": "LETTURA Arco 08 EN",
+      "group": "Novel — ottavo arco399",
+      "url": "6515e3cc2f55b5a0.html",
+      "raw": "fonti/6515e3cc2f55b5a0.md",
+      "sha256": "fd3c733709dbe80e06caf70b0e20b266555fd99164356a6232ffa31265be8e52",
+      "bytes": 460080
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/PUBBLICAZIONE/IT/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — ottavo arco399",
+      "url": "574db4550308c23a.html",
+      "raw": "fonti/574db4550308c23a.csv",
+      "sha256": "f87df609f1a896e74573c4eed59c2467a551b3f16afebcdeb22d6e646615b053",
+      "bytes": 1674
+    },
+    {
+      "source": "NOVEL/EDIZIONE_022/PUBBLICAZIONE/EN/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — ottavo arco399",
+      "url": "d78849f6bd6b12c7.html",
+      "raw": "fonti/d78849f6bd6b12c7.csv",
+      "sha256": "849c9724d639d481a0fd67b2ef1c2a0eb6ccf4d83f73935b481f10b25407dd87",
+      "bytes": 1649
     }
   ],
   "precedence": "REGISTRO_PRECEDENZA_328.txt",
@@ -36950,7 +37760,7 @@
   "practical_faq_revision": "349",
   "operational_revision": "350",
   "current_topic_register": "350_Fonti_vigenti_per_argomento.md",
-  "current_revision": 398,
+  "current_revision": 399,
   "revision_373_scope": "Culti, legalità locale e pratiche biologiche; nessuna modifica delle progressioni.",
   "revision_374_scope": "Consolidamento, 24 rapporti, 48 reti, culture, fede, scene e risposta alle crisi. Progressioni e fatti protetti invariati.",
   "revision_376_scope": "Rappresentazione e applicazioni dell’orrore generativo, intimità aliena e scala ambientale e divina; nessuna progressione modificata.",
@@ -36961,9 +37771,9 @@
   "revision_381_scope": "Trentotto capitoli IT/EN; aggiornamenti letterari distinti dalla campagna.",
   "revision_382_scope": "58 capitoli, testo integrale italiano nella wiki e Biblioteca; secondo arco concluso, continuità della campagna distinta.",
   "revision_383_scope": "78 testi italiani integrali; terzo arco concluso, campagna distinta.",
-  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_398.json",
-  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019_ARCO06_ED020_ARCO07_ED021",
-  "current_novel_precedence_source": "398_Registro_di_precedenza.md",
+  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_399.json",
+  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019_ARCO06_ED020_ARCO07_ED021_ARCO08_ED022",
+  "current_novel_precedence_source": "399_Registro_di_precedenza.md",
   "revision_384_scope": "Ricomposizione in 25 capitoli, superata e conservata solo come archivio.",
   "revision_385_scope": "Primo arco italiano ampliato e revisionato, 38 capitoli separati. Inglese da riallineare; archi 2 e 3 non revisionati. Nessun accorpamento.",
   "english_novel_revision_385": false,
