@@ -30383,8 +30383,8 @@
       "group": "Novel — secondo arco 389",
       "url": "66658b0b3496be11.html",
       "raw": "fonti/66658b0b3496be11.md",
-      "sha256": "0ebf9ae81ef496b6f006a9cc856e6f9641b5758c49800251ef7a157aab595f12",
-      "bytes": 11515
+      "sha256": "c81bfb91ead4b57706e801750ba19fe26d702d6d8db523c72ee4280c50be494c",
+      "bytes": 11525
     },
     {
       "source": "NOVEL/01_Bibbia_narrativa.md",
@@ -30392,8 +30392,8 @@
       "group": "Novel — secondo arco 389",
       "url": "e810145c9e3d046d.html",
       "raw": "fonti/e810145c9e3d046d.md",
-      "sha256": "9b686a599e3ee151dc7e533d6f28731b05e6958e35aeb5a3f6478c23cddd53df",
-      "bytes": 11396
+      "sha256": "9587bc423ff612e0d47ce08d7dff65f77c4fc7a50fc13a2df94ebe3dd85b44cc",
+      "bytes": 11406
     },
     {
       "source": "NOVEL/EDIZIONE_013/LEGGIMI.md",
@@ -37747,6 +37747,816 @@
       "raw": "fonti/d78849f6bd6b12c7.csv",
       "sha256": "849c9724d639d481a0fd67b2ef1c2a0eb6ccf4d83f73935b481f10b25407dd87",
       "bytes": 1649
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/319_il-posto-accanto-al-finestrino.md",
+      "title": "319 il-posto-accanto-al-finestrino",
+      "group": "Novel — nono arco 400",
+      "url": "dc39275f5759d615.html",
+      "raw": "fonti/dc39275f5759d615.md",
+      "sha256": "20a8cb2a26ac13f6712116cdbb0b7ecd60669323a7a2c1013efb5266eac09b29",
+      "bytes": 11324
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/319_the-seat-by-the-window.md",
+      "title": "319 the-seat-by-the-window",
+      "group": "Novel — nono arco 400",
+      "url": "41de7f6a40f57646.html",
+      "raw": "fonti/41de7f6a40f57646.md",
+      "sha256": "cc8cdc5c73468d4b1c62f6f2c9dc4613db97d4384b1a2f6753830ef24ce00d9a",
+      "bytes": 10792
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/320_dove-finiva-la-ferrovia.md",
+      "title": "320 dove-finiva-la-ferrovia",
+      "group": "Novel — nono arco 400",
+      "url": "e9187bddbb465ef5.html",
+      "raw": "fonti/e9187bddbb465ef5.md",
+      "sha256": "990cd5264af7a63f2efacb98ad299084dd3919e7b4cd4750c7aed73e9fd26fc7",
+      "bytes": 11411
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/320_where-the-railroad-ended.md",
+      "title": "320 where-the-railroad-ended",
+      "group": "Novel — nono arco 400",
+      "url": "f1c86d569bc80748.html",
+      "raw": "fonti/f1c86d569bc80748.md",
+      "sha256": "5cb4ecb37c0fcfe3ee6a9cb787a3ceb948e951fd30c124fb5f388090abbe541e",
+      "bytes": 10863
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/321_la-terra-sotto-la-passerella.md",
+      "title": "321 la-terra-sotto-la-passerella",
+      "group": "Novel — nono arco 400",
+      "url": "9c6a27a24097d8dd.html",
+      "raw": "fonti/9c6a27a24097d8dd.md",
+      "sha256": "64234de5c201a1ec1ed5f181cdc576f5ef2e85974719a4b8341fc8d6a8eff71a",
+      "bytes": 11700
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/321_the-land-beneath-the-gangway.md",
+      "title": "321 the-land-beneath-the-gangway",
+      "group": "Novel — nono arco 400",
+      "url": "449a55cb01fc3fdc.html",
+      "raw": "fonti/449a55cb01fc3fdc.md",
+      "sha256": "e9fa58923fd359ccff535e1a91b406b062daed4e78eece55069176f9a796995f",
+      "bytes": 10979
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/322_il-peso-che-cercava-il-bordo.md",
+      "title": "322 il-peso-che-cercava-il-bordo",
+      "group": "Novel — nono arco 400",
+      "url": "dcf5e8b735a76144.html",
+      "raw": "fonti/dcf5e8b735a76144.md",
+      "sha256": "c6b3de1b5fa2442461121bcf6bed7049352175781c2f620906ccc5770f3df994",
+      "bytes": 11545
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/322_the-weight-seeking-the-edge.md",
+      "title": "322 the-weight-seeking-the-edge",
+      "group": "Novel — nono arco 400",
+      "url": "5aee67d3391b7ca5.html",
+      "raw": "fonti/5aee67d3391b7ca5.md",
+      "sha256": "9fe27acb2e1f6d656724720e98592435fb47e25c0c6f8775dae8bbe07b6820ed",
+      "bytes": 10826
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/323_il-segnale-che-mancava.md",
+      "title": "323 il-segnale-che-mancava",
+      "group": "Novel — nono arco 400",
+      "url": "82802009983b702b.html",
+      "raw": "fonti/82802009983b702b.md",
+      "sha256": "bfe333c0395ef37ca2d5140c1ea1e1eebeca4ba422ad5e5e0f5911337b767ded",
+      "bytes": 12122
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/323_the-missing-signal.md",
+      "title": "323 the-missing-signal",
+      "group": "Novel — nono arco 400",
+      "url": "3440852662e6f0e6.html",
+      "raw": "fonti/3440852662e6f0e6.md",
+      "sha256": "ef0c57346627b0a37b3efc39564f69dd6f5782d39dbcc7b5de6b7ede129a0008",
+      "bytes": 11316
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/324_l-uomo-dietro-il-banco.md",
+      "title": "324 l-uomo-dietro-il-banco",
+      "group": "Novel — nono arco 400",
+      "url": "2f759d42c09b3088.html",
+      "raw": "fonti/2f759d42c09b3088.md",
+      "sha256": "848c6ec7b5b3568e947fd4fdae74c2894319dd1f94e1a22edb1310688bc8f832",
+      "bytes": 12124
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/324_the-man-behind-the-counter.md",
+      "title": "324 the-man-behind-the-counter",
+      "group": "Novel — nono arco 400",
+      "url": "230b594375dbbfa0.html",
+      "raw": "fonti/230b594375dbbfa0.md",
+      "sha256": "33baad47ceef71f4e3c23361e62b45aa693c6e96af4657014e90b2c9bad78c17",
+      "bytes": 11366
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/325_una-notte-pagata-da-se.md",
+      "title": "325 una-notte-pagata-da-se",
+      "group": "Novel — nono arco 400",
+      "url": "8136ef06d653ef80.html",
+      "raw": "fonti/8136ef06d653ef80.md",
+      "sha256": "9fe7ab64442f3e642549b77b1fb2aef8ba540ef5bb43df566b20f24cf423902b",
+      "bytes": 11585
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/325_a-night-he-paid-for.md",
+      "title": "325 a-night-he-paid-for",
+      "group": "Novel — nono arco 400",
+      "url": "397daab47b5fc33b.html",
+      "raw": "fonti/397daab47b5fc33b.md",
+      "sha256": "cfe2acf2183fc9c1ae19afc3537a0a1d0007fdaef50fad9e9d66bb80e2cea223",
+      "bytes": 10914
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/326_il-colore-che-mancava.md",
+      "title": "326 il-colore-che-mancava",
+      "group": "Novel — nono arco 400",
+      "url": "c634681ec21bb8b9.html",
+      "raw": "fonti/c634681ec21bb8b9.md",
+      "sha256": "a15b05a8281e75dbb1889c6586d0701c2fcf4b645c3160c369d856a91382abfb",
+      "bytes": 11900
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/326_the-missing-color.md",
+      "title": "326 the-missing-color",
+      "group": "Novel — nono arco 400",
+      "url": "24543fa0867d344d.html",
+      "raw": "fonti/24543fa0867d344d.md",
+      "sha256": "488a737a86b716c5d980add9e2cebdf59e9a42abea1695bfe64e66e1cda815f1",
+      "bytes": 11055
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/327_la-casa-sopra-il-porto.md",
+      "title": "327 la-casa-sopra-il-porto",
+      "group": "Novel — nono arco 400",
+      "url": "9abc1556885cd080.html",
+      "raw": "fonti/9abc1556885cd080.md",
+      "sha256": "2a6b92180f4253a0c1b9bdd4962c935fbe16a5327689ddbc8954ca16ce09f831",
+      "bytes": 11822
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/327_the-house-above-the-harbor.md",
+      "title": "327 the-house-above-the-harbor",
+      "group": "Novel — nono arco 400",
+      "url": "5498d8bb9a55ba20.html",
+      "raw": "fonti/5498d8bb9a55ba20.md",
+      "sha256": "7a379ae760022e0882e7b8d977b1c53de68c99caba3994baa7a79b1f85715879",
+      "bytes": 11075
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/328_tre-respiri-sulla-banchina.md",
+      "title": "328 tre-respiri-sulla-banchina",
+      "group": "Novel — nono arco 400",
+      "url": "9ea2fb7b485e3f40.html",
+      "raw": "fonti/9ea2fb7b485e3f40.md",
+      "sha256": "5633a76e02ba167b6e2ef33e608e4313c84eb575f38725318440eed21257075d",
+      "bytes": 11909
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/328_three-breaths-on-the-quay.md",
+      "title": "328 three-breaths-on-the-quay",
+      "group": "Novel — nono arco 400",
+      "url": "2ef18626c06b183e.html",
+      "raw": "fonti/2ef18626c06b183e.md",
+      "sha256": "95b2b11df32e6307b923d5a31b8a952e7c60ef006d3390b7b3cf0cbdbab97082",
+      "bytes": 10989
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/329_la-visita-che-non-aveva-fatto.md",
+      "title": "329 la-visita-che-non-aveva-fatto",
+      "group": "Novel — nono arco 400",
+      "url": "5525f3273ec81fed.html",
+      "raw": "fonti/5525f3273ec81fed.md",
+      "sha256": "f3ce93ac6dac5becdf4ec193a2d73a72a91444d94e52d68b3abff0082761eca8",
+      "bytes": 12073
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/329_the-visit-he-had-not-made.md",
+      "title": "329 the-visit-he-had-not-made",
+      "group": "Novel — nono arco 400",
+      "url": "98e2d392450fef41.html",
+      "raw": "fonti/98e2d392450fef41.md",
+      "sha256": "2279a572d5e13e31099b71910cb98b780838b2d5aeecf3601b6e4a8500c4ee88",
+      "bytes": 10928
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/330_la-stanza-per-chi-arrivava.md",
+      "title": "330 la-stanza-per-chi-arrivava",
+      "group": "Novel — nono arco 400",
+      "url": "dfe8359712e9721d.html",
+      "raw": "fonti/dfe8359712e9721d.md",
+      "sha256": "7ad4100e34db296b974908887d50531383c58a5ec234aa25cf4d67dd714a7913",
+      "bytes": 11898
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/330_a-room-for-whoever-arrived.md",
+      "title": "330 a-room-for-whoever-arrived",
+      "group": "Novel — nono arco 400",
+      "url": "b7e44f1844560de6.html",
+      "raw": "fonti/b7e44f1844560de6.md",
+      "sha256": "0a43f219596ee5aa0400265ed84ed9807b446b1ff89db197e906d59ba85e59d5",
+      "bytes": 10734
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/331_dall-altra-parte-della-strada.md",
+      "title": "331 dall-altra-parte-della-strada",
+      "group": "Novel — nono arco 400",
+      "url": "98caaa5df75d18f1.html",
+      "raw": "fonti/98caaa5df75d18f1.md",
+      "sha256": "8ee7f62ae12b5e069fb9bbce038cb55deb15b71508fb751f9abc29614a6b2b42",
+      "bytes": 12128
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/331_across-the-street.md",
+      "title": "331 across-the-street",
+      "group": "Novel — nono arco 400",
+      "url": "66b8ae0caf1146be.html",
+      "raw": "fonti/66b8ae0caf1146be.md",
+      "sha256": "216a2135cb687a8ff88f873bced010efda6075e6e4aeb2523131450dfe3ff6fa",
+      "bytes": 11143
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/332_l-abito-che-non-prestava.md",
+      "title": "332 l-abito-che-non-prestava",
+      "group": "Novel — nono arco 400",
+      "url": "8f4f8ed414d7ddce.html",
+      "raw": "fonti/8f4f8ed414d7ddce.md",
+      "sha256": "9150bf885bae38cd02e91ee94de8882f64badcdf0e680ea53db5dfa93a5d2232",
+      "bytes": 12134
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/332_the-suit-he-never-lent.md",
+      "title": "332 the-suit-he-never-lent",
+      "group": "Novel — nono arco 400",
+      "url": "86e8e53c5abdf678.html",
+      "raw": "fonti/86e8e53c5abdf678.md",
+      "sha256": "d48e6955f905eebb7ae2a233cd60464972852d9ace96193c63ed0b7433485ce9",
+      "bytes": 11170
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/333_il-posto-rimasto-a-tavola.md",
+      "title": "333 il-posto-rimasto-a-tavola",
+      "group": "Novel — nono arco 400",
+      "url": "f36cc8e69587f9a4.html",
+      "raw": "fonti/f36cc8e69587f9a4.md",
+      "sha256": "2f83679e903ca6ad0a5c483a5103a14ba8a0313260c8859f7eadc02d5817b04d",
+      "bytes": 13332
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/333_the-place-left-at-the-table.md",
+      "title": "333 the-place-left-at-the-table",
+      "group": "Novel — nono arco 400",
+      "url": "90d8d3d11ca6bb1e.html",
+      "raw": "fonti/90d8d3d11ca6bb1e.md",
+      "sha256": "2a0e4f1ae11aff8aaca67f2a2e01d9b8e8828cd64f0e21e2a061d768e906e4ee",
+      "bytes": 12841
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/334_una-chiave-dalla-parte-giusta.md",
+      "title": "334 una-chiave-dalla-parte-giusta",
+      "group": "Novel — nono arco 400",
+      "url": "62630a62e78a9b03.html",
+      "raw": "fonti/62630a62e78a9b03.md",
+      "sha256": "43b35e383c23a3373e1bfb3831e2a742eb8e3752664e7717eed67d64a98236ca",
+      "bytes": 12684
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/334_a-key-on-the-right-side.md",
+      "title": "334 a-key-on-the-right-side",
+      "group": "Novel — nono arco 400",
+      "url": "4144695190962a8b.html",
+      "raw": "fonti/4144695190962a8b.md",
+      "sha256": "49f5a696504baacf6ff09d4bac555291dce2df9b1acf90f08211d478f4de0ff5",
+      "bytes": 12145
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/335_il-passo-che-non-volle.md",
+      "title": "335 il-passo-che-non-volle",
+      "group": "Novel — nono arco 400",
+      "url": "707839fcc59d36a6.html",
+      "raw": "fonti/707839fcc59d36a6.md",
+      "sha256": "3ad89cfb1dc3fe5de00f66fec8773b4abd0daff9acbd16e4035db9189dce5280",
+      "bytes": 11576
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/335_the-step-she-had-not-chosen.md",
+      "title": "335 the-step-she-had-not-chosen",
+      "group": "Novel — nono arco 400",
+      "url": "fad2c91bf323d36e.html",
+      "raw": "fonti/fad2c91bf323d36e.md",
+      "sha256": "3c60bf4e7991f802f083c5581c83fc3282df707756da19a0ff25f50b53e81d40",
+      "bytes": 11251
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/336_il-respiro-sulla-soglia.md",
+      "title": "336 il-respiro-sulla-soglia",
+      "group": "Novel — nono arco 400",
+      "url": "29978b8f0b799233.html",
+      "raw": "fonti/29978b8f0b799233.md",
+      "sha256": "cc0d112d586542ca19d6524a47c980f99fa8ef3f2ed254b46f2b545bd5db1f13",
+      "bytes": 11854
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/336_breath-on-the-threshold.md",
+      "title": "336 breath-on-the-threshold",
+      "group": "Novel — nono arco 400",
+      "url": "f19f9034f5502a0d.html",
+      "raw": "fonti/f19f9034f5502a0d.md",
+      "sha256": "03a9fcadf3377523f1cc1edf11363d03cd3df01a46e7f9bf99abcf08bff25db6",
+      "bytes": 11498
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/337_il-centro-sotto-il-piede.md",
+      "title": "337 il-centro-sotto-il-piede",
+      "group": "Novel — nono arco 400",
+      "url": "35c1c505352d1c17.html",
+      "raw": "fonti/35c1c505352d1c17.md",
+      "sha256": "4d38b1f4ddd0e63a03388585c18f30252181674c12edfabed9ca66161524e072",
+      "bytes": 11806
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/337_the-center-beneath-his-foot.md",
+      "title": "337 the-center-beneath-his-foot",
+      "group": "Novel — nono arco 400",
+      "url": "c555bcd829727eb3.html",
+      "raw": "fonti/c555bcd829727eb3.md",
+      "sha256": "7f4f232e2534716362c2a5e214dadf0682e2e7abcc42982e8e30445235acc885",
+      "bytes": 11286
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/338_la-distanza-di-un-respiro.md",
+      "title": "338 la-distanza-di-un-respiro",
+      "group": "Novel — nono arco 400",
+      "url": "6a0f0bf7bfb5bbb1.html",
+      "raw": "fonti/6a0f0bf7bfb5bbb1.md",
+      "sha256": "011434881629f52163a6aa8abf86c46ceb282b85e94182bf549d203fa156170c",
+      "bytes": 12831
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/338_the-distance-of-a-breath.md",
+      "title": "338 the-distance-of-a-breath",
+      "group": "Novel — nono arco 400",
+      "url": "c26e6fc87fd64788.html",
+      "raw": "fonti/c26e6fc87fd64788.md",
+      "sha256": "de161507edb83b4855987669afa37ef2ae6c2ebfd081b5adad361e76b23053a9",
+      "bytes": 12385
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/339_l-abito-senza-parte.md",
+      "title": "339 l-abito-senza-parte",
+      "group": "Novel — nono arco 400",
+      "url": "553722b84b162dab.html",
+      "raw": "fonti/553722b84b162dab.md",
+      "sha256": "8c39e16af948c1ca10a25194d3bb214fa0a1ad939ea8eb33e2c206741d061617",
+      "bytes": 12274
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/339_the-outfit-without-a-role.md",
+      "title": "339 the-outfit-without-a-role",
+      "group": "Novel — nono arco 400",
+      "url": "fc09980e939d2033.html",
+      "raw": "fonti/fc09980e939d2033.md",
+      "sha256": "fc28157721beadbb8a3b3ed535282aa56b77d6582ab4d63feab35358b23b83d2",
+      "bytes": 11649
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/340_la-casa-rimase-alle-spalle.md",
+      "title": "340 la-casa-rimase-alle-spalle",
+      "group": "Novel — nono arco 400",
+      "url": "41deec73f564b2c7.html",
+      "raw": "fonti/41deec73f564b2c7.md",
+      "sha256": "1360655a587dc31e2b23998466f34992880c6f60c8f8a903092398ad9cdf3da9",
+      "bytes": 13483
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/340_the-house-stayed-behind.md",
+      "title": "340 the-house-stayed-behind",
+      "group": "Novel — nono arco 400",
+      "url": "51cb1871e1809a3a.html",
+      "raw": "fonti/51cb1871e1809a3a.md",
+      "sha256": "3425c028ac05222c16049bc6b8e366d022ebef9a630b7dcdd8496b143bb3a15b",
+      "bytes": 13088
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/341_il-lavoro-dell-acqua.md",
+      "title": "341 il-lavoro-dell-acqua",
+      "group": "Novel — nono arco 400",
+      "url": "733f2556299fec3c.html",
+      "raw": "fonti/733f2556299fec3c.md",
+      "sha256": "f2665602f1a5a45d9867400c5316cb20604575cc52b5bb0c1916652a0667c4e8",
+      "bytes": 12360
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/341_the-work-of-water.md",
+      "title": "341 the-work-of-water",
+      "group": "Novel — nono arco 400",
+      "url": "4a357464811f3f04.html",
+      "raw": "fonti/4a357464811f3f04.md",
+      "sha256": "37fcbbd17e12a85e907ba6958288609179287921955bb4c39c7eb2ce68d50f3b",
+      "bytes": 11617
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/342_quello-che-non-aveva-seguito.md",
+      "title": "342 quello-che-non-aveva-seguito",
+      "group": "Novel — nono arco 400",
+      "url": "4f5c836c50683d3b.html",
+      "raw": "fonti/4f5c836c50683d3b.md",
+      "sha256": "53645ea50fd3f99a760199c5bf457bfba726c67bf59b5270d3b22c3c695eea8a",
+      "bytes": 12335
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/342_what-he-had-not-followed.md",
+      "title": "342 what-he-had-not-followed",
+      "group": "Novel — nono arco 400",
+      "url": "c323e9c0a26c489a.html",
+      "raw": "fonti/c323e9c0a26c489a.md",
+      "sha256": "2770a800282da10ddf7de6dbb03b26308fca9915b54f7b3c669a54e9e4bae53d",
+      "bytes": 11699
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/343_la-fodera-gialla.md",
+      "title": "343 la-fodera-gialla",
+      "group": "Novel — nono arco 400",
+      "url": "cad2bf7e51714135.html",
+      "raw": "fonti/cad2bf7e51714135.md",
+      "sha256": "6e7e11fa5e46f5aa8a42017c8e6cff5289d374ef0b6c315fbef16947c7a56dda",
+      "bytes": 12304
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/343_the-yellow-lining.md",
+      "title": "343 the-yellow-lining",
+      "group": "Novel — nono arco 400",
+      "url": "729b1407bd487d31.html",
+      "raw": "fonti/729b1407bd487d31.md",
+      "sha256": "3fe4a49a64ddef29f09d29d24201c19ab869a01d41e1fa3486f487ed472f1927",
+      "bytes": 11711
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/344_il-quarto-segnale.md",
+      "title": "344 il-quarto-segnale",
+      "group": "Novel — nono arco 400",
+      "url": "69a60ef2aa4a3160.html",
+      "raw": "fonti/69a60ef2aa4a3160.md",
+      "sha256": "a9ee4c82195367b950d97f47539533c034e9e8853f9ad92be5d4ea80562d5d4b",
+      "bytes": 12788
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/344_the-fourth-signal.md",
+      "title": "344 the-fourth-signal",
+      "group": "Novel — nono arco 400",
+      "url": "559f71b5d37374b9.html",
+      "raw": "fonti/559f71b5d37374b9.md",
+      "sha256": "8cbb377844d77b768b760c8d938aa6a8e6e438471436582c6c173dc9844dd94c",
+      "bytes": 12058
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/345_la-mano-sul-supporto.md",
+      "title": "345 la-mano-sul-supporto",
+      "group": "Novel — nono arco 400",
+      "url": "f66dbd60d16284fb.html",
+      "raw": "fonti/f66dbd60d16284fb.md",
+      "sha256": "e056623d4977c5cc9aaf81f1a9a296e329d171ed26866cc81423b0dee870093b",
+      "bytes": 12557
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/345_the-hand-on-the-support.md",
+      "title": "345 the-hand-on-the-support",
+      "group": "Novel — nono arco 400",
+      "url": "4c56a6395382f503.html",
+      "raw": "fonti/4c56a6395382f503.md",
+      "sha256": "490287573ca67be50275c5ce23bde21cd39601ce34b8ffcffbcb04286ad48f81",
+      "bytes": 11837
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/346_il-posto-in-galleria.md",
+      "title": "346 il-posto-in-galleria",
+      "group": "Novel — nono arco 400",
+      "url": "eb75c16c09b51978.html",
+      "raw": "fonti/eb75c16c09b51978.md",
+      "sha256": "e36a0a47730a6d723edb52a28080c9db07205af0c5cf608a7fe02d3e0253665c",
+      "bytes": 12874
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/346_the-seat-in-the-gallery.md",
+      "title": "346 the-seat-in-the-gallery",
+      "group": "Novel — nono arco 400",
+      "url": "836b3be0698e6c87.html",
+      "raw": "fonti/836b3be0698e6c87.md",
+      "sha256": "99a8f98e2f112535d286f37299bad65975f0db83a3a04332707b0bc023cca744",
+      "bytes": 12112
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/347_il-rumore-che-deve-passare.md",
+      "title": "347 il-rumore-che-deve-passare",
+      "group": "Novel — nono arco 400",
+      "url": "7058afe929842682.html",
+      "raw": "fonti/7058afe929842682.md",
+      "sha256": "b5243af360817d28de975749f86d39f6093b7e67ab257fe76ae39f97f78fcfff",
+      "bytes": 12893
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/347_the-noise-that-must-get-through.md",
+      "title": "347 the-noise-that-must-get-through",
+      "group": "Novel — nono arco 400",
+      "url": "495faeeba5cf422d.html",
+      "raw": "fonti/495faeeba5cf422d.md",
+      "sha256": "baa0d606b88b0a899b22098fbad5c8c46e50b4547f55569c7b17469328156312",
+      "bytes": 12257
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/348_il-colore-sotto-il-nero.md",
+      "title": "348 il-colore-sotto-il-nero",
+      "group": "Novel — nono arco 400",
+      "url": "6916d277f442c0f9.html",
+      "raw": "fonti/6916d277f442c0f9.md",
+      "sha256": "1fd486116ceaabca4be0fb2e1cf7c858c281e757cda94922b5f6fc9d7f50dbce",
+      "bytes": 12849
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/348_the-color-beneath-the-black.md",
+      "title": "348 the-color-beneath-the-black",
+      "group": "Novel — nono arco 400",
+      "url": "fe2f9725a4fde9aa.html",
+      "raw": "fonti/fe2f9725a4fde9aa.md",
+      "sha256": "5887ee70dab4614f4848980fee9d01d53a8535d1fdffe9f2491bf9a7e8c2067e",
+      "bytes": 12196
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/349_la-scuola-in-viaggio.md",
+      "title": "349 la-scuola-in-viaggio",
+      "group": "Novel — nono arco 400",
+      "url": "81ac59e9fe5d589a.html",
+      "raw": "fonti/81ac59e9fe5d589a.md",
+      "sha256": "1aad968f83aa278b235d6eceff09ff30a40dc4e9d178c03354dc962694416ff2",
+      "bytes": 13085
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/349_the-traveling-school.md",
+      "title": "349 the-traveling-school",
+      "group": "Novel — nono arco 400",
+      "url": "6f5753b6a8fe24a0.html",
+      "raw": "fonti/6f5753b6a8fe24a0.md",
+      "sha256": "5ddaf89f1d4a7d881c0e2a647d503ed0b335e6db5e50deb13c0714b48fb66e99",
+      "bytes": 12094
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/350_la-misura-della-stanza.md",
+      "title": "350 la-misura-della-stanza",
+      "group": "Novel — nono arco 400",
+      "url": "b7546365dc022c60.html",
+      "raw": "fonti/b7546365dc022c60.md",
+      "sha256": "e8c6e9d41f4398adb283003a054a2cf5199e4fa3a068680be5d68b376f36b5e8",
+      "bytes": 12662
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/350_the-measure-of-the-room.md",
+      "title": "350 the-measure-of-the-room",
+      "group": "Novel — nono arco 400",
+      "url": "40d8882328a874cb.html",
+      "raw": "fonti/40d8882328a874cb.md",
+      "sha256": "18dd921d5b3b9979bbde06f6504e1dd39fa18d3b0c9df0c01dd615b645f1425a",
+      "bytes": 11492
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/351_la-tasca-storta.md",
+      "title": "351 la-tasca-storta",
+      "group": "Novel — nono arco 400",
+      "url": "e0d6a6c4e92d7654.html",
+      "raw": "fonti/e0d6a6c4e92d7654.md",
+      "sha256": "e5f473be5772f0c4646da7f82f3af23b24b99038b052f72ea802cb1d6b9deeb0",
+      "bytes": 11885
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/351_the-crooked-pocket.md",
+      "title": "351 the-crooked-pocket",
+      "group": "Novel — nono arco 400",
+      "url": "321bdc2eae198e8f.html",
+      "raw": "fonti/321bdc2eae198e8f.md",
+      "sha256": "4b883135cc575d63174e94d72d5dc96dee15d9f803761895aa42ed4fcf07328a",
+      "bytes": 11068
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/352_il-peso-dellacqua.md",
+      "title": "352 il-peso-dellacqua",
+      "group": "Novel — nono arco 400",
+      "url": "18dcdb3913dad361.html",
+      "raw": "fonti/18dcdb3913dad361.md",
+      "sha256": "6497b1647956105d06b615bd5e0db42f5804c8de56e786ab602cee53f92b98db",
+      "bytes": 12449
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/352_the-weight-of-water.md",
+      "title": "352 the-weight-of-water",
+      "group": "Novel — nono arco 400",
+      "url": "dfc6d4bff7d188a5.html",
+      "raw": "fonti/dfc6d4bff7d188a5.md",
+      "sha256": "27fa1f13ba169b37918fc5690194ae47652d6ad464058505329a01aed2915131",
+      "bytes": 11308
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/353_il-filo-nel-colletto.md",
+      "title": "353 il-filo-nel-colletto",
+      "group": "Novel — nono arco 400",
+      "url": "38cc07b60f42e17f.html",
+      "raw": "fonti/38cc07b60f42e17f.md",
+      "sha256": "ad8aea4413d9c2bc5125f23b5a1187450c7355d8c27270c64af49ca866a4d380",
+      "bytes": 12591
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/353_the-thread-in-the-collar.md",
+      "title": "353 the-thread-in-the-collar",
+      "group": "Novel — nono arco 400",
+      "url": "82c0efde1d614eab.html",
+      "raw": "fonti/82c0efde1d614eab.md",
+      "sha256": "e4a5171714276464514b17173f90c687125cf83a7ac12bd279b09ce0b52fba5a",
+      "bytes": 11492
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/354_la-gamba-del-tavolo.md",
+      "title": "354 la-gamba-del-tavolo",
+      "group": "Novel — nono arco 400",
+      "url": "e9e7bfcd85707312.html",
+      "raw": "fonti/e9e7bfcd85707312.md",
+      "sha256": "24ac93c1ea57ed09aa1e4924f9e620b2bc1133187f2992d9f5390177676206df",
+      "bytes": 12710
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/354_the-table-leg.md",
+      "title": "354 the-table-leg",
+      "group": "Novel — nono arco 400",
+      "url": "1b325f6e42216658.html",
+      "raw": "fonti/1b325f6e42216658.md",
+      "sha256": "e874f7eba3fbcac9266d6e31583bfeff6994c86eb5d2178ce75a8785415102ac",
+      "bytes": 12026
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/355_quello-che-resta-a-terra.md",
+      "title": "355 quello-che-resta-a-terra",
+      "group": "Novel — nono arco 400",
+      "url": "64d188a07a2138a8.html",
+      "raw": "fonti/64d188a07a2138a8.md",
+      "sha256": "f856a52946d47402be363148c51bf03370d584105b9792c297d837f7ab983054",
+      "bytes": 13181
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/355_what-stays-ashore.md",
+      "title": "355 what-stays-ashore",
+      "group": "Novel — nono arco 400",
+      "url": "db1fe21b980255d5.html",
+      "raw": "fonti/db1fe21b980255d5.md",
+      "sha256": "6168a27cc6b7f155f69eba47ce06017e570dc86425d3fd0f7dc2c022dd604c3c",
+      "bytes": 12426
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/356_la-citta-che-restava.md",
+      "title": "356 la-citta-che-restava",
+      "group": "Novel — nono arco 400",
+      "url": "9270f6613e1ddc01.html",
+      "raw": "fonti/9270f6613e1ddc01.md",
+      "sha256": "1ab79a978efabe4d5c634fae3cb54d4f621a4f092479d79bd57b1678c7e602a6",
+      "bytes": 11757
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/356_the-city-that-stayed.md",
+      "title": "356 the-city-that-stayed",
+      "group": "Novel — nono arco 400",
+      "url": "425681b7f0ea455f.html",
+      "raw": "fonti/425681b7f0ea455f.md",
+      "sha256": "55e7602077067c93c9e20b8b07ad850e073c026473b398589a2803398cd95063",
+      "bytes": 10954
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/357_una-stanza-senza-costa.md",
+      "title": "357 una-stanza-senza-costa",
+      "group": "Novel — nono arco 400",
+      "url": "4744eff4ac380447.html",
+      "raw": "fonti/4744eff4ac380447.md",
+      "sha256": "3e7429b0a8619091bc5da2519cfad3657a480e6ed11a9c4ede1f616e1b889a86",
+      "bytes": 11407
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/357_a-room-without-a-coast.md",
+      "title": "357 a-room-without-a-coast",
+      "group": "Novel — nono arco 400",
+      "url": "2ddbb42ca381531f.html",
+      "raw": "fonti/2ddbb42ca381531f.md",
+      "sha256": "77650d2c0a8d164ec671e5cbae6c567c1e9a03e01d908321ff09a0976f66efe7",
+      "bytes": 10898
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/IT/Volume_02/358_il-giorno-scritto-sulla-busta.md",
+      "title": "358 il-giorno-scritto-sulla-busta",
+      "group": "Novel — nono arco 400",
+      "url": "838d4bbc5bf0e461.html",
+      "raw": "fonti/838d4bbc5bf0e461.md",
+      "sha256": "2b84ed580773a80ec17eedda9029c4c8063867e3392248e932930327677a3f07",
+      "bytes": 11549
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/EN/Volume_02/358_the-date-on-the-envelope.md",
+      "title": "358 the-date-on-the-envelope",
+      "group": "Novel — nono arco 400",
+      "url": "cceff3c928a15502.html",
+      "raw": "fonti/cceff3c928a15502.md",
+      "sha256": "15ecbd4b9fa275c61a7b2c4595e97d4ec870ac765eef24ed39fbdbd5fbee5e8c",
+      "bytes": 10684
+    },
+    {
+      "source": "CANONE_VIGENTE/Continuita_letteraria_400.json",
+      "title": "Continuita letteraria 400",
+      "group": "Novel — nono arco400",
+      "url": "9434f4803ee7b271.html",
+      "raw": "fonti/9434f4803ee7b271.json",
+      "sha256": "ab9467856bb6aa186d41586d307610c9436dba0242f07771cb3da8bb2e22bad7",
+      "bytes": 1481083
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/MANIFEST_NOVEL_023.json",
+      "title": "MANIFEST NOVEL 023",
+      "group": "Novel — nono arco400",
+      "url": "fda07cd1055cac88.html",
+      "raw": "fonti/fda07cd1055cac88.json",
+      "sha256": "b0a5c572124bd87ba9d73790179921c40409b8c1ebb456542d5e85a451ee5a71",
+      "bytes": 30303
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/REGISTRO_NOVEL_400.json",
+      "title": "REGISTRO NOVEL 400",
+      "group": "Novel — nono arco400",
+      "url": "80473b074fd72790.html",
+      "raw": "fonti/80473b074fd72790.json",
+      "sha256": "97b163ce6640dd28d64a316aa780e07a05636c8ad87b32350eaa72c9cde07434",
+      "bytes": 151733
+    },
+    {
+      "source": "400_Registro_di_precedenza.md",
+      "title": "400 Registro di precedenza",
+      "group": "Novel — nono arco400",
+      "url": "2877bf68c85a5ed9.html",
+      "raw": "fonti/2877bf68c85a5ed9.md",
+      "sha256": "2f57fcb6c01b573eb6c8507907ebf46703a7113fc115bc34d7091cab02dc5320",
+      "bytes": 243
+    },
+    {
+      "source": "RISERVATO_400_Regia_nono_arco.md",
+      "title": "RISERVATO 400 Regia nono arco",
+      "group": "Novel — nono arco400",
+      "url": "7d9a69e19fa8bfb3.html",
+      "raw": "fonti/7d9a69e19fa8bfb3.md",
+      "sha256": "06474a4e5237519419f2d7d66cd6590819fe9363a3155e5b3961adc8d652f401",
+      "bytes": 13877
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/LEGGIMI.md",
+      "title": "LEGGIMI",
+      "group": "Novel — nono arco400",
+      "url": "2c1d3ffef2d37879.html",
+      "raw": "fonti/2c1d3ffef2d37879.md",
+      "sha256": "8e536802a44dfbe79e9dac038dfa87bd951830cdf3d27031dbafc35024b05763",
+      "bytes": 302
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/LETTURA_Arco_09_IT.md",
+      "title": "LETTURA Arco 09 IT",
+      "group": "Novel — nono arco400",
+      "url": "a1c6433d63437f44.html",
+      "raw": "fonti/a1c6433d63437f44.md",
+      "sha256": "fc76ca76336e305b8cceca179676e90b44f819290feb3f42bb0e6bff24aa99e6",
+      "bytes": 486352
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/LETTURA_Arco_09_EN.md",
+      "title": "LETTURA Arco 09 EN",
+      "group": "Novel — nono arco400",
+      "url": "d55508c19650bdda.html",
+      "raw": "fonti/d55508c19650bdda.md",
+      "sha256": "9fb3368da1f324b2e187faeea9f73b5f00bc7f7357ec32a1a54dede5682f358e",
+      "bytes": 456788
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/PUBBLICAZIONE/IT/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — nono arco400",
+      "url": "aeb0a18caed45c5b.html",
+      "raw": "fonti/aeb0a18caed45c5b.csv",
+      "sha256": "3938a6765333f5721843d66da4c5989c5a6f7df73b0f0b9544f13e68ccefdf83",
+      "bytes": 1714
+    },
+    {
+      "source": "NOVEL/EDIZIONE_023/PUBBLICAZIONE/EN/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — nono arco400",
+      "url": "4b307f77b40e27ad.html",
+      "raw": "fonti/4b307f77b40e27ad.csv",
+      "sha256": "bf031fba271040f2fb26dd89a31e22f3203438691821ca6a105e4fdf44949412",
+      "bytes": 1686
     }
   ],
   "precedence": "REGISTRO_PRECEDENZA_328.txt",
@@ -37760,7 +38570,7 @@
   "practical_faq_revision": "349",
   "operational_revision": "350",
   "current_topic_register": "350_Fonti_vigenti_per_argomento.md",
-  "current_revision": 399,
+  "current_revision": 400,
   "revision_373_scope": "Culti, legalità locale e pratiche biologiche; nessuna modifica delle progressioni.",
   "revision_374_scope": "Consolidamento, 24 rapporti, 48 reti, culture, fede, scene e risposta alle crisi. Progressioni e fatti protetti invariati.",
   "revision_376_scope": "Rappresentazione e applicazioni dell’orrore generativo, intimità aliena e scala ambientale e divina; nessuna progressione modificata.",
@@ -37771,9 +38581,9 @@
   "revision_381_scope": "Trentotto capitoli IT/EN; aggiornamenti letterari distinti dalla campagna.",
   "revision_382_scope": "58 capitoli, testo integrale italiano nella wiki e Biblioteca; secondo arco concluso, continuità della campagna distinta.",
   "revision_383_scope": "78 testi italiani integrali; terzo arco concluso, campagna distinta.",
-  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_399.json",
-  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019_ARCO06_ED020_ARCO07_ED021_ARCO08_ED022",
-  "current_novel_precedence_source": "399_Registro_di_precedenza.md",
+  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_400.json",
+  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019_ARCO06_ED020_ARCO07_ED021_ARCO08_ED022_ARCO09_ED023",
+  "current_novel_precedence_source": "400_Registro_di_precedenza.md",
   "revision_384_scope": "Ricomposizione in 25 capitoli, superata e conservata solo come archivio.",
   "revision_385_scope": "Primo arco italiano ampliato e revisionato, 38 capitoli separati. Inglese da riallineare; archi 2 e 3 non revisionati. Nessun accorpamento.",
   "english_novel_revision_385": false,

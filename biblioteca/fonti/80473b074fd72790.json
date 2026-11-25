@@ -1,0 +1,3066 @@
+{
+  "chapters": [
+    {
+      "n": 319,
+      "date": "812-11-07",
+      "pov_design": "Elias",
+      "place_design": "Lethorne–Veldane",
+      "scene": "Partenza inquattro, pagamento32diAlex, treno reale; posto lasciato a casa e impegno condiviso, niente riepilogo di tutto ilvolume.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattino–sera",
+      "pov": "CAST-002",
+      "place": "Lethorne; treno per Veldane; alloggio di Veldane",
+      "summary": "Elias saluta la sorella e parte con Livia, Silas e Alexander. Il viaggio prende forma fra aiuti ordinari, pane condiviso e la prima sosta indipendente.",
+      "new_facts": [
+        "Lise è esplicitamente sorella di Elias; il saluto è un bacio sulla guancia.",
+        "Alexander paga 32 corone per primi treni e soste a Veldane il 7 e Belanne l’8.",
+        "Sette ore e cinquantatré minuti di movimento più fermate e attese; notte a Veldane."
+      ],
+      "knowledge": "Il contatto portuale di Silas è noto attraverso una precedente consegna di stampi di legno, arrivata capovolta. Nessun incontro a Corten è già concordato.",
+      "resources": {
+        "alexander_payment": 32,
+        "alexander_gross_after": 67548,
+        "alexander_committed": 7500,
+        "alexander_free_after": 60048,
+        "elias_crowns": 21
+      },
+      "title": "Il posto accanto al finestrino",
+      "en_title": "The Seat by the Window",
+      "counts": {
+        "IT": {
+          "words": 1811,
+          "paragraphs": 16,
+          "sha256": "20a8cb2a26ac13f6712116cdbb0b7ecd60669323a7a2c1013efb5266eac09b29"
+        },
+        "EN": {
+          "words": 1901,
+          "paragraphs": 16,
+          "sha256": "cc8cdc5c73468d4b1c62f6f2c9dc4613db97d4384b1a2f6753830ef24ce00d9a"
+        }
+      },
+      "mentioned_ids": [
+        "CAST-124",
+        "CAST-336",
+        "CAST-006"
+      ],
+      "cast": [
+        "CAST-002",
+        "CAST-126",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-126",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Lise è esplicitamente sorella di Elias; il saluto è un bacio sulla guancia.",
+        "Alexander paga 32 corone per primi treni e soste a Veldane il 7 e Belanne l’8.",
+        "Sette ore e cinquantatré minuti di movimento più fermate e attese; notte a Veldane."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/319_il-posto-accanto-al-finestrino.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/319_il-posto-accanto-al-finestrino.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/319_the-seat-by-the-window.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-319.html",
+      "en_url": "novel-volume-02-chapter-319-en.html",
+      "id": "NOVEL-V02-C319"
+    },
+    {
+      "n": 320,
+      "date": "812-11-08",
+      "pov_design": "Livia",
+      "place_design": "Veldane–Belanne",
+      "scene": "Coincidenza e primo porto, alloggioindipendente verificato; una persona che li riceve possiede propri limiti e notizie.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattino–sera",
+      "pov": "CAST-032",
+      "place": "Veldane; treno per Belanne; porto e alloggio di Belanne",
+      "summary": "Una coincidenza cambiata e uno scambio di sedili portano Livia a condividere un lavoro di cucito con una viaggiatrice. A Belanne i quattro trovano alloggio e vedono partire una nave.",
+      "new_facts": [
+        "Otto ore e trentaquattro minuti effettivi più soste; arrivo a Belanne l’8.",
+        "Alloggio prenotato indipendente, con chiave provata e riferimento per il rientro.",
+        "Held Surface protegge l’iscrizione del recapito dalla pioggia; sostegno cessato quando il foglio è riposto."
+      ],
+      "knowledge": "La padrona dell’alloggio conosce il proprio servizio, non lo stato di ogni nave; ha un impegno personale alle nove.",
+      "resources": {},
+      "title": "Dove finiva la ferrovia",
+      "en_title": "Where the Railroad Ended",
+      "counts": {
+        "IT": {
+          "words": 1827,
+          "paragraphs": 16,
+          "sha256": "990cd5264af7a63f2efacb98ad299084dd3919e7b4cd4750c7aed73e9fd26fc7"
+        },
+        "EN": {
+          "words": 1928,
+          "paragraphs": 16,
+          "sha256": "5cb4ecb37c0fcfe3ee6a9cb787a3ceb948e951fd30c124fb5f388090abbe541e"
+        }
+      },
+      "mentioned_ids": [],
+      "cast": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Otto ore e trentaquattro minuti effettivi più soste; arrivo a Belanne l’8.",
+        "Alloggio prenotato indipendente, con chiave provata e riferimento per il rientro.",
+        "Held Surface protegge l’iscrizione del recapito dalla pioggia; sostegno cessato quando il foglio è riposto."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/320_dove-finiva-la-ferrovia.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/320_dove-finiva-la-ferrovia.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/320_where-the-railroad-ended.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-320.html",
+      "en_url": "novel-volume-02-chapter-320-en.html",
+      "id": "NOVEL-V02-C320"
+    },
+    {
+      "n": 321,
+      "date": "812-11-09",
+      "pov_design": "Elias",
+      "place_design": "Belanne, nave",
+      "scene": "48pagateAlex, imbarco, posizioni/ritorno preparati su mezzo reale; ospitalità di bordo distinta da controllo.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattino–notte",
+      "pov": "CAST-002",
+      "place": "Belanne; nave per Neressa",
+      "summary": "L’imbarco mette Elias davanti al movimento fra terra e nave. Con l’equipaggio prepara un piccolo volume di custodia e un ritorno locale, poi assiste alla partenza dall’interno.",
+      "new_facts": [
+        "Alexander paga 48 corone per quattro posti con vitto previsto.",
+        "Navigazione dal 9 al 14, circa ottanta ore effettive più scali e meteo.",
+        "Held Chamber: involto e sostegno trasferiti realmente e recuperati entrambi prima della cessazione.",
+        "Piccola soglia fra due punti raggiunti sulla nave; Return Mark conserva il ritorno dopo chiusura del primo passaggio, poi viene cessato."
+      ],
+      "knowledge": "Spatial Bearing legge il moto rispetto a un riferimento della nave, senza togliere la nausea. Il personale conosce posizione e limiti dei punti predisposti.",
+      "resources": {
+        "alexander_payment": 48,
+        "alexander_gross_after": 67500,
+        "alexander_committed": 7500,
+        "alexander_free_after": 60000
+      },
+      "title": "La terra sotto la passerella",
+      "en_title": "The Land Beneath the Gangway",
+      "counts": {
+        "IT": {
+          "words": 1877,
+          "paragraphs": 16,
+          "sha256": "64234de5c201a1ec1ed5f181cdc576f5ef2e85974719a4b8341fc8d6a8eff71a"
+        },
+        "EN": {
+          "words": 1917,
+          "paragraphs": 16,
+          "sha256": "e9fa58923fd359ccff535e1a91b406b062daed4e78eece55069176f9a796995f"
+        }
+      },
+      "mentioned_ids": [],
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Alexander paga 48 corone per quattro posti con vitto previsto.",
+        "Navigazione dal 9 al 14, circa ottanta ore effettive più scali e meteo.",
+        "Held Chamber: involto e sostegno trasferiti realmente e recuperati entrambi prima della cessazione.",
+        "Piccola soglia fra due punti raggiunti sulla nave; Return Mark conserva il ritorno dopo chiusura del primo passaggio, poi viene cessato."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/321_la-terra-sotto-la-passerella.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/321_la-terra-sotto-la-passerella.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/321_the-land-beneath-the-gangway.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-321.html",
+      "en_url": "novel-volume-02-chapter-321-en.html",
+      "id": "NOVEL-V02-C321"
+    },
+    {
+      "n": 322,
+      "date": "812-11-11",
+      "pov_design": "Elias",
+      "place_design": "Nave in navigazione",
+      "scene": "Lavoro circoscrittoIII utile durante il trasporto; incidente prevenuto o risolto, rischio fisico e costo; niente piratiaggiunti anticipandoarco10.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattino–pomeriggio",
+      "pov": "CAST-002",
+      "place": "Nave Belanne–Neressa in navigazione",
+      "summary": "Un appoggio cede sotto un carico. Elias e l’equipaggio spostano e assicurano la cassa, con rischio e consumo reali; Alexander cura subito la contusione.",
+      "new_facts": [
+        "Weight Shift scarica inizialmente una parte del peso; il cedimento richiede una diversa soluzione.",
+        "Route Reading individua una via interrotta da un recipiente; personale lo rimuove.",
+        "Gravity Well attira il carico verso un appoggio inboard raggiunto e sgombro; corde e marinai rendono stabile l’esito.",
+        "Contusione e abrasione di Elias guarite consensualmente da Alexander con Heart già posseduta."
+      ],
+      "knowledge": "Elias riconosce di aver calcolato il movimento senza considerare tutto il tempo necessario alle mani degli altri. Equipaggio controlla gli appoggi simili; nessuna crisi attiva lasciata al 323.",
+      "resources": {},
+      "title": "Il peso che cercava il bordo",
+      "en_title": "The Weight Seeking the Edge",
+      "counts": {
+        "IT": {
+          "words": 1853,
+          "paragraphs": 16,
+          "sha256": "c6b3de1b5fa2442461121bcf6bed7049352175781c2f620906ccc5770f3df994"
+        },
+        "EN": {
+          "words": 1912,
+          "paragraphs": 16,
+          "sha256": "9fe27acb2e1f6d656724720e98592435fb47e25c0c6f8775dae8bbe07b6820ed"
+        }
+      },
+      "mentioned_ids": [],
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Weight Shift scarica inizialmente una parte del peso; il cedimento richiede una diversa soluzione.",
+        "Route Reading individua una via interrotta da un recipiente; personale lo rimuove.",
+        "Gravity Well attira il carico verso un appoggio inboard raggiunto e sgombro; corde e marinai rendono stabile l’esito.",
+        "Contusione e abrasione di Elias guarite consensualmente da Alexander con Heart già posseduta."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/322_il-peso-che-cercava-il-bordo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/322_il-peso-che-cercava-il-bordo.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/322_the-weight-seeking-the-edge.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-322.html",
+      "en_url": "novel-volume-02-chapter-322-en.html",
+      "id": "NOVEL-V02-C322"
+    },
+    {
+      "n": 323,
+      "date": "812-11-12",
+      "pov_design": "Alexander",
+      "place_design": "Nave",
+      "scene": "Scena autonoma e personale, mare e corpo; primi rapporti non comprati dalla forza, uno degli eserciziV utile in un compito reale, non lista di5poteri.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "cena e prima parte della notte",
+      "pov": "CAST-001",
+      "place": "Nave ordinaria Belanne–Neressa, sala e ponte",
+      "summary": "Una cena invita Alexander a dimostrare il proprio potere. Sul ponte, una lampada portatile guasta rende utile una luce dotata di controllo effettivo: il duca crea e prepara un mezzoHalo mentre il capitano conserva la scelta dei segnali e della manovra. L’incontro cambia il modo in cui viene ricevuto senza rivelarne il passato.",
+      "new_facts": [
+        "Capitano,marinaio e passeggera d’affari adulti anonimi,ordinari; nessuna nuova Effige assegnata.",
+        "Custodia metallica e vetro creati daGenesis; dotazione luminosaHaloLightImprintIV su supporto proprio, apertura/chiusura dello sportello come trigger. Emissione aimpulsi, quota finita propria; il riferimento non esprime la piena riservaV.",
+        "Sistema fisso della nave resta funzionante: lampada portatile sostitutiva per scambio di segnali di traffico. Nessun pericolo attuale irrisolto né pirateria aggiunta.",
+        "Mezzo lasciato in cura al capitano per quella notte, ritorno prima dello sbarco mostrato nel324; nessuna presenza distribuita diAlexander.",
+        "Nessun movimento di cassa nel323. La cura della contusione322 è giàstata offerta, non lesione trascinata per artificio."
+      ],
+      "knowledge": "POVAlexander: ricorda la propria vita antica ma non identifica il destinatario di una preghiera solo dall’atto. Altri vedono poteri luminosi e creazione limitata; non apprendonoEdran o le cinqueEffigi per esserne spettatori.",
+      "resources": {
+        "Alexander_gross": 67500,
+        "Alexander_committed": 7500,
+        "Alexander_free": 60000,
+        "Elias_crowns": 21,
+        "change": 0
+      },
+      "counts": {
+        "IT": {
+          "words": 1900,
+          "paragraphs": 18,
+          "sha256": "bfe333c0395ef37ca2d5140c1ea1e1eebeca4ba422ad5e5e0f5911337b767ded"
+        },
+        "EN": {
+          "words": 1914,
+          "paragraphs": 18,
+          "sha256": "ef0c57346627b0a37b3efc39564f69dd6f5782d39dbcc7b5de6b7ede129a0008"
+        }
+      },
+      "review": {
+        "status": "ROOT_REVIEWED_AFTER_PEER",
+        "coverage": "Rilettura integrale ITEN di regia e seconda lettura indipendente A; recepiti3rilievi di chiarezza inglese, resa italiana allineata e rimosso inciso metanarrativo. Raccordi322cura/324restituzione verificati."
+      },
+      "title": "Il segnale che mancava",
+      "en_title": "The Missing Signal",
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032"
+      ],
+      "design_ability_ids": [
+        "EFF-01-I-M01",
+        "EFF-04-IV-M01"
+      ],
+      "new": [
+        "Capitano,marinaio e passeggera d’affari adulti anonimi,ordinari; nessuna nuova Effige assegnata.",
+        "Custodia metallica e vetro creati daGenesis; dotazione luminosaHaloLightImprintIV su supporto proprio, apertura/chiusura dello sportello come trigger. Emissione aimpulsi, quota finita propria; il riferimento non esprime la piena riservaV.",
+        "Sistema fisso della nave resta funzionante: lampada portatile sostitutiva per scambio di segnali di traffico. Nessun pericolo attuale irrisolto né pirateria aggiunta.",
+        "Mezzo lasciato in cura al capitano per quella notte, ritorno prima dello sbarco mostrato nel324; nessuna presenza distribuita diAlexander.",
+        "Nessun movimento di cassa nel323. La cura della contusione322 è giàstata offerta, non lesione trascinata per artificio."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/323_il-segnale-che-mancava.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/323_il-segnale-che-mancava.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/323_the-missing-signal.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-323.html",
+      "en_url": "novel-volume-02-chapter-323-en.html",
+      "id": "NOVEL-V02-C323"
+    },
+    {
+      "n": 324,
+      "date": "812-11-14",
+      "pov_design": "Silas",
+      "place_design": "Neressa",
+      "scene": "Arrivo, referenteportuale reale, richiestadi colloquio e viaggio aCorten da concordare; nessuna risposta estera giàapparsa su treno.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "giorno–sera",
+      "pov": "CAST-035",
+      "place": "Neressa: porto, banco del referente e alloggio",
+      "summary": "Silas ritrova un referente attraverso il lavoro compiuto insieme. Non trova risposte già arrivate, ma ottiene una presentazione circoscritta e sceglie con gli altri di chiedere a Corten.",
+      "new_facts": [
+        "Custodia della lampada restituita ad Alexander dal capitano, dotazione finita e mezzo ordinario riparato.",
+        "Referente ordinario anonimo già conosciuto per il lavoro degli stampi; nessuna risposta per i quattro.",
+        "Nota per Selma affidata a vettore adatto, distinto seguito della corrispondenza Eren.",
+        "Disponibilità di partenza il 15, arrivo previsto a Corten il 17; pagamento il mattino dell’imbarco."
+      ],
+      "knowledge": "Il referente conosce merci e personale di Corten, non il funzionamento interiore delle sessioni. Ex ospite autore del resoconto già fuori dalla casa. Polso del referente seguito da altra persona; offerta di aiuto di Alexander rifiutata cortesemente.",
+      "resources": {},
+      "title": "L'uomo dietro il banco",
+      "en_title": "The Man Behind the Counter",
+      "counts": {
+        "IT": {
+          "words": 1891,
+          "paragraphs": 16,
+          "sha256": "848c6ec7b5b3568e947fd4fdae74c2894319dd1f94e1a22edb1310688bc8f832"
+        },
+        "EN": {
+          "words": 1957,
+          "paragraphs": 16,
+          "sha256": "33baad47ceef71f4e3c23361e62b45aa693c6e96af4657014e90b2c9bad78c17"
+        }
+      },
+      "mentioned_ids": [
+        "CAST-157",
+        "CAST-321",
+        "CAST-336"
+      ],
+      "cast": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-002",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-002",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Custodia della lampada restituita ad Alexander dal capitano, dotazione finita e mezzo ordinario riparato.",
+        "Referente ordinario anonimo già conosciuto per il lavoro degli stampi; nessuna risposta per i quattro.",
+        "Nota per Selma affidata a vettore adatto, distinto seguito della corrispondenza Eren.",
+        "Disponibilità di partenza il 15, arrivo previsto a Corten il 17; pagamento il mattino dell’imbarco."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/324_l-uomo-dietro-il-banco.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/324_l-uomo-dietro-il-banco.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/324_the-man-behind-the-counter.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-324.html",
+      "en_url": "novel-volume-02-chapter-324-en.html",
+      "id": "NOVEL-V02-C324"
+    },
+    {
+      "n": 325,
+      "date": "812-11-14",
+      "pov_design": "Elias",
+      "place_design": "Neressa",
+      "scene": "2coronequotaalloggio21→19, prima notte al mare e decisione propria di seguire; non diventa contratto obbligatorio per il gruppo.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "pomeriggio–notte",
+      "pov": "CAST-002",
+      "place": "Neressa: alloggio, strade e parapetto pubblico",
+      "summary": "Elias paga la propria notte, cammina da solo verso l’acqua e sceglie di continuare il viaggio senza trasformare il desiderio in un obbligo. Scrive alla sorella.",
+      "new_facts": [
+        "Due corone pagate da Elias per propria quota ordinaria di alloggio a Neressa: 21→19.",
+        "Lettera a Lise preparata per affidamento a vettore ordinario il mattino seguente; nessuna ricezione futura anticipata.",
+        "Nessun nuovo punto di ritorno investito fino a Lethorne."
+      ],
+      "knowledge": "La lavorante anonima del porto presta una direzione e una conversazione limitata, non la storia della propria cicatrice.",
+      "resources": {
+        "elias_payment": 2,
+        "elias_before": 21,
+        "elias_after": 19
+      },
+      "title": "Una notte pagata da sé",
+      "en_title": "A Night He Paid For",
+      "counts": {
+        "IT": {
+          "words": 1858,
+          "paragraphs": 16,
+          "sha256": "9fe7ab64442f3e642549b77b1fb2aef8ba540ef5bb43df566b20f24cf423902b"
+        },
+        "EN": {
+          "words": 1967,
+          "paragraphs": 16,
+          "sha256": "cfe2acf2183fc9c1ae19afc3537a0a1d0007fdaef50fad9e9d66bb80e2cea223"
+        }
+      },
+      "mentioned_ids": [
+        "CAST-126",
+        "CAST-124"
+      ],
+      "cast": [
+        "CAST-002",
+        "CAST-035",
+        "CAST-032",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-035",
+        "CAST-032",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Due corone pagate da Elias per propria quota ordinaria di alloggio a Neressa: 21→19.",
+        "Lettera a Lise preparata per affidamento a vettore ordinario il mattino seguente; nessuna ricezione futura anticipata.",
+        "Nessun nuovo punto di ritorno investito fino a Lethorne."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/325_una-notte-pagata-da-se.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/325_una-notte-pagata-da-se.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/325_a-night-he-paid-for.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-325.html",
+      "en_url": "novel-volume-02-chapter-325-en.html",
+      "id": "NOVEL-V02-C325"
+    },
+    {
+      "n": 326,
+      "date": "812-11-15",
+      "pov_design": "Livia",
+      "place_design": "Neressa–Corten",
+      "scene": "24pagateAlex, partenza nave, istruzioni e materiali condivisi senza fonteonnisciente; prepararearrivo17.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "15 mattino–17 alba",
+      "pov": "CAST-032",
+      "place": "Neressa; nave verso Corten",
+      "summary": "Livia incontra una disegnatrice di insegne e conserva un’ala vista sul mare. La registrazione e il disegno offrono modi diversi di vedere mentre i quattro raggiungono Corten.",
+      "new_facts": [
+        "Alexander paga 24 corone per quattro posti Neressa–Corten.",
+        "Trentaquattro ore e trentatré minuti effettivi distribuiti fra il 15 e il 17, con sosta il 16.",
+        "Held Moment registra esperienza realmente vissuta; Memory Inscription la rende consultabile sul retro della tavoletta della proprietaria.",
+        "Tavoletta e registrazione restano alla disegnatrice ordinaria adulta anonima."
+      ],
+      "knowledge": "Indicazioni su Selma e Brina condivise dai materiali pertinenti, senza conoscenza anticipata delle persone. Sogno notturno di Livia è un sogno ordinario, non intrusione già attribuita a Corten.",
+      "resources": {
+        "alexander_payment": 24,
+        "alexander_gross_after": 67476,
+        "alexander_committed": 7500,
+        "alexander_free_after": 59976
+      },
+      "title": "Il colore che mancava",
+      "en_title": "The Missing Color",
+      "counts": {
+        "IT": {
+          "words": 1895,
+          "paragraphs": 16,
+          "sha256": "a15b05a8281e75dbb1889c6586d0701c2fcf4b645c3160c369d856a91382abfb"
+        },
+        "EN": {
+          "words": 1924,
+          "paragraphs": 16,
+          "sha256": "488a737a86b716c5d980add9e2cebdf59e9a42abea1695bfe64e66e1cda815f1"
+        }
+      },
+      "mentioned_ids": [
+        "CAST-157",
+        "CAST-321",
+        "CAST-497"
+      ],
+      "cast": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Alexander paga 24 corone per quattro posti Neressa–Corten.",
+        "Trentaquattro ore e trentatré minuti effettivi distribuiti fra il 15 e il 17, con sosta il 16.",
+        "Held Moment registra esperienza realmente vissuta; Memory Inscription la rende consultabile sul retro della tavoletta della proprietaria.",
+        "Tavoletta e registrazione restano alla disegnatrice ordinaria adulta anonima."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/326_il-colore-che-mancava.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/326_il-colore-che-mancava.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/326_the-missing-color.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-326.html",
+      "en_url": "novel-volume-02-chapter-326-en.html",
+      "id": "NOVEL-V02-C326"
+    },
+    {
+      "n": 327,
+      "date": "812-11-17",
+      "pov_design": "Elias",
+      "place_design": "Corten",
+      "scene": "Arrivo eSelma/Brina tramite referente; alloggio indipendente e casa visitabile, persone concrete prima delle interpretazioni.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "giorno–tardo pomeriggio",
+      "pov": "CAST-002",
+      "place": "Corten: porto, salvagioni, alloggio indipendente e casa",
+      "summary": "I quattro incontrano Selma e Brina al lavoro, posano le borse e visitano la casa. Darel, Marek e Rena offrono persone e abitudini prima delle interpretazioni.",
+      "new_facts": [
+        "Nota del referente trovata fra le consegne da smistare dopo l’arrivo; Selma la legge di persona.",
+        "Alloggio indipendente a circa 600 metri dalla casa.",
+        "Ricognizione a piedi di Alexander il 17: angolo della bottega con persiana rossa, salita e ingresso; seguito previsto il 18.",
+        "Casa: atrio/sala comune, camere sopra, saletta a pianterreno sul cortile, passaggio di servizio e rimessa posteriore.",
+        "Darel 34 cuoco; Rena 29 cucitrice; Marek 21 superstite. Nessuna biologia umana attribuita a Marek o Selma."
+      ],
+      "knowledge": "Brina ha osservazioni e aiuti precedenti circoscritti, non una diagnosi di tutta la frode. Ex ospite autore del resoconto ha un luogo proprio fuori dalla casa.",
+      "resources": {},
+      "title": "La casa sopra il porto",
+      "en_title": "The House Above the Harbor",
+      "counts": {
+        "IT": {
+          "words": 1909,
+          "paragraphs": 16,
+          "sha256": "2a6b92180f4253a0c1b9bdd4962c935fbe16a5327689ddbc8954ca16ce09f831"
+        },
+        "EN": {
+          "words": 1924,
+          "paragraphs": 16,
+          "sha256": "7a379ae760022e0882e7b8d977b1c53de68c99caba3994baa7a79b1f85715879"
+        }
+      },
+      "mentioned_ids": [],
+      "cast": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-157",
+        "CAST-321",
+        "CAST-322",
+        "NOV-400-01",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-157",
+        "CAST-321",
+        "CAST-322",
+        "NOV-400-01",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Nota del referente trovata fra le consegne da smistare dopo l’arrivo; Selma la legge di persona.",
+        "Alloggio indipendente a circa 600 metri dalla casa.",
+        "Ricognizione a piedi di Alexander il 17: angolo della bottega con persiana rossa, salita e ingresso; seguito previsto il 18.",
+        "Casa: atrio/sala comune, camere sopra, saletta a pianterreno sul cortile, passaggio di servizio e rimessa posteriore.",
+        "Darel 34 cuoco; Rena 29 cucitrice; Marek 21 superstite. Nessuna biologia umana attribuita a Marek o Selma."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/327_la-casa-sopra-il-porto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/327_la-casa-sopra-il-porto.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/327_the-house-above-the-harbor.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-327.html",
+      "en_url": "novel-volume-02-chapter-327-en.html",
+      "id": "NOVEL-V02-C327"
+    },
+    {
+      "n": 328,
+      "date": "812-11-18",
+      "pov_design": "Brina",
+      "place_design": "Corten",
+      "scene": "Lavoro sommozzatrice eHeartII; mostra un effetto fisico osservato e un aiuto che ha dato, senza direcheconoscegià tutta lafrode.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattino–sera",
+      "pov": "CAST-321",
+      "place": "Corten: banchina, cortile salvagioni, strade e casa vista dalla soglia",
+      "summary": "Brina libera una cinghia sott’acqua e sostiene Marek su un affaticamento lieve. Zara prepara il successivo incontro mentre lavoro e vita degli ospiti continuano.",
+      "new_facts": [
+        "Brina si immerge in acqua bassa con assistente adulto e segnali su fune; nessuna respirazione acquatica aggiunta.",
+        "Piccolo taglio pulito e chiuso con Restoring Touch.",
+        "Vital Perception rileva affaticamento spirituale circoscritto in Marek; Spirit Pulse dosato per tre respiri migliora davvero il tremore.",
+        "Zara concorda dimostrazione del 20; nessun sintomo grave o coercizione attuale già conosciuti.",
+        "Alexander completa sul posto la preparazione del percorso ottico locale 17–18."
+      ],
+      "knowledge": "Zara non ha osservato Marek dormire; piacere della sessione non è prova di sonno riposante. Marek riporta a Rena le forbici prese per tagliare cordino.",
+      "resources": {},
+      "title": "Tre respiri sulla banchina",
+      "en_title": "Three Breaths on the Quay",
+      "counts": {
+        "IT": {
+          "words": 1899,
+          "paragraphs": 16,
+          "sha256": "5633a76e02ba167b6e2ef33e608e4313c84eb575f38725318440eed21257075d"
+        },
+        "EN": {
+          "words": 1910,
+          "paragraphs": 16,
+          "sha256": "95b2b11df32e6307b923d5a31b8a952e7c60ef006d3390b7b3cf0cbdbab97082"
+        }
+      },
+      "mentioned_ids": [
+        "NOV-400-03"
+      ],
+      "cast": [
+        "CAST-321",
+        "CAST-322",
+        "CAST-157",
+        "CAST-323",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "NOV-400-01"
+      ],
+      "on_scene_ids": [
+        "CAST-321",
+        "CAST-322",
+        "CAST-157",
+        "CAST-323",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "NOV-400-01"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Brina si immerge in acqua bassa con assistente adulto e segnali su fune; nessuna respirazione acquatica aggiunta.",
+        "Piccolo taglio pulito e chiuso con Restoring Touch.",
+        "Vital Perception rileva affaticamento spirituale circoscritto in Marek; Spirit Pulse dosato per tre respiri migliora davvero il tremore.",
+        "Zara concorda dimostrazione del 20; nessun sintomo grave o coercizione attuale già conosciuti.",
+        "Alexander completa sul posto la preparazione del percorso ottico locale 17–18."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/328_tre-respiri-sulla-banchina.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/328_tre-respiri-sulla-banchina.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/328_three-breaths-on-the-quay.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-328.html",
+      "en_url": "novel-volume-02-chapter-328-en.html",
+      "id": "NOVEL-V02-C328"
+    },
+    {
+      "n": 329,
+      "date": "812-11-19",
+      "pov_design": "Silas",
+      "place_design": "Corten",
+      "scene": "QuentinMaskI mostra rappresentazione limitata di falsa visita; un testimone vuole un’uscita reale, non un patto di obbedienza.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "tarda mattina–pomeriggio",
+      "pov": "CAST-035",
+      "place": "Corten: locale fuori casa, cortile salvagioni, alloggio",
+      "summary": "Quentin racconta una visita fatta con il suo volto e ne ricostruisce solo la parte osservata. La richiesta di un’uscita porta a preparare un luogo indipendente e il trasporto delle sue cose.",
+      "new_facts": [
+        "Quentin 48, Mask I, addetto merci con stanza annessa al magazzino, distinto dai quattro ospiti reclutati.",
+        "Recognition Check esercitato allora distingue falsa attribuzione senza rivelare nome dell’autore.",
+        "Represented Outline attuale è figura propria e ricostruzione limitata, non registrazione Archive o proiezione di un ambiente.",
+        "Sistemazione indipendente da verificare di persona, trasferimento preparato per il 22; recapito per anticiparlo se vuole.",
+        "Baule e vecchi fogli propri ancora da trasferire; nessun trasporto già compiuto."
+      ],
+      "knowledge": "Destinatario della falsa visita non nominato nel locale; possibile indicazione privata a Brina previo desiderio dell’ospite. Quentin non acconsente ancora a un supporto consultabile da altri.",
+      "resources": {},
+      "title": "La visita che non aveva fatto",
+      "en_title": "The Visit He Had Not Made",
+      "counts": {
+        "IT": {
+          "words": 1882,
+          "paragraphs": 16,
+          "sha256": "f3ce93ac6dac5becdf4ec193a2d73a72a91444d94e52d68b3abff0082761eca8"
+        },
+        "EN": {
+          "words": 1890,
+          "paragraphs": 16,
+          "sha256": "2279a572d5e13e31099b71910cb98b780838b2d5aeecf3601b6e4a8500c4ee88"
+        }
+      },
+      "mentioned_ids": [],
+      "cast": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-325",
+        "CAST-321",
+        "CAST-157",
+        "CAST-002"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-325",
+        "CAST-321",
+        "CAST-157",
+        "CAST-002"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Quentin 48, Mask I, addetto merci con stanza annessa al magazzino, distinto dai quattro ospiti reclutati.",
+        "Recognition Check esercitato allora distingue falsa attribuzione senza rivelare nome dell’autore.",
+        "Represented Outline attuale è figura propria e ricostruzione limitata, non registrazione Archive o proiezione di un ambiente.",
+        "Sistemazione indipendente da verificare di persona, trasferimento preparato per il 22; recapito per anticiparlo se vuole.",
+        "Baule e vecchi fogli propri ancora da trasferire; nessun trasporto già compiuto."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/329_la-visita-che-non-aveva-fatto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/329_la-visita-che-non-aveva-fatto.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/329_the-visit-he-had-not-made.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-329.html",
+      "en_url": "novel-volume-02-chapter-329-en.html",
+      "id": "NOVEL-V02-C329"
+    },
+    {
+      "n": 330,
+      "date": "812-11-20",
+      "pov_design": "Elias",
+      "place_design": "Casa",
+      "scene": "Una visita desiderabile: quattro adulti distinti, qualcosa per cui vale restare, incontroZara senza cattiveria di cartone.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattino–pomeriggio",
+      "pov": "CAST-002",
+      "place": "Corten: casa, saletta, cortile e strada",
+      "summary": "La visita offre lavoro, cibo e relazioni desiderabili. Elias accetta una dimostrazione limitata e vive una stanza onirica con spazio per lui; rifiuta di prolungarla e si sveglia.",
+      "new_facts": [
+        "Solin Mar 41, addetto ai carichi, lavora piccoli scafi di legno che tornano dritti col peso.",
+        "Rena e Darel: crosta riservata, grembiule riparato con tasca lasciata storta per afferrare manico caldo; relazione concreta e reciproca.",
+        "Ishven introdotto di persona: Ilyr con sei dita, pelle grigio-violetta semitrasparente, membrane e doppio anello nell’iride.",
+        "Bevanda di scorza amara e semi pestati, non farmaco o fonte obbligatoria aggiunti.",
+        "Una sola connessione dimostrativa per Elias preparata da Zara, ambiente sostenuto da Ishven. Corpo nella saletta, sonno leggero e esperienza interiore distinta dalla materia fisica.",
+        "Rifiuto di prolungare rispettato; nessuna sessione ricevuta da Livia o Silas."
+      ],
+      "knowledge": "Elias desidera avere posto senza dover provare subito utilità. Solin non partecipa alla dimostrazione del momento; preferenze dei quattro differenti.",
+      "resources": {},
+      "title": "La stanza per chi arrivava",
+      "en_title": "A Room for Whoever Arrived",
+      "counts": {
+        "IT": {
+          "words": 1921,
+          "paragraphs": 16,
+          "sha256": "7ad4100e34db296b974908887d50531383c58a5ec234aa25cf4d67dd714a7913"
+        },
+        "EN": {
+          "words": 1884,
+          "paragraphs": 16,
+          "sha256": "0a43f219596ee5aa0400265ed84ed9807b446b1ff89db197e906d59ba85e59d5"
+        }
+      },
+      "mentioned_ids": [
+        "CAST-001",
+        "CAST-124"
+      ],
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-321",
+        "CAST-322",
+        "CAST-323",
+        "CAST-484",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-321",
+        "CAST-322",
+        "CAST-323",
+        "CAST-484",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Solin Mar 41, addetto ai carichi, lavora piccoli scafi di legno che tornano dritti col peso.",
+        "Rena e Darel: crosta riservata, grembiule riparato con tasca lasciata storta per afferrare manico caldo; relazione concreta e reciproca.",
+        "Ishven introdotto di persona: Ilyr con sei dita, pelle grigio-violetta semitrasparente, membrane e doppio anello nell’iride.",
+        "Bevanda di scorza amara e semi pestati, non farmaco o fonte obbligatoria aggiunti.",
+        "Una sola connessione dimostrativa per Elias preparata da Zara, ambiente sostenuto da Ishven. Corpo nella saletta, sonno leggero e esperienza interiore distinta dalla materia fisica.",
+        "Rifiuto di prolungare rispettato; nessuna sessione ricevuta da Livia o Silas."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/330_la-stanza-per-chi-arrivava.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/330_la-stanza-per-chi-arrivava.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/330_a-room-for-whoever-arrived.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-330.html",
+      "en_url": "novel-volume-02-chapter-330-en.html",
+      "id": "NOVEL-V02-C330"
+    },
+    {
+      "n": 331,
+      "date": "812-11-20",
+      "pov_design": "Livia",
+      "place_design": "Casa e fuori",
+      "scene": "Confronto di racconti fuori dal canale; preferenza vera e limite omesso. Niente diagnosi risolta dalla parolaoriginale.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "pomeriggio–sera",
+      "pov": "CAST-032",
+      "place": "Corten: bottega, strada fuori canale, casa e alloggio",
+      "summary": "Livia e Rena incontrano Marek fuori dal collegamento. Il confronto fra lavatoio e riva smonta un incontro presunto, senza cancellare il desiderio; Elias chiarisce il limite del proprio assenso.",
+      "new_facts": [
+        "Rena cerca nastro per una commissione propria e riceve campione; nessun acquisto quantificato.",
+        "Rena ha vissuto lavatoio, Marek riva: presenza familiare non prova che fossero nello stesso sogno.",
+        "Livia consulta Held Moment della spiegazione realmente ascoltata prima della dimostrazione.",
+        "Zara distingue contesto comune da unico luogo condiviso e ammette spiegazione insufficiente.",
+        "Consenso di Elias non copre richiamo automatico o nuova sessione; esperienza raggiunta non è consenso futuro."
+      ],
+      "knowledge": "Preferenza vera di Rena per Darel reale, capace anche di bruciare il cibo. Alexander informato quella sera; nessuna richiesta attuale di soccorso per trattenimento.",
+      "resources": {},
+      "title": "Dall'altra parte della strada",
+      "en_title": "Across the Street",
+      "counts": {
+        "IT": {
+          "words": 1936,
+          "paragraphs": 16,
+          "sha256": "8ee7f62ae12b5e069fb9bbce038cb55deb15b71508fb751f9abc29614a6b2b42"
+        },
+        "EN": {
+          "words": 1908,
+          "paragraphs": 16,
+          "sha256": "216a2135cb687a8ff88f873bced010efda6075e6e4aeb2523131450dfe3ff6fa"
+        }
+      },
+      "mentioned_ids": [
+        "CAST-325",
+        "NOV-400-02"
+      ],
+      "cast": [
+        "CAST-032",
+        "NOV-400-01",
+        "CAST-322",
+        "CAST-002",
+        "CAST-035",
+        "CAST-323",
+        "NOV-400-03",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "NOV-400-01",
+        "CAST-322",
+        "CAST-002",
+        "CAST-035",
+        "CAST-323",
+        "NOV-400-03",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Rena cerca nastro per una commissione propria e riceve campione; nessun acquisto quantificato.",
+        "Rena ha vissuto lavatoio, Marek riva: presenza familiare non prova che fossero nello stesso sogno.",
+        "Livia consulta Held Moment della spiegazione realmente ascoltata prima della dimostrazione.",
+        "Zara distingue contesto comune da unico luogo condiviso e ammette spiegazione insufficiente.",
+        "Consenso di Elias non copre richiamo automatico o nuova sessione; esperienza raggiunta non è consenso futuro."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/331_dall-altra-parte-della-strada.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/331_dall-altra-parte-della-strada.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/331_across-the-street.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-331.html",
+      "en_url": "novel-volume-02-chapter-331-en.html",
+      "id": "NOVEL-V02-C331"
+    },
+    {
+      "n": 332,
+      "date": "812-11-21",
+      "pov_design": "Silas",
+      "place_design": "Casa",
+      "scene": "NerisIII e ruolo riconosciuto, studio reciproco dei mezzi; indizio concreto con una conseguenza pratica, non altro calco di firma.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "giorno–sera",
+      "pov": "CAST-035",
+      "place": "Corten: casa, rimessa posteriore, alloggio",
+      "summary": "Silas e Neris si studiano attraverso mezzi reali e domande scomode. Un vestito non usato nelle rappresentazioni rivela una preferenza concreta e una via di servizio.",
+      "new_facts": [
+        "Neris Ilyr 49, maschile grammaticale, Mask III; Sensory Partition sul colletto e falsa attribuzione di un passo letta con Recognition Check.",
+        "Silas esercita Unrecognized Presence soltanto sul canale di Neris realmente raggiunto.",
+        "Scatola sottile: abito grigio scuro con due bottoni disuguali e cucitura interna chiara, non prestato né usato in alcuna parte.",
+        "Neris e Solin trasferiscono baule/scatola nella rimessa; Neris conserva scatola in punto asciutto e vuole riprenderla personalmente.",
+        "Rimessa apre su rampa corta e vicolo pubblico inferiore, raggiungibile da carretto senza passare dall’atrio.",
+        "Marek presta a Elias piccola barca finita da provare, non nuova dotazione spirituale.",
+        "Alexander aggiornato prima di sera, sempre alloggio 600m e via ottica locale predisposta."
+      ],
+      "knowledge": "Neris non confessa tutta l’operazione; vestito e percorso sono indizio locale, non prova universale. Nessuna coercizione attuale conosciuta lasciata attendere il giorno successivo.",
+      "resources": {},
+      "title": "L'abito che non prestava",
+      "en_title": "The Suit He Never Lent",
+      "counts": {
+        "IT": {
+          "words": 1930,
+          "paragraphs": 16,
+          "sha256": "9150bf885bae38cd02e91ee94de8882f64badcdf0e680ea53db5dfa93a5d2232"
+        },
+        "EN": {
+          "words": 1922,
+          "paragraphs": 16,
+          "sha256": "d48e6955f905eebb7ae2a233cd60464972852d9ace96193c63ed0b7433485ce9"
+        }
+      },
+      "mentioned_ids": [
+        "CAST-325",
+        "CAST-484"
+      ],
+      "cast": [
+        "CAST-035",
+        "CAST-485",
+        "CAST-323",
+        "CAST-032",
+        "CAST-002",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03",
+        "CAST-322",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-485",
+        "CAST-323",
+        "CAST-032",
+        "CAST-002",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03",
+        "CAST-322",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Neris Ilyr 49, maschile grammaticale, Mask III; Sensory Partition sul colletto e falsa attribuzione di un passo letta con Recognition Check.",
+        "Silas esercita Unrecognized Presence soltanto sul canale di Neris realmente raggiunto.",
+        "Scatola sottile: abito grigio scuro con due bottoni disuguali e cucitura interna chiara, non prestato né usato in alcuna parte.",
+        "Neris e Solin trasferiscono baule/scatola nella rimessa; Neris conserva scatola in punto asciutto e vuole riprenderla personalmente.",
+        "Rimessa apre su rampa corta e vicolo pubblico inferiore, raggiungibile da carretto senza passare dall’atrio.",
+        "Marek presta a Elias piccola barca finita da provare, non nuova dotazione spirituale.",
+        "Alexander aggiornato prima di sera, sempre alloggio 600m e via ottica locale predisposta."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/332_l-abito-che-non-prestava.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/332_l-abito-che-non-prestava.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/332_the-suit-he-never-lent.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-332.html",
+      "en_url": "novel-volume-02-chapter-332-en.html",
+      "id": "NOVEL-V02-C332"
+    },
+    {
+      "n": 333,
+      "date": "812-11-22",
+      "pov_design": "Ishven",
+      "place_design": "Casa",
+      "scene": "POVonesto del responsabile; affetto iniziale usato per giustificare nuova presa, obiettivo specifico sui rapporti degli ospiti.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattina, prima della visita e della coercizione",
+      "pov": "Ishven Raal",
+      "place": "Corten, casa di ospitalita",
+      "summary": "Ishven osserva gli affetti reali della casa, si irrita per il colloquio autonomo fra Marek e Rena e prepara nel proprio ambiente interiore un percorso ulteriore, ancora non collegato agli ospiti.",
+      "new_facts": [
+        "Rena intende comprare filo prima di pranzo; la sessione e concordata dopo.",
+        "Marek chiede un colloquio con Rena prima della sessione e rifiuta una scena di mare.",
+        "Ishven prepara un secondo percorso nella propria architettura senza ancora applicarlo agli ospiti."
+      ],
+      "knowledge": {
+        "Ishven": "Conosce le proprie preparazioni e le richieste udite; teme il confronto esterno fra ospiti.",
+        "ospiti": "Non conoscono la nuova preparazione interiore di Ishven."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione quantificata.",
+        "oggetti": "Tazza e bevanda abituale; abito grigio di Neris gia nella rimessa."
+      },
+      "title": "Il posto rimasto a tavola",
+      "en_title": "The Place Left at the Table",
+      "counts": {
+        "IT": {
+          "words": 2081,
+          "paragraphs": 20,
+          "sha256": "2f83679e903ca6ad0a5c483a5103a14ba8a0313260c8859f7eadc02d5817b04d"
+        },
+        "EN": {
+          "words": 2238,
+          "paragraphs": 20,
+          "sha256": "2a0e4f1ae11aff8aaca67f2a2e01d9b8e8828cd64f0e21e2a061d768e906e4ee"
+        }
+      },
+      "cast": [
+        "CAST-484",
+        "CAST-485",
+        "CAST-323",
+        "CAST-322",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-484",
+        "CAST-485",
+        "CAST-323",
+        "CAST-322",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Rena intende comprare filo prima di pranzo; la sessione e concordata dopo.",
+        "Marek chiede un colloquio con Rena prima della sessione e rifiuta una scena di mare.",
+        "Ishven prepara un secondo percorso nella propria architettura senza ancora applicarlo agli ospiti."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/333_il-posto-rimasto-a-tavola.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/333_il-posto-rimasto-a-tavola.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/333_the-place-left-at-the-table.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-333.html",
+      "en_url": "novel-volume-02-chapter-333-en.html",
+      "id": "NOVEL-V02-C333"
+    },
+    {
+      "n": 334,
+      "date": "812-11-22",
+      "pov_design": "Quentin",
+      "place_design": "Corten fuori casa",
+      "scene": "Testimonianza circoscritta e sicurezza effettiva; segni chiariti, preparazione dell’uscita desiderata. Non possiede prove di ogni crimine della rete.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattina, prima di mezzogiorno",
+      "pov": "Quentin",
+      "place": "Corten, magazzino e alloggio indipendente",
+      "summary": "Quentin riceve un alloggio effettivo indipendente dalla testimonianza, descrive il lavoro e la falsa visita senza attribuirsi conoscenze totali, chiarisce accessi e fermo della rimessa e sceglie di ritirare la paga con accompagnamento.",
+      "new_facts": [
+        "Quentin dispone di stanza con chiave interna e regole pratiche sui visitatori.",
+        "La scatola sottile con abito grigio di Neris e su una mensola nella rimessa, messa da Neris sulla mensola mentre Solin posa il baule, entrambi visti da Quentin.",
+        "Porta laterale della rimessa con fermo alto; visibilita verso il cortile aprendo altra anta.",
+        "Brina sostiene una lesione ordinaria della mano di Quentin, lasciando indicazioni per la spaccatura sotto un unghia.",
+        "Il baule proprio di Quentin, con vestiti e fogli vecchi, arriva dal vecchio magazzino con due facchini ed è portato nella nuova stanza sotto i suoi occhi."
+      ],
+      "knowledge": {
+        "Silas e Brina": "Ricevono testimonianza limitata, descrizioni e geometria ordinaria della rimessa.",
+        "Selma": "Conosce quanto Quentin racconta e concorda sicurezza reale.",
+        "Quentin": "Non conosce tutte le destinazioni o responsabilita della rete."
+      },
+      "resources": {
+        "denaro": "Paga pregressa da ritirare, nessun importo o nuovo compenso dichiarato; nessuna variazione ai saldi protagonisti.",
+        "oggetti": "Chiave della stanza, sacco, coltello da lavoro; abito grigio resta nella rimessa."
+      },
+      "title": "Una chiave dalla parte giusta",
+      "en_title": "A Key on the Right Side",
+      "counts": {
+        "IT": {
+          "words": 2025,
+          "paragraphs": 19,
+          "sha256": "43b35e383c23a3373e1bfb3831e2a742eb8e3752664e7717eed67d64a98236ca"
+        },
+        "EN": {
+          "words": 2173,
+          "paragraphs": 19,
+          "sha256": "49f5a696504baacf6ff09d4bac555291dce2df9b1acf90f08211d478f4de0ff5"
+        }
+      },
+      "cast": [
+        "CAST-325",
+        "CAST-157",
+        "CAST-321",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-325",
+        "CAST-157",
+        "CAST-321",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Quentin dispone di stanza con chiave interna e regole pratiche sui visitatori.",
+        "La scatola sottile con abito grigio di Neris e su una mensola nella rimessa, messa da Neris sulla mensola mentre Solin posa il baule, entrambi visti da Quentin.",
+        "Porta laterale della rimessa con fermo alto; visibilita verso il cortile aprendo altra anta.",
+        "Brina sostiene una lesione ordinaria della mano di Quentin, lasciando indicazioni per la spaccatura sotto un unghia.",
+        "Il baule proprio di Quentin, con vestiti e fogli vecchi, arriva dal vecchio magazzino con due facchini ed è portato nella nuova stanza sotto i suoi occhi."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/334_una-chiave-dalla-parte-giusta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/334_una-chiave-dalla-parte-giusta.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/334_a-key-on-the-right-side.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-334.html",
+      "en_url": "novel-volume-02-chapter-334-en.html",
+      "id": "NOVEL-V02-C334"
+    },
+    {
+      "n": 335,
+      "date": "812-11-22",
+      "pov_design": "Elias",
+      "place_design": "Casa, mezzogiorno",
+      "scene": "Prima coercizione attuale: ospite vuole uscire ma viene ricondotto nel circuito, pericolo reale. Inviare subito notizia utile adAlex, tenere percorso e corpi sicuri.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mezzogiorno, primi minuti della coercizione",
+      "pov": "Elias",
+      "place": "Corten, atrio e sala comune della casa",
+      "summary": "Rena vuole uscire ma il comando alle gambe viene conteso; Elias la sostiene e invia immediatamente Livia ad Alexander. Brina presta sostegno, Solin si ferisce al ginocchio durante un cedimento del passo, Elias impedisce la caduta della cassa e si taglia la mano. Zara ritira il proprio collegamento ma l interferenza maggiore continua.",
+      "new_facts": [
+        "Prima coercizione attuale nota sul gesto di Rena; la sua intenzione di uscire resta espressa e distinta dal richiamo affettivo.",
+        "Livia parte subito verso Alexander con fatto e punto di accesso; non attende ulteriori prove.",
+        "Elias usa geometria circoscritta su cassa e riferimento investito reale, subisce taglio da scheggia al dorso della mano.",
+        "Solin ha urto al ginocchio; Rena rimane vigile, in piedi sostenuta da Elias e Brina.",
+        "Marek conserva sacca di Rena e ago recuperato con il proprio fazzoletto; quello di Livia parte con lei."
+      ],
+      "knowledge": {
+        "presenti": "Vedono il gesto coercitivo attuale e sentono il dissenso di Rena.",
+        "Livia": "Porta notizia concreta ad Alexander.",
+        "Alexander": "Non ancora informato in questa scena; ricezione in338."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione.",
+        "salute": "Rena tremore e dissociazione motoria in corso; Solin ginocchio urtato; Elias taglio alla mano.",
+        "oggetti": "Tazza di Ishven posata sulla mensola; sacca e ago di Rena a Marek; fazzoletto di Livia con Livia."
+      },
+      "title": "Il passo che non volle",
+      "en_title": "The Step She Had Not Chosen",
+      "counts": {
+        "IT": {
+          "words": 1848,
+          "paragraphs": 18,
+          "sha256": "3ad89cfb1dc3fe5de00f66fec8773b4abd0daff9acbd16e4035db9189dce5280"
+        },
+        "EN": {
+          "words": 1973,
+          "paragraphs": 18,
+          "sha256": "3c60bf4e7991f802f083c5581c83fc3282df707756da19a0ff25f50b53e81d40"
+        }
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-321",
+        "CAST-322",
+        "CAST-323",
+        "CAST-484",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-321",
+        "CAST-322",
+        "CAST-323",
+        "CAST-484",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Prima coercizione attuale nota sul gesto di Rena; la sua intenzione di uscire resta espressa e distinta dal richiamo affettivo.",
+        "Livia parte subito verso Alexander con fatto e punto di accesso; non attende ulteriori prove.",
+        "Elias usa geometria circoscritta su cassa e riferimento investito reale, subisce taglio da scheggia al dorso della mano.",
+        "Solin ha urto al ginocchio; Rena rimane vigile, in piedi sostenuta da Elias e Brina.",
+        "Marek conserva sacca di Rena e ago recuperato con il proprio fazzoletto; quello di Livia parte con lei."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/335_il-passo-che-non-volle.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/335_il-passo-che-non-volle.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/335_the-step-she-had-not-chosen.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-335.html",
+      "en_url": "novel-volume-02-chapter-335-en.html",
+      "id": "NOVEL-V02-C335"
+    },
+    {
+      "n": 336,
+      "date": "812-11-22",
+      "pov_design": "Brina",
+      "place_design": "Casa/cortile",
+      "scene": "Assistenza e recapito reale della notizia; condizioni corporee e volontà non sono la stessa cosa. Si conosce il punto pertinente.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mezzogiorno, in parallelo agli ultimi minuti335 e all avvio337",
+      "pov": "Brina Yven",
+      "place": "Corten, ingresso casa e panca sul lato opposto della strada",
+      "title": "Il respiro sulla soglia",
+      "en_title": "Breath on the Threshold",
+      "summary": "Brina porta Rena fisicamente fuori, sostiene Solin e lo accompagna alla panca, mentre il collegamento ostile continua oltre la soglia materiale. Marek esce e affida la sacca. Darel spegne il fuoco ma subisce un cedimento spirituale che interessa il respiro; Brina lo sostiene subito e avverte Elias.",
+      "new_facts": [
+        "Rena, Solin e Marek sono sulla strada; Rena conserva interferenza anche fuori dalla casa.",
+        "Passante ordinaria adulta con paniere offre panca e aiuto scelto; nessun rango nuovo.",
+        "Alloggio Alexander a seicento metri; Livia lo raggiunge per via gia nota.",
+        "Brina riduce lesione superficiale al ginocchio Solin e sostiene spiritualmente Rena e Darel.",
+        "Darel spegne il fuoco e poi riceve sostegno immediato sul respiro; nessun abbandono."
+      ],
+      "knowledge": {
+        "Brina": "Percepisce discontinuita spirituali raggiunte; i suoni della scena interiore sono riferiti da Rena, non letti attraverso Heart.",
+        "ospiti": "Tre fuori fisicamente, ma collegamento ancora attivo.",
+        "Alexander": "Notizia in corso di recapito, ricezione338."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione.",
+        "salute": "Rena e Darel sostenuti; ginocchio Solin trattato; ferita manoElias ancora presente.",
+        "oggetti": "SaccaRena presso panca; fazzoletto passante distinto dai precedenti."
+      },
+      "counts": {
+        "IT": {
+          "words": 1917,
+          "paragraphs": 18,
+          "sha256": "cc0d112d586542ca19d6524a47c980f99fa8ef3f2ed254b46f2b545bd5db1f13"
+        },
+        "EN": {
+          "words": 1987,
+          "paragraphs": 18,
+          "sha256": "03a9fcadf3377523f1cc1edf11363d03cd3df01a46e7f9bf99abcf08bff25db6"
+        }
+      },
+      "cast": [
+        "CAST-321",
+        "CAST-002",
+        "CAST-035",
+        "CAST-322",
+        "CAST-484",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-321",
+        "CAST-002",
+        "CAST-035",
+        "CAST-322",
+        "CAST-484",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Rena, Solin e Marek sono sulla strada; Rena conserva interferenza anche fuori dalla casa.",
+        "Passante ordinaria adulta con paniere offre panca e aiuto scelto; nessun rango nuovo.",
+        "Alloggio Alexander a seicento metri; Livia lo raggiunge per via gia nota.",
+        "Brina riduce lesione superficiale al ginocchio Solin e sostiene spiritualmente Rena e Darel.",
+        "Darel spegne il fuoco e poi riceve sostegno immediato sul respiro; nessun abbandono."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/336_il-respiro-sulla-soglia.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/336_il-respiro-sulla-soglia.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/336_breath-on-the-threshold.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-336.html",
+      "en_url": "novel-volume-02-chapter-336-en.html",
+      "id": "NOVEL-V02-C336"
+    },
+    {
+      "n": 337,
+      "date": "812-11-22",
+      "pov_design": "Elias",
+      "place_design": "Casa",
+      "scene": "Contesa offensiva/difensivaIII: geometria, centrogravitazionale e ritorno reale, alleati contribuiscono; lesione possibile, nessun rangoIV gratuito.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mezzogiorno, pochi minuti dopo335; sovrapposizioneparziale336",
+      "pov": "Elias",
+      "place": "Corten, atrio e cortile casa",
+      "summary": "Elias contiene il tavolo investito da Neris con HeldChamber, colpisce Neris con GravityWell e usa soglia e ritorno distinti per liberare il percorso. Ishven contende il raccordo motorio e associa afflizione all esercizio. Darel raggiunge il gradino con Brina; Alexander arriva.",
+      "new_facts": [
+        "HeldChamber e GravityWellIII usati in contesa reale; ritorno mantenuto distinto.",
+        "Elias subisce urto materiale/spirituale e taglio aggravato dalla scheggia; Neris fianco ferito.",
+        "Darel arriva al gradino e viene assistito in continuo.",
+        "Alex arriva subito dopo la corsa ordinaria di Livia."
+      ],
+      "knowledge": {
+        "limite": "Conoscenze e osservazioni circoscritte alla scena, nessun esito Noran noto.",
+        "avanzamento": "Elias contiene il tavolo investito da Neris con HeldChamber, colpisce Neris con GravityWell e usa soglia e ritorno distinti per liberare il percorso. Ishven contende il raccordo motorio e associa afflizione all esercizio. Darel raggiunge il gradino con Brina; Alexander arriva."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione.",
+        "stato": "Vedi fatti; nessun rango o nuova Effige."
+      },
+      "counts": {
+        "IT": {
+          "words": 1902,
+          "paragraphs": 18,
+          "sha256": "4d38b1f4ddd0e63a03388585c18f30252181674c12edfabed9ca66161524e072"
+        },
+        "EN": {
+          "words": 1942,
+          "paragraphs": 18,
+          "sha256": "7f4f232e2534716362c2a5e214dadf0682e2e7abcc42982e8e30445235acc885"
+        }
+      },
+      "title": "Il centro sotto il piede",
+      "en_title": "The Center Beneath His Foot",
+      "cast": [
+        "CAST-002",
+        "CAST-035",
+        "CAST-321",
+        "CAST-323",
+        "CAST-484",
+        "CAST-485",
+        "CAST-001",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-035",
+        "CAST-321",
+        "CAST-323",
+        "CAST-484",
+        "CAST-485",
+        "CAST-001",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "HeldChamber e GravityWellIII usati in contesa reale; ritorno mantenuto distinto.",
+        "Elias subisce urto materiale/spirituale e taglio aggravato dalla scheggia; Neris fianco ferito.",
+        "Darel arriva al gradino e viene assistito in continuo.",
+        "Alex arriva subito dopo la corsa ordinaria di Livia."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/337_il-centro-sotto-il-piede.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/337_il-centro-sotto-il-piede.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/337_the-center-beneath-his-foot.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-337.html",
+      "en_url": "novel-volume-02-chapter-337-en.html",
+      "id": "NOVEL-V02-C337"
+    },
+    {
+      "n": 338,
+      "date": "812-11-22",
+      "pov_design": "Alexander",
+      "place_design": "Alloggio e casa",
+      "scene": "Notizia ricevuta→intervento personaleHaloV subito, assistenzaHeartV e letturaeffettiva; nessun attesa di altri permessi o rientro a prendere un oggetto.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mezzogiorno, inizio con consegna allarme; riprende fine337",
+      "pov": "Alexander",
+      "place": "Corten, alloggio indipendente e casa",
+      "summary": "Alexander riceve Livia e transita immediatamente lungo percorso ottico locale gia preparato. Cura effettivamente Darel, Rena, Solin, Marek ed Elias e protegge i rapporti terapeutici. Espone e diagnostica canale e sorgente locale di Ishven, raggiungendo distanza di contatto.",
+      "new_facts": [
+        "HaloV personale su percorso ricognito600m, nessun corpo lasciato.",
+        "Danni raggiunti riparati; Rena mantiene ricordi e intenzione, ginocchioSolin guarito, Darel respira.",
+        "AperturaHalo rende osservabile componente del canale; opposizioneScroll e accessiHeart sostengono protezione.",
+        "Zara lascia battente e si reca sulla strada senza riprendere collegamento."
+      ],
+      "knowledge": {
+        "limite": "Conoscenze e osservazioni circoscritte alla scena, nessun esito Noran noto.",
+        "avanzamento": "Alexander riceve Livia e transita immediatamente lungo percorso ottico locale gia preparato. Cura effettivamente Darel, Rena, Solin, Marek ed Elias e protegge i rapporti terapeutici. Espone e diagnostica canale e sorgente locale di Ishven, raggiungendo distanza di contatto."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione.",
+        "stato": "Vedi fatti; nessun rango o nuova Effige."
+      },
+      "counts": {
+        "IT": {
+          "words": 1983,
+          "paragraphs": 18,
+          "sha256": "011434881629f52163a6aa8abf86c46ceb282b85e94182bf549d203fa156170c"
+        },
+        "EN": {
+          "words": 2017,
+          "paragraphs": 18,
+          "sha256": "de161507edb83b4855987669afa37ef2ae6c2ebfd081b5adad361e76b23053a9"
+        }
+      },
+      "title": "La distanza di un respiro",
+      "en_title": "The Distance of a Breath",
+      "cast": [
+        "CAST-001",
+        "CAST-032",
+        "CAST-002",
+        "CAST-035",
+        "CAST-321",
+        "CAST-322",
+        "CAST-323",
+        "CAST-484",
+        "CAST-485",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-032",
+        "CAST-002",
+        "CAST-035",
+        "CAST-321",
+        "CAST-322",
+        "CAST-323",
+        "CAST-484",
+        "CAST-485",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "HaloV personale su percorso ricognito600m, nessun corpo lasciato.",
+        "Danni raggiunti riparati; Rena mantiene ricordi e intenzione, ginocchioSolin guarito, Darel respira.",
+        "AperturaHalo rende osservabile componente del canale; opposizioneScroll e accessiHeart sostengono protezione.",
+        "Zara lascia battente e si reca sulla strada senza riprendere collegamento."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/338_la-distanza-di-un-respiro.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/338_la-distanza-di-un-respiro.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/338_the-distance-of-a-breath.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-338.html",
+      "en_url": "novel-volume-02-chapter-338-en.html",
+      "id": "NOVEL-V02-C338"
+    },
+    {
+      "n": 339,
+      "date": "812-11-22",
+      "pov_design": "Silas",
+      "place_design": "Casa",
+      "scene": "MaskIII controNerisIII, contatti materiale/spirituale e difesa dell’individuazione; esito locale e scelta di responsabilità, non allucinazioni contro ingenui.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mezzogiorno, contesa parallela338 e avvio340",
+      "pov": "Silas",
+      "place": "Corten, rimessa e accesso sul cortile",
+      "summary": "Silas affronta Neris con contatti materiali e spirituali reali, difende individuazione e ferisce braccio/fianco. Neris recupera abito grigio, interrompe scontro e offre via di servizio senza ottenere assoluzione.",
+      "new_facts": [
+        "MaskIIIoffensiva/difesa tra pari; nessuna genealogia o secondo individuo.",
+        "Silas labbro ferito e cappotto strappato; Neris fianco, polso e collo lesionati.",
+        "Neris apre scatola, prende abito grigio con due bottoni disuguali e cucitura interna chiara, mai rappresentato; lascia chiave sul banco.",
+        "Neris sceglie stop locale e rimane al limite della rimessa; informaAlex della via di ritiro."
+      ],
+      "knowledge": {
+        "limite": "Conoscenze e osservazioni circoscritte alla scena, nessun esito Noran noto.",
+        "avanzamento": "Silas affronta Neris con contatti materiali e spirituali reali, difende individuazione e ferisce braccio/fianco. Neris recupera abito grigio, interrompe scontro e offre via di servizio senza ottenere assoluzione."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione.",
+        "stato": "Vedi fatti; nessun rango o nuova Effige."
+      },
+      "counts": {
+        "IT": {
+          "words": 1956,
+          "paragraphs": 18,
+          "sha256": "8c39e16af948c1ca10a25194d3bb214fa0a1ad939ea8eb33e2c206741d061617"
+        },
+        "EN": {
+          "words": 1990,
+          "paragraphs": 18,
+          "sha256": "fc28157721beadbb8a3b3ed535282aa56b77d6582ab4d63feab35358b23b83d2"
+        }
+      },
+      "title": "L'abito senza parte",
+      "en_title": "The Outfit Without a Role",
+      "cast": [
+        "CAST-035",
+        "CAST-485",
+        "CAST-001",
+        "CAST-002"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-485",
+        "CAST-001",
+        "CAST-002"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "MaskIIIoffensiva/difesa tra pari; nessuna genealogia o secondo individuo.",
+        "Silas labbro ferito e cappotto strappato; Neris fianco, polso e collo lesionati.",
+        "Neris apre scatola, prende abito grigio con due bottoni disuguali e cucitura interna chiara, mai rappresentato; lascia chiave sul banco.",
+        "Neris sceglie stop locale e rimane al limite della rimessa; informaAlex della via di ritiro."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/339_l-abito-senza-parte.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/339_l-abito-senza-parte.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/339_the-outfit-without-a-role.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-339.html",
+      "en_url": "novel-volume-02-chapter-339-en.html",
+      "id": "NOVEL-V02-C339"
+    },
+    {
+      "n": 340,
+      "date": "812-11-22",
+      "pov_design": "Alexander",
+      "place_design": "Casa",
+      "scene": "PresaIVcontesa e separata con poteriV pertinenti, contattoRuin reale. Uscita ospiti e fine del circuito attuale senza cancellare rapporti o ricordi.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mezzogiorno, conclusione breve finestra coercitiva e primo seguito",
+      "pov": "Alexander",
+      "place": "Corten, cortile casa e strada",
+      "summary": "Alexander offre passaggio fuori sito oggi in cambio del ritiro verificato della componente attiva e accesso al vincolo locale. Ishven accetta. RuinV con contatto sul polso/interfaccia esposta recide il vincolo separabile senza cancellare persona o Effige. Alex mantiene parola e Ishven si ritira vivoIV; quattro ospiti curati raggiungono assistenzaSelma.",
+      "new_facts": [
+        "Patto esplicito scelto, non incapacita di Alexander a trattenere Ishven; nessuna immunita futura.",
+        "RitiroIshven attraverso rimessa, rampa breve e via di servizio; direzione osservata fino svolta.",
+        "Silas e Neris curati davvero, cappottoSilas resta strappato.",
+        "Livia gia tornata338 aiuta strada; ospiti si allontanano con propri passi."
+      ],
+      "knowledge": {
+        "limiti": "Fatti locali, nessuna notiziaNoran o conoscenza diinterarete.",
+        "Ishven": "VivoIV fuori sito, nessuna immunita futura dalpatto.",
+        "ospiti": "Cure integrate e scelte personali conservate."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione quantificata ai saldi protagonisti; tavolo da valutare354.",
+        "stato": "Nessuna nuovaEffige/rango; danni curati salvo oggetti ordinari."
+      },
+      "counts": {
+        "IT": {
+          "words": 2091,
+          "paragraphs": 19,
+          "sha256": "1360655a587dc31e2b23998466f34992880c6f60c8f8a903092398ad9cdf3da9"
+        },
+        "EN": {
+          "words": 2164,
+          "paragraphs": 19,
+          "sha256": "3425c028ac05222c16049bc6b8e366d022ebef9a630b7dcdd8496b143bb3a15b"
+        }
+      },
+      "title": "La casa rimase alle spalle",
+      "en_title": "The House Stayed Behind",
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-321",
+        "CAST-322",
+        "CAST-157",
+        "CAST-323",
+        "CAST-484",
+        "CAST-485",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-321",
+        "CAST-322",
+        "CAST-157",
+        "CAST-323",
+        "CAST-484",
+        "CAST-485",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Patto esplicito scelto, non incapacita di Alexander a trattenere Ishven; nessuna immunita futura.",
+        "RitiroIshven attraverso rimessa, rampa breve e via di servizio; direzione osservata fino svolta.",
+        "Silas e Neris curati davvero, cappottoSilas resta strappato.",
+        "Livia gia tornata338 aiuta strada; ospiti si allontanano con propri passi."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/340_la-casa-rimase-alle-spalle.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/340_la-casa-rimase-alle-spalle.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/340_the-house-stayed-behind.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-340.html",
+      "en_url": "novel-volume-02-chapter-340-en.html",
+      "id": "NOVEL-V02-C340"
+    },
+    {
+      "n": 341,
+      "date": "812-11-23",
+      "pov_design": "Brina",
+      "place_design": "Corten, assistenza indipendente",
+      "scene": "Cure effettive e quattro scelte differenti, non gratitudineunanime. Alexpuòcurarelesioniraggiunte, non imporregiudizi positivi.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattina e primo pomeriggio",
+      "pov": "Brina Yven",
+      "place": "Corten, pontile, magazzino e casa",
+      "summary": "Brina recupera un gancio sommerso e torna al mestiere. Rena conserva affetti complessi e sceglie rapporto con Darel; Solin va a vedere nuovo lavoro; Marek recupera vestiti accompagnato e contesta Zara. Cure restano efficaci, assistenza ordinaria e preferenze divergono.",
+      "new_facts": [
+        "Brina recupera gancio con DeepVitality e aiuto ordinario, guanto strappato da riparare.",
+        "ControlliAlex confermano cure e canale separato, paura residua distinta da invasione.",
+        "Rena e Darel scelgono di continuare rapporto senza prestazione di cibo come condizione.",
+        "Solin ha proposta lavoro per24 e sopralluogo23; nessun salario quantificato.",
+        "Marek riprende cappotto buono, scarpa e calza; Zara accompagna proprio racconto daSelma."
+      ],
+      "knowledge": {
+        "limiti": "Fatti locali, nessuna notiziaNoran o conoscenza diinterarete.",
+        "Ishven": "VivoIV fuori sito, nessuna immunita futura dalpatto.",
+        "ospiti": "Cure integrate e scelte personali conservate."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione quantificata ai saldi protagonisti; tavolo da valutare354.",
+        "stato": "Nessuna nuovaEffige/rango; danni curati salvo oggetti ordinari."
+      },
+      "counts": {
+        "IT": {
+          "words": 1997,
+          "paragraphs": 18,
+          "sha256": "f2665602f1a5a45d9867400c5316cb20604575cc52b5bb0c1916652a0667c4e8"
+        },
+        "EN": {
+          "words": 2026,
+          "paragraphs": 18,
+          "sha256": "37fcbbd17e12a85e907ba6958288609179287921955bb4c39c7eb2ce68d50f3b"
+        }
+      },
+      "title": "Il lavoro dell'acqua",
+      "en_title": "The Work of Water",
+      "cast": [
+        "CAST-321",
+        "CAST-001",
+        "CAST-002",
+        "CAST-157",
+        "CAST-322",
+        "CAST-323",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-321",
+        "CAST-001",
+        "CAST-002",
+        "CAST-157",
+        "CAST-322",
+        "CAST-323",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Brina recupera gancio con DeepVitality e aiuto ordinario, guanto strappato da riparare.",
+        "ControlliAlex confermano cure e canale separato, paura residua distinta da invasione.",
+        "Rena e Darel scelgono di continuare rapporto senza prestazione di cibo come condizione.",
+        "Solin ha proposta lavoro per24 e sopralluogo23; nessun salario quantificato.",
+        "Marek riprende cappotto buono, scarpa e calza; Zara accompagna proprio racconto daSelma."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/341_il-lavoro-dell-acqua.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/341_il-lavoro-dell-acqua.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/341_the-work-of-water.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-341.html",
+      "en_url": "novel-volume-02-chapter-341-en.html",
+      "id": "NOVEL-V02-C341"
+    },
+    {
+      "n": 342,
+      "date": "812-11-23",
+      "pov_design": "Elias",
+      "place_design": "Corten",
+      "scene": "Conclusioneoperazione, supporti e casa non piùusati allo stessomodo, esitoIshven/Neris e limiti noti; niente custodiaIVsemplicemanette. Segue ciòchegliospitihannodeciso.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "dal recupero vestiti al pomeriggio",
+      "pov": "Elias",
+      "place": "Corten, casa, vicolo e magazzino",
+      "summary": "Elias contesta ad Alexander la scelta di lasciare liberoIshven; dissenso resta aperto. Casa interrompe sessioni e consegne perospiti, oggetti restituiti, Neris offre recapito proprio e resta identificabile. Elias assume danno alla gamba del tavolo, aiuta Marek col letto e ritira riferimento.",
+      "new_facts": [
+        "Alexander ammette che poteva trattenereIshven e risponde del patto; ospiti informati direttamente senza gratitudine dovuta.",
+        "Livia distingue osservazioni dirette da raccontoAlex sulpatto e contatto.",
+        "Neris conservaIII e cose proprie, recapito presso deposito distinto daQuentin/Selma; collaborazione non assoluzione.",
+        "Sessioni fermate e consegne rinviate; casa nonprosegue vecchio circuito.",
+        "Elias assume riparazione tavolo, prezzo ancora non fissato; riserva di danno per354.",
+        "Solin torna dal sopralluogo prima comunicazione aiquattro; riferimentoElias ritirato.",
+        "Divieto riferito esplicitamente al volto di Quentin usato per visite altrui, non a una precedente visita con volto di Silas."
+      ],
+      "knowledge": {
+        "limiti": "Fatti locali, nessuna notiziaNoran o conoscenza diinterarete.",
+        "Ishven": "VivoIV fuori sito, nessuna immunita futura dalpatto.",
+        "ospiti": "Cure integrate e scelte personali conservate."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione quantificata ai saldi protagonisti; tavolo da valutare354.",
+        "stato": "Nessuna nuovaEffige/rango; danni curati salvo oggetti ordinari."
+      },
+      "counts": {
+        "IT": {
+          "words": 1955,
+          "paragraphs": 18,
+          "sha256": "53645ea50fd3f99a760199c5bf457bfba726c67bf59b5270d3b22c3c695eea8a"
+        },
+        "EN": {
+          "words": 2000,
+          "paragraphs": 18,
+          "sha256": "2770a800282da10ddf7de6dbb03b26308fca9915b54f7b3c669a54e9e4bae53d"
+        }
+      },
+      "title": "Quello che non aveva seguito",
+      "en_title": "What He Had Not Followed",
+      "cast": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-157",
+        "CAST-321",
+        "CAST-322",
+        "CAST-323",
+        "CAST-485",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-157",
+        "CAST-321",
+        "CAST-322",
+        "CAST-323",
+        "CAST-485",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Alexander ammette che poteva trattenereIshven e risponde del patto; ospiti informati direttamente senza gratitudine dovuta.",
+        "Livia distingue osservazioni dirette da raccontoAlex sulpatto e contatto.",
+        "Neris conservaIII e cose proprie, recapito presso deposito distinto daQuentin/Selma; collaborazione non assoluzione.",
+        "Sessioni fermate e consegne rinviate; casa nonprosegue vecchio circuito.",
+        "Elias assume riparazione tavolo, prezzo ancora non fissato; riserva di danno per354.",
+        "Solin torna dal sopralluogo prima comunicazione aiquattro; riferimentoElias ritirato.",
+        "Divieto riferito esplicitamente al volto di Quentin usato per visite altrui, non a una precedente visita con volto di Silas."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/342_quello-che-non-aveva-seguito.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/342_quello-che-non-aveva-seguito.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/342_what-he-had-not-followed.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-342.html",
+      "en_url": "novel-volume-02-chapter-342-en.html",
+      "id": "NOVEL-V02-C342"
+    },
+    {
+      "n": 343,
+      "date": "812-11-24",
+      "pov_design": "Wena",
+      "place_design": "Noran",
+      "scene": "Linea indipendente: presenza morta reale e rifiuto di ritorno, ricordoordinarioprimadell’orrore, nessuna conoscenzaCorten.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "giorno, primo ascolto e chiamata ad Astrid",
+      "pov": "Wena Cadrin",
+      "place": "Noran, sale funerarie e stanza di ascolto",
+      "summary": "Wena incontra la sorella di Elna e raggiunge una continuità morta autentica nella custodia preesistente affidata al servizio. Elna vuole il cappotto alla sorella ma esclude per ora il suo ascolto e rifiuta un ritorno corporeo. Una diramazione non dichiarata permette a Ophie di udire parole private dette a voce; Wena interrompe e chiama Astrid.",
+      "new_facts": [
+        "Elna Verr, NOV-400-04, adulta morta autentica, ex sarta di abiti da lutto; non è la presenza cercata da Meraine.",
+        "Cappotto scuro con fodera gialla, scelto da Elna per sé e indossato per andare a teatro; oggetto ordinario distinto dal contenitore.",
+        "Cassetta di legno scuro con rivestimento ceramico e due prese basse: custodia persistente già investita da Ossiel e affidata materialmente al servizio per ascolto limitato.",
+        "Wena usa Near Dead, Dead Address e Repose Anchor: non costituisce né trasferisce Spirit Custody.",
+        "Elna rifiuta autenticamente corpo nuovo o ripresa del morto, chiede ascolto scelto e può tacere.",
+        "Quadro con tre segnali e quarta vibrazione; Ophie dalla piccola alcova conosce parole ripetute a voce da Wena."
+      ],
+      "knowledge": {
+        "Wena": "Sa quanto riceve nella comunicazione e osserva nel servizio, senza conoscenze di Corten.",
+        "Elna": "Continuità autonoma con esperienza propria, non voce del custode o copia di Wena.",
+        "Ossiel": "Provenienza della custodia, assente dalla scena e non sconfitto."
+      },
+      "resources": {
+        "denaro": "Nessuna spesa personale quantificata.",
+        "mezzi": "Custodia preesistente intatta, cappotto ordinario; comunicazione sospesa alla scoperta della violazione."
+      },
+      "counts": {
+        "IT": {
+          "words": 1940,
+          "paragraphs": 18,
+          "sha256": "6e7e11fa5e46f5aa8a42017c8e6cff5289d374ef0b6c315fbef16947c7a56dda"
+        },
+        "EN": {
+          "words": 2001,
+          "paragraphs": 18,
+          "sha256": "3fe4a49a64ddef29f09d29d24201c19ab869a01d41e1fa3486f487ed472f1927"
+        }
+      },
+      "title": "La fodera gialla",
+      "en_title": "The Yellow Lining",
+      "cast": [
+        "CAST-421",
+        "CAST-423",
+        "CAST-177",
+        "NOV-400-04"
+      ],
+      "on_scene_ids": [
+        "CAST-421",
+        "CAST-423",
+        "CAST-177",
+        "NOV-400-04"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Elna Verr, NOV-400-04, adulta morta autentica, ex sarta di abiti da lutto; non è la presenza cercata da Meraine.",
+        "Cappotto scuro con fodera gialla, scelto da Elna per sé e indossato per andare a teatro; oggetto ordinario distinto dal contenitore.",
+        "Cassetta di legno scuro con rivestimento ceramico e due prese basse: custodia persistente già investita da Ossiel e affidata materialmente al servizio per ascolto limitato.",
+        "Wena usa Near Dead, Dead Address e Repose Anchor: non costituisce né trasferisce Spirit Custody.",
+        "Elna rifiuta autenticamente corpo nuovo o ripresa del morto, chiede ascolto scelto e può tacere.",
+        "Quadro con tre segnali e quarta vibrazione; Ophie dalla piccola alcova conosce parole ripetute a voce da Wena."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/343_la-fodera-gialla.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/343_la-fodera-gialla.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/343_the-yellow-lining.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-343.html",
+      "en_url": "novel-volume-02-chapter-343-en.html",
+      "id": "NOVEL-V02-C343"
+    },
+    {
+      "n": 344,
+      "date": "812-11-24",
+      "pov_design": "AstridNoll",
+      "place_design": "Noran",
+      "scene": "EclipseIV, raccordoostile condiviso con3accessidisoccorso; ilfiltroesternononbasta. Persone e mezzi giàdisponibili.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "dal controllo del giorno al tramonto e predisposizione notturna",
+      "pov": "Astrid Noll",
+      "place": "Noran, rete delle sale funerarie, quadro e alcova",
+      "summary": "Astrid raggiunge la derivazione interna che supera il filtro esterno: mantiene i tre richiami di soccorso, contiene le vibrazioni e interdice la divulgazione verso l alcova. Meraine riconosce il proprio inserto Crescent e un supporto collegato alla sorella. Afflizione dormiente, supporti controllati e confine con quota definita consentono la notte senza un pericolo attivo abbandonato.",
+      "new_facts": [
+        "Tre accessi reali: porta della sala comune, passaggio del lavaggio, cortile di trasporto; giunti distinti dietro il listello comune.",
+        "Cavità e tiranti acustici reali: alcova permette ascolto di parole pronunciate nella stanza, non accesso universale ai pensieri dei morti.",
+        "Astrid esercita Tenebrous Adhesion, Resonant Containment e Disclosure Interdict sul raccordo raggiunto, preservando accessi e custodia Elna.",
+        "Inserto Crescent di Meraine: superficie speculare e filo; custodia piatta con stoffa collegata, distinta dalla cassetta Elna.",
+        "Ophie è Ilyr, sei dita e membrane; polsino della sorella con bottone del cappotto preparato durante contatto reale.",
+        "Nessuna afflizione attuale sulla sorella; polsino tolto da lei, supporti restano sotto controllo; notte protetta con criteri, quota e segnale osservabile circoscritti."
+      ],
+      "knowledge": {
+        "Astrid": "Collega il difetto attuale ai propri riscontri, non a conoscenza onnisciente dal precedente avvertimento di Varessa.",
+        "Meraine": "Sa che Elna non è la presenza cercata; non riceve identità delle altre custodie.",
+        "Corten": "Nessuna notizia trasmessa o conosciuta."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione quantificata.",
+        "supporti": "Cassetta Elna e cappotto intatti; inserto non ancora rimosso.",
+        "sicurezza": "Ascolto sospeso per la notte, tre richiami operanti, nessuna ferita o coercizione lasciata attiva sulla sorella."
+      },
+      "counts": {
+        "IT": {
+          "words": 1975,
+          "paragraphs": 18,
+          "sha256": "a9ee4c82195367b950d97f47539533c034e9e8853f9ad92be5d4ea80562d5d4b"
+        },
+        "EN": {
+          "words": 1997,
+          "paragraphs": 18,
+          "sha256": "8cbb377844d77b768b760c8d938aa6a8e6e438471436582c6c173dc9844dd94c"
+        }
+      },
+      "title": "Il quarto segnale",
+      "en_title": "The Fourth Signal",
+      "cast": [
+        "CAST-177",
+        "CAST-421",
+        "CAST-423",
+        "CAST-489",
+        "NOV-400-04"
+      ],
+      "on_scene_ids": [
+        "CAST-177",
+        "CAST-421",
+        "CAST-423",
+        "CAST-489",
+        "NOV-400-04"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Tre accessi reali: porta della sala comune, passaggio del lavaggio, cortile di trasporto; giunti distinti dietro il listello comune.",
+        "Cavità e tiranti acustici reali: alcova permette ascolto di parole pronunciate nella stanza, non accesso universale ai pensieri dei morti.",
+        "Astrid esercita Tenebrous Adhesion, Resonant Containment e Disclosure Interdict sul raccordo raggiunto, preservando accessi e custodia Elna.",
+        "Inserto Crescent di Meraine: superficie speculare e filo; custodia piatta con stoffa collegata, distinta dalla cassetta Elna.",
+        "Ophie è Ilyr, sei dita e membrane; polsino della sorella con bottone del cappotto preparato durante contatto reale.",
+        "Nessuna afflizione attuale sulla sorella; polsino tolto da lei, supporti restano sotto controllo; notte protetta con criteri, quota e segnale osservabile circoscritti."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/344_il-quarto-segnale.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/344_il-quarto-segnale.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/344_the-fourth-signal.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-344.html",
+      "en_url": "novel-volume-02-chapter-344-en.html",
+      "id": "NOVEL-V02-C344"
+    },
+    {
+      "n": 345,
+      "date": "812-11-25",
+      "pov_design": "Wena",
+      "place_design": "Noran",
+      "scene": "MeraineCrescentIII/OphieII pressione attraverso legamieprese reali; scegliere protezione senza appropriazione delmorto. OssielV non sconfitto daunaII.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "mattina, confronto e riapertura limitata del contatto",
+      "pov": "Wena Cadrin",
+      "place": "Noran, sale funerarie e quadro di servizio",
+      "summary": "Meraine tenta lo scambio con nomi di altre custodie e ritira l alimentazione attiva su richiesta di Astrid. Ophie cerca di portar via il polsino e attacca con spillo investito; Wena indebolisce brevemente la mano raggiunta, viene punta e Astrid ferma il mezzo senza parità finta. Supporti confinati, tre giunti segnati; Wena spiega a Elna la violazione e le restituisce la scelta di continuare.",
+      "new_facts": [
+        "Ritual Circuit e preparazione di Ophie coordinano supporti realmente collegati alla parte viva raggiunta: nessun contratto universale o potere remoto di Ossiel.",
+        "Meraine ritira la propria alimentazione; deposito condizionale resta da isolare e rimuovere con listello in 347.",
+        "Wena usa Mortal Touch sul confine vivo della mano di Ophie, senza promozione III.",
+        "Ophie usa Witch Armament II su spillo e tenta Reflective Turn; Astrid IV neutralizza il contatto, avversaria viva e osservata.",
+        "Piccola puntura al palmo di Wena, punta integra uscita, fascia e pressione ordinarie; nessuna guarigione Heart attribuita.",
+        "Tre giunti segnati con legature diverse, attrezzi predisposti, tre accessi funzionanti; custodia di Elna non aperta o trasferita.",
+        "Finale: Elna conosce violazione e protezione attuale, chiede chi è alla porta e dove il cappotto; sorella fuori, Astrid sente solo parole volontariamente dette per lei. Elna chiede altro tempo."
+      ],
+      "knowledge": {
+        "Wena": "Riconosce continuità autentica e rifiuto autonomo; non usa sofferenza o propria ferita come titolo sulla risposta.",
+        "Meraine": "Non ottiene i due nomi né il luogo della persona cercata.",
+        "Ossiel": "Assente, custodia preesistente preservata; nessuna vittoria II contro V."
+      },
+      "resources": {
+        "denaro": "Nessuna variazione quantificata.",
+        "salute": "Wena palmo fasciato; Ophie temporaneo intorpidimento dopo pressione breve, viva.",
+        "custodie": "Cassetta Elna intatta; custodia piatta Meraine aperta sotto osservazione; spillo neutralizzato; listello ancora da separare."
+      },
+      "counts": {
+        "IT": {
+          "words": 1949,
+          "paragraphs": 18,
+          "sha256": "e056623d4977c5cc9aaf81f1a9a296e329d171ed26866cc81423b0dee870093b"
+        },
+        "EN": {
+          "words": 1964,
+          "paragraphs": 18,
+          "sha256": "490287573ca67be50275c5ce23bde21cd39601ce34b8ffcffbcb04286ad48f81"
+        }
+      },
+      "title": "La mano sul supporto",
+      "en_title": "The Hand on the Support",
+      "cast": [
+        "CAST-421",
+        "CAST-177",
+        "CAST-423",
+        "CAST-489",
+        "NOV-400-04"
+      ],
+      "on_scene_ids": [
+        "CAST-421",
+        "CAST-177",
+        "CAST-423",
+        "CAST-489",
+        "NOV-400-04"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Ritual Circuit e preparazione di Ophie coordinano supporti realmente collegati alla parte viva raggiunta: nessun contratto universale o potere remoto di Ossiel.",
+        "Meraine ritira la propria alimentazione; deposito condizionale resta da isolare e rimuovere con listello in 347.",
+        "Wena usa Mortal Touch sul confine vivo della mano di Ophie, senza promozione III.",
+        "Ophie usa Witch Armament II su spillo e tenta Reflective Turn; Astrid IV neutralizza il contatto, avversaria viva e osservata.",
+        "Piccola puntura al palmo di Wena, punta integra uscita, fascia e pressione ordinarie; nessuna guarigione Heart attribuita.",
+        "Tre giunti segnati con legature diverse, attrezzi predisposti, tre accessi funzionanti; custodia di Elna non aperta o trasferita.",
+        "Finale: Elna conosce violazione e protezione attuale, chiede chi è alla porta e dove il cappotto; sorella fuori, Astrid sente solo parole volontariamente dette per lei. Elna chiede altro tempo."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/345_la-mano-sul-supporto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/345_la-mano-sul-supporto.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/345_the-hand-on-the-support.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-345.html",
+      "en_url": "novel-volume-02-chapter-345-en.html",
+      "id": "NOVEL-V02-C345"
+    },
+    {
+      "n": 346,
+      "date": "812-11-25",
+      "pov_design": "Wena",
+      "place_design": "Noran",
+      "scene": "Confronto autorizzato conpresenza, cosa vuole conservare echi puòsapere; esito non deciso perpaura dei vivi.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "Il posto in galleria",
+      "en_title": "The Seat in the Gallery",
+      "time": "mattina dopo345",
+      "pov": "CAST-421",
+      "place": "Noran, servizio funerario; saletta e sala comune",
+      "summary": "Elna sceglie un ultimo ascolto con la sorella. Il cappotto e il teatro correggono il ricordo di una vita ridotta al sacrificio; il rifiuto del ritorno corporeo rimane autentico e il colloquio termina su sua richiesta.",
+      "new_facts": [
+        "Cappotto consegnato alla sorella, libera di indossarlo e modificarlo.",
+        "Elna conserva il rifiuto di qualsiasi ritorno corporeo e chiede quiete dopo il colloquio.",
+        "Wena usa DeadAddress/ReposeAnchor attraverso accesso preesistente; custodiaOssiel invariata."
+      ],
+      "knowledge": {
+        "Elna": "Sa della violazione giàspiegata345 e sceglie interlocutrice e parole da riportare.",
+        "Sorella": "Riceve soltanto la comunicazione autorizzata tramite Wena; non ascolta ogni pensiero diElna.",
+        "Wena": "Conosce la risposta ricevuta e i limiti della sua divulgazione."
+      },
+      "resources": {
+        "ranks": "WenaSepulchreII/AstridEclipseIV invariati",
+        "injury": "PalmoWena fasciato ordinariamente; rimane dolente",
+        "objects": "CassettaOssiel intatta; cappotto alla sorella; nessuna spesa quantificata"
+      },
+      "counts": {
+        "IT": {
+          "words": 2061,
+          "paragraphs": 18,
+          "sha256": "e36a0a47730a6d723edb52a28080c9db07205af0c5cf608a7fe02d3e0253665c"
+        },
+        "EN": {
+          "words": 2108,
+          "paragraphs": 18,
+          "sha256": "99a8f98e2f112535d286f37299bad65975f0db83a3a04332707b0bc023cca744"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN delle versioni salvate; controllo locale delle successive correzioni circoscritte."
+      },
+      "cast": [
+        "CAST-421",
+        "CAST-177",
+        "CAST-423",
+        "NOV-400-04"
+      ],
+      "on_scene_ids": [
+        "CAST-421",
+        "CAST-177",
+        "CAST-423",
+        "NOV-400-04"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Cappotto consegnato alla sorella, libera di indossarlo e modificarlo.",
+        "Elna conserva il rifiuto di qualsiasi ritorno corporeo e chiede quiete dopo il colloquio.",
+        "Wena usa DeadAddress/ReposeAnchor attraverso accesso preesistente; custodiaOssiel invariata."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/346_il-posto-in-galleria.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/346_il-posto-in-galleria.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/346_the-seat-in-the-gallery.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-346.html",
+      "en_url": "novel-volume-02-chapter-346-en.html",
+      "id": "NOVEL-V02-C346"
+    },
+    {
+      "n": 347,
+      "date": "812-11-25",
+      "pov_design": "AstridNoll",
+      "place_design": "Noran",
+      "scene": "Isolamento e rimozione delraccordoostile preservando3accessi. AutoritàEclipse coerenza, avversari sumezzi effettivi. NessuncompletamentoRoot.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "Il rumore che deve passare",
+      "en_title": "The Noise That Must Get Through",
+      "time": "fine mattina e pomeriggio dopo346",
+      "pov": "CAST-177",
+      "place": "Noran, quadro di servizio, alcova e tre accessi",
+      "summary": "Astrid fa ritirare aMeraine il proprio deposito condizionale prima della separazione fisica. Isola la diramazione abusiva, contiene/rilascia il suono e conserva i tre richiami, mentre Ophie tenta di rivendicare l’intero servizio.",
+      "new_facts": [
+        "Meraine ritira davvero il proprio Hex/circuito, compresa la presa collegata al polsino; non èEclipse a cancellarlo.",
+        "Inserto e listello ostili rimossi e custoditi separati; tre vie sala comune/lavaggio/cortile funzionanti.",
+        "Ophie eMeraine rispondono localmente; nessuna nuova pena o cancellazioneEffige."
+      ],
+      "knowledge": {
+        "Astrid": "Conosce il ramo raggiunto e la separazione verificata; non acquisisce ogni retePaleLedger.",
+        "Meraine": "Sa che la richiesta sulla propria presenza cercata dovrà seguire canale distinto.",
+        "Ossiel": "Assente; nessuna sconfittaV o notizia istantanea."
+      },
+      "resources": {
+        "ranks": "AstridIV, MeraineIII, OphieII invariati",
+        "powers": "DisclosureInterdict sulla divulgazione; ResonantContainment su vibrazioni reali; ombra aderente/taglio sul sostegno raggiunto",
+        "custody": "Elna sempre nell’involucro preesistente; nessun trasferimentoSpiritCustody aWena",
+        "money": "Nessuna transazione quantificata"
+      },
+      "counts": {
+        "IT": {
+          "words": 1969,
+          "paragraphs": 18,
+          "sha256": "b5243af360817d28de975749f86d39f6093b7e67ab257fe76ae39f97f78fcfff"
+        },
+        "EN": {
+          "words": 2060,
+          "paragraphs": 18,
+          "sha256": "baa0d606b88b0a899b22098fbad5c8c46e50b4547f55569c7b17469328156312"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN delle versioni salvate; controllo locale delle successive correzioni circoscritte."
+      },
+      "cast": [
+        "CAST-177",
+        "CAST-421",
+        "CAST-423",
+        "CAST-489",
+        "NOV-400-04"
+      ],
+      "on_scene_ids": [
+        "CAST-177",
+        "CAST-421",
+        "CAST-423",
+        "CAST-489",
+        "NOV-400-04"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Meraine ritira davvero il proprio Hex/circuito, compresa la presa collegata al polsino; non èEclipse a cancellarlo.",
+        "Inserto e listello ostili rimossi e custoditi separati; tre vie sala comune/lavaggio/cortile funzionanti.",
+        "Ophie eMeraine rispondono localmente; nessuna nuova pena o cancellazioneEffige."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/347_il-rumore-che-deve-passare.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/347_il-rumore-che-deve-passare.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/347_the-noise-that-must-get-through.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-347.html",
+      "en_url": "novel-volume-02-chapter-347-en.html",
+      "id": "NOVEL-V02-C347"
+    },
+    {
+      "n": 348,
+      "date": "812-11-26",
+      "pov_design": "Wena",
+      "place_design": "Noran",
+      "scene": "Conseguenza reale e lettera26nov facoltativa: nonarriva nelvolume(oltre62giornioceano). RestaNoran,nonnuovomembro.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "Il colore sotto il nero",
+      "en_title": "The Color Beneath the Black",
+      "time": "mattina–sera",
+      "pov": "CAST-421",
+      "place": "Noran, servizio funerario, spedizione e sala di spettacoli",
+      "summary": "Wena corregge l’elenco che taceva la risposta diElna, accetta la domanda reale della sorella e riceve la richiesta distinta diMeraine. Spedisce un rilievo tecnico oltreoceano e sceglie di assistere a una prova teatrale aperta.",
+      "new_facts": [
+        "Annotazione integrativa della risposta senza divulgazione del teatro o del colloquio.",
+        "Lettera professionale26nov con schema dei giunti, priva di contenutiElna; invio ordinario oltre62giorni, non ricevuta nelVolumeII.",
+        "Wena restaNoran, senza adesioneExchange o nuovaFonte."
+      ],
+      "knowledge": {
+        "Wena": "Sa il risultato locale e i tempi di viaggio della lettera; ignoraCorten.",
+        "Meraine": "Ha ricevuta della richiesta, non risposta o nome segreto.",
+        "Destinatario oltreoceano": "Non riceve informazioni durante questo arco."
+      },
+      "resources": {
+        "ranks": "WenaII/AstridIV invariati",
+        "custody": "Elna quieta e raggiungibile; involucroOssiel presso servizio, seguito ordinario affidato",
+        "money": "Nessuna nuova spesa quantificata; lettera nel flusso professionale, prova teatrale aperta",
+        "injury": "Piccola punturaWena controllata, nessuna cura magica acquisita"
+      },
+      "counts": {
+        "IT": {
+          "words": 2026,
+          "paragraphs": 18,
+          "sha256": "1fd486116ceaabca4be0fb2e1cf7c858c281e757cda94922b5f6fc9d7f50dbce"
+        },
+        "EN": {
+          "words": 2077,
+          "paragraphs": 18,
+          "sha256": "5887ee70dab4614f4848980fee9d01d53a8535d1fdffe9f2491bf9a7e8c2067e"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN delle versioni salvate; controllo locale delle successive correzioni circoscritte.",
+        "root_local_after_peer": "EN348: showed her the glove she still had, its mate on counter; allineamento alla correzione italiana verificata, paragrafo riletto direttamente da regia25novembre."
+      },
+      "cast": [
+        "CAST-421",
+        "CAST-177",
+        "CAST-489",
+        "NOV-400-04"
+      ],
+      "on_scene_ids": [
+        "CAST-421",
+        "CAST-177",
+        "CAST-489",
+        "NOV-400-04"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Annotazione integrativa della risposta senza divulgazione del teatro o del colloquio.",
+        "Lettera professionale26nov con schema dei giunti, priva di contenutiElna; invio ordinario oltre62giorni, non ricevuta nelVolumeII.",
+        "Wena restaNoran, senza adesioneExchange o nuovaFonte."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/348_il-colore-sotto-il-nero.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/348_il-colore-sotto-il-nero.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/348_the-color-beneath-the-black.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-348.html",
+      "en_url": "novel-volume-02-chapter-348-en.html",
+      "id": "NOVEL-V02-C348"
+    },
+    {
+      "n": 349,
+      "date": "812-11-26",
+      "pov_design": "TevaMarr",
+      "place_design": "Tevren",
+      "scene": "Scuola e famiglie in movimento, CrescentIV contro clausolalocaleraggiunta; incompletezza diunacopia richiede un confronto reale, nonquestglobale.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "La scuola in viaggio",
+      "en_title": "The Traveling School",
+      "time": "mattina e pomeriggio",
+      "pov": "CAST-184",
+      "place": "Tevren, scuola periferica nella valle",
+      "summary": "Teva riceve copia periferica e formulazione autentica autorizzata. Il confronto investito produce un carico estraneo reale: vincolo sulle dita del famiglio, fascinazione della piastra e ritorno ostile. Teva interrompe il rinnovo e affronta la delusione della famiglia in partenza.",
+      "new_facts": [
+        "Famiglio maggiore giàlegato aTeva, mani parzialmente manifestate e voce propria; può rifiutare compito ulteriore.",
+        "Prova circoscritta vuota da allievi; AllureSeverance e LivingMirror/ReflectiveTurn operativi.",
+        "Estensione sospesa; ore ordinarie conservate, costo concreto sulle famiglie."
+      ],
+      "knowledge": {
+        "Teva": "Confronta copia propria/periferica/autentica e verifica il carico locale; non scopre tutti i nodiRoot.",
+        "Sela": "Consegna ordinaria e osservazioni dirette, nessunMedium o lettura occulta.",
+        "Ilyren": "Risultato da ricevere sul proprio canale; nessuna conoscenza automatica."
+      },
+      "resources": {
+        "ranks": "TevaCrescentIV invariata",
+        "resources": "Quota autorizzata finita, Fonte propria e famiglio giàcontratto",
+        "damage": "Scheggia di pietra e fenditura sul supporto; nessun allievo ferito",
+        "money": "Nessuna transazione quantificata"
+      },
+      "counts": {
+        "IT": {
+          "words": 2093,
+          "paragraphs": 18,
+          "sha256": "1aad968f83aa278b235d6eceff09ff30a40dc4e9d178c03354dc962694416ff2"
+        },
+        "EN": {
+          "words": 2033,
+          "paragraphs": 18,
+          "sha256": "5ddaf89f1d4a7d881c0e2a647d503ed0b335e6db5e50deb13c0714b48fb66e99"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN delle versioni salvate; controllo locale delle successive correzioni circoscritte."
+      },
+      "cast": [
+        "CAST-184",
+        "CAST-460"
+      ],
+      "on_scene_ids": [
+        "CAST-184",
+        "CAST-460"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Famiglio maggiore giàlegato aTeva, mani parzialmente manifestate e voce propria; può rifiutare compito ulteriore.",
+        "Prova circoscritta vuota da allievi; AllureSeverance e LivingMirror/ReflectiveTurn operativi.",
+        "Estensione sospesa; ore ordinarie conservate, costo concreto sulle famiglie."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/349_la-scuola-in-viaggio.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/349_la-scuola-in-viaggio.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/349_the-traveling-school.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-349.html",
+      "en_url": "novel-volume-02-chapter-349-en.html",
+      "id": "NOVEL-V02-C349"
+    },
+    {
+      "n": 350,
+      "date": "812-11-27",
+      "pov_design": "TevaMarr",
+      "place_design": "Tevren",
+      "scene": "Preservare servizio rimuovendo clausolaincompatibile; notte differente daEclipse e dallecamereLabyrinth. Nessuna integrazionecompleta o notiziaistantaneaalgruppo.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "La misura della stanza",
+      "en_title": "The Measure of the Room",
+      "time": "mattina–tramonto",
+      "pov": "CAST-184",
+      "place": "Tevren, scuola periferica e strada della valle",
+      "summary": "Rimosso il ramo sospeso, Teva sostiene una configurazione locale finita. Un uomo legge parte della lettera della figlia; una finestra in riparazione viene presa dal ciclo e rimessa nelle mani dei lavoranti. Una famiglia sceglie altro servizio, il famiglio sceglie il tramonto.",
+      "new_facts": [
+        "Lamina precedente separata prima degli allievi; nuova lamina ordinaria investita dalla solaTeva.",
+        "SealedMoon finito e turno effettivo; nessun legame superiore riaperto.",
+        "Lavorante avvisa e libera zona; raffica laterale affrontataMaturingWorking, nessun danno fintoIV."
+      ],
+      "knowledge": {
+        "Teva": "Conosce limiti e piacere del proprio servizio, conserva risultato della prova349.",
+        "Custode": "Porta rapporto/supporto sul canaleIlyren; risposta non istantanea.",
+        "Corten": "Non riceve notizie da questa linea."
+      },
+      "resources": {
+        "ranks": "CrescentIV invariata; nessuna integrazioneNocturne",
+        "service": "Configurazione minore, quota finita, sostituzione ordinaria concordata",
+        "familiar": "Un solo famiglio indipendente; compito termina senza proprietà sulla sua volontà",
+        "money": "Nessuna transazione quantificata"
+      },
+      "counts": {
+        "IT": {
+          "words": 2014,
+          "paragraphs": 18,
+          "sha256": "e8c6e9d41f4398adb283003a054a2cf5199e4fa3a068680be5d68b376f36b5e8"
+        },
+        "EN": {
+          "words": 1965,
+          "paragraphs": 18,
+          "sha256": "18dd921d5b3b9979bbde06f6504e1dd39fa18d3b0c9df0c01dd615b645f1425a"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN delle versioni salvate; controllo locale delle successive correzioni circoscritte."
+      },
+      "cast": [
+        "CAST-184",
+        "CAST-460"
+      ],
+      "on_scene_ids": [
+        "CAST-184",
+        "CAST-460"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Lamina precedente separata prima degli allievi; nuova lamina ordinaria investita dalla solaTeva.",
+        "SealedMoon finito e turno effettivo; nessun legame superiore riaperto.",
+        "Lavorante avvisa e libera zona; raffica laterale affrontataMaturingWorking, nessun danno fintoIV."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/350_la-misura-della-stanza.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/350_la-misura-della-stanza.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/350_the-measure-of-the-room.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-350.html",
+      "en_url": "novel-volume-02-chapter-350-en.html",
+      "id": "NOVEL-V02-C350"
+    },
+    {
+      "n": 351,
+      "date": "812-11-27",
+      "pov_design": "Rena",
+      "place_design": "Corten",
+      "scene": "Una relazione scelta dopo la separazione può continuare, senza rinunciare aldirittodirestandarsene. Adultafunzionale,nonpupazzoamoroso.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "La tasca storta",
+      "en_title": "The Crooked Pocket",
+      "time": "mattina–pomeriggio",
+      "pov": "NOV-400-01",
+      "place": "Corten, bottega, cucina indipendente e alloggioRena",
+      "summary": "Rena prende una commissione propria e incontraDarel. L’odore della bevanda risveglia paura ordinaria; lui la porta via. Riparazione della tasca storta, bacio e pranzo convivono con la scelta diRena di tornare al proprio letto e lavoro.",
+      "new_facts": [
+        "Desiderio reciproco concreto, nessuna certezza retroattiva su ciò che avrebbero voluto senza casa.",
+        "Darel conserva tasca storta330 e crosta preferita; Rena mantiene commissioni e alloggio propri.",
+        "Marek prende forbici e sceglie pasto più quieto; nessun legameRena/Marek imposto."
+      ],
+      "knowledge": {
+        "Rena/Darel": "Conoscono il desiderio attuale, non un futuro garantito o un passato cancellato.",
+        "Marek": "Conosce soltanto la cucina e il compito presente."
+      },
+      "resources": {
+        "health": "Cure340 restano reali; nessuna nuova presaLabyrinth nel ricordoolfattivo",
+        "money": "Rena compra filo senza prezzo/saldo quantificato; commissione pagabile a consegna, non denaroElias/Alex",
+        "Elias_crowns": 19
+      },
+      "counts": {
+        "IT": {
+          "words": 1932,
+          "paragraphs": 18,
+          "sha256": "e5f473be5772f0c4646da7f82f3af23b24b99038b052f72ea802cb1d6b9deeb0"
+        },
+        "EN": {
+          "words": 1930,
+          "paragraphs": 18,
+          "sha256": "4b883135cc575d63174e94d72d5dc96dee15d9f803761895aa42ed4fcf07328a"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN delle versioni salvate; controllo locale delle successive correzioni circoscritte."
+      },
+      "cast": [
+        "NOV-400-01",
+        "NOV-400-03",
+        "CAST-322"
+      ],
+      "on_scene_ids": [
+        "NOV-400-01",
+        "NOV-400-03",
+        "CAST-322"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Desiderio reciproco concreto, nessuna certezza retroattiva su ciò che avrebbero voluto senza casa.",
+        "Darel conserva tasca storta330 e crosta preferita; Rena mantiene commissioni e alloggio propri.",
+        "Marek prende forbici e sceglie pasto più quieto; nessun legameRena/Marek imposto."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/351_la-tasca-storta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/351_la-tasca-storta.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/351_the-crooked-pocket.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-351.html",
+      "en_url": "novel-volume-02-chapter-351-en.html",
+      "id": "NOVEL-V02-C351"
+    },
+    {
+      "n": 352,
+      "date": "812-11-28",
+      "pov_design": "Brina",
+      "place_design": "Corten",
+      "scene": "Rientro in mestiere/assistenza; interessi e conseguenzedivergenti per4ospiti; non40nuovipazientiaggiunti perriempire.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "Il peso dell’acqua",
+      "en_title": "The Weight of Water",
+      "time": "mattina–pomeriggio",
+      "pov": "CAST-321",
+      "place": "Corten, passerella portuale e assistenza indipendente",
+      "summary": "Brina ispeziona una carena: il collega corregge la prima localizzazione, lei verifica il fermo che riapre la fessura e l’imbarcazione va a secco per riparazione. Nell’assistenza quattro scelte divergono: lavoro diSolin, commissioneRena, cucinaDarel, tavoloMarek.",
+      "new_facts": [
+        "Ispezione di una perdita distinta dal recupero del gancio341; due immersioni, collega competente, errore di localizzazione riconosciuto; nessuna riparazioneHeart sul legno.",
+        "DeepVitalityI sostiene corpo, non respirazione infinita; RestoringTouchI chiude il piccolo taglio.",
+        "Quentin48 è uomo adulto alle merci, invariatoMaskI.",
+        "Marek eSelma restanoNethri Independent, corpo stabile; nessunAvatar o ritorno a creatore."
+      ],
+      "knowledge": {
+        "Brina": "Osserva preferenze e condizioni dei quattro, smette di usarle come conferme del proprio successo.",
+        "Solin": "Sa che il ginocchio èguarito; nuovo assetto di lavoro è scelta, non lesione residua."
+      },
+      "resources": {
+        "ranks": "BrinaHeartII, QuentinMaskI, SelmaCrescentIII invariati",
+        "injury": "Taglio piccolo diBrina guarito pienamente; altri quattro giàcurati",
+        "money": "Nessuna nuova cifra o saldo; nessuna spesa diElias/Alex",
+        "Elias_crowns": 19
+      },
+      "counts": {
+        "IT": {
+          "words": 1985,
+          "paragraphs": 18,
+          "sha256": "6497b1647956105d06b615bd5e0db42f5804c8de56e786ab602cee53f92b98db"
+        },
+        "EN": {
+          "words": 1953,
+          "paragraphs": 18,
+          "sha256": "27fa1f13ba169b37918fc5690194ae47652d6ad464058505329a01aed2915131"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN originaria; nuova apertura1–6 e callback15/17 riscritti per evitare duplicazione341; nuova versione riletta integralmente in entrambe le lingue, ultimi ritocchi locali verificati."
+      },
+      "cast": [
+        "CAST-321",
+        "CAST-325",
+        "CAST-157",
+        "CAST-322",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-321",
+        "CAST-325",
+        "CAST-157",
+        "CAST-322",
+        "NOV-400-01",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Ispezione di una perdita distinta dal recupero del gancio341; due immersioni, collega competente, errore di localizzazione riconosciuto; nessuna riparazioneHeart sul legno.",
+        "DeepVitalityI sostiene corpo, non respirazione infinita; RestoringTouchI chiude il piccolo taglio.",
+        "Quentin48 è uomo adulto alle merci, invariatoMaskI.",
+        "Marek eSelma restanoNethri Independent, corpo stabile; nessunAvatar o ritorno a creatore."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/352_il-peso-dellacqua.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/352_il-peso-dellacqua.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/352_the-weight-of-water.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-352.html",
+      "en_url": "novel-volume-02-chapter-352-en.html",
+      "id": "NOVEL-V02-C352"
+    },
+    {
+      "n": 353,
+      "date": "812-11-28",
+      "pov_design": "Silas",
+      "place_design": "Corten",
+      "scene": "Conto personale conNeris erappresentazioniproprie; confronto non assolve né copiaarc8letteraperduta.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "Il filo nel colletto",
+      "en_title": "The Thread in the Collar",
+      "time": "tarda mattina–pranzo",
+      "pov": "CAST-035",
+      "place": "Corten, rimessa, strada, colloquio e cucina",
+      "summary": "Silas accompagnaNeris a ritirare l’abito depositato dopo essere uscito dalla casa. Contende la propria tentazione di esporlo al pubblico, chiede di essere escluso dalla schermatura e lo vede entrare identificabile al colloquio nel vestito scelto.",
+      "new_facts": [
+        "Titolo nuovoIlfilonelcolletto, distinto339.",
+        "Abito visto332/339 e portato fuori342: deposito successivo durante colloqui, non oggetto rimasto nella casa.",
+        "IdentityAnchor stabilizzaSilas; Neris ritira volontariamente il canale diUnrecognizedPresence verso di lui."
+      ],
+      "knowledge": {
+        "Silas": "Riconosce operazione attuale, non legge intenzioni o innocenza attraverso membraneIlyr.",
+        "Neris": "Resta identificabile al destinatario, collaborazione non assoluzione; abito non riparazione per vittime."
+      },
+      "resources": {
+        "ranks": "EntrambiMaskIII invariati",
+        "biology": "NerisIlyr49, sei dita e membrane; nessuna metamorfosi biologica illimitata",
+        "money": "Nessuna transazione quantificata",
+        "Elias_crowns": 19
+      },
+      "counts": {
+        "IT": {
+          "words": 1950,
+          "paragraphs": 18,
+          "sha256": "ad8aea4413d9c2bc5125f23b5a1187450c7355d8c27270c64af49ca866a4d380"
+        },
+        "EN": {
+          "words": 1928,
+          "paragraphs": 18,
+          "sha256": "e4a5171714276464514b17173f90c687125cf83a7ac12bd279b09ce0b52fba5a"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN delle versioni salvate; controllo locale delle successive correzioni circoscritte."
+      },
+      "cast": [
+        "CAST-035",
+        "CAST-485",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-485",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Titolo nuovoIlfilonelcolletto, distinto339.",
+        "Abito visto332/339 e portato fuori342: deposito successivo durante colloqui, non oggetto rimasto nella casa.",
+        "IdentityAnchor stabilizzaSilas; Neris ritira volontariamente il canale diUnrecognizedPresence verso di lui."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/353_il-filo-nel-colletto.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/353_il-filo-nel-colletto.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/353_the-thread-in-the-collar.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-353.html",
+      "en_url": "novel-volume-02-chapter-353-en.html",
+      "id": "NOVEL-V02-C353"
+    },
+    {
+      "n": 354,
+      "date": "812-11-29",
+      "pov_design": "Elias",
+      "place_design": "Corten",
+      "scene": "UsoIII e danno/decisione assunti, prove autonome e vita nelporto; nessuna nuova promozione.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "La gamba del tavolo",
+      "en_title": "The Table Leg",
+      "time": "mattina–pomeriggio",
+      "pov": "CAST-002",
+      "place": "Corten, cortile riparatrice e deposito",
+      "summary": "Elias assume la gamba spezzata337 e la promessa342. Con riparatrice e proprietario scambia lavoro per materiale recuperato, usaIII nella movimentazione, rifà la gamba e sistema due cassetti. Prova accettata e conto chiuso attraverso lavoro.",
+      "new_facts": [
+        "Una gamba del tavolo fu rotta da carico governato daElias, non interamente daNeris.",
+        "Accordo effettivo: legno recuperato contro lavoro e due cassetti; nessun prezzo monetario residuo.",
+        "Tavolo riparato provato senza sostegno magico, accettato dal proprietario; frammenti recuperati prima di cessareHeldChamber."
+      ],
+      "knowledge": {
+        "Elias": "Distingue soluzione magica/mestiere, vede il proprio danno senza negare necessitàdel soccorso.",
+        "Livia": "Ascolta esperienza personale della riparazione; nessuna nuova periziaonnisciente."
+      },
+      "resources": {
+        "ranks": "AstrolabeIII invariato",
+        "powers": "HeldChamber con materia realmente trasferita/recuperata; GravityWell locale e movimentazione limitata",
+        "obligation342": "Chiuso mediante lavoro accettato; nessun pagamento futuro per questa riparazione",
+        "Elias_crowns": 19,
+        "Alex": "67476 lordi/7500 impegnati/59976 liberi, invariati prima356"
+      },
+      "counts": {
+        "IT": {
+          "words": 2026,
+          "paragraphs": 18,
+          "sha256": "24ac93c1ea57ed09aa1e4924f9e620b2bc1133187f2992d9f5390177676206df"
+        },
+        "EN": {
+          "words": 2157,
+          "paragraphs": 18,
+          "sha256": "e874f7eba3fbcac9266d6e31583bfeff6994c86eb5d2178ce75a8785415102ac"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN delle versioni salvate; controllo locale delle successive correzioni circoscritte."
+      },
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "NOV-400-02"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "NOV-400-02"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Una gamba del tavolo fu rotta da carico governato daElias, non interamente daNeris.",
+        "Accordo effettivo: legno recuperato contro lavoro e due cassetti; nessun prezzo monetario residuo.",
+        "Tavolo riparato provato senza sostegno magico, accettato dal proprietario; frammenti recuperati prima di cessareHeldChamber."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/354_la-gamba-del-tavolo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/354_la-gamba-del-tavolo.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/354_the-table-leg.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-354.html",
+      "en_url": "novel-volume-02-chapter-354-en.html",
+      "id": "NOVEL-V02-C354"
+    },
+    {
+      "n": 355,
+      "date": "812-11-30",
+      "pov_design": "Alexander",
+      "place_design": "Corten",
+      "scene": "Scenaautonoma che chiude personale/locale, non manualedipoteri; preparare ritorno1dic senza altri pericoliattivi lasciati aospiti.",
+      "status": "INTEGRALE_IT_EN_400",
+      "title": "Quello che resta a terra",
+      "en_title": "What Stays Ashore",
+      "time": "mattina–sera",
+      "pov": "CAST-001",
+      "place": "Corten, assistenza, porto e alloggio indipendente",
+      "summary": "Marek contesta il patto conIshven. Alexander ammette di aver potuto trattenerlo, assume scelta e parola data senza chiedere gratitudine. Marek mantiene dissenso e organizza conSelma i futuri contatti. Alex vive porto e compagni, prepara partenza1dic.",
+      "new_facts": [
+        "Nessun falso limiteV: uscitaIshven concessa dal sito quel giorno per patto340, senza immunitàfutura.",
+        "Marek restaCorten; recapiti/visite affidati aSelma con scelta reale, nessun ospite aggregato alla nave.",
+        "MemoriaEdran propria deliberatamente parziale nel dettaglio rievocato, nessuna amnesia o rivelazioneesterna."
+      ],
+      "knowledge": {
+        "Marek": "Sa che il patto non concede immunità; resta contrario e non deve rassicurareAlex.",
+        "Alexander": "Non conosce posizioneattualeIshven; sa e registra ciò che ha osservato.",
+        "Gruppo": "Sa che partirà in quattro1dic; nessuna notiziaNoran/Tevren."
+      },
+      "resources": {
+        "ranks": "CinqueEffigiV diAlex invariati; altri invariati",
+        "Elias_crowns": 19,
+        "Alex": "67476 lordi/7500 impegnati/59976 liberi prima pagamento356",
+        "travel": "Partenza1dic ancora futura; nessun nuovo pagamento nel355",
+        "Hinge": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 2084,
+          "paragraphs": 18,
+          "sha256": "f856a52946d47402be363148c51bf03370d584105b9792c297d837f7ab983054"
+        },
+        "EN": {
+          "words": 2151,
+          "paragraphs": 18,
+          "sha256": "6168a27cc6b7f155f69eba47ce06017e570dc86425d3fd0f7dc2c022dd604c3c"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "Rilettura integrale IT/EN delle versioni salvate; controllo locale delle successive correzioni circoscritte."
+      },
+      "cast": [
+        "CAST-001",
+        "CAST-322",
+        "CAST-157",
+        "CAST-321",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-322",
+        "CAST-157",
+        "CAST-321",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "NOV-400-02",
+        "NOV-400-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Nessun falso limiteV: uscitaIshven concessa dal sito quel giorno per patto340, senza immunitàfutura.",
+        "Marek restaCorten; recapiti/visite affidati aSelma con scelta reale, nessun ospite aggregato alla nave.",
+        "MemoriaEdran propria deliberatamente parziale nel dettaglio rievocato, nessuna amnesia o rivelazioneesterna."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/355_quello-che-resta-a-terra.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/355_quello-che-resta-a-terra.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/355_what-stays-ashore.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-355.html",
+      "en_url": "novel-volume-02-chapter-355-en.html",
+      "id": "NOVEL-V02-C355"
+    },
+    {
+      "n": 356,
+      "date": "812-12-01",
+      "pov_design": "Livia",
+      "place_design": "Corten–Neressa",
+      "scene": "24pagateAlex, quattroviaggiatori ordinari; chi resta ha assistenza propria. Partenza effettiva.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "giornata",
+      "pov": "CAST-032",
+      "place": "Corten, porto; nave perNeressa",
+      "summary": "I quattro lascianoCorten dopo saluti concreti aBrina eSelma. Livia conserva un momento del porto per sé, mentre ciascuno riprende il proprio lavoro.",
+      "new_facts": [
+        "Alexander paga24corone per4passaggiCorten–Neressa, partenza1dicembre/arrivo3. Saldo lordo67452, impegni7500, libero59952.",
+        "Nessun ospite della casa parte con il gruppo. Brina riprende turno di immersione; Selma lavoro al banco.",
+        "Livia HeldMoment sul porto vissuto, memoria personale non testimonianza di terzi. LetteraElias aEdith/Helia iniziata ma non ancora affidata a un vettore."
+      ],
+      "knowledge": "Esperienza del POV e informazioni ricevute effettivamente in scena. Nessuna notizia daNoran/Tevren trasmessa al gruppo.",
+      "resources": {
+        "Alexander_gross": 67452,
+        "Alexander_committed": 7500,
+        "Alexander_free": 59952,
+        "Elias_crowns": 19
+      },
+      "counts": {
+        "IT": {
+          "words": 1887,
+          "paragraphs": 18,
+          "sha256": "1ab79a978efabe4d5c634fae3cb54d4f621a4f092479d79bd57b1678c7e602a6"
+        },
+        "EN": {
+          "words": 1912,
+          "paragraphs": 18,
+          "sha256": "55e7602077067c93c9e20b8b07ad850e073c026473b398589a2803398cd95063"
+        }
+      },
+      "review": {
+        "status": "ROOT_REVIEWED_AFTER_PEER",
+        "coverage": "Stesura e rilettura ITEN; seconda lettura indipendente integrale A, sei rilievi concreti recepiti e chiarimenti cronologia/oggetti allineati. Quaderno realmente trasferito e recuperato con carta357, non supporto materiale creato daSpace."
+      },
+      "title": "La città che restava",
+      "en_title": "The City That Stayed",
+      "mentioned_ids": [
+        "NOV-400-01",
+        "NOV-400-03",
+        "CAST-127",
+        "CAST-243"
+      ],
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-157",
+        "CAST-321"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-157",
+        "CAST-321"
+      ],
+      "design_ability_ids": [
+        "EFF-17-I-M01"
+      ],
+      "new": [
+        "Alexander paga24corone per4passaggiCorten–Neressa, partenza1dicembre/arrivo3. Saldo lordo67452, impegni7500, libero59952.",
+        "Nessun ospite della casa parte con il gruppo. Brina riprende turno di immersione; Selma lavoro al banco.",
+        "Livia HeldMoment sul porto vissuto, memoria personale non testimonianza di terzi. LetteraElias aEdith/Helia iniziata ma non ancora affidata a un vettore."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/356_la-citta-che-restava.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/356_la-citta-che-restava.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/356_the-city-that-stayed.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-356.html",
+      "en_url": "novel-volume-02-chapter-356-en.html",
+      "id": "NOVEL-V02-C356"
+    },
+    {
+      "n": 357,
+      "date": "812-12-02",
+      "pov_design": "Elias",
+      "place_design": "Nave",
+      "scene": "Una notte ordinaria in mare, III utile senza invulnerabilità, rapporto concompagni cambiato; nientecliffhangerconpiratiinritardo.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "notte",
+      "pov": "CAST-002",
+      "place": "NaveCorten–Neressa, cabina/ponte",
+      "summary": "Una notte in mare riporta nel sogno diElias la soglia della casa. Il dialogo con i compagni e un piccolo uso reale delle capacitàIII restituiscono un rapporto con il proprio passo.",
+      "new_facts": [
+        "Residui emotivi ordinari dopo il pericolo, non nuovo controllo nemico né diagnosi mentale aggiunta.",
+        "Piccola scottatura durante recupero di ciotola, curata subito daAlexander presente; nessuna lesione permanente.",
+        "HeldChamberIII mantiene e restituisce carta da gioco diSilas sul mezzo in movimento, contenuto davvero trasferito e poi recuperato. Fonte propria; volume lasciato cessare vuoto. Nessun nuovo rango.",
+        "Quaderno personale introdotto come supporto fisico della carta, entrambi trasferiti e recuperati prima della cessazione del volume vuoto."
+      ],
+      "knowledge": "Esperienza del POV e informazioni ricevute effettivamente in scena. Nessuna notizia daNoran/Tevren trasmessa al gruppo.",
+      "resources": {
+        "Alexander_gross": 67452,
+        "Alexander_committed": 7500,
+        "Alexander_free": 59952,
+        "Elias_crowns": 19
+      },
+      "counts": {
+        "IT": {
+          "words": 1845,
+          "paragraphs": 18,
+          "sha256": "3e7429b0a8619091bc5da2519cfad3657a480e6ed11a9c4ede1f616e1b889a86"
+        },
+        "EN": {
+          "words": 1931,
+          "paragraphs": 18,
+          "sha256": "77650d2c0a8d164ec671e5cbae6c567c1e9a03e01d908321ff09a0976f66efe7"
+        }
+      },
+      "review": {
+        "status": "ROOT_REVIEWED_AFTER_PEER",
+        "coverage": "Stesura e rilettura ITEN; seconda lettura indipendente integrale A, sei rilievi concreti recepiti e chiarimenti cronologia/oggetti allineati. Quaderno realmente trasferito e recuperato con carta357, non supporto materiale creato daSpace."
+      },
+      "title": "Una stanza senza costa",
+      "en_title": "A Room Without a Coast",
+      "mentioned_ids": [
+        "CAST-127",
+        "CAST-243"
+      ],
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "design_ability_ids": [
+        "EFF-09-I-M02",
+        "EFF-09-III-M02",
+        "EFF-09-III-M01",
+        "EFF-05-I-M03"
+      ],
+      "new": [
+        "Residui emotivi ordinari dopo il pericolo, non nuovo controllo nemico né diagnosi mentale aggiunta.",
+        "Piccola scottatura durante recupero di ciotola, curata subito daAlexander presente; nessuna lesione permanente.",
+        "HeldChamberIII mantiene e restituisce carta da gioco diSilas sul mezzo in movimento, contenuto davvero trasferito e poi recuperato. Fonte propria; volume lasciato cessare vuoto. Nessun nuovo rango.",
+        "Quaderno personale introdotto come supporto fisico della carta, entrambi trasferiti e recuperati prima della cessazione del volume vuoto."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/357_una-stanza-senza-costa.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/357_una-stanza-senza-costa.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/357_a-room-without-a-coast.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-357.html",
+      "en_url": "novel-volume-02-chapter-357-en.html",
+      "id": "NOVEL-V02-C357"
+    },
+    {
+      "n": 358,
+      "date": "812-12-03",
+      "pov_design": "Elias",
+      "place_design": "Neressa",
+      "scene": "Arrivo e rispostaEren attraverso recapito e tempi reali, colloquio4dic futuro. Arco9concluso, arco10commercio e rotte restadacostruire.",
+      "status": "INTEGRALE_IT_EN_400",
+      "time": "giornata",
+      "pov": "CAST-002",
+      "place": "Neressa, porto/recapito/alloggio",
+      "summary": "A Neressa viene consegnata la lettera diEren arrivata24novembre. Il gruppo verifica a piedi il luogo del colloquio4dicembre; conclude il ritorno senza anticipare il successivo incontro.",
+      "new_facts": [
+        "LetteraEren19novembre dalleSouthShoals in risposta a invioAlex6novembre; arrivata24, ricevuta3dicembre. Non è notiziaistantanea.",
+        "Eren prospetta proprio viaggio di lavoro30nov–3dic e propone4dicore9 presso scala coperta alevante del banco, salvo ritardi da notificare. Presenza attuale non verificata e colloquio ancora futuro.",
+        "Eliasaffida con gli altri al normalevettore una letteraEdith/Helia3dic. Nessuna risposta già ricevuta.",
+        "PernottamentoNeressa3dic e quota spedizione concordati, segnati nello stesso conto da regolare4dic, nonancoraquantificato né liquidato. Nessuna gratuità presunta."
+      ],
+      "knowledge": "Esperienza del POV e informazioni ricevute effettivamente in scena. Nessuna notizia daNoran/Tevren trasmessa al gruppo.",
+      "resources": {
+        "Alexander_gross": 67452,
+        "Alexander_committed": 7500,
+        "Alexander_free": 59952,
+        "Elias_crowns": 19
+      },
+      "counts": {
+        "IT": {
+          "words": 1849,
+          "paragraphs": 17,
+          "sha256": "2b84ed580773a80ec17eedda9029c4c8063867e3392248e932930327677a3f07"
+        },
+        "EN": {
+          "words": 1891,
+          "paragraphs": 17,
+          "sha256": "15ecbd4b9fa275c61a7b2c4595e97d4ec870ac765eef24ed39fbdbd5fbee5e8c"
+        }
+      },
+      "review": {
+        "status": "ROOT_REVIEWED_AFTER_PEER",
+        "coverage": "Stesura e rilettura ITEN; seconda lettura indipendente integrale A, sei rilievi concreti recepiti e chiarimenti cronologia/oggetti allineati. Quaderno realmente trasferito e recuperato con carta357, non supporto materiale creato daSpace."
+      },
+      "title": "Il giorno scritto sulla busta",
+      "en_title": "The Date on the Envelope",
+      "mentioned_ids": [
+        "CAST-336",
+        "CAST-127",
+        "CAST-243"
+      ],
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "LetteraEren19novembre dalleSouthShoals in risposta a invioAlex6novembre; arrivata24, ricevuta3dicembre. Non è notiziaistantanea.",
+        "Eren prospetta proprio viaggio di lavoro30nov–3dic e propone4dicore9 presso scala coperta alevante del banco, salvo ritardi da notificare. Presenza attuale non verificata e colloquio ancora futuro.",
+        "Eliasaffida con gli altri al normalevettore una letteraEdith/Helia3dic. Nessuna risposta già ricevuta.",
+        "PernottamentoNeressa3dic e quota spedizione concordati, segnati nello stesso conto da regolare4dic, nonancoraquantificato né liquidato. Nessuna gratuità presunta."
+      ],
+      "volume": 2,
+      "arc": 9,
+      "file": "EDIZIONE_023/IT/Volume_02/358_il-giorno-scritto-sulla-busta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_023/IT/Volume_02/358_il-giorno-scritto-sulla-busta.md",
+      "english_source": "NOVEL/EDIZIONE_023/EN/Volume_02/358_the-date-on-the-envelope.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-358.html",
+      "en_url": "novel-volume-02-chapter-358-en.html",
+      "id": "NOVEL-V02-C358"
+    }
+  ],
+  "resources_end": {
+    "date": "812-12-03 sera, Neressa",
+    "elias": "Astrolabe III, Chamberlain, invariato. Ultimo saldo quantificato: 19 corone, dopo le 2 corone per l’alloggio a Neressa del 14 novembre (325). Ferite del 22 novembre e scottatura del 2 dicembre curate da Alexander. Riparazione del tavolo completata il 29 novembre con lavoro proprio e scambio concordato di materiali e lavorazioni, senza esborso (354). Nessun grado IV.",
+    "livia": "Archive II, Chronicler, invariata; saldo personale complessivo non quantificato. La spesa formativa di 4 corone prevista dal progetto 396 non è stata mostrata nei capitoli adottati 301–302 e non viene introdotta retroattivamente. Conserva un Held Moment personale della partenza da Corten del 1° dicembre.",
+    "alexander": "Cradle V, Ruin V, Scroll V, Halo V e Heart V; un solo corpo e centro personale. The Origin e The First Testament propri. Nessun nuovo Seat. Cassa quantificata: 67.452 corone; impegni già quantificati: 7.500; differenza: 59.952, prima del conto ulteriore di Neressa ancora da determinare. Spese mostrate: 32 il 7 novembre, 48 il 9, 24 il 15 e 24 il 1° dicembre. Pernottamento a Neressa e quota di spedizione del 3 dicembre annotati in un conto da regolare il 4 dicembre: non sono servizi gratuiti né somme già liquidate.",
+    "exchange": "Sei membri invariati. Edith (Heart I) e Helia (Crucible III) restano a Lethorne; Alexander, Elias, Livia e Silas viaggiano su mezzi ordinari. Hinge conserva una apertura intatta. Nessun ingresso di Eren in questo arco. Room Six rimane un luogo d’incontro fisico, senza riunioni a distanza introdotte implicitamente.",
+    "silas": "Mask III. Consulente esterno sino all’ingresso nel 317. Ha usato la propria presentazione professionale oltre il campo attestato durante la copertura 293; documento ritirato e ricevuta conservata. Perde una candidatura 313. Richiesta all’autore della presentazione spedita 4 novembre, senza risposta già ricevuta.",
+    "alise": "Archive II. Liberata dalla prosecuzione contestata 8 ottobre; sceglie ospitalità temporanea alla legatoria di via dei Tintori 6,Veldane, poi parte autonomamente 19 ottobre per Lethorne. Conserva la tavoletta personale della registrazione 25 settembre. Il recapito presso Livia concordato 312 riceve soltanto richieste pertinenti, non dà accesso illimitato alla sua persona o alle fonti private.",
+    "marwen": "Crown V ancora posseduta. Perde la presa operativa sulla custodia 8 ottobre. Sospensione cautelare della proroga 11 ottobre e successiva decisione locale 3 novembre; non dichiarato ordinario, morto o detenuto da semplici manette. Responsabilità personali ulteriori rimangono da accertare.",
+    "elisa": "Elisa Vorn,Banner III,resta a Veldane. Guida la propria squadra per liberare Alise. La funzione d’ufficio sottratta da Marwen è distinta dal proprio repertorio e dalla fedeltà effettiva delle persone.",
+    "documents": "A: preliminare tecnica Livia 6 settembre ricevuta Doria 24. B: mandato tutela/custodia 25 settembre, termine 8 ottobreore 12. C: estratto selettivo con contrassegni e frase autentici ma senza termine; foglio operativo di prosecuzione distinto. Consegna e consultazione 9 ottobre, sospensione 11 e decisione 3 novembre non sono un unico atto.",
+    "travel": "7 novembre: Lethorne–Veldane; 8: Veldane–Belanne; 9–14: Belanne–Neressa; 15–17: Neressa–Corten; 1–3 dicembre: Corten–Neressa. Quattro viaggiatori su vettori ordinari. Il 22 novembre Halo V trasferisce il solo Alexander lungo il percorso ottico locale realmente predisposto, senza trasportare gli altri.",
+    "letters": "Alexander risponde il 6 novembre; Eren scrive dalle South Shoals il 19. La busta arriva al recapito di Neressa il 24 e viene consegnata al gruppo il 3 dicembre. Propone un colloquio il 4 dicembre alle 9, presso la scala coperta a levante del banco, subordinato al viaggio professionale del 30 novembre–3 dicembre e ai propri impegni. La presenza attuale di Eren non viene verificata nel 358: l’incontro è futuro. Il gruppo affida il 3 dicembre una lettera per Edith e Helia a un vettore ordinario, senza ricezione o risposta già mostrate. La lettera di Wena del 26 novembre segue un percorso indipendente e molto più lungo.",
+    "travel_budget": "Prenotazioni del primo tratto confermate 6 novembreembre; pagamento all’emissione 7 novembreembre ancora futuro. Alexander garantisce la quota indipendente se necessaria. Nessun nuovo movimento di cassa liquidato nel 318.",
+    "next": "Arco 9 concluso: 160 capitoli scritti del Volume II. Il colloquio del 4 dicembre e l’arco 10, capitoli 359–398, restano futuri. Nessun membro aggiunto per calendario. La campagna mantiene una continuità autonoma.",
+    "edith": "Heart I dal 269; proprio avanzamento formativo da Iven, non Spirito II. Ritorna con il gruppo; vita privata e servizio non cancellati.",
+    "helia": "Crucible III. È rimasta a Lethorne per lavoro proprio presso banco condiviso. Richieste integrative Deren via consulente ancora aperte; non automaticamente assolta.",
+    "iven": "Heart IV; resta alservizio Namar, garantisce custodia Arven con funzione spirituale e presidio preparato, non solo manette. Non accompagna ilgruppo nel ritorno o nell’Origin.",
+    "arven": "Heart III catturato vivo 258; non reso ordinario oprivato dell’Effige. Custodia Namar sostenuta da Iven IV.",
+    "sela": "CAST 293, donna umana 56 anni. Lesione mano 19 agosto; R 2 applicato 30 agosto a Namar da équipe arrivata 29. Beneficio iniziale reale con dipendenza nascosta, separazione/cura 259 mediante funzioni IV già possedute. Guarita mantiene opinioni e voto non acquistati dallacura.",
+    "sevra": "Seed IV, rimane Elven; POV 262 non conosce l’esito 9 settembre per assenza di recapito già giunto. Nessun telecomando delgraft dalcontinente o partenza per Namar.",
+    "hadrik": "Crucible IV in custodia Deren con Elren Oracle IV; non trasferito/morto per effetto dell’altro fronte.",
+    "corten": "La coercizione emerge a mezzogiorno del 22 novembre. Livia porta subito l’allarme; Alexander arriva e interviene durante la contesa. I quattro ospiti adulti escono dal circuito. Le lesioni raggiunte vengono curate realmente; ricordi, legami e giudizi personali non sono cancellati né modificati per ottenere gratitudine.",
+    "ishven": "Labyrinth IV, vivo. Ritira volontariamente la componente attiva ed espone il confine locale da separare, in cambio del passaggio fuori dal sito garantito da Alexander. Ruin recide il vincolo raggiunto a contatto. Alexander avrebbe la forza di trattenerlo, ma mantiene il patto: una scelta con un prezzo, non un limite artificiale alla capacità di curare. Non gli concede impunità futura né il ritorno sugli ospiti. La sua Effige e la sua architettura rimangono proprie; nessuna sconfitta cosmica o detenzione con semplici manette.",
+    "neris": "Mask III, vivo e curato. Interrompe la contesa, fornisce informazioni e un recapito verificabile, collabora agli accertamenti; ciò non lo assolve. L’abito grigio è portato fuori, poi depositato durante i primi colloqui e ritirato il 28 novembre. Nessun nuovo grado, identità storica o corpo biologico creato dalle rappresentazioni.",
+    "guests": "Marek Lennar, 21 anni, è Nethri con corpo Independent e non un Avatar: riceve assistenza da Selma e sceglie tempi, silenzio e colloqui. Rena Tervin, umana di 29 anni, mantiene commissioni e alloggio propri, con un rapporto scelto con Darel Osven, cuoco umano di 34 anni. Solin Mar, umano di 41 anni, torna a un lavoro con modalità concordate. Nessuno dei quattro accompagna il gruppo a Neressa.",
+    "noran": "Wena (Sepulchre II) e Astrid (Eclipse IV) rimangono a Noran. Elna Verr è realmente morta, nella custodia preesistente investita da Ossiel: ascolto autorizzato e facoltà di rifiuto, non una nuova Spirit Custody III di Wena. Rifiuta un ritorno corporeo e non è la persona cercata da Meraine. Il raccordo ostile viene separato preservando i tre accessi di soccorso e la custodia. Nessuna vittoria di una II su Ossiel V e nessuna Root completata. La lettera professionale del 26 novembre richiede oltre 62 giorni di viaggio e non viene ricevuta nel Volume II.",
+    "tevren": "Teva Marr, Crescent IV, rimane nella valle di Tevren. Confronta la formulazione investita completa autorizzata e la copia periferica su un ramo di prova vuoto; contende una fascinazione e un anatema realmente raggiunti. Rifiuta il rinnovo che scarica il costo nascosto, preservando un servizio locale più piccolo con la propria fonte, il famiglio e i turni ordinari. Nessun comando di una IV su Ilyren VII e nessuna integrazione completa."
+  },
+  "novel_only_people": [
+    {
+      "id": "NOV-400-01",
+      "name": "Rena Tervin",
+      "age": 29,
+      "biology": "Umana",
+      "role": "Cucitrice adulta ospitata nella casa di Corten. Rifiuta di anticipare la sessione e subisce un’interferenza che le impedisce di uscire. Dopo l’intervento mantiene alloggio e commissioni propri e un rapporto scelto con Darel, fuori dal circuito. Nessuna Effige assegnata.",
+      "first_mention": 327
+    },
+    {
+      "id": "NOV-400-02",
+      "name": "Solin Mar",
+      "age": 41,
+      "biology": "Umano",
+      "role": "Addetto al carico e scarico, adulto ospitato nella casa di Corten. Dopo l’intervento e le cure torna al lavoro con modalità concordate. Nessuna Effige assegnata.",
+      "first_mention": 330
+    },
+    {
+      "id": "NOV-400-03",
+      "name": "Darel Osven",
+      "age": 34,
+      "biology": "Umano",
+      "role": "Cuoco adulto della casa di Corten. Riceve soccorso durante l’interferenza respiratoria del 22 novembre; continua a cucinare indipendentemente e sceglie il rapporto con Rena fuori dal circuito. Nessuna Effige assegnata.",
+      "first_mention": 327
+    },
+    {
+      "id": "NOV-400-04",
+      "name": "Elna Verr",
+      "age": "Adulta al momento della morte",
+      "biology": "Presenza di persona realmente morta; non revenant creato a comando",
+      "role": "Sarta defunta, raggiunta da Wena attraverso una custodia preesistente. Sceglie chi ammettere all’ascolto e rifiuta un ritorno corporeo. È distinta dalla persona cercata da Meraine. Nessuna Effige aggiunta.",
+      "first_mention": 343
+    }
+  ]
+}
