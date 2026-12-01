@@ -30383,8 +30383,8 @@
       "group": "Novel — secondo arco 389",
       "url": "66658b0b3496be11.html",
       "raw": "fonti/66658b0b3496be11.md",
-      "sha256": "c81bfb91ead4b57706e801750ba19fe26d702d6d8db523c72ee4280c50be494c",
-      "bytes": 11525
+      "sha256": "520e112964aa34e7eab5a7102847ab71149d10418d4024590a597ce1761680f0",
+      "bytes": 11521
     },
     {
       "source": "NOVEL/01_Bibbia_narrativa.md",
@@ -30392,8 +30392,8 @@
       "group": "Novel — secondo arco 389",
       "url": "e810145c9e3d046d.html",
       "raw": "fonti/e810145c9e3d046d.md",
-      "sha256": "9587bc423ff612e0d47ce08d7dff65f77c4fc7a50fc13a2df94ebe3dd85b44cc",
-      "bytes": 11406
+      "sha256": "96bc95e0718182ff2a423f8e42ff701ca65d45d457d0ae59f0d1cdcf20f8523f",
+      "bytes": 11402
     },
     {
       "source": "NOVEL/EDIZIONE_013/LEGGIMI.md",
@@ -38557,6 +38557,834 @@
       "raw": "fonti/4b307f77b40e27ad.csv",
       "sha256": "bf031fba271040f2fb26dd89a31e22f3203438691821ca6a105e4fdf44949412",
       "bytes": 1686
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/359_il-mare-sotto-la-scala.md",
+      "title": "359 il-mare-sotto-la-scala",
+      "group": "Novel — decimo arco 401",
+      "url": "d0855bb7ac2c0ea8.html",
+      "raw": "fonti/d0855bb7ac2c0ea8.md",
+      "sha256": "9acb1261f235f85d7bc12d07b3c3f97750e2e7250f4a6bf65d22fd312c871453",
+      "bytes": 11994
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/359_the-sea-beneath-the-stairs.md",
+      "title": "359 the-sea-beneath-the-stairs",
+      "group": "Novel — decimo arco 401",
+      "url": "05e397788e7315bf.html",
+      "raw": "fonti/05e397788e7315bf.md",
+      "sha256": "02cae6762fa35a1b882b1cf4c9b5d80371b9d4feedc7e2aefdcbdf1db1fa8a84",
+      "bytes": 11721
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/360_la-meta-che-manca.md",
+      "title": "360 la-meta-che-manca",
+      "group": "Novel — decimo arco 401",
+      "url": "b3e0477d716d6420.html",
+      "raw": "fonti/b3e0477d716d6420.md",
+      "sha256": "6aab14d827c2b00f0653535e4bd864db7febc66bd3479deef58c6edeb5fbf1de",
+      "bytes": 12155
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/360_the-missing-half.md",
+      "title": "360 the-missing-half",
+      "group": "Novel — decimo arco 401",
+      "url": "b605ae8ca3489bb3.html",
+      "raw": "fonti/b605ae8ca3489bb3.md",
+      "sha256": "0254fdb2037c06a38204f6cd4cc36db56d248a010173f0973b769be88df92701",
+      "bytes": 11500
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/361_un-posto-accanto-allo-sgabello.md",
+      "title": "361 un-posto-accanto-allo-sgabello",
+      "group": "Novel — decimo arco 401",
+      "url": "ced74a6667fa695a.html",
+      "raw": "fonti/ced74a6667fa695a.md",
+      "sha256": "709d2ccc1af49bd70ba17fe9a3148367ee55c6353586b961e96551312be43bef",
+      "bytes": 11755
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/361_a-place-beside-the-stool.md",
+      "title": "361 a-place-beside-the-stool",
+      "group": "Novel — decimo arco 401",
+      "url": "34f4887ed18f5a40.html",
+      "raw": "fonti/34f4887ed18f5a40.md",
+      "sha256": "f0b3546182c33a2d86f87a620ca4f4b2fa29617d3ee87c9e309bfbfff5a6ac8e",
+      "bytes": 11566
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/362_il-peso-nuovo.md",
+      "title": "362 il-peso-nuovo",
+      "group": "Novel — decimo arco 401",
+      "url": "e6e2301416a617e1.html",
+      "raw": "fonti/e6e2301416a617e1.md",
+      "sha256": "87760b2cb5bc64df899e2104a25e37121547795e49512d602baf906a9c70378e",
+      "bytes": 12082
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/362_the-new-weight.md",
+      "title": "362 the-new-weight",
+      "group": "Novel — decimo arco 401",
+      "url": "1e64f4acdcdab348.html",
+      "raw": "fonti/1e64f4acdcdab348.md",
+      "sha256": "28eaeb81b9fb8aa15188f22103d31d960730ccc635a082172af0864bd3381595",
+      "bytes": 11602
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/363_il-posto-gia-pagato.md",
+      "title": "363 il-posto-gia-pagato",
+      "group": "Novel — decimo arco 401",
+      "url": "49dbc340ee99b737.html",
+      "raw": "fonti/49dbc340ee99b737.md",
+      "sha256": "11d2d85bcf7fbb19188abb1f9bf186a60a41b3f412a3b11db6ab91ff9637aa10",
+      "bytes": 11780
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/363_the-passage-already-paid.md",
+      "title": "363 the-passage-already-paid",
+      "group": "Novel — decimo arco 401",
+      "url": "27ff6981c63862aa.html",
+      "raw": "fonti/27ff6981c63862aa.md",
+      "sha256": "a730c0721c1c96bc4e11ffd17537c3fec3b06bbb52428175f0a860c0f0bbe81e",
+      "bytes": 11467
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/364_quaranta-pani.md",
+      "title": "364 quaranta-pani",
+      "group": "Novel — decimo arco 401",
+      "url": "9a8a7f8bd7b5ba33.html",
+      "raw": "fonti/9a8a7f8bd7b5ba33.md",
+      "sha256": "2cf1f2355664adc21b7c2a18402b130011abaa2cdeb0d597630a890a77b98c5d",
+      "bytes": 11615
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/364_forty-ingots.md",
+      "title": "364 forty-ingots",
+      "group": "Novel — decimo arco 401",
+      "url": "551ecd4eab0e7e80.html",
+      "raw": "fonti/551ecd4eab0e7e80.md",
+      "sha256": "75dfdb439b887f1608aa4ce6319430137778d43df120f1c50c0ba4c0ef4120ab",
+      "bytes": 11072
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/365_quello-che-rimane-chiuso.md",
+      "title": "365 quello-che-rimane-chiuso",
+      "group": "Novel — decimo arco 401",
+      "url": "aa271745e008337d.html",
+      "raw": "fonti/aa271745e008337d.md",
+      "sha256": "ccae87507001f1419e0c619dba0380ecd13504b59015d95e807b77cdc534247a",
+      "bytes": 11768
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/365_what-stays-closed.md",
+      "title": "365 what-stays-closed",
+      "group": "Novel — decimo arco 401",
+      "url": "03df2622ff221316.html",
+      "raw": "fonti/03df2622ff221316.md",
+      "sha256": "69b89ea87c5bea1005d77d91415ffa5ea2a34002482f29f67449cfbcd4f1ab92",
+      "bytes": 11153
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/366_la-lesta.md",
+      "title": "366 la-lesta",
+      "group": "Novel — decimo arco 401",
+      "url": "16b13df52f801d34.html",
+      "raw": "fonti/16b13df52f801d34.md",
+      "sha256": "dfd1a9fe2271cc4acb7f711b21f6faa1cae079a94cbfad1fd0b5c5cb84b6d570",
+      "bytes": 11611
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/366_the-lesta.md",
+      "title": "366 the-lesta",
+      "group": "Novel — decimo arco 401",
+      "url": "ddf6b6dafb2f8a18.html",
+      "raw": "fonti/ddf6b6dafb2f8a18.md",
+      "sha256": "2ebed2584f4a27de6cdc74f6ae82751fea89ff2f4098b9b34957994b7272e242",
+      "bytes": 10944
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/367_la-strada-nellaria.md",
+      "title": "367 la-strada-nellaria",
+      "group": "Novel — decimo arco 401",
+      "url": "786df5c4b26fe9ab.html",
+      "raw": "fonti/786df5c4b26fe9ab.md",
+      "sha256": "8228d30ff2b06dfad1082df67cc13c0f9da9febb76d9a09cec6ec71772f008b4",
+      "bytes": 12046
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/367_the-road-through-the-air.md",
+      "title": "367 the-road-through-the-air",
+      "group": "Novel — decimo arco 401",
+      "url": "44d2f3b435bba593.html",
+      "raw": "fonti/44d2f3b435bba593.md",
+      "sha256": "817fb43fc2ebb7534f0da137f4fed0236b30a21804d93f0792e3cbf90b9f5c67",
+      "bytes": 11312
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/368_il-nome-presentato.md",
+      "title": "368 il-nome-presentato",
+      "group": "Novel — decimo arco 401",
+      "url": "e8db25c8cf932d22.html",
+      "raw": "fonti/e8db25c8cf932d22.md",
+      "sha256": "00fccea52a296743bc743a983261760fac714fb45c57ec5099986561fa53c1ce",
+      "bytes": 12040
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/368_the-name-she-gave.md",
+      "title": "368 the-name-she-gave",
+      "group": "Novel — decimo arco 401",
+      "url": "8b5c4a287908f747.html",
+      "raw": "fonti/8b5c4a287908f747.md",
+      "sha256": "8bd18f8f48bdc3b0713640633c568158674220ab8b4b5a4339c89eb02e1807bf",
+      "bytes": 11046
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/369_prima-il-ritorno.md",
+      "title": "369 prima-il-ritorno",
+      "group": "Novel — decimo arco 401",
+      "url": "fa8e1ba3f2aa668b.html",
+      "raw": "fonti/fa8e1ba3f2aa668b.md",
+      "sha256": "f78fb162202f30995d540df93eff2097af3a735aadf06e83c8f6f906deedf55d",
+      "bytes": 11903
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/369_the-way-back-first.md",
+      "title": "369 the-way-back-first",
+      "group": "Novel — decimo arco 401",
+      "url": "b8d6b20c2c0e0346.html",
+      "raw": "fonti/b8d6b20c2c0e0346.md",
+      "sha256": "18a4dccf56ce1323066327f2207fa7dff47d6ab2e3be03ad3de4ba29c84d5662",
+      "bytes": 10791
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/370_il-tratto-verso-casa.md",
+      "title": "370 il-tratto-verso-casa",
+      "group": "Novel — decimo arco 401",
+      "url": "406f68c21efc178b.html",
+      "raw": "fonti/406f68c21efc178b.md",
+      "sha256": "0b53b0e1710e0e19010312c9cc2a744967db528e2094cef5920c4fc663b6299a",
+      "bytes": 11880
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/370_the-stretch-toward-home.md",
+      "title": "370 the-stretch-toward-home",
+      "group": "Novel — decimo arco 401",
+      "url": "0eb3735aed56e889.html",
+      "raw": "fonti/0eb3735aed56e889.md",
+      "sha256": "aa41ae92bab3be9aa80591dd668145a25592482bf14b4564f3956a3b29fb13ed",
+      "bytes": 10782
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/371_le-luci-che-si-vedono.md",
+      "title": "371 le-luci-che-si-vedono",
+      "group": "Novel — decimo arco 401",
+      "url": "14d460fc4a556317.html",
+      "raw": "fonti/14d460fc4a556317.md",
+      "sha256": "47aa8becb64c67f4d5e09c0b3ea79933059860e087fbaeec42ecc7b1511fefb1",
+      "bytes": 12487
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/371_the-lights-they-can-see.md",
+      "title": "371 the-lights-they-can-see",
+      "group": "Novel — decimo arco 401",
+      "url": "f70ffbf649b95338.html",
+      "raw": "fonti/f70ffbf649b95338.md",
+      "sha256": "5d9d164d38a3fe9a176934b0c25c34f0ff0d1c50f029cced906bbcd8d3b27b2e",
+      "bytes": 11203
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/372_il-luogo-dove-tornare.md",
+      "title": "372 il-luogo-dove-tornare",
+      "group": "Novel — decimo arco 401",
+      "url": "858337a613058c41.html",
+      "raw": "fonti/858337a613058c41.md",
+      "sha256": "e0fd95bf0b7450d9e8ba53cef27cc2fc228b12d8c9a6575fba69fa57282c99a8",
+      "bytes": 11774
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/372_somewhere-to-return-to.md",
+      "title": "372 somewhere-to-return-to",
+      "group": "Novel — decimo arco 401",
+      "url": "4457f0db1c8796e2.html",
+      "raw": "fonti/4457f0db1c8796e2.md",
+      "sha256": "d064630c1def95262a0169927ac0d2db67ad354ea1ae1e7cd409cc61ef380014",
+      "bytes": 11361
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/373_una-voce-autorizzata.md",
+      "title": "373 una-voce-autorizzata",
+      "group": "Novel — decimo arco 401",
+      "url": "cb141ff53f076e5c.html",
+      "raw": "fonti/cb141ff53f076e5c.md",
+      "sha256": "2c6fd3dafd66040373589aeaa3d62f540c183f58a5857d8af0a4974be296a84e",
+      "bytes": 12058
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/373_an-authorized-voice.md",
+      "title": "373 an-authorized-voice",
+      "group": "Novel — decimo arco 401",
+      "url": "54edcc898d2f224e.html",
+      "raw": "fonti/54edcc898d2f224e.md",
+      "sha256": "e2c3c213d1184bd6cf359bc439d14c7598c67ffba22d470a949e012863e24c6d",
+      "bytes": 11329
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/374_contro-il-segnale.md",
+      "title": "374 contro-il-segnale",
+      "group": "Novel — decimo arco 401",
+      "url": "abbba395006b74d2.html",
+      "raw": "fonti/abbba395006b74d2.md",
+      "sha256": "d1c3225e3b548dc154e53542d14debf960b992aad49cc0e2fb67743722837247",
+      "bytes": 11519
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/374_against-the-signal.md",
+      "title": "374 against-the-signal",
+      "group": "Novel — decimo arco 401",
+      "url": "6a0c68e43a694b56.html",
+      "raw": "fonti/6a0c68e43a694b56.md",
+      "sha256": "8b3c6e0f25f125aa68e803196eb8c7722312d8853dc84b29ff97ff15c1ed0344",
+      "bytes": 11014
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/375_il-peso-di-chi-sale.md",
+      "title": "375 il-peso-di-chi-sale",
+      "group": "Novel — decimo arco 401",
+      "url": "11e41bc0edd730ee.html",
+      "raw": "fonti/11e41bc0edd730ee.md",
+      "sha256": "99d7839617ba1da630c00f26b19f5e094abe986b40f3987886f62ba7ec2b6a2f",
+      "bytes": 11554
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/375_a-boarder-s-weight.md",
+      "title": "375 a-boarder-s-weight",
+      "group": "Novel — decimo arco 401",
+      "url": "974acccf31e7f2f3.html",
+      "raw": "fonti/974acccf31e7f2f3.md",
+      "sha256": "cd0c2ad16cb31d5e41cf1a1a6fc236bbb1cb59f3e2551d4c3e7738c2b2306093",
+      "bytes": 10587
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/376_la-distanza-di-una-mano.md",
+      "title": "376 la-distanza-di-una-mano",
+      "group": "Novel — decimo arco 401",
+      "url": "ce479f2b5e9c33ba.html",
+      "raw": "fonti/ce479f2b5e9c33ba.md",
+      "sha256": "f3fe05ad3b6a8674b9fecf45df496a0f1a707dd2e7898bfee6797e2f50125ab1",
+      "bytes": 11858
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/376_a-hand-s-reach.md",
+      "title": "376 a-hand-s-reach",
+      "group": "Novel — decimo arco 401",
+      "url": "740bf6afad9d80c8.html",
+      "raw": "fonti/740bf6afad9d80c8.md",
+      "sha256": "ee07568fab45128096b6e562347aab5d674baa63b6ebd2c495849f994fb44092",
+      "bytes": 11028
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/377_il-volto-che-risponde.md",
+      "title": "377 il-volto-che-risponde",
+      "group": "Novel — decimo arco 401",
+      "url": "cf2adc330c9f3204.html",
+      "raw": "fonti/cf2adc330c9f3204.md",
+      "sha256": "9830cc16e4c9d884cb2f770aad24f8b43f482c2183ac32670a7ba7a5a1732a61",
+      "bytes": 11582
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/377_the-face-that-answers.md",
+      "title": "377 the-face-that-answers",
+      "group": "Novel — decimo arco 401",
+      "url": "b88d79a4aafe401c.html",
+      "raw": "fonti/b88d79a4aafe401c.md",
+      "sha256": "7ce38b88f8e1f2cf244513c7c8334d51b78ff28f536a51ec22fa9df78bfe372f",
+      "bytes": 10587
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/378_il-nome-da-chiamare.md",
+      "title": "378 il-nome-da-chiamare",
+      "group": "Novel — decimo arco 401",
+      "url": "f6a53f813b13a618.html",
+      "raw": "fonti/f6a53f813b13a618.md",
+      "sha256": "e7e1161277bddf75c56cef329bb223998c3a6d72c343a9e4d7a7883d28a52266",
+      "bytes": 11454
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/378_a-name-to-call.md",
+      "title": "378 a-name-to-call",
+      "group": "Novel — decimo arco 401",
+      "url": "c5204af38a7b6cbd.html",
+      "raw": "fonti/c5204af38a7b6cbd.md",
+      "sha256": "e77e950b5358e2b79e201aa4b47bc096625db933e3a0012d5d8dbda60f155d4f",
+      "bytes": 10289
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/379_quello-che-la-fame-lascia.md",
+      "title": "379 quello-che-la-fame-lascia",
+      "group": "Novel — decimo arco 401",
+      "url": "9de5d0ba36fc7d69.html",
+      "raw": "fonti/9de5d0ba36fc7d69.md",
+      "sha256": "af46c8b6cc14d29e25b0bacca729f38a403d7055989045c42ddd3f80ba4bf04b",
+      "bytes": 11894
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/379_what-hunger-leaves-behind.md",
+      "title": "379 what-hunger-leaves-behind",
+      "group": "Novel — decimo arco 401",
+      "url": "12c49f4dc5e32152.html",
+      "raw": "fonti/12c49f4dc5e32152.md",
+      "sha256": "5616c9e9d622566c9f8ba79052ee47eba69ac9a03a8953c762ceb091b2be6bb4",
+      "bytes": 10850
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/380_la-mano-che-resta.md",
+      "title": "380 la-mano-che-resta",
+      "group": "Novel — decimo arco 401",
+      "url": "19b73d790d9eb0bf.html",
+      "raw": "fonti/19b73d790d9eb0bf.md",
+      "sha256": "d9b0a914fc769a15200f587461081208dc12fb96ebeee79d9a013c48ae8aa2e7",
+      "bytes": 12227
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/380_the-hand-that-stays.md",
+      "title": "380 the-hand-that-stays",
+      "group": "Novel — decimo arco 401",
+      "url": "05ec26e0c15dc791.html",
+      "raw": "fonti/05ec26e0c15dc791.md",
+      "sha256": "4de53732e26c985857166b5a279f4f2caf32917c84efc97872ae44961d3bccdf",
+      "bytes": 11191
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/381_la-riva-intera.md",
+      "title": "381 la-riva-intera",
+      "group": "Novel — decimo arco 401",
+      "url": "cc89d4fa5739d38a.html",
+      "raw": "fonti/cc89d4fa5739d38a.md",
+      "sha256": "ce076a7ce7e1aefc7ebcc1633c314803186d07fa9be4444f01371af12ba89a2b",
+      "bytes": 12092
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/381_the-whole-shore.md",
+      "title": "381 the-whole-shore",
+      "group": "Novel — decimo arco 401",
+      "url": "8de6c99c92aede31.html",
+      "raw": "fonti/8de6c99c92aede31.md",
+      "sha256": "d34774891d364a8e2e521a3f354ba2c159db6d7cbdc6ac462d082486f56ef70a",
+      "bytes": 10899
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/382_le-mani-al-molo.md",
+      "title": "382 le-mani-al-molo",
+      "group": "Novel — decimo arco 401",
+      "url": "e307fb7f31f4383f.html",
+      "raw": "fonti/e307fb7f31f4383f.md",
+      "sha256": "57fe2e040c80be7d7f11fd249176c6e1483b83a6e074f25908b7c105642af614",
+      "bytes": 11958
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/382_hands-on-the-dock.md",
+      "title": "382 hands-on-the-dock",
+      "group": "Novel — decimo arco 401",
+      "url": "2bc9a12e363eafb8.html",
+      "raw": "fonti/2bc9a12e363eafb8.md",
+      "sha256": "a14433e8debf0bcf8c6508cd7a6dd0f68499fecdbc8d0783ec5cdf01080b3875",
+      "bytes": 10659
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/383_la-stanza-senza-rollio.md",
+      "title": "383 la-stanza-senza-rollio",
+      "group": "Novel — decimo arco 401",
+      "url": "7b553c6306d3c57c.html",
+      "raw": "fonti/7b553c6306d3c57c.md",
+      "sha256": "3afbb7702763b2d9917c9adbcdb7f24bf13cc5c3a31f22988af6c36e96819dcd",
+      "bytes": 11802
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/383_a-room-without-a-roll.md",
+      "title": "383 a-room-without-a-roll",
+      "group": "Novel — decimo arco 401",
+      "url": "8864172107b58709.html",
+      "raw": "fonti/8864172107b58709.md",
+      "sha256": "429ea7bc66b9ef0aace8cccfed36a9410162496e4ed5b63a29336e8016a8efa5",
+      "bytes": 10511
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/384_il-peso-affidato.md",
+      "title": "384 il-peso-affidato",
+      "group": "Novel — decimo arco 401",
+      "url": "be503a935b661174.html",
+      "raw": "fonti/be503a935b661174.md",
+      "sha256": "f50822d954c42cc2527a4f49c27d5b7cc1549c6f3cc2868ab28e067c0dd44788",
+      "bytes": 12300
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/384_an-entrusted-weight.md",
+      "title": "384 an-entrusted-weight",
+      "group": "Novel — decimo arco 401",
+      "url": "a4b3daddf0064571.html",
+      "raw": "fonti/a4b3daddf0064571.md",
+      "sha256": "b6073e2549942487e5422ed7c3d984ad8aa741bc578532a799a389461c16fc61",
+      "bytes": 11099
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/385_il-viaggio-che-sceglie.md",
+      "title": "385 il-viaggio-che-sceglie",
+      "group": "Novel — decimo arco 401",
+      "url": "55017039dfda24e0.html",
+      "raw": "fonti/55017039dfda24e0.md",
+      "sha256": "e1ea71f8f1e7c34c09856ae7de33fe2be750743fa8d287326317f84f283508f4",
+      "bytes": 11852
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/385_the-journey-she-chooses.md",
+      "title": "385 the-journey-she-chooses",
+      "group": "Novel — decimo arco 401",
+      "url": "d722ce4dbc010992.html",
+      "raw": "fonti/d722ce4dbc010992.md",
+      "sha256": "51a8a1d5d0fdfe8f4dcfedec873bc398ada9bd70b08a8bf469ab052cb2e6400a",
+      "bytes": 11431
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/386_cio-che-torna-indietro.md",
+      "title": "386 cio-che-torna-indietro",
+      "group": "Novel — decimo arco 401",
+      "url": "cf9abc0a80ca59d5.html",
+      "raw": "fonti/cf9abc0a80ca59d5.md",
+      "sha256": "2fdc645b4619488b73eb5b802f4e9099668f3d59a8212001d6cb435bdc2ec0c8",
+      "bytes": 12087
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/386_what-comes-back.md",
+      "title": "386 what-comes-back",
+      "group": "Novel — decimo arco 401",
+      "url": "b3cc202a346d4c94.html",
+      "raw": "fonti/b3cc202a346d4c94.md",
+      "sha256": "48a7a644d2229b8496b0c1e281c09e04cf622d33b0f49815c5a824b8791f4583",
+      "bytes": 11758
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/387_il-turno-successivo.md",
+      "title": "387 il-turno-successivo",
+      "group": "Novel — decimo arco 401",
+      "url": "d14da8d6c9a0a520.html",
+      "raw": "fonti/d14da8d6c9a0a520.md",
+      "sha256": "7079ea1a25567f5f13f43920e9e74f95fb054863fc1b77d987c410d052a2c63b",
+      "bytes": 11734
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/387_the-next-watch.md",
+      "title": "387 the-next-watch",
+      "group": "Novel — decimo arco 401",
+      "url": "cae8f7de7daa844f.html",
+      "raw": "fonti/cae8f7de7daa844f.md",
+      "sha256": "b006f40d2b38d2bb57c72acbed5402a5ae13270862e275c2226bb38e85e20f77",
+      "bytes": 11197
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/388_la-parte-che-resta.md",
+      "title": "388 la-parte-che-resta",
+      "group": "Novel — decimo arco 401",
+      "url": "c7052d3861f83f8c.html",
+      "raw": "fonti/c7052d3861f83f8c.md",
+      "sha256": "959e113feee5855f8128c3c964fe804682b7c03338d23677104681cc55b96eb4",
+      "bytes": 11923
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/388_the-part-that-remains.md",
+      "title": "388 the-part-that-remains",
+      "group": "Novel — decimo arco 401",
+      "url": "139e84b421a2bf8a.html",
+      "raw": "fonti/139e84b421a2bf8a.md",
+      "sha256": "1ff567d207af830f21308b78593941719536eb91cae026f9ad4fda481f718543",
+      "bytes": 11300
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/389_il-pezzo-che-mancava.md",
+      "title": "389 il-pezzo-che-mancava",
+      "group": "Novel — decimo arco 401",
+      "url": "4bc940f9c61ee966.html",
+      "raw": "fonti/4bc940f9c61ee966.md",
+      "sha256": "92262d75eda8f1e6fcad7128c7725b7da6969cfce8015553fd1f644fdeb0e806",
+      "bytes": 11951
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/389_the-missing-piece.md",
+      "title": "389 the-missing-piece",
+      "group": "Novel — decimo arco 401",
+      "url": "48b92d7761eb1881.html",
+      "raw": "fonti/48b92d7761eb1881.md",
+      "sha256": "b870119a7fd96f6fc8b0a8ca0d7905457fb12cc2be0a19f5e005ee208db2183e",
+      "bytes": 10915
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/390_la-finestra-aperta.md",
+      "title": "390 la-finestra-aperta",
+      "group": "Novel — decimo arco 401",
+      "url": "85585d1169d44ab4.html",
+      "raw": "fonti/85585d1169d44ab4.md",
+      "sha256": "9a992837685d338da43d7df1301a889861d97a7cf520e3ecdaefbf3023877fd6",
+      "bytes": 11844
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/390_the-open-window.md",
+      "title": "390 the-open-window",
+      "group": "Novel — decimo arco 401",
+      "url": "b09cc3d54a45ccf0.html",
+      "raw": "fonti/b09cc3d54a45ccf0.md",
+      "sha256": "2f18e220ff5528ff5116a5d847e99ea976713e82df3951aa6e068bb00d5b096a",
+      "bytes": 10828
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/391_una-sedia-da-chiedere.md",
+      "title": "391 una-sedia-da-chiedere",
+      "group": "Novel — decimo arco 401",
+      "url": "010ed7ecbee4be92.html",
+      "raw": "fonti/010ed7ecbee4be92.md",
+      "sha256": "a3a7aabee883c309d850de53755529633d328c70c93c0a101e02705171313c04",
+      "bytes": 11936
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/391_a-chair-to-ask-for.md",
+      "title": "391 a-chair-to-ask-for",
+      "group": "Novel — decimo arco 401",
+      "url": "4ee479d147c2672c.html",
+      "raw": "fonti/4ee479d147c2672c.md",
+      "sha256": "c09d0155b8198b0ad59b5aa5c6651f8e10bf4808c1087bae7aa88e2d96008d3b",
+      "bytes": 10702
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/392_dove-il-mare-prende-luce.md",
+      "title": "392 dove-il-mare-prende-luce",
+      "group": "Novel — decimo arco 401",
+      "url": "1aec51c6fbc8d468.html",
+      "raw": "fonti/1aec51c6fbc8d468.md",
+      "sha256": "7b1d8155480b5cc0f324c69956854903f58c3d0b2268a6762f8a0a9ed7ba1bf9",
+      "bytes": 11424
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/392_where-the-sea-takes-light.md",
+      "title": "392 where-the-sea-takes-light",
+      "group": "Novel — decimo arco 401",
+      "url": "86a9319a8900200a.html",
+      "raw": "fonti/86a9319a8900200a.md",
+      "sha256": "700e938c53d3cfcca50c2901c657ec9a148be1c7f1adae6d23a19bd98e6a620d",
+      "bytes": 10453
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/393_la-strada-piu-lunga.md",
+      "title": "393 la-strada-piu-lunga",
+      "group": "Novel — decimo arco 401",
+      "url": "bca8fe522c2458bf.html",
+      "raw": "fonti/bca8fe522c2458bf.md",
+      "sha256": "a17aa70b9e5119f70f31b83f90a85609787c14d816d4265c1e787394e308ee7c",
+      "bytes": 11788
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/393_the-longer-way.md",
+      "title": "393 the-longer-way",
+      "group": "Novel — decimo arco 401",
+      "url": "bdf0ab6079eebd9f.html",
+      "raw": "fonti/bdf0ab6079eebd9f.md",
+      "sha256": "2aab5190598188ada2f4836f46f375e31a62900ed502c90373931a5edddc9c46",
+      "bytes": 10767
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/394_il-rumore-della-chiave.md",
+      "title": "394 il-rumore-della-chiave",
+      "group": "Novel — decimo arco 401",
+      "url": "20c8bbf3019097d6.html",
+      "raw": "fonti/20c8bbf3019097d6.md",
+      "sha256": "b4dc6b6d1b88c011a60204513bbc198f7e342516867109bb55e9b32d5fb9b4af",
+      "bytes": 12611
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/394_the-sound-of-the-key.md",
+      "title": "394 the-sound-of-the-key",
+      "group": "Novel — decimo arco 401",
+      "url": "e09b737c3277623f.html",
+      "raw": "fonti/e09b737c3277623f.md",
+      "sha256": "fb899ed5b428585cca05a07a8e6540ef87c7f7f3812d4c62792746ada1092f59",
+      "bytes": 11634
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/395_tre-figure-sulla-riva.md",
+      "title": "395 tre-figure-sulla-riva",
+      "group": "Novel — decimo arco 401",
+      "url": "e57b9dd53e356dc9.html",
+      "raw": "fonti/e57b9dd53e356dc9.md",
+      "sha256": "2c3bc6d5180f821e4dbe71ca0180549e7d4e1c77151663724d3443d15e3fa9f8",
+      "bytes": 12888
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/395_three-figures-on-the-shore.md",
+      "title": "395 three-figures-on-the-shore",
+      "group": "Novel — decimo arco 401",
+      "url": "3da0180e8576737b.html",
+      "raw": "fonti/3da0180e8576737b.md",
+      "sha256": "21f2deb256fd7ee33b7321554c8416901270a316886e6dfafbf0ff70a87a490d",
+      "bytes": 12077
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/396_un-posto-abbastanza-lungo.md",
+      "title": "396 un-posto-abbastanza-lungo",
+      "group": "Novel — decimo arco 401",
+      "url": "c14884baa3d57ab4.html",
+      "raw": "fonti/c14884baa3d57ab4.md",
+      "sha256": "e2b5b1836e3c9d2d7f8b75cf628b3e0a129727738df8cd598efb21735a7f5b43",
+      "bytes": 12408
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/396_a-place-long-enough.md",
+      "title": "396 a-place-long-enough",
+      "group": "Novel — decimo arco 401",
+      "url": "ae873abc446310d4.html",
+      "raw": "fonti/ae873abc446310d4.md",
+      "sha256": "40d39432ffbe2b0e6177dee6914ab62adacf5aa28d645e34f51fcfa3a138f413",
+      "bytes": 11497
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/397_sounding.md",
+      "title": "397 sounding",
+      "group": "Novel — decimo arco 401",
+      "url": "546675c363e28098.html",
+      "raw": "fonti/546675c363e28098.md",
+      "sha256": "478cb13361360b1b19ad089f56b6fc05871afe9add52e844f45b054bb5d6ac41",
+      "bytes": 12957
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/397_sounding.md",
+      "title": "397 sounding",
+      "group": "Novel — decimo arco 401",
+      "url": "79f011ab3dfc805d.html",
+      "raw": "fonti/79f011ab3dfc805d.md",
+      "sha256": "a5424fffe6d408cfa7fc76a301ee96e4ef82584665e876113f5ac8a5ce4ab97d",
+      "bytes": 11644
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/IT/Volume_02/398_il-posto-sulla-carta.md",
+      "title": "398 il-posto-sulla-carta",
+      "group": "Novel — decimo arco 401",
+      "url": "2bf77d5debdc48e9.html",
+      "raw": "fonti/2bf77d5debdc48e9.md",
+      "sha256": "fe1f6ae5d994ed35f0f0eba80bf3ec0a46e13528a2ced26d47871606c26bc673",
+      "bytes": 13899
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/EN/Volume_02/398_a-place-on-the-map.md",
+      "title": "398 a-place-on-the-map",
+      "group": "Novel — decimo arco 401",
+      "url": "b0214088e5e9b59d.html",
+      "raw": "fonti/b0214088e5e9b59d.md",
+      "sha256": "8453340ab1135979f306b3ecb0ad3eea6c31f0f95599dc3e25f5e13e68b9f17a",
+      "bytes": 13563
+    },
+    {
+      "source": "CANONE_VIGENTE/Continuita_letteraria_401.json",
+      "title": "Continuita letteraria 401",
+      "group": "Novel — decimo arco 401",
+      "url": "7cd04e3158048ce7.html",
+      "raw": "fonti/7cd04e3158048ce7.json",
+      "sha256": "7cadab1d2364a5f8be97a518c7114afac9e3bfd0ccc91f0681aaf7dbbc5c72c7",
+      "bytes": 1658097
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/MANIFEST_NOVEL_024.json",
+      "title": "MANIFEST NOVEL 024",
+      "group": "Novel — decimo arco 401",
+      "url": "5f5cb2fb23ed8ec5.html",
+      "raw": "fonti/5f5cb2fb23ed8ec5.json",
+      "sha256": "1065937c52510b70150535d4ee1e8bbb09a241d48f0dd27079027f75c7f9c499",
+      "bytes": 29393
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/REGISTRO_NOVEL_401.json",
+      "title": "REGISTRO NOVEL 401",
+      "group": "Novel — decimo arco 401",
+      "url": "953c76443947850b.html",
+      "raw": "fonti/953c76443947850b.json",
+      "sha256": "4e8a3e8073077f948eb5de6e2d6857dc98c11b971682a0bc067d99fceb61b4c7",
+      "bytes": 151620
+    },
+    {
+      "source": "401_Registro_di_precedenza.md",
+      "title": "401 Registro di precedenza",
+      "group": "Novel — decimo arco 401",
+      "url": "942a06ca0140353e.html",
+      "raw": "fonti/942a06ca0140353e.md",
+      "sha256": "79152b8cf8cee465e5f35ea3f0cb2ce44c54f57b4554c6a0a257f00de23b2306",
+      "bytes": 244
+    },
+    {
+      "source": "RISERVATO_401_Regia_decimo_arco.md",
+      "title": "RISERVATO 401 Regia decimo arco",
+      "group": "Novel — decimo arco 401",
+      "url": "df576321510b8623.html",
+      "raw": "fonti/df576321510b8623.md",
+      "sha256": "7e22685b525031921045cc1a3ee679fdbc57bee70fb4bdac996fbb6a2452f93b",
+      "bytes": 8725
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/LEGGIMI.md",
+      "title": "LEGGIMI",
+      "group": "Novel — decimo arco 401",
+      "url": "292b1cf5b1850198.html",
+      "raw": "fonti/292b1cf5b1850198.md",
+      "sha256": "1c75276e3b46e70b6dbb0b2a26e2a686ddc08c7102a65bc84f6cd383dd4dd060",
+      "bytes": 298
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/LETTURA_Arco_10_IT.md",
+      "title": "LETTURA Arco 10 IT",
+      "group": "Novel — decimo arco 401",
+      "url": "170654ad63c8507c.html",
+      "raw": "fonti/170654ad63c8507c.md",
+      "sha256": "a2b27db3da290e600b4bdf10e1eb5ca673ef9bdb4450fe3860875aba762fc40f",
+      "bytes": 477129
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/LETTURA_Arco_10_EN.md",
+      "title": "LETTURA Arco 10 EN",
+      "group": "Novel — decimo arco 401",
+      "url": "fcf85e3288701fb7.html",
+      "raw": "fonti/fcf85e3288701fb7.md",
+      "sha256": "11018c76909889b4c0a4d3241fc99f17116922a63e194260e6dce2a62e2d07d5",
+      "bytes": 444002
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/PUBBLICAZIONE/IT/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — decimo arco 401",
+      "url": "4fca40b3410ba533.html",
+      "raw": "fonti/4fca40b3410ba533.csv",
+      "sha256": "11969d0cc172a264408a32fcf2e82fcd8a38cf9574da864a0281d3d0cd6fd464",
+      "bytes": 1560
+    },
+    {
+      "source": "NOVEL/EDIZIONE_024/PUBBLICAZIONE/EN/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — decimo arco 401",
+      "url": "a727ca3726f76aa9.html",
+      "raw": "fonti/a727ca3726f76aa9.csv",
+      "sha256": "bb97a7428c938dda45ad898934f1e79853d601a598a31637accd75698a351316",
+      "bytes": 1528
+    },
+    {
+      "source": "NOVEL/LETTURA_Volume_02_COMPLETO_IT.txt",
+      "title": "LETTURA Volume 02 COMPLETO IT",
+      "group": "Novel — decimo arco 401",
+      "url": "01ae189c13c49276.html",
+      "raw": "fonti/01ae189c13c49276.txt",
+      "sha256": "2480ddf1e9662650748ecc2ed7605659d3c06923e420bf6eff86a52ff29ff6d0",
+      "bytes": 2443292
+    },
+    {
+      "source": "NOVEL/LETTURA_Volume_02_COMPLETO_EN.txt",
+      "title": "LETTURA Volume 02 COMPLETO EN",
+      "group": "Novel — decimo arco 401",
+      "url": "1ff76aba77122f7f.html",
+      "raw": "fonti/1ff76aba77122f7f.txt",
+      "sha256": "8c8dc8c1e85da7932fbacfee929dacb9a4d1516dbe73647aa65328810d2a1a0c",
+      "bytes": 2262252
     }
   ],
   "precedence": "REGISTRO_PRECEDENZA_328.txt",
@@ -38570,7 +39398,7 @@
   "practical_faq_revision": "349",
   "operational_revision": "350",
   "current_topic_register": "350_Fonti_vigenti_per_argomento.md",
-  "current_revision": 400,
+  "current_revision": 401,
   "revision_373_scope": "Culti, legalità locale e pratiche biologiche; nessuna modifica delle progressioni.",
   "revision_374_scope": "Consolidamento, 24 rapporti, 48 reti, culture, fede, scene e risposta alle crisi. Progressioni e fatti protetti invariati.",
   "revision_376_scope": "Rappresentazione e applicazioni dell’orrore generativo, intimità aliena e scala ambientale e divina; nessuna progressione modificata.",
@@ -38581,9 +39409,9 @@
   "revision_381_scope": "Trentotto capitoli IT/EN; aggiornamenti letterari distinti dalla campagna.",
   "revision_382_scope": "58 capitoli, testo integrale italiano nella wiki e Biblioteca; secondo arco concluso, continuità della campagna distinta.",
   "revision_383_scope": "78 testi italiani integrali; terzo arco concluso, campagna distinta.",
-  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_400.json",
-  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019_ARCO06_ED020_ARCO07_ED021_ARCO08_ED022_ARCO09_ED023",
-  "current_novel_precedence_source": "400_Registro_di_precedenza.md",
+  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_401.json",
+  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019_ARCO06_ED020_ARCO07_ED021_ARCO08_ED022_ARCO09_ED023_ARCO10_ED024",
+  "current_novel_precedence_source": "401_Registro_di_precedenza.md",
   "revision_384_scope": "Ricomposizione in 25 capitoli, superata e conservata solo come archivio.",
   "revision_385_scope": "Primo arco italiano ampliato e revisionato, 38 capitoli separati. Inglese da riallineare; archi 2 e 3 non revisionati. Nessun accorpamento.",
   "english_novel_revision_385": false,

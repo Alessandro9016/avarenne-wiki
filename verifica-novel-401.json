@@ -1,0 +1,621 @@
+{
+  "revision": 401,
+  "chapter_pairs": 40,
+  "first_358_wiki_bodies_unchanged": true,
+  "protected_files_checked": 1519,
+  "source_hashes_checked": 4356,
+  "it_words": 76446,
+  "en_words": 77720,
+  "word_ranges": {
+    "it": [
+      1827,
+      2234
+    ],
+    "en": [
+      1816,
+      2468
+    ]
+  },
+  "errors": [],
+  "editorial": {
+    "revision": 401,
+    "date": "2026-12-01",
+    "whole_arc_reviewed": true,
+    "chapter_range": [
+      359,
+      398
+    ],
+    "method": [
+      "Quaranta capitoli integrali per lingua, con autorevisione delle versioni effettive e registri aggiornati di conteggi e SHA256.",
+      "Seconda lettura indipendente completa in entrambe le lingue, ripartita fra i collaboratori e documentata nei rapporti; rilievi risolti prima di questa approvazione.",
+      "Controllo di regia sulle scene chiave e sui raccordi con la continuità400 e la progettazione396: fatti scritti distinti dalle possibilità non realizzate.",
+      "Controlli di poteri, ranghi, contattoRuin, presenza personale diAlexander, allarme immediato, custodia, fonti e durate effettive.",
+      "Verifica di rotte, date, tariffe e saldi; garanziaYselle già liberata a giugno distinta dal nuovo accordo commerciale.",
+      "Volumi I e II completi; nessun evento del Volume III trattato come già avvenuto. Campagna e novel autonome."
+    ],
+    "resolved_peer_findings": [
+      {
+        "report": "PEER_A_DA_B.json",
+        "resolution": "Rilievi concreti chiusi e versioni finali verificate; hash controllati dal gate di approvazione."
+      },
+      {
+        "report": "PEER_B_DA_C.json",
+        "resolution": "Rilievi concreti chiusi e versioni finali verificate; hash controllati dal gate di approvazione."
+      },
+      {
+        "report": "PEER_C_DA_A.json",
+        "resolution": "Rilievi concreti chiusi e versioni finali verificate; hash controllati dal gate di approvazione."
+      },
+      {
+        "report": "PEER_398.json",
+        "resolution": "Rilievi concreti chiusi e versioni finali verificate; hash controllati dal gate di approvazione."
+      }
+    ],
+    "unresolved_concrete_errors": [],
+    "protected_sources_checked": 1519,
+    "checks": [
+      {
+        "n": 359,
+        "IT": {
+          "words": 1897,
+          "paragraphs": 16,
+          "sha256": "9acb1261f235f85d7bc12d07b3c3f97750e2e7250f4a6bf65d22fd312c871453"
+        },
+        "EN": {
+          "words": 2086,
+          "paragraphs": 16,
+          "sha256": "02cae6762fa35a1b882b1cf4c9b5d80371b9d4feedc7e2aefdcbdf1db1fa8a84"
+        }
+      },
+      {
+        "n": 360,
+        "IT": {
+          "words": 1903,
+          "paragraphs": 17,
+          "sha256": "6aab14d827c2b00f0653535e4bd864db7febc66bd3479deef58c6edeb5fbf1de"
+        },
+        "EN": {
+          "words": 1991,
+          "paragraphs": 17,
+          "sha256": "0254fdb2037c06a38204f6cd4cc36db56d248a010173f0973b769be88df92701"
+        }
+      },
+      {
+        "n": 361,
+        "IT": {
+          "words": 1881,
+          "paragraphs": 16,
+          "sha256": "709d2ccc1af49bd70ba17fe9a3148367ee55c6353586b961e96551312be43bef"
+        },
+        "EN": {
+          "words": 2032,
+          "paragraphs": 16,
+          "sha256": "f0b3546182c33a2d86f87a620ca4f4b2fa29617d3ee87c9e309bfbfff5a6ac8e"
+        }
+      },
+      {
+        "n": 362,
+        "IT": {
+          "words": 1894,
+          "paragraphs": 17,
+          "sha256": "87760b2cb5bc64df899e2104a25e37121547795e49512d602baf906a9c70378e"
+        },
+        "EN": {
+          "words": 1994,
+          "paragraphs": 17,
+          "sha256": "28eaeb81b9fb8aa15188f22103d31d960730ccc635a082172af0864bd3381595"
+        }
+      },
+      {
+        "n": 363,
+        "IT": {
+          "words": 1871,
+          "paragraphs": 16,
+          "sha256": "11d2d85bcf7fbb19188abb1f9bf186a60a41b3f412a3b11db6ab91ff9637aa10"
+        },
+        "EN": {
+          "words": 2009,
+          "paragraphs": 16,
+          "sha256": "a730c0721c1c96bc4e11ffd17537c3fec3b06bbb52428175f0a860c0f0bbe81e"
+        }
+      },
+      {
+        "n": 364,
+        "IT": {
+          "words": 1858,
+          "paragraphs": 16,
+          "sha256": "2cf1f2355664adc21b7c2a18402b130011abaa2cdeb0d597630a890a77b98c5d"
+        },
+        "EN": {
+          "words": 1914,
+          "paragraphs": 16,
+          "sha256": "75dfdb439b887f1608aa4ce6319430137778d43df120f1c50c0ba4c0ef4120ab"
+        }
+      },
+      {
+        "n": 365,
+        "IT": {
+          "words": 1858,
+          "paragraphs": 16,
+          "sha256": "ccae87507001f1419e0c619dba0380ecd13504b59015d95e807b77cdc534247a"
+        },
+        "EN": {
+          "words": 1907,
+          "paragraphs": 16,
+          "sha256": "69b89ea87c5bea1005d77d91415ffa5ea2a34002482f29f67449cfbcd4f1ab92"
+        }
+      },
+      {
+        "n": 366,
+        "IT": {
+          "words": 1841,
+          "paragraphs": 16,
+          "sha256": "dfd1a9fe2271cc4acb7f711b21f6faa1cae079a94cbfad1fd0b5c5cb84b6d570"
+        },
+        "EN": {
+          "words": 1880,
+          "paragraphs": 16,
+          "sha256": "2ebed2584f4a27de6cdc74f6ae82751fea89ff2f4098b9b34957994b7272e242"
+        }
+      },
+      {
+        "n": 367,
+        "IT": {
+          "words": 1955,
+          "paragraphs": 16,
+          "sha256": "8228d30ff2b06dfad1082df67cc13c0f9da9febb76d9a09cec6ec71772f008b4"
+        },
+        "EN": {
+          "words": 2008,
+          "paragraphs": 16,
+          "sha256": "817fb43fc2ebb7534f0da137f4fed0236b30a21804d93f0792e3cbf90b9f5c67"
+        }
+      },
+      {
+        "n": 368,
+        "IT": {
+          "words": 1905,
+          "paragraphs": 16,
+          "sha256": "00fccea52a296743bc743a983261760fac714fb45c57ec5099986561fa53c1ce"
+        },
+        "EN": {
+          "words": 1888,
+          "paragraphs": 16,
+          "sha256": "8bd18f8f48bdc3b0713640633c568158674220ab8b4b5a4339c89eb02e1807bf"
+        }
+      },
+      {
+        "n": 369,
+        "IT": {
+          "words": 1895,
+          "paragraphs": 16,
+          "sha256": "f78fb162202f30995d540df93eff2097af3a735aadf06e83c8f6f906deedf55d"
+        },
+        "EN": {
+          "words": 1888,
+          "paragraphs": 16,
+          "sha256": "18a4dccf56ce1323066327f2207fa7dff47d6ab2e3be03ad3de4ba29c84d5662"
+        }
+      },
+      {
+        "n": 370,
+        "IT": {
+          "words": 1915,
+          "paragraphs": 16,
+          "sha256": "0b53b0e1710e0e19010312c9cc2a744967db528e2094cef5920c4fc663b6299a"
+        },
+        "EN": {
+          "words": 1861,
+          "paragraphs": 16,
+          "sha256": "aa41ae92bab3be9aa80591dd668145a25592482bf14b4564f3956a3b29fb13ed"
+        }
+      },
+      {
+        "n": 371,
+        "IT": {
+          "words": 1990,
+          "paragraphs": 16,
+          "sha256": "47aa8becb64c67f4d5e09c0b3ea79933059860e087fbaeec42ecc7b1511fefb1"
+        },
+        "EN": {
+          "words": 1910,
+          "paragraphs": 16,
+          "sha256": "5d9d164d38a3fe9a176934b0c25c34f0ff0d1c50f029cced906bbcd8d3b27b2e"
+        }
+      },
+      {
+        "n": 372,
+        "IT": {
+          "words": 1834,
+          "paragraphs": 16,
+          "sha256": "e0fd95bf0b7450d9e8ba53cef27cc2fc228b12d8c9a6575fba69fa57282c99a8"
+        },
+        "EN": {
+          "words": 1996,
+          "paragraphs": 16,
+          "sha256": "d064630c1def95262a0169927ac0d2db67ad354ea1ae1e7cd409cc61ef380014"
+        }
+      },
+      {
+        "n": 373,
+        "IT": {
+          "words": 1882,
+          "paragraphs": 16,
+          "sha256": "2c6fd3dafd66040373589aeaa3d62f540c183f58a5857d8af0a4974be296a84e"
+        },
+        "EN": {
+          "words": 1998,
+          "paragraphs": 16,
+          "sha256": "e2c3c213d1184bd6cf359bc439d14c7598c67ffba22d470a949e012863e24c6d"
+        }
+      },
+      {
+        "n": 374,
+        "IT": {
+          "words": 1850,
+          "paragraphs": 16,
+          "sha256": "d1c3225e3b548dc154e53542d14debf960b992aad49cc0e2fb67743722837247"
+        },
+        "EN": {
+          "words": 1974,
+          "paragraphs": 16,
+          "sha256": "8b3c6e0f25f125aa68e803196eb8c7722312d8853dc84b29ff97ff15c1ed0344"
+        }
+      },
+      {
+        "n": 375,
+        "IT": {
+          "words": 1862,
+          "paragraphs": 16,
+          "sha256": "99d7839617ba1da630c00f26b19f5e094abe986b40f3987886f62ba7ec2b6a2f"
+        },
+        "EN": {
+          "words": 1910,
+          "paragraphs": 16,
+          "sha256": "cd0c2ad16cb31d5e41cf1a1a6fc236bbb1cb59f3e2551d4c3e7738c2b2306093"
+        }
+      },
+      {
+        "n": 376,
+        "IT": {
+          "words": 1857,
+          "paragraphs": 16,
+          "sha256": "f3fe05ad3b6a8674b9fecf45df496a0f1a707dd2e7898bfee6797e2f50125ab1"
+        },
+        "EN": {
+          "words": 1899,
+          "paragraphs": 16,
+          "sha256": "ee07568fab45128096b6e562347aab5d674baa63b6ebd2c495849f994fb44092"
+        }
+      },
+      {
+        "n": 377,
+        "IT": {
+          "words": 1835,
+          "paragraphs": 16,
+          "sha256": "9830cc16e4c9d884cb2f770aad24f8b43f482c2183ac32670a7ba7a5a1732a61"
+        },
+        "EN": {
+          "words": 1836,
+          "paragraphs": 16,
+          "sha256": "7ce38b88f8e1f2cf244513c7c8334d51b78ff28f536a51ec22fa9df78bfe372f"
+        }
+      },
+      {
+        "n": 378,
+        "IT": {
+          "words": 1864,
+          "paragraphs": 16,
+          "sha256": "e7e1161277bddf75c56cef329bb223998c3a6d72c343a9e4d7a7883d28a52266"
+        },
+        "EN": {
+          "words": 1818,
+          "paragraphs": 16,
+          "sha256": "e77e950b5358e2b79e201aa4b47bc096625db933e3a0012d5d8dbda60f155d4f"
+        }
+      },
+      {
+        "n": 379,
+        "IT": {
+          "words": 1918,
+          "paragraphs": 17,
+          "sha256": "af46c8b6cc14d29e25b0bacca729f38a403d7055989045c42ddd3f80ba4bf04b"
+        },
+        "EN": {
+          "words": 1865,
+          "paragraphs": 17,
+          "sha256": "5616c9e9d622566c9f8ba79052ee47eba69ac9a03a8953c762ceb091b2be6bb4"
+        }
+      },
+      {
+        "n": 380,
+        "IT": {
+          "words": 1948,
+          "paragraphs": 17,
+          "sha256": "d9b0a914fc769a15200f587461081208dc12fb96ebeee79d9a013c48ae8aa2e7"
+        },
+        "EN": {
+          "words": 1930,
+          "paragraphs": 17,
+          "sha256": "4de53732e26c985857166b5a279f4f2caf32917c84efc97872ae44961d3bccdf"
+        }
+      },
+      {
+        "n": 381,
+        "IT": {
+          "words": 1919,
+          "paragraphs": 17,
+          "sha256": "ce076a7ce7e1aefc7ebcc1633c314803186d07fa9be4444f01371af12ba89a2b"
+        },
+        "EN": {
+          "words": 1858,
+          "paragraphs": 17,
+          "sha256": "d34774891d364a8e2e521a3f354ba2c159db6d7cbdc6ac462d082486f56ef70a"
+        }
+      },
+      {
+        "n": 382,
+        "IT": {
+          "words": 1945,
+          "paragraphs": 17,
+          "sha256": "57fe2e040c80be7d7f11fd249176c6e1483b83a6e074f25908b7c105642af614"
+        },
+        "EN": {
+          "words": 1834,
+          "paragraphs": 17,
+          "sha256": "a14433e8debf0bcf8c6508cd7a6dd0f68499fecdbc8d0783ec5cdf01080b3875"
+        }
+      },
+      {
+        "n": 383,
+        "IT": {
+          "words": 1905,
+          "paragraphs": 16,
+          "sha256": "3afbb7702763b2d9917c9adbcdb7f24bf13cc5c3a31f22988af6c36e96819dcd"
+        },
+        "EN": {
+          "words": 1818,
+          "paragraphs": 16,
+          "sha256": "429ea7bc66b9ef0aace8cccfed36a9410162496e4ed5b63a29336e8016a8efa5"
+        }
+      },
+      {
+        "n": 384,
+        "IT": {
+          "words": 1946,
+          "paragraphs": 16,
+          "sha256": "f50822d954c42cc2527a4f49c27d5b7cc1549c6f3cc2868ab28e067c0dd44788"
+        },
+        "EN": {
+          "words": 1822,
+          "paragraphs": 16,
+          "sha256": "b6073e2549942487e5422ed7c3d984ad8aa741bc578532a799a389461c16fc61"
+        }
+      },
+      {
+        "n": 385,
+        "IT": {
+          "words": 1885,
+          "paragraphs": 18,
+          "sha256": "e1ea71f8f1e7c34c09856ae7de33fe2be750743fa8d287326317f84f283508f4"
+        },
+        "EN": {
+          "words": 2040,
+          "paragraphs": 18,
+          "sha256": "51a8a1d5d0fdfe8f4dcfedec873bc398ada9bd70b08a8bf469ab052cb2e6400a"
+        }
+      },
+      {
+        "n": 386,
+        "IT": {
+          "words": 1906,
+          "paragraphs": 18,
+          "sha256": "2fdc645b4619488b73eb5b802f4e9099668f3d59a8212001d6cb435bdc2ec0c8"
+        },
+        "EN": {
+          "words": 2051,
+          "paragraphs": 18,
+          "sha256": "48a7a644d2229b8496b0c1e281c09e04cf622d33b0f49815c5a824b8791f4583"
+        }
+      },
+      {
+        "n": 387,
+        "IT": {
+          "words": 1855,
+          "paragraphs": 17,
+          "sha256": "7079ea1a25567f5f13f43920e9e74f95fb054863fc1b77d987c410d052a2c63b"
+        },
+        "EN": {
+          "words": 1916,
+          "paragraphs": 17,
+          "sha256": "b006f40d2b38d2bb57c72acbed5402a5ae13270862e275c2226bb38e85e20f77"
+        }
+      },
+      {
+        "n": 388,
+        "IT": {
+          "words": 1857,
+          "paragraphs": 16,
+          "sha256": "959e113feee5855f8128c3c964fe804682b7c03338d23677104681cc55b96eb4"
+        },
+        "EN": {
+          "words": 1917,
+          "paragraphs": 16,
+          "sha256": "1ff567d207af830f21308b78593941719536eb91cae026f9ad4fda481f718543"
+        }
+      },
+      {
+        "n": 389,
+        "IT": {
+          "words": 1880,
+          "paragraphs": 16,
+          "sha256": "92262d75eda8f1e6fcad7128c7725b7da6969cfce8015553fd1f644fdeb0e806"
+        },
+        "EN": {
+          "words": 1868,
+          "paragraphs": 16,
+          "sha256": "b870119a7fd96f6fc8b0a8ca0d7905457fb12cc2be0a19f5e005ee208db2183e"
+        }
+      },
+      {
+        "n": 390,
+        "IT": {
+          "words": 1875,
+          "paragraphs": 15,
+          "sha256": "9a992837685d338da43d7df1301a889861d97a7cf520e3ecdaefbf3023877fd6"
+        },
+        "EN": {
+          "words": 1852,
+          "paragraphs": 15,
+          "sha256": "2f18e220ff5528ff5116a5d847e99ea976713e82df3951aa6e068bb00d5b096a"
+        }
+      },
+      {
+        "n": 391,
+        "IT": {
+          "words": 1860,
+          "paragraphs": 16,
+          "sha256": "a3a7aabee883c309d850de53755529633d328c70c93c0a101e02705171313c04"
+        },
+        "EN": {
+          "words": 1817,
+          "paragraphs": 16,
+          "sha256": "c09d0155b8198b0ad59b5aa5c6651f8e10bf4808c1087bae7aa88e2d96008d3b"
+        }
+      },
+      {
+        "n": 392,
+        "IT": {
+          "words": 1827,
+          "paragraphs": 16,
+          "sha256": "7b1d8155480b5cc0f324c69956854903f58c3d0b2268a6762f8a0a9ed7ba1bf9"
+        },
+        "EN": {
+          "words": 1816,
+          "paragraphs": 16,
+          "sha256": "700e938c53d3cfcca50c2901c657ec9a148be1c7f1adae6d23a19bd98e6a620d"
+        }
+      },
+      {
+        "n": 393,
+        "IT": {
+          "words": 1854,
+          "paragraphs": 16,
+          "sha256": "a17aa70b9e5119f70f31b83f90a85609787c14d816d4265c1e787394e308ee7c"
+        },
+        "EN": {
+          "words": 1827,
+          "paragraphs": 16,
+          "sha256": "2aab5190598188ada2f4836f46f375e31a62900ed502c90373931a5edddc9c46"
+        }
+      },
+      {
+        "n": 394,
+        "IT": {
+          "words": 2046,
+          "paragraphs": 18,
+          "sha256": "b4dc6b6d1b88c011a60204513bbc198f7e342516867109bb55e9b32d5fb9b4af"
+        },
+        "EN": {
+          "words": 2097,
+          "paragraphs": 18,
+          "sha256": "fb899ed5b428585cca05a07a8e6540ef87c7f7f3812d4c62792746ada1092f59"
+        }
+      },
+      {
+        "n": 395,
+        "IT": {
+          "words": 2074,
+          "paragraphs": 18,
+          "sha256": "2c3bc6d5180f821e4dbe71ca0180549e7d4e1c77151663724d3443d15e3fa9f8"
+        },
+        "EN": {
+          "words": 2116,
+          "paragraphs": 18,
+          "sha256": "21f2deb256fd7ee33b7321554c8416901270a316886e6dfafbf0ff70a87a490d"
+        }
+      },
+      {
+        "n": 396,
+        "IT": {
+          "words": 2023,
+          "paragraphs": 18,
+          "sha256": "e2b5b1836e3c9d2d7f8b75cf628b3e0a129727738df8cd598efb21735a7f5b43"
+        },
+        "EN": {
+          "words": 2034,
+          "paragraphs": 18,
+          "sha256": "40d39432ffbe2b0e6177dee6914ab62adacf5aa28d645e34f51fcfa3a138f413"
+        }
+      },
+      {
+        "n": 397,
+        "IT": {
+          "words": 2042,
+          "paragraphs": 18,
+          "sha256": "478cb13361360b1b19ad089f56b6fc05871afe9add52e844f45b054bb5d6ac41"
+        },
+        "EN": {
+          "words": 1975,
+          "paragraphs": 18,
+          "sha256": "a5424fffe6d408cfa7fc76a301ee96e4ef82584665e876113f5ac8a5ce4ab97d"
+        }
+      },
+      {
+        "n": 398,
+        "IT": {
+          "words": 2234,
+          "paragraphs": 22,
+          "sha256": "fe1f6ae5d994ed35f0f0eba80bf3ec0a46e13528a2ced26d47871606c26bc673"
+        },
+        "EN": {
+          "words": 2468,
+          "paragraphs": 22,
+          "sha256": "8453340ab1135979f306b3ecb0ad3eea6c31f0f95599dc3e25f5e13e68b9f17a"
+        }
+      }
+    ],
+    "review_reports": [
+      "PEER_A_DA_B.md",
+      "PEER_B_DA_C.md",
+      "PEER_C_DA_A.md",
+      "PEER_398.md",
+      "LETTURE_REGIA.json"
+    ],
+    "technical_integration": "Da eseguire e verificare dopo esportazione."
+  },
+  "style_signals": {
+    "IT": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    },
+    "EN": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    }
+  },
+  "wiki_articles": 2566,
+  "html_files_checked": 6925,
+  "local_links_checked": 212921,
+  "local_link_errors": 0,
+  "current_editions": {
+    "arc1": "EDIZIONE_012",
+    "arc2": "EDIZIONE_014",
+    "arc3": "EDIZIONE_016",
+    "arc4": "EDIZIONE_018",
+    "arc5": "EDIZIONE_019",
+    "arc6": "EDIZIONE_020",
+    "arc7": "EDIZIONE_021",
+    "arc8": "EDIZIONE_022",
+    "arc9": "EDIZIONE_023",
+    "arc10": "EDIZIONE_024"
+  },
+  "current_novel_chapters": 398,
+  "volume1_complete": true,
+  "volume2_complete": true,
+  "volume2_written_chapters": 200,
+  "novel_campaign_independent": true,
+  "zip_created": false,
+  "push_performed": false,
+  "publication_pending_user_push": true
+}

@@ -1,0 +1,3308 @@
+{
+  "chapters": [
+    {
+      "n": 359,
+      "date": "812-12-04",
+      "time": "09:00–tarda mattina",
+      "pov": "Elias",
+      "place": "Neressa, scala coperta e cortile del banco",
+      "mentioned_ids": [],
+      "summary": "Elias e i compagni incontrano Eren realmente arrivata a Neressa. Una consegna e una dimostrazione sui flussi aprono il confronto sulle due rotte.",
+      "new_facts": [
+        "Eren è arrivata il 3 dicembre per lavoro; consegna un telaio di misurazione al destinatario locale.",
+        "La rotta interportuale via Nelle e il servizio locale fra gli approdi delle South Shoals sono distinti.",
+        "Eren offre misure, riferimenti e dubbi circoscritti sulle istruzioni cambiate; nessun nome di avversario è conosciuto."
+      ],
+      "knowledge": {
+        "gruppo": "Conosce Eren di persona, il suo mestiere e la distinzione fra le rotte.",
+        "Eren": "Conosce i quattro visitatori e riceve il loro recapito, non identità Edran o segreti del circolo."
+      },
+      "resources": {
+        "cash": "Nessun movimento. Elias 19; Alexander 67452 prima del conto 361.",
+        "objects": "Telaio consegnato; sonda e taccuino personali rimangono a Eren."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1897,
+          "paragraphs": 16,
+          "sha256": "9acb1261f235f85d7bc12d07b3c3f97750e2e7250f4a6bf65d22fd312c871453"
+        },
+        "EN": {
+          "words": 2086,
+          "paragraphs": 16,
+          "sha256": "02cae6762fa35a1b882b1cf4c9b5d80371b9d4feedc7e2aefdcbdf1db1fa8a84"
+        }
+      },
+      "title": "Il mare sotto la scala",
+      "en_title": "The Sea Beneath the Stairs",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336"
+      ],
+      "design_ability_ids": [
+        "EFF-19-I-M01",
+        "EFF-19-II-M01"
+      ],
+      "new": [
+        "Eren è arrivata il 3 dicembre per lavoro; consegna un telaio di misurazione al destinatario locale.",
+        "La rotta interportuale via Nelle e il servizio locale fra gli approdi delle South Shoals sono distinti.",
+        "Eren offre misure, riferimenti e dubbi circoscritti sulle istruzioni cambiate; nessun nome di avversario è conosciuto."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/359_il-mare-sotto-la-scala.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/359_il-mare-sotto-la-scala.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/359_the-sea-beneath-the-stairs.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-359.html",
+      "en_url": "novel-volume-02-chapter-359-en.html",
+      "id": "NOVEL-V02-C359"
+    },
+    {
+      "n": 360,
+      "date": "812-12-04",
+      "time": "mattina–primo pomeriggio",
+      "pov": "Yselle",
+      "place": "Neressa, officina diAdela",
+      "mentioned_ids": [
+        "CAST-001",
+        "CAST-461"
+      ],
+      "summary": "Yselle dimostra il problema delle guide e tratta il nuovo approvvigionamento con Rovik. Un messaggio del banco le dà il recapito del nipote.",
+      "new_facts": [
+        "Yselle è a Neressa dal 27 novembre per la nuova campagna costiera.",
+        "Mancano 200 kg di lega ordinaria; Rovik propone priorità in cambio di continuità negli acquisti.",
+        "La condizione commerciale viene distinta dalle spese reali già sostenute; le azioni liberate 8 giugno restano libere.",
+        "Yselle invia un invito ordinario al recapito del nipote; Martin resta a Lethorne."
+      ],
+      "knowledge": {
+        "Yselle": "Apprende il ritorno del nipote 3 dicembre e il recapito, non la sua posizione istantanea.",
+        "Rovik": "Conosce la richiesta e le correzioni di Yselle; ancora nessun metallo nuovo è prodotto."
+      },
+      "resources": {
+        "cash": "Nessun nuovo importo quantificato; servizi officina già concordati.",
+        "objects": "Gruppo dimostrativo, guida corretta e campioni ordinari presso Adela."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1903,
+          "paragraphs": 17,
+          "sha256": "6aab14d827c2b00f0653535e4bd864db7febc66bd3479deef58c6edeb5fbf1de"
+        },
+        "EN": {
+          "words": 1991,
+          "paragraphs": 17,
+          "sha256": "0254fdb2037c06a38204f6cd4cc36db56d248a010173f0973b769be88df92701"
+        }
+      },
+      "title": "La metà che manca",
+      "en_title": "The Missing Half",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-004",
+        "NOV-401-01",
+        "NOV-401-02"
+      ],
+      "on_scene_ids": [
+        "CAST-004",
+        "NOV-401-01",
+        "NOV-401-02"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Yselle è a Neressa dal 27 novembre per la nuova campagna costiera.",
+        "Mancano 200 kg di lega ordinaria; Rovik propone priorità in cambio di continuità negli acquisti.",
+        "La condizione commerciale viene distinta dalle spese reali già sostenute; le azioni liberate 8 giugno restano libere.",
+        "Yselle invia un invito ordinario al recapito del nipote; Martin resta a Lethorne."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/360_la-meta-che-manca.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/360_la-meta-che-manca.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/360_the-missing-half.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-360.html",
+      "en_url": "novel-volume-02-chapter-360-en.html",
+      "id": "NOVEL-V02-C360"
+    },
+    {
+      "n": 361,
+      "date": "812-12-04",
+      "time": "pomeriggio–cena",
+      "pov": "Alexander",
+      "place": "Neressa, alloggio e officina diYselle",
+      "mentioned_ids": [
+        "CAST-002",
+        "CAST-003",
+        "CAST-461",
+        "CAST-336",
+        "NOV-401-02"
+      ],
+      "summary": "Alexander paga il conto residuo e raggiunge la zia. L’affetto familiare e il gruppo dimostrativo conducono alla proposta di creare un campione il giorno seguente.",
+      "new_facts": [
+        "Yselle racconta il viaggio 19–27 novembre, con Martin rimasto a Lethorne.",
+        "La quantità richiesta è 200 kg di lega per ricambi, non 200 kg di pompe finite.",
+        "Confronto con Adela e Rovik concordato per 5 dicembre; nessuna produzione ancora eseguita.",
+        "Il ricordo antico compare soltanto nel POV di Alexander e non viene comunicato alla zia."
+      ],
+      "knowledge": {
+        "Alexander": "Conosce campione, dati, nuova trattativa e quantità.",
+        "Yselle": "Conosce offerta di prova del nipote; non conosce Edran."
+      },
+      "resources": {
+        "cash": {
+          "Alexander": {
+            "delta": -6,
+            "balance": 67446,
+            "purpose": "Notte 3 dicembre e quota posta del 358"
+          }
+        },
+        "objects": "Nessun nuovo campione creato; modello ordinario studiato."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1881,
+          "paragraphs": 16,
+          "sha256": "709d2ccc1af49bd70ba17fe9a3148367ee55c6353586b961e96551312be43bef"
+        },
+        "EN": {
+          "words": 2032,
+          "paragraphs": 16,
+          "sha256": "f0b3546182c33a2d86f87a620ca4f4b2fa29617d3ee87c9e309bfbfff5a6ac8e"
+        }
+      },
+      "title": "Un posto accanto allo sgabello",
+      "en_title": "A Place Beside the Stool",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-001",
+        "CAST-004",
+        "NOV-401-01",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-004",
+        "NOV-401-01",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Yselle racconta il viaggio 19–27 novembre, con Martin rimasto a Lethorne.",
+        "La quantità richiesta è 200 kg di lega per ricambi, non 200 kg di pompe finite.",
+        "Confronto con Adela e Rovik concordato per 5 dicembre; nessuna produzione ancora eseguita.",
+        "Il ricordo antico compare soltanto nel POV di Alexander e non viene comunicato alla zia."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/361_un-posto-accanto-allo-sgabello.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/361_un-posto-accanto-allo-sgabello.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/361_a-place-beside-the-stool.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-361.html",
+      "en_url": "novel-volume-02-chapter-361-en.html",
+      "id": "NOVEL-V02-C361"
+    },
+    {
+      "n": 362,
+      "date": "812-12-05",
+      "time": "mattina–pranzo",
+      "pov": "Livia",
+      "place": "Neressa, banco dei saggi e officina",
+      "mentioned_ids": [],
+      "summary": "Livia osserva la creazione di 300 g di lega, il taglio e il collaudo della guida. La prova riesce e Rovik deve riconoscere un’alternativa materiale reale.",
+      "new_facts": [
+        "Alexander crea 300 g di lega conosciuta, pesati e marcati separatamente dal campione originario.",
+        "Dal blocchetto si ricavano saggi e guida provata nel gruppo dimostrativo; verifica meccanica riuscita.",
+        "Adela conserva campioni, pezzo e registrazione dei controlli; Livia prepara copia per il deposito."
+      ],
+      "knowledge": {
+        "presenti": "Vedono origine, lavorabilità e prova riuscita del materiale.",
+        "Rovik": "Sa che la partita mancante può essere creata; non ottiene esclusiva sul potere."
+      },
+      "resources": {
+        "cash": "Nessun movimento.",
+        "material": "300 g creati; pezzo, saggi e scarti restano reali pressoofficina, distinti dalla futura partita 200 kg."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1894,
+          "paragraphs": 17,
+          "sha256": "87760b2cb5bc64df899e2104a25e37121547795e49512d602baf906a9c70378e"
+        },
+        "EN": {
+          "words": 1994,
+          "paragraphs": 17,
+          "sha256": "28eaeb81b9fb8aa15188f22103d31d960730ccc635a082172af0864bd3381595"
+        }
+      },
+      "title": "Il peso nuovo",
+      "en_title": "The New Weight",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035",
+        "CAST-004",
+        "NOV-401-01",
+        "NOV-401-02"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035",
+        "CAST-004",
+        "NOV-401-01",
+        "NOV-401-02"
+      ],
+      "design_ability_ids": [
+        "EFF-01-I-M01"
+      ],
+      "new": [
+        "Alexander crea 300 g di lega conosciuta, pesati e marcati separatamente dal campione originario.",
+        "Dal blocchetto si ricavano saggi e guida provata nel gruppo dimostrativo; verifica meccanica riuscita.",
+        "Adela conserva campioni, pezzo e registrazione dei controlli; Livia prepara copia per il deposito."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/362_il-peso-nuovo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/362_il-peso-nuovo.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/362_the-new-weight.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-362.html",
+      "en_url": "novel-volume-02-chapter-362-en.html",
+      "id": "NOVEL-V02-C362"
+    },
+    {
+      "n": 363,
+      "date": "812-12-05",
+      "time": "mattina–sera",
+      "pov": "Eren",
+      "place": "Neressa, banco, bottega e banchina",
+      "mentioned_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-035"
+      ],
+      "summary": "Eren conclude il proprio incarico e riceve conferma del ritorno già pagato. Conosce Therese e Cira durante consegne reali e ritrova Livia nel pomeriggio.",
+      "new_facts": [
+        "Il ritorno professionale di Eren comprende partenza 6 da Neressa e prosecuzione da Nelle; quota regolata dal committente.",
+        "Therese 57 anni Eclipse I vede una cassa nel corridoio buio con Night Sense.",
+        "Cira viene incontrata per la prima volta come rappresentante autentica del ritiro di una stecca da rivestire.",
+        "Livia riferisce a Eren il successo della prova del 362."
+      ],
+      "knowledge": {
+        "Eren": "Conosce ora Therese e Cira di persona, il recapito e la riuscita del materiale. Non conosce loro segreti o nemici."
+      },
+      "resources": {
+        "cash": "Nessun trasferimento fra Eren e Alexander; ritorno già pagato da cliente professionale.",
+        "objects": "Conferma ritorno conservata nel taccuino; stecca affidata alla bottega."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1871,
+          "paragraphs": 16,
+          "sha256": "11d2d85bcf7fbb19188abb1f9bf186a60a41b3f412a3b11db6ab91ff9637aa10"
+        },
+        "EN": {
+          "words": 2009,
+          "paragraphs": 16,
+          "sha256": "a730c0721c1c96bc4e11ffd17537c3fec3b06bbb52428175f0a860c0f0bbe81e"
+        }
+      },
+      "title": "Il posto già pagato",
+      "en_title": "The Passage Already Paid",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-336",
+        "CAST-340",
+        "CAST-338",
+        "CAST-032"
+      ],
+      "on_scene_ids": [
+        "CAST-336",
+        "CAST-340",
+        "CAST-338",
+        "CAST-032"
+      ],
+      "design_ability_ids": [
+        "EFF-19-II-M01",
+        "EFF-22-I-M04"
+      ],
+      "new": [
+        "Il ritorno professionale di Eren comprende partenza 6 da Neressa e prosecuzione da Nelle; quota regolata dal committente.",
+        "Therese 57 anni Eclipse I vede una cassa nel corridoio buio con Night Sense.",
+        "Cira viene incontrata per la prima volta come rappresentante autentica del ritiro di una stecca da rivestire.",
+        "Livia riferisce a Eren il successo della prova del 362."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/363_il-posto-gia-pagato.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/363_il-posto-gia-pagato.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/363_the-passage-already-paid.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-363.html",
+      "en_url": "novel-volume-02-chapter-363-en.html",
+      "id": "NOVEL-V02-C363"
+    },
+    {
+      "n": 364,
+      "date": "812-12-05",
+      "time": "pomeriggio",
+      "pov": "Alexander",
+      "place": "Neressa, deposito",
+      "mentioned_ids": [],
+      "summary": "Alexander produce quaranta pani di lega accettati da Yselle e due saggi extra destinati entrambi alla spedizione. Il carico viene preparato per il trasporto ordinario.",
+      "new_facts": [
+        "Generative Gate su matrice propria nella zona contigua, alimentato da Alexander per ciascun atto.",
+        "Creati 40 pani da 5 kg, totale 200 kg netti, più 2 saggi aggiuntivi da 100 g ciascuno.",
+        "10 casse da 4 pani; il legno viene contato nel peso di trasporto a parte.",
+        "Yselle accetta il dono per la campagna, senza cessione di quote né fornitura esclusiva eterna.",
+        "Matrice rimossa e raccordo cessato; merci affidate al convoglio per partenza 6.",
+        "Entrambi i due saggi extra da 100 g accompagnano la partita; Adela conserva soltanto il campione e i provini già ricavati dai 300 g del 362."
+      ],
+      "knowledge": {
+        "presenti": "Conoscono produzione, peso e accettazione della partita reale."
+      },
+      "resources": {
+        "cash": "Nessun pagamento o cessione di azioni.",
+        "material": {
+          "shipment_kg": 200,
+          "ingots": 40,
+          "kg_per_ingot": 5,
+          "crates": 10,
+          "extra_samples_kg": 0.2,
+          "sample_at_Adela_kg": 0,
+          "sample_with_delivery_kg": 0.2,
+          "earlier_sample_at_Adela": "Campione e provini preesistenti ricavati dai 300 g creati nel 362; distinti dai due extra."
+        },
+        "matrix": "Supporto proprio ritirato da Alexander; nessuna fabbrica automatica lasciata."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1858,
+          "paragraphs": 16,
+          "sha256": "2cf1f2355664adc21b7c2a18402b130011abaa2cdeb0d597630a890a77b98c5d"
+        },
+        "EN": {
+          "words": 1914,
+          "paragraphs": 16,
+          "sha256": "75dfdb439b887f1608aa4ce6319430137778d43df120f1c50c0ba4c0ef4120ab"
+        }
+      },
+      "title": "Quaranta pani",
+      "en_title": "Forty Ingots",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-001",
+        "CAST-004",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "NOV-401-01",
+        "NOV-401-02"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-004",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "NOV-401-01",
+        "NOV-401-02"
+      ],
+      "design_ability_ids": [
+        "EFF-01-V-M01"
+      ],
+      "new": [
+        "Generative Gate su matrice propria nella zona contigua, alimentato da Alexander per ciascun atto.",
+        "Creati 40 pani da 5 kg, totale 200 kg netti, più 2 saggi aggiuntivi da 100 g ciascuno.",
+        "10 casse da 4 pani; il legno viene contato nel peso di trasporto a parte.",
+        "Yselle accetta il dono per la campagna, senza cessione di quote né fornitura esclusiva eterna.",
+        "Matrice rimossa e raccordo cessato; merci affidate al convoglio per partenza 6.",
+        "Entrambi i due saggi extra da 100 g accompagnano la partita; Adela conserva soltanto il campione e i provini già ricavati dai 300 g del 362."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/364_quaranta-pani.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/364_quaranta-pani.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/364_forty-ingots.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-364.html",
+      "en_url": "novel-volume-02-chapter-364-en.html",
+      "id": "NOVEL-V02-C364"
+    },
+    {
+      "n": 365,
+      "date": "812-12-05",
+      "time": "tardo pomeriggio–sera",
+      "pov": "Elias",
+      "place": "Neressa, custodia portuale",
+      "mentioned_ids": [
+        "NOV-401-01"
+      ],
+      "summary": "Irena mostra la custodia trasferibile e un vincolo selettivo, predispone due moduli e assegna le riserve. Yselle stipula tre incarichi professionali distinti.",
+      "new_facts": [
+        "Irena 48 umana Chain IV introdotta in persona, resta a Neressa.",
+        "Portable Custody provato su carrello vuoto; Selective Bond su braccio e cavo raggiunti.",
+        "Due moduli con supporti di riserva e 120 ore effettive di quota dal momento dell’attivazione; inattivi fino all’uso.",
+        "Alexander assume presidio personale; ufficio custodia paga nolo e due eventuali tariffe detenuti dal proprio stanziamento.",
+        "Yselle concorda 5 Elias,2 Livia,4 Silas da pagare a chiusura 389."
+      ],
+      "knowledge": {
+        "gruppo": "Conosce mezzi, verifiche, quote e destinataria del subentro. Nessuna cattura già avvenuta o bersaglio nominato.",
+        "Irena": "Conosce incarico e responsabilità assunte, non i segreti dei pirati."
+      },
+      "resources": {
+        "cash": "Compensi futuri non liquidati; Elias ancora 19. Nessuna tariffa detenuti inclusa nei posti civili.",
+        "custody": "Due moduli, supporti di riserva, quote 120 h inattive; verifica residuo prima di ritorno.",
+        "tools": "Sagoma ordinaria e disegno per montaggio affidati a Elias."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1858,
+          "paragraphs": 16,
+          "sha256": "ccae87507001f1419e0c619dba0380ecd13504b59015d95e807b77cdc534247a"
+        },
+        "EN": {
+          "words": 1907,
+          "paragraphs": 16,
+          "sha256": "69b89ea87c5bea1005d77d91415ffa5ea2a34002482f29f67449cfbcd4f1ab92"
+        }
+      },
+      "title": "Quello che rimane chiuso",
+      "en_title": "What Stays Closed",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-004",
+        "NOV-396-02"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-004",
+        "NOV-396-02"
+      ],
+      "design_ability_ids": [
+        "EFF-13-IV-M02",
+        "EFF-13-III-M01"
+      ],
+      "new": [
+        "Irena 48 umana Chain IV introdotta in persona, resta a Neressa.",
+        "Portable Custody provato su carrello vuoto; Selective Bond su braccio e cavo raggiunti.",
+        "Due moduli con supporti di riserva e 120 ore effettive di quota dal momento dell’attivazione; inattivi fino all’uso.",
+        "Alexander assume presidio personale; ufficio custodia paga nolo e due eventuali tariffe detenuti dal proprio stanziamento.",
+        "Yselle concorda 5 Elias,2 Livia,4 Silas da pagare a chiusura 389."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/365_quello-che-rimane-chiuso.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/365_quello-che-rimane-chiuso.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/365_what-stays-closed.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-365.html",
+      "en_url": "novel-volume-02-chapter-365-en.html",
+      "id": "NOVEL-V02-C365"
+    },
+    {
+      "n": 366,
+      "date": "812-12-06",
+      "time": "mattina–pomeriggio",
+      "pov": "Silas",
+      "place": "Neressa e naveLesta",
+      "mentioned_ids": [
+        "NOV-396-02",
+        "NOV-401-01"
+      ],
+      "summary": "Silas si imbarca sulla Lesta con il gruppo ed Eren. Tavren organizza carico e accessi, mentre Yselle rimane per il proprio lavoro a Neressa.",
+      "new_facts": [
+        "Tavren Helm 52 Serekh salmastro ordinario, capitano Lesta.",
+        "Partono 4 membri viaggiatori più Eren con titolo professionale proprio.",
+        "10 casse con 40 pani imbarcate in stiva; corridoi liberi, due zone riparate sul ponte.",
+        "Moduli Irena consegnati e verificati ancora inattivi; Yselle non parte.",
+        "Silas non ha ricevuto una risposta nota alla richiesta del 4 novembre sulla lettera ritirata.",
+        "Entrambi i saggi extra da 100 g sono imbarcati con i propri riferimenti; i provini del 362 restano presso Adela."
+      ],
+      "knowledge": {
+        "viaggiatori": "Conoscono capitano, disposizione e tratta fino Nelle.",
+        "Yselle": "Vede la partenza della partita e resta Neressa."
+      },
+      "resources": {
+        "cash": {
+          "Alexander": {
+            "delta": -24,
+            "balance": 67422,
+            "purpose": "4 posti Neressa–Nelle"
+          }
+        },
+        "cargo": "200 kg netti nei 40 pani, più legno e due saggi extra da 100 g ciascuno; mezzi custodia separati."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1841,
+          "paragraphs": 16,
+          "sha256": "dfd1a9fe2271cc4acb7f711b21f6faa1cae079a94cbfad1fd0b5c5cb84b6d570"
+        },
+        "EN": {
+          "words": 1880,
+          "paragraphs": 16,
+          "sha256": "2ebed2584f4a27de6cdc74f6ae82751fea89ff2f4098b9b34957994b7272e242"
+        }
+      },
+      "title": "La Lesta",
+      "en_title": "The Lesta",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-035",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-336",
+        "CAST-004",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-336",
+        "CAST-004",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Tavren Helm 52 Serekh salmastro ordinario, capitano Lesta.",
+        "Partono 4 membri viaggiatori più Eren con titolo professionale proprio.",
+        "10 casse con 40 pani imbarcate in stiva; corridoi liberi, due zone riparate sul ponte.",
+        "Moduli Irena consegnati e verificati ancora inattivi; Yselle non parte.",
+        "Silas non ha ricevuto una risposta nota alla richiesta del 4 novembre sulla lettera ritirata.",
+        "Entrambi i saggi extra da 100 g sono imbarcati con i propri riferimenti; i provini del 362 restano presso Adela."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/366_la-lesta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/366_la-lesta.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/366_the-lesta.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-366.html",
+      "en_url": "novel-volume-02-chapter-366-en.html",
+      "id": "NOVEL-V02-C366"
+    },
+    {
+      "n": 367,
+      "date": "812-12-07",
+      "time": "mattina–sera",
+      "pov": "Elias",
+      "place": "Lesta, mareNeressa–Nelle",
+      "mentioned_ids": [],
+      "summary": "Elias ed Eren lavorano in modi diversi sul ponte, discutono i propri riferimenti e osservano gli uccelli seguire le correnti d’aria.",
+      "new_facts": [
+        "Eren concentra vento sulla vela secondo Tavren e legge instabilità raggiunte dell’acqua.",
+        "Elias trasferisce utensili reali nel proprio deposito e li recupera; Gravity Well sposta la tensione di un peso raggiunto.",
+        "Uccelli ordinari seguono le correnti presso la nave; Eren legge il flusso d’aria raggiunto, senza guidare gli animali. Nessuna bioluminescenza in questa scena."
+      ],
+      "knowledge": {
+        "Elias_Eren": "Comprendono meglio differenze e limiti concreti dei rispettivi lavori; affinità e attrito personali."
+      },
+      "resources": {
+        "cash": "Nessun movimento; pasto di bordo incluso nel servizio.",
+        "powers": "Ranghi invariati, nessun nuovo supporto lasciato attivo."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1955,
+          "paragraphs": 16,
+          "sha256": "8228d30ff2b06dfad1082df67cc13c0f9da9febb76d9a09cec6ec71772f008b4"
+        },
+        "EN": {
+          "words": 2008,
+          "paragraphs": 16,
+          "sha256": "817fb43fc2ebb7534f0da137f4fed0236b30a21804d93f0792e3cbf90b9f5c67"
+        }
+      },
+      "title": "La strada nell’aria",
+      "en_title": "The Road Through the Air",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-336",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-336",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-19-II-M01",
+        "EFF-19-II-M03",
+        "EFF-13-III-M02",
+        "EFF-09-III-M02",
+        "EFF-19-I-M01"
+      ],
+      "new": [
+        "Eren concentra vento sulla vela secondo Tavren e legge instabilità raggiunte dell’acqua.",
+        "Elias trasferisce utensili reali nel proprio deposito e li recupera; Gravity Well sposta la tensione di un peso raggiunto.",
+        "Uccelli ordinari seguono le correnti presso la nave; Eren legge il flusso d’aria raggiunto, senza guidare gli animali. Nessuna bioluminescenza in questa scena."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/367_la-strada-nellaria.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/367_la-strada-nellaria.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/367_the-road-through-the-air.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-367.html",
+      "en_url": "novel-volume-02-chapter-367-en.html",
+      "id": "NOVEL-V02-C367"
+    },
+    {
+      "n": 368,
+      "date": "812-12-08",
+      "time": "giorno–sera",
+      "pov": "Silas",
+      "place": "Nelle, banco vettore e sostaLesta",
+      "mentioned_ids": [
+        "CAST-340"
+      ],
+      "summary": "Silas incontra Cira nella propria figura e controlla un atto presente autentico. Il confronto professionale lascia spazio a una simpatia che non equivale a una biografia verificata.",
+      "new_facts": [
+        "Cira presenta identità vera e consegna reale per Tavren; personale del vettore la conosce.",
+        "Recognition Check conferma paternità operativa di voce e firma in corso, non onestà futura.",
+        "Cira dichiara Mask II; nessuna rappresentazione falsa viene usata nella scena.",
+        "Eren rimette in sede il fermo della propria borsa con utensile prestato e restituito."
+      ],
+      "knowledge": {
+        "Silas_gruppo": "Conoscono Cira e il controllo limitato compiuto; non conoscono il piano del 10.",
+        "Cira": "Conosce ormai Silas e il suo mestiere, oltre alle persone incontrate al banco."
+      },
+      "resources": {
+        "cash": "Nessun nuovo esborso quantificato; pasto Silas presso locale convenzionato compreso nel titolo del vettore. Nessun acquisto o compenso per riparazione Eren.",
+        "cargo": "Casse e moduli rimangono sotto la responsabilità del servizio durante la sosta."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1905,
+          "paragraphs": 16,
+          "sha256": "00fccea52a296743bc743a983261760fac714fb45c57ec5099986561fa53c1ce"
+        },
+        "EN": {
+          "words": 1888,
+          "paragraphs": 16,
+          "sha256": "8bd18f8f48bdc3b0713640633c568158674220ab8b4b5a4339c89eb02e1807bf"
+        }
+      },
+      "title": "Il nome presentato",
+      "en_title": "The Name She Gave",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-035",
+        "CAST-338",
+        "CAST-336",
+        "CAST-001",
+        "CAST-032",
+        "CAST-002",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-338",
+        "CAST-336",
+        "CAST-001",
+        "CAST-032",
+        "CAST-002",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-07-I-M03"
+      ],
+      "new": [
+        "Cira presenta identità vera e consegna reale per Tavren; personale del vettore la conosce.",
+        "Recognition Check conferma paternità operativa di voce e firma in corso, non onestà futura.",
+        "Cira dichiara Mask II; nessuna rappresentazione falsa viene usata nella scena.",
+        "Eren rimette in sede il fermo della propria borsa con utensile prestato e restituito."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/368_il-nome-presentato.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/368_il-nome-presentato.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/368_the-name-she-gave.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-368.html",
+      "en_url": "novel-volume-02-chapter-368-en.html",
+      "id": "NOVEL-V02-C368"
+    },
+    {
+      "n": 369,
+      "date": "812-12-08",
+      "time": "giorno–sera",
+      "pov": "Naor",
+      "place": "SouthShoals, nave di appoggioBlackWake",
+      "mentioned_ids": [
+        "CAST-338"
+      ],
+      "summary": "Naor prepara il naufragio mirato del 10 e ordina a Dara di eliminare Cira dopo il pagamento. Cura del corpo e potenza Tempest compaiono come realtà distinte.",
+      "new_facts": [
+        "Primo segnale autentico e successiva rettifica falsa fanno parte del piano; ritorno della nave già individuato.",
+        "Naor 40 Tempest IV e Dara 47 Maw III sono Serekh di acqua dolce; riserva corporea separata dall’esercizio delle Effigi.",
+        "Ordine esplicito a Dara di eliminare Cira quando non servirà più dopo pagamento; Cira non ne è informata.",
+        "Dara consuma bordo metallico raggiunto; Naor prova Flow Arrest e Pressure Insulation.",
+        "Naor aspetta aggiornamenti ordinari e non conosce ancora tutti i passeggeri o il nuovo carico."
+      ],
+      "knowledge": {
+        "Naor_Dara": "Conoscono piano e ordine omicida.",
+        "protagonisti": "Nessuna conoscenza del contenuto di questo POV.",
+        "Cira": "Conosce la frode che prepara, non l’ordine contro di lei."
+      },
+      "resources": {
+        "cash": "Nessun pagamento in scena, nessuna taglia o denaro trasferito.",
+        "resources": "Nave d’appoggio, riferimenti locali e acqua dolce; riserva Tempest propria distinta."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1895,
+          "paragraphs": 16,
+          "sha256": "f78fb162202f30995d540df93eff2097af3a735aadf06e83c8f6f906deedf55d"
+        },
+        "EN": {
+          "words": 1888,
+          "paragraphs": 16,
+          "sha256": "18a4dccf56ce1323066327f2207fa7dff47d6ab2e3be03ad3de4ba29c84d5662"
+        }
+      },
+      "title": "Prima il ritorno",
+      "en_title": "The Way Back First",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-482",
+        "CAST-483"
+      ],
+      "on_scene_ids": [
+        "CAST-482",
+        "CAST-483"
+      ],
+      "design_ability_ids": [
+        "EFF-19-III-M01",
+        "EFF-19-IV-M01",
+        "EFF-19-IV-M02",
+        "EFF-20-I-M03"
+      ],
+      "new": [
+        "Primo segnale autentico e successiva rettifica falsa fanno parte del piano; ritorno della nave già individuato.",
+        "Naor 40 Tempest IV e Dara 47 Maw III sono Serekh di acqua dolce; riserva corporea separata dall’esercizio delle Effigi.",
+        "Ordine esplicito a Dara di eliminare Cira quando non servirà più dopo pagamento; Cira non ne è informata.",
+        "Dara consuma bordo metallico raggiunto; Naor prova Flow Arrest e Pressure Insulation.",
+        "Naor aspetta aggiornamenti ordinari e non conosce ancora tutti i passeggeri o il nuovo carico."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/369_prima-il-ritorno.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/369_prima-il-ritorno.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/369_the-way-back-first.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-369.html",
+      "en_url": "novel-volume-02-chapter-369-en.html",
+      "id": "NOVEL-V02-C369"
+    },
+    {
+      "n": 370,
+      "date": "812-12-09",
+      "time": "circa01:00–sera",
+      "pov": "Eren",
+      "place": "Nelle–SouthShoals, Lesta",
+      "mentioned_ids": [],
+      "summary": "Eren torna a casa sulla Lesta e conosce Pera, sopravvissuto a un incidente. Il suo racconto limitato apre un controllo immediato a terra.",
+      "new_facts": [
+        "16 ore 15 di moto e 4 ore circa di attese/imbarco, con arrivo sera 9.",
+        "Pera 30 umano racconta soltanto ciò che ricorda della rettifica e dell’incidente; Livia conserva la parte autorizzata.",
+        "Therese attenua segnali propri con Eclipse I e accompagna Pera verso casa; non occulta un’intera nave.",
+        "Eren conduce il gruppo al banco ancora aperto, poi tornerà al proprio alloggio."
+      ],
+      "knowledge": {
+        "gruppo": "Conosce Pera e il dubbio su una correzione passata, non gli autori.",
+        "Pera": "Conosce gli interlocutori presenti, sceglie riposo e recapito."
+      },
+      "resources": {
+        "cash": {
+          "Alexander": {
+            "delta": -16,
+            "balance": 67406,
+            "purpose": "4 posti Nelle–South Shoals"
+          }
+        },
+        "Eren": "Passaggio di ritorno professionale già coperto.",
+        "cargo": "40 pani e moduli continuano il trasporto ordinario."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1915,
+          "paragraphs": 16,
+          "sha256": "0b53b0e1710e0e19010312c9cc2a744967db528e2094cef5920c4fc663b6299a"
+        },
+        "EN": {
+          "words": 1861,
+          "paragraphs": 16,
+          "sha256": "aa41ae92bab3be9aa80591dd668145a25592482bf14b4564f3956a3b29fb13ed"
+        }
+      },
+      "title": "Il tratto verso casa",
+      "en_title": "The Stretch Toward Home",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-336",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-338",
+        "CAST-340",
+        "CAST-337",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-336",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-338",
+        "CAST-340",
+        "CAST-337",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-19-II-M01",
+        "EFF-22-I-M03"
+      ],
+      "new": [
+        "16 ore 15 di moto e 4 ore circa di attese/imbarco, con arrivo sera 9.",
+        "Pera 30 umano racconta soltanto ciò che ricorda della rettifica e dell’incidente; Livia conserva la parte autorizzata.",
+        "Therese attenua segnali propri con Eclipse I e accompagna Pera verso casa; non occulta un’intera nave.",
+        "Eren conduce il gruppo al banco ancora aperto, poi tornerà al proprio alloggio."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/370_il-tratto-verso-casa.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/370_il-tratto-verso-casa.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/370_the-stretch-toward-home.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-370.html",
+      "en_url": "novel-volume-02-chapter-370-en.html",
+      "id": "NOVEL-V02-C370"
+    },
+    {
+      "n": 371,
+      "date": "812-12-09",
+      "time": "sera, dopo arrivo",
+      "pov": "Alexander",
+      "place": "SouthShoals, banco, pontile e Lesta",
+      "mentioned_ids": [
+        "CAST-337",
+        "CAST-004",
+        "NOV-396-02"
+      ],
+      "summary": "Alexander cura una scottatura e aiuta a rendere praticabile il pontile; il gruppo controlla le comunicazioni e prepara i riferimenti del servizio del 10.",
+      "new_facts": [
+        "Scottatura dell’addetto curata sul danno raggiunto; cuneo di legno creato e montato nel sostegno del gradino.",
+        "Addetta autentica del posto mostra il canale, primo segnale provato con risposta Lesta.",
+        "Due raccolte riparate percorse: tettoia poppiera e spazio davanti cabina; Elias investirà e proverà i riferimenti 372.",
+        "Richiamo a voce più punto luminoso schermabile concordati; Alexander predisporrà mezzo 372 e sarà a bordo.",
+        "Custodia 120 h ancora inattiva, supporti verificati; nessuna minaccia immediata identificata ignorata."
+      ],
+      "knowledge": {
+        "gruppo_capitano": "Conoscono rischio limitato di rettifiche, canale e controlli del servizio. Non conoscono Naor,Dara o il piano.",
+        "Alexander": "Ha percorso riferimenti ottici reali locali; nessuna conoscenza universale delle coste."
+      },
+      "resources": {
+        "cash": "Nessun nuovo pagamento; alloggio/pasti della sosta nel conto da regolare 389. Elias 19; Alexander 67406.",
+        "custody": "Quote 120 h pronte e inattive; presidio personale confermato.",
+        "cargo": "Partita ancora assicurata per il servizio; nessuna perdita di materiale."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1990,
+          "paragraphs": 16,
+          "sha256": "47aa8becb64c67f4d5e09c0b3ea79933059860e087fbaeec42ecc7b1511fefb1"
+        },
+        "EN": {
+          "words": 1910,
+          "paragraphs": 16,
+          "sha256": "5d9d164d38a3fe9a176934b0c25c34f0ff0d1c50f029cced906bbcd8d3b27b2e"
+        }
+      },
+      "title": "Le luci che si vedono",
+      "en_title": "The Lights They Can See",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-05-I-M03",
+        "EFF-01-I-M01",
+        "EFF-04-I-M01"
+      ],
+      "new": [
+        "Scottatura dell’addetto curata sul danno raggiunto; cuneo di legno creato e montato nel sostegno del gradino.",
+        "Addetta autentica del posto mostra il canale, primo segnale provato con risposta Lesta.",
+        "Due raccolte riparate percorse: tettoia poppiera e spazio davanti cabina; Elias investirà e proverà i riferimenti 372.",
+        "Richiamo a voce più punto luminoso schermabile concordati; Alexander predisporrà mezzo 372 e sarà a bordo.",
+        "Custodia 120 h ancora inattiva, supporti verificati; nessuna minaccia immediata identificata ignorata."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/371_le-luci-che-si-vedono.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/371_le-luci-che-si-vedono.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/371_the-lights-they-can-see.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-371.html",
+      "en_url": "novel-volume-02-chapter-371-en.html",
+      "id": "NOVEL-V02-C371"
+    },
+    {
+      "n": 372,
+      "date": "812-12-10",
+      "time": "Mattina, preparazione e partenza del servizio locale",
+      "pov": "Elias Veyne",
+      "place": "South Shoals, pontile e Lesta",
+      "title": "Il luogo dove tornare",
+      "en_title": "Somewhere to Return To",
+      "mentioned_ids": [
+        "CAST-031"
+      ],
+      "summary": "Elias raggiunge e prova gli accessi di soccorso sulla Lesta prima della partenza. Una richiesta di carico incompatibile gli impone di mantenere libero lo spazio riservato alle coperte; il primo segnale di riva viene verificato prima della manovra.",
+      "new_facts": [
+        "Un Return Mark collega il corridoio laterale di dritta vicino al boccaporto alla tettoia poppiera, con arrivo corretto dopo prove con remo e persona sostenuta.",
+        "Secondo riferimento raggiunto davanti alla cabina; due raccolte e corridoi laterali liberi.",
+        "Held Chamber contiene due coperte asciutte, cunei e una cima corta realmente trasferiti.",
+        "Alexander è a bordo. Luce Halo in coppa schermata su staffa, aperta meccanicamente verso il ponte anteriore; accompagna il richiamo vocale.",
+        "Un operaio adulto ordinario viaggia nel servizio locale con attrezzi; un telaio ingombrante rimane a terra."
+      ],
+      "knowledge": {
+        "Elias": "Conosce riferimenti, arrivi e scorte che ha raggiunto e provato. Non conosce un attacco attuale.",
+        "Gruppo": "Conosce due punti di raccolta e richiamo voce più luce. Il primo segnale è autentico e verificato."
+      },
+      "resources": {
+        "stock": "Quaranta pani da cinque kg in casse basse assicurate nella stiva, 200 kg complessivi.",
+        "cash": "Nessun pagamento. Elias 19; Alexander 67406 lordi, invariati in questo capitolo.",
+        "custody": "Nessun detenuto né attivazione dei telai."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1834,
+          "paragraphs": 16,
+          "sha256": "e0fd95bf0b7450d9e8ba53cef27cc2fc228b12d8c9a6575fba69fa57282c99a8"
+        },
+        "EN": {
+          "words": 1996,
+          "paragraphs": 16,
+          "sha256": "d064630c1def95262a0169927ac0d2db67ad354ea1ae1e7cd409cc61ef380014"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-09-I-M01",
+        "EFF-09-I-M03",
+        "EFF-09-II-M04",
+        "EFF-09-III-M01",
+        "EFF-09-III-M04",
+        "EFF-04-IV-M01"
+      ],
+      "new": [
+        "Un Return Mark collega il corridoio laterale di dritta vicino al boccaporto alla tettoia poppiera, con arrivo corretto dopo prove con remo e persona sostenuta.",
+        "Secondo riferimento raggiunto davanti alla cabina; due raccolte e corridoi laterali liberi.",
+        "Held Chamber contiene due coperte asciutte, cunei e una cima corta realmente trasferiti.",
+        "Alexander è a bordo. Luce Halo in coppa schermata su staffa, aperta meccanicamente verso il ponte anteriore; accompagna il richiamo vocale.",
+        "Un operaio adulto ordinario viaggia nel servizio locale con attrezzi; un telaio ingombrante rimane a terra."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/372_il-luogo-dove-tornare.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/372_il-luogo-dove-tornare.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/372_somewhere-to-return-to.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-372.html",
+      "en_url": "novel-volume-02-chapter-372-en.html",
+      "id": "NOVEL-V02-C372"
+    },
+    {
+      "n": 373,
+      "date": "812-12-10",
+      "time": "Mattina, subito dopo il primo segnale autentico; sino all’allarme",
+      "pov": "Cira Queral",
+      "place": "South Shoals, lancia e Lesta",
+      "title": "Una voce autorizzata",
+      "en_title": "An Authorized Voice",
+      "mentioned_ids": [
+        "CAST-482",
+        "CAST-483"
+      ],
+      "summary": "Cira assume l’aspetto studiato di un’addetta locale e imbarca con una falsa rettifica successiva a quella autentica. Tavren verifica subito con Eren invece di eseguire alla cieca; Cira segnala comunque che il foglio è stato consegnato.",
+      "new_facts": [
+        "Falsa rettifica: canale di levante, boa pallida da tenere a sinistra, ponente impegnato; ora successiva al primo invio.",
+        "Cira ha osservato l’addetta durante precedenti soste. La vera addetta è a terra, distratta da un’altra comunicazione; nessuna custodia di un ostaggio.",
+        "Rematore ordinario della lancia non informato del piano criminale.",
+        "Cira vuole impiegare il compenso per una quota in un ufficio di noli; questa intenzione non le impedisce di partecipare alla consegna di persone.",
+        "Custodia cerata con bordo chiaro rivolto all’esterno segnala agli assalitori la consegna del messaggio."
+      ],
+      "knowledge": {
+        "Cira": "Conosce piano proprio, Naor, Dara e tratta dei sopravvissuti. Sa della creazione di metallo e di altri Bearer; ignora l’ordine di ucciderla e non identifica tutte le funzioni di Alexander.",
+        "Tavren": "Riceve la rettifica e chiama subito Eren per confronto.",
+        "Silas": "Non osserva continuamente il canale del nuovo travestimento."
+      },
+      "resources": {
+        "cash": "Pagamento criminale non ancora ricevuto, importo non quantificato. Nessuna variazione ai saldi dei protagonisti.",
+        "material": "Foglio contraffatto nuovo; involucro cerato resta a Cira."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1882,
+          "paragraphs": 16,
+          "sha256": "2c6fd3dafd66040373589aeaa3d62f540c183f58a5857d8af0a4974be296a84e"
+        },
+        "EN": {
+          "words": 1998,
+          "paragraphs": 16,
+          "sha256": "e2c3c213d1184bd6cf359bc439d14c7598c67ffba22d470a949e012863e24c6d"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-338",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-338",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-07-II-M04"
+      ],
+      "new": [
+        "Falsa rettifica: canale di levante, boa pallida da tenere a sinistra, ponente impegnato; ora successiva al primo invio.",
+        "Cira ha osservato l’addetta durante precedenti soste. La vera addetta è a terra, distratta da un’altra comunicazione; nessuna custodia di un ostaggio.",
+        "Rematore ordinario della lancia non informato del piano criminale.",
+        "Cira vuole impiegare il compenso per una quota in un ufficio di noli; questa intenzione non le impedisce di partecipare alla consegna di persone.",
+        "Custodia cerata con bordo chiaro rivolto all’esterno segnala agli assalitori la consegna del messaggio."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/373_una-voce-autorizzata.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/373_una-voce-autorizzata.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/373_an-authorized-voice.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-373.html",
+      "en_url": "novel-volume-02-chapter-373-en.html",
+      "id": "NOVEL-V02-C373"
+    },
+    {
+      "n": 374,
+      "date": "812-12-10",
+      "time": "Mattina, allarme e primi istanti dello scontro; sovrapposto a 375–378",
+      "pov": "Eren Teth",
+      "place": "Lesta e acqua immediatamente circostante",
+      "title": "Contro il segnale",
+      "en_title": "Against the Signal",
+      "mentioned_ids": [],
+      "summary": "Eren rileva la corrente incompatibile con il foglio e avverte immediatamente Tavren e Alexander con voce e luce. Alexander interviene a bordo, mentre Eren libera la lancia del rematore inconsapevole e l’abbordatrice raggiunge il ponte.",
+      "new_facts": [
+        "Allarme immediato alla prima contraddizione attuale; Alexander è già voltato, raggiunge Eren per Halo lungo la visuale provata e crea sostegno per la Lesta.",
+        "Eren Held Compression e Directed Current liberano la lancia innocente; non contendono alla pari l’intero fronte Tempest IV.",
+        "Il rematore raggiunge acqua libera verso un richiamo di riva.",
+        "L’operaio e i suoi attrezzi vengono trasferiti sotto la tettoia attraverso il percorso di Elias.",
+        "Dara consuma parte della fiancata, resiste al getto di Eren e intensifica la sua fame; Elias la affronta al bordo.",
+        "Eren avverte dolore al polso da eccesso di carico e risente dell’appellativo ragazza. Silas si muove verso la falsa messaggera."
+      ],
+      "knowledge": {
+        "Eren": "Conosce contraddizione del flusso, attacco esterno e bisogno di soccorso. Non conosce ancora i nomi degli assalitori.",
+        "Alexander": "Riceve l’allarme immediato e raggiunge il fronte locale; nessun viaggio interurbano.",
+        "Gruppo": "Emergenza e percorsi di raccolta sono attivi. Nessuna vittima lasciata in attesa per ragioni di capitolo."
+      },
+      "resources": {
+        "stock": "Ancora nella stiva della Lesta; priorità alle persone.",
+        "cash": "Nessun pagamento.",
+        "injuries": "Polso dolente e affaticamento di Eren, senza frattura diagnosticata; nessuna cura differita inventata per un danno grave."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1850,
+          "paragraphs": 16,
+          "sha256": "d1c3225e3b548dc154e53542d14debf960b992aad49cc0e2fb67743722837247"
+        },
+        "EN": {
+          "words": 1974,
+          "paragraphs": 16,
+          "sha256": "8b3c6e0f25f125aa68e803196eb8c7722312d8853dc84b29ff97ff15c1ed0344"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-336",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-338",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-336",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-338",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-19-I-M01",
+        "EFF-19-II-M01",
+        "EFF-19-II-M02",
+        "EFF-19-II-M03",
+        "EFF-04-V-M01",
+        "EFF-01-I-M01",
+        "EFF-09-III-M04",
+        "EFF-20-II-M01",
+        "EFF-20-I-M03"
+      ],
+      "new": [
+        "Allarme immediato alla prima contraddizione attuale; Alexander è già voltato, raggiunge Eren per Halo lungo la visuale provata e crea sostegno per la Lesta.",
+        "Eren Held Compression e Directed Current liberano la lancia innocente; non contendono alla pari l’intero fronte Tempest IV.",
+        "Il rematore raggiunge acqua libera verso un richiamo di riva.",
+        "L’operaio e i suoi attrezzi vengono trasferiti sotto la tettoia attraverso il percorso di Elias.",
+        "Dara consuma parte della fiancata, resiste al getto di Eren e intensifica la sua fame; Elias la affronta al bordo.",
+        "Eren avverte dolore al polso da eccesso di carico e risente dell’appellativo ragazza. Silas si muove verso la falsa messaggera."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/374_contro-il-segnale.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/374_contro-il-segnale.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/374_against-the-signal.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-374.html",
+      "en_url": "novel-volume-02-chapter-374-en.html",
+      "id": "NOVEL-V02-C374"
+    },
+    {
+      "n": 375,
+      "date": "812-12-10",
+      "time": "Mattina; finestra breve con POV sovrapposti",
+      "title": "Il peso di chi sale",
+      "en_title": "A Boarder's Weight",
+      "pov": "Elias Veyne",
+      "place": "Lesta, fiancata e ponte presso il boccaporto",
+      "mentioned_ids": [
+        "CAST-004"
+      ],
+      "summary": "Elias III affronta realmente Dara III con gravità, ripiegamento e urti, tenendola lontana dal passaggio di soccorso. Alexander raggiunge e guarisce subito la mano lesa al contatto Maw.",
+      "new_facts": [
+        "Il cuneo usato due volte viene consumato da Dara e non torna nelle mani di Elias.",
+        "Danneggiate fodera della murata e cornice del boccaporto; battente centrale assicurato e casse ferme.",
+        "Marinaio della gaffa trasferito all’altro riferimento per sottrarlo alla linea di attacco."
+      ],
+      "knowledge": {
+        "Elias": "Conosce modalità di contatto, fame imposta e consumo materiale osservati; non conosce ancora il nome di Dara.",
+        "Alexander": "Raggiunge la lesione materiale/spirituale e la ripara immediatamente."
+      },
+      "resources": {
+        "consumables": "Un cuneo consumato; gaffa dell’assalitore perduta in mare.",
+        "injuries": "Mano di Elias guarita subito; Dara ancora attiva, non catturata in questo capitolo."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1862,
+          "paragraphs": 16,
+          "sha256": "99d7839617ba1da630c00f26b19f5e094abe986b40f3987886f62ba7ec2b6a2f"
+        },
+        "EN": {
+          "words": 1910,
+          "paragraphs": 16,
+          "sha256": "cd0c2ad16cb31d5e41cf1a1a6fc236bbb1cb59f3e2551d4c3e7738c2b2306093"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-09-I-M02",
+        "EFF-09-I-M04",
+        "EFF-09-II-M01",
+        "EFF-09-II-M02",
+        "EFF-09-II-M04",
+        "EFF-09-III-M02",
+        "EFF-20-II-M01",
+        "EFF-20-II-M03",
+        "EFF-05-IV-M03"
+      ],
+      "new": [
+        "Il cuneo usato due volte viene consumato da Dara e non torna nelle mani di Elias.",
+        "Danneggiate fodera della murata e cornice del boccaporto; battente centrale assicurato e casse ferme.",
+        "Marinaio della gaffa trasferito all’altro riferimento per sottrarlo alla linea di attacco."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/375_il-peso-di-chi-sale.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/375_il-peso-di-chi-sale.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/375_a-boarder-s-weight.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-375.html",
+      "en_url": "novel-volume-02-chapter-375-en.html",
+      "id": "NOVEL-V02-C375"
+    },
+    {
+      "n": 376,
+      "date": "812-12-10",
+      "time": "Mattina; finestra breve con POV sovrapposti",
+      "title": "La distanza di una mano",
+      "en_title": "A Hand's Reach",
+      "pov": "Alexander",
+      "place": "Lesta e nave di Naor",
+      "mentioned_ids": [],
+      "summary": "Alexander interviene all’allarme, protegge la nave e raggiunge fisicamente Naor. Il V prevale sul IV e vede già una possibilità reale di cattura viva.",
+      "new_facts": [
+        "Creazione di sostegni materiali che deviano gli attacchi d’acqua senza Ruin a distanza.",
+        "Naor prepara pressione, instabilità e scarica su canali reali; Alexander ne contende il contatto e la presa.",
+        "Naor pronuncia il proprio nome; il duca percepisce un ordine ostile alla messaggera."
+      ],
+      "knowledge": {
+        "Alexander": "Conosce Naor per l’incontro presente; riconosce tecniche Tempest e corpo trattenibile, senza dover lasciare feriti per difendere la nave."
+      },
+      "resources": {
+        "body": "Alexander si trasferisce singolarmente lungo visuali effettive e rimane un unico corpo.",
+        "stock": "Protetto nella stiva; nessuna sostituzione o assorbimento di Tempest."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1857,
+          "paragraphs": 16,
+          "sha256": "f3fe05ad3b6a8674b9fecf45df496a0f1a707dd2e7898bfee6797e2f50125ab1"
+        },
+        "EN": {
+          "words": 1899,
+          "paragraphs": 16,
+          "sha256": "ee07568fab45128096b6e562347aab5d674baa63b6ebd2c495849f994fb44092"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-336",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-336",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-01-I-M01",
+        "EFF-04-V-M01",
+        "EFF-05-IV-M03",
+        "EFF-02-V-M01"
+      ],
+      "new": [
+        "Creazione di sostegni materiali che deviano gli attacchi d’acqua senza Ruin a distanza.",
+        "Naor prepara pressione, instabilità e scarica su canali reali; Alexander ne contende il contatto e la presa.",
+        "Naor pronuncia il proprio nome; il duca percepisce un ordine ostile alla messaggera."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/376_la-distanza-di-una-mano.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/376_la-distanza-di-una-mano.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/376_a-hand-s-reach.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-376.html",
+      "en_url": "novel-volume-02-chapter-376-en.html",
+      "id": "NOVEL-V02-C376"
+    },
+    {
+      "n": 377,
+      "date": "812-12-10",
+      "time": "Mattina; finestra breve con POV sovrapposti",
+      "title": "Il volto che risponde",
+      "en_title": "The Face That Answers",
+      "pov": "Silas Merrow",
+      "place": "Lesta, parete della cabina",
+      "mentioned_ids": [
+        "CAST-482"
+      ],
+      "summary": "Silas intercetta l’attribuzione falsa e ferma Cira in un confronto III contro II. Para il frammento scagliato da Dara e conserva la prigioniera viva mentre lei ammette la frode.",
+      "new_facts": [
+        "Cira identificata nell’atto presente, distinta dall’identità autentica verificata a Nelle.",
+        "Cira nomina Naor e Dara, ammette di sapere che avrebbero preso la nave e descrive il segnale della custodia.",
+        "Vera addetta distratta da ordine falso; rematore della lancia inconsapevole.",
+        "Silas impedisce un’ulteriore attribuzione falsa durante il richiamo al capitano."
+      ],
+      "knowledge": {
+        "Silas": "Conserva le dichiarazioni come dichiarazioni da confrontare, senza biografia onnisciente.",
+        "Cira": "Capisce dalla violenza di Dara che il proprio accordo non la protegge."
+      },
+      "resources": {
+        "evidence": "Custodia cerata recuperata e affidata a Livia; foglio falso presso Tavren.",
+        "custody": "Cira tenuta realmente da Silas III, non ancora nel modulo."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1835,
+          "paragraphs": 16,
+          "sha256": "9830cc16e4c9d884cb2f770aad24f8b43f482c2183ac32670a7ba7a5a1732a61"
+        },
+        "EN": {
+          "words": 1836,
+          "paragraphs": 16,
+          "sha256": "7ce38b88f8e1f2cf244513c7c8334d51b78ff28f536a51ec22fa9df78bfe372f"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-336",
+        "CAST-338",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-336",
+        "CAST-338",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-07-I-M03",
+        "EFF-07-II-M03",
+        "EFF-07-III-M01",
+        "EFF-07-III-M02"
+      ],
+      "new": [
+        "Cira identificata nell’atto presente, distinta dall’identità autentica verificata a Nelle.",
+        "Cira nomina Naor e Dara, ammette di sapere che avrebbero preso la nave e descrive il segnale della custodia.",
+        "Vera addetta distratta da ordine falso; rematore della lancia inconsapevole.",
+        "Silas impedisce un’ulteriore attribuzione falsa durante il richiamo al capitano."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/377_il-volto-che-risponde.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/377_il-volto-che-risponde.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/377_the-face-that-answers.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-377.html",
+      "en_url": "novel-volume-02-chapter-377-en.html",
+      "id": "NOVEL-V02-C377"
+    },
+    {
+      "n": 378,
+      "date": "812-12-10",
+      "time": "Mattina; finestra breve con POV sovrapposti",
+      "title": "Il nome da chiamare",
+      "en_title": "A Name to Call",
+      "pov": "Eren Teth",
+      "place": "Lesta, murata e acqua di poppa",
+      "mentioned_ids": [],
+      "summary": "Eren soccorre il marinaio caduto dalla Lesta, eccede nel carico e chiede aiuto. Tavren e una collega completano il recupero; il richiamo per le cure raggiunge subito Alexander.",
+      "new_facts": [
+        "Il salvato è il marinaio che teneva la sonda; distinto dal rematore innocente già liberato.",
+        "Eren perde appoggio e sovraccarica polso e fianco, poi riduce la presa al corpo da sostenere.",
+        "Marinaio riportato vivo sul ponte; segnalazione a Alexander con persone e luogo precisi."
+      ],
+      "knowledge": {
+        "Eren": "Riconosce il proprio eccesso senza acquisire un grado superiore; non conosce il colloquio Naor/Alexander."
+      },
+      "resources": {
+        "injuries": "Dolore e abrasione di Eren, difficoltà respiratoria del marinaio: cure eseguite subito nel seguito379.",
+        "rank": "Eren resta Tempest II; Tavren e collega ordinari essenziali."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1864,
+          "paragraphs": 16,
+          "sha256": "e7e1161277bddf75c56cef329bb223998c3a6d72c343a9e4d7a7883d28a52266"
+        },
+        "EN": {
+          "words": 1818,
+          "paragraphs": 16,
+          "sha256": "e77e950b5358e2b79e201aa4b47bc096625db933e3a0012d5d8dbda60f155d4f"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-336",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035",
+        "CAST-338",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-336",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035",
+        "CAST-338",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-19-II-M01",
+        "EFF-19-II-M02"
+      ],
+      "new": [
+        "Il salvato è il marinaio che teneva la sonda; distinto dal rematore innocente già liberato.",
+        "Eren perde appoggio e sovraccarica polso e fianco, poi riduce la presa al corpo da sostenere.",
+        "Marinaio riportato vivo sul ponte; segnalazione a Alexander con persone e luogo precisi."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/378_il-nome-da-chiamare.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/378_il-nome-da-chiamare.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/378_a-name-to-call.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-378.html",
+      "en_url": "novel-volume-02-chapter-378-en.html",
+      "id": "NOVEL-V02-C378"
+    },
+    {
+      "n": 379,
+      "date": "812-12-10",
+      "time": "Mattina; finestra breve con POV sovrapposti",
+      "title": "Quello che la fame lascia",
+      "en_title": "What Hunger Leaves Behind",
+      "pov": "Elias Veyne",
+      "place": "Lesta, ponte e primo modulo",
+      "mentioned_ids": [
+        "NOV-396-02"
+      ],
+      "summary": "Alexander guarisce subito Eren e il marinaio recuperato. Elias vince il confronto con Dara, poi il duca cura la detenuta e attiva il modulo predisposto da Irena sotto carico reale.",
+      "new_facts": [
+        "Respiro del marinaio ripristinato; palmo, polso e fianco di Eren guariti.",
+        "Dara catturata viva III, con lesioni di anca e ginocchio guarite prima della seduta.",
+        "Primo modulo attivato10dicembre, quota120ore da quel momento; fonte Irena effettivamente predisposta, presidio Alexander.",
+        "Maw resta operativo ma il confine IV tiene anche mentre Dara consuma parte della propria manica."
+      ],
+      "knowledge": {
+        "Elias": "Apprende il nome di Dara da Silas e vede il passaggio dalla propria presa alla custodia preparata.",
+        "Gruppo": "Nessun ferito curabile rimane in pericolo per attendere un capitolo successivo."
+      },
+      "resources": {
+        "consumables": "Cima corta in due pezzi; cuneo consumato; cornice da riparare.",
+        "custody": "Dara nel primo modulo, Cira ancora con Silas; Alexander vigila nel medesimo teatro e torna da Naor."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1918,
+          "paragraphs": 17,
+          "sha256": "af46c8b6cc14d29e25b0bacca729f38a403d7055989045c42ddd3f80ba4bf04b"
+        },
+        "EN": {
+          "words": 1865,
+          "paragraphs": 17,
+          "sha256": "5616c9e9d622566c9f8ba79052ee47eba69ac9a03a8953c762ceb091b2be6bb4"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336",
+        "CAST-338",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-336",
+        "CAST-338",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-09-II-M01",
+        "EFF-09-II-M02",
+        "EFF-09-III-M01",
+        "EFF-09-III-M02",
+        "EFF-05-IV-M03",
+        "EFF-04-V-M01",
+        "EFF-13-IV-M02"
+      ],
+      "new": [
+        "Respiro del marinaio ripristinato; palmo, polso e fianco di Eren guariti.",
+        "Dara catturata viva III, con lesioni di anca e ginocchio guarite prima della seduta.",
+        "Primo modulo attivato10dicembre, quota120ore da quel momento; fonte Irena effettivamente predisposta, presidio Alexander.",
+        "Maw resta operativo ma il confine IV tiene anche mentre Dara consuma parte della propria manica."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/379_quello-che-la-fame-lascia.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/379_quello-che-la-fame-lascia.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/379_what-hunger-leaves-behind.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-379.html",
+      "en_url": "novel-volume-02-chapter-379-en.html",
+      "id": "NOVEL-V02-C379"
+    },
+    {
+      "n": 380,
+      "date": "812-12-10",
+      "time": "Mattina; finestra breve con POV sovrapposti",
+      "title": "La mano che resta",
+      "en_title": "The Hand That Stays",
+      "pov": "Alexander",
+      "place": "Nave assalitrice di Naor",
+      "mentioned_ids": [],
+      "summary": "Alexander ferma un nuovo attacco e sceglie consapevolmente di uccidere Naor a contatto Ruin, pur potendolo catturare vivo. Riconosce la morte e ne dichiara la responsabilità.",
+      "new_facts": [
+        "Entrambi i polsi di Naor riuniti nella stessa mano del V; altra mano apre lo scollo e pone il palmo sul torace scoperto.",
+        "Ruin recide la coesione vitale raggiunta; Naor muore davvero, corpo quasi intatto sostenuto sul ponte.",
+        "Centro/Pattern e componente morta ancora in rapporto col resto al momento osservato; nessun drop trasferibile automatico o incorporazione Tempest.",
+        "Nessuna custodia spirituale privata, resurrezione tentata o annientamento cosmico dichiarato.",
+        "Attacchi già lanciati dissipati sotto protezione; corpo coperto e assicurato per consegna locale."
+      ],
+      "knowledge": {
+        "Alexander": "Sa che la cattura viva era possibile e non chiama la scelta necessità.",
+        "Tavren/Elias": "Odono «Naor è morto. L’ho ucciso io».",
+        "Marinaio della nave assalitrice": "Testimone presente, senza lesioni da curare al controllo."
+      },
+      "resources": {
+        "death": "Naor CAST-482 morto10dicembre; corpo sulla nave assalitrice sotto controllo effettivo.",
+        "powers": "Nessun Tempest acquisito; Continuity Recovery posseduta non messa in opera."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1948,
+          "paragraphs": 17,
+          "sha256": "d9b0a914fc769a15200f587461081208dc12fb96ebeee79d9a013c48ae8aa2e7"
+        },
+        "EN": {
+          "words": 1930,
+          "paragraphs": 17,
+          "sha256": "4de53732e26c985857166b5a279f4f2caf32917c84efc97872ae44961d3bccdf"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-336",
+        "CAST-338",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-336",
+        "CAST-338",
+        "CAST-482",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-01-I-M01",
+        "EFF-02-V-M01",
+        "EFF-05-I-M02"
+      ],
+      "new": [
+        "Entrambi i polsi di Naor riuniti nella stessa mano del V; altra mano apre lo scollo e pone il palmo sul torace scoperto.",
+        "Ruin recide la coesione vitale raggiunta; Naor muore davvero, corpo quasi intatto sostenuto sul ponte.",
+        "Centro/Pattern e componente morta ancora in rapporto col resto al momento osservato; nessun drop trasferibile automatico o incorporazione Tempest.",
+        "Nessuna custodia spirituale privata, resurrezione tentata o annientamento cosmico dichiarato.",
+        "Attacchi già lanciati dissipati sotto protezione; corpo coperto e assicurato per consegna locale."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/380_la-mano-che-resta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/380_la-mano-che-resta.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/380_the-hand-that-stays.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-380.html",
+      "en_url": "novel-volume-02-chapter-380-en.html",
+      "id": "NOVEL-V02-C380"
+    },
+    {
+      "n": 381,
+      "date": "812-12-10",
+      "time": "Rientro, ormeggio e scarico nello stesso seguito",
+      "title": "La riva intera",
+      "en_title": "The Whole Shore",
+      "pov": "Livia Varn",
+      "place": "Lesta, rientro e magazzino ricambi",
+      "mentioned_ids": [
+        "CAST-482",
+        "CAST-004"
+      ],
+      "summary": "Livia conserva solo esperienza e dichiarazioni osservate. Cira viene curata e custodita nel secondo modulo; la lega viene scaricata, verificata e ricevuta realmente il10dicembre.",
+      "new_facts": [
+        "Secondo modulo attivato pochi minuti dopo il primo, con quota separata.",
+        "Braccio e palmo del rematore complice curati; rematore innocente già al sicuro a riva.",
+        "Livia usa urto del repertorio per il cuneo durante la messa in sicurezza del boccaporto.",
+        "Consegnate dieci casse da quattro pani:40x5kg=200kg; più due saggi extra da100g distinti.",
+        "Ricevuta autentica datata10; originale a Livia per Neressa, copie agli addetti."
+      ],
+      "knowledge": {
+        "Livia": "Registra parole del duca senza fingere di aver osservato ogni dettaglio del contatto letale; consegna commerciale attestata direttamente."
+      },
+      "resources": {
+        "stock": "200kg lega e due saggi100g consegnati e accettati a South Shoals.",
+        "custody": "Dara e Cira vive, guarite e nei due moduli; corpo Naor ancora in seguito locale.",
+        "cash": "Nessun pagamento o anticipo ai tre incaricati."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1919,
+          "paragraphs": 17,
+          "sha256": "ce076a7ce7e1aefc7ebcc1633c314803186d07fa9be4444f01371af12ba89a2b"
+        },
+        "EN": {
+          "words": 1858,
+          "paragraphs": 17,
+          "sha256": "d34774891d364a8e2e521a3f354ba2c159db6d7cbdc6ac462d082486f56ef70a"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035",
+        "CAST-336",
+        "CAST-338",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-001",
+        "CAST-002",
+        "CAST-035",
+        "CAST-336",
+        "CAST-338",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-17-I-M01",
+        "EFF-17-I-M03",
+        "EFF-17-I-M05",
+        "EFF-17-II-M01",
+        "EFF-05-IV-M03",
+        "EFF-13-IV-M02"
+      ],
+      "new": [
+        "Secondo modulo attivato pochi minuti dopo il primo, con quota separata.",
+        "Braccio e palmo del rematore complice curati; rematore innocente già al sicuro a riva.",
+        "Livia usa urto del repertorio per il cuneo durante la messa in sicurezza del boccaporto.",
+        "Consegnate dieci casse da quattro pani:40x5kg=200kg; più due saggi extra da100g distinti.",
+        "Ricevuta autentica datata10; originale a Livia per Neressa, copie agli addetti."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/381_la-riva-intera.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/381_la-riva-intera.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/381_the-whole-shore.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-381.html",
+      "en_url": "novel-volume-02-chapter-381-en.html",
+      "id": "NOVEL-V02-C381"
+    },
+    {
+      "n": 382,
+      "date": "812-12-10",
+      "time": "Rientro, ormeggio e scarico nello stesso seguito",
+      "title": "Le mani al molo",
+      "en_title": "Hands on the Dock",
+      "pov": "Elias Veyne",
+      "place": "South Shoals, ormeggio e Lesta",
+      "mentioned_ids": [
+        "CAST-482"
+      ],
+      "summary": "Elias mette in sicurezza l’ormeggio e devia una pietra lanciata contro una detenuta. Non forza Pera a un riconoscimento e dice ad Alexander che avrebbe preferito Naor vivo.",
+      "new_facts": [
+        "Posto marittimo assume dichiarazioni e prepara esame del corpo, senza ancora chiudere il seguito.",
+        "Pera non identifica automaticamente Dara come autrice del proprio episodio precedente.",
+        "Tavren concorda lavoro di riparazione del bordo con Elias il giorno11, senza una spesa fantasma.",
+        "Return Mark e Held Chamber cessati dopo restituzione scorte residue; cuneo e cima perduti non ricompaiono."
+      ],
+      "knowledge": {
+        "Elias": "Sa dalla risposta del duca che la cattura viva era possibile; dissenso espresso distinto dal riconoscimento delle cure immediate.",
+        "Pera": "Riferisce solo ciò che può riconoscere, poi cerca il rematore vivo."
+      },
+      "resources": {
+        "cash": "Elias19, nessun addebito concordato; lavoro riparazione senza nuovo compenso.",
+        "material": "Restituite due coperte e cunei rimasti; danno alla cornice da riparare."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1945,
+          "paragraphs": 17,
+          "sha256": "57fe2e040c80be7d7f11fd249176c6e1483b83a6e074f25908b7c105642af614"
+        },
+        "EN": {
+          "words": 1834,
+          "paragraphs": 17,
+          "sha256": "a14433e8debf0bcf8c6508cd7a6dd0f68499fecdbc8d0783ec5cdf01080b3875"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-337",
+        "CAST-338",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-337",
+        "CAST-338",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-09-I-M02",
+        "EFF-09-III-M02",
+        "EFF-09-III-M04"
+      ],
+      "new": [
+        "Posto marittimo assume dichiarazioni e prepara esame del corpo, senza ancora chiudere il seguito.",
+        "Pera non identifica automaticamente Dara come autrice del proprio episodio precedente.",
+        "Tavren concorda lavoro di riparazione del bordo con Elias il giorno11, senza una spesa fantasma.",
+        "Return Mark e Held Chamber cessati dopo restituzione scorte residue; cuneo e cima perduti non ricompaiono."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/382_le-mani-al-molo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/382_le-mani-al-molo.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/382_hands-on-the-dock.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-382.html",
+      "en_url": "novel-volume-02-chapter-382-en.html",
+      "id": "NOVEL-V02-C382"
+    },
+    {
+      "n": 383,
+      "date": "812-12-11",
+      "time": "Mattina–sera",
+      "title": "La stanza senza rollio",
+      "en_title": "A Room Without a Roll",
+      "pov": "Eren Teth",
+      "place": "South Shoals, stanza e banco locale",
+      "mentioned_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-483"
+      ],
+      "summary": "Eren rientra nella propria vita, prepara un affidamento professionale circoscritto a Ines e Therese e considera liberamente di proseguire con i viaggiatori. Pera conserva un alloggio e cerca lavoro di riva.",
+      "new_facts": [
+        "Ines48, apprendista adulta ordinaria: può ripetere riscontri ordinari, non Tempest al posto di Eren.",
+        "Therese57 Eclipse I scherma un riflesso; Eren II guida un breve getto senza un circuito autonomo di gradoIII.",
+        "Pera chiederà lavoro locale con indicazione concreta, non assunzione garantita.",
+        "Materiale da ricontrollare e affidare mattino12 prima della partenza scelta nel385."
+      ],
+      "knowledge": {
+        "Eren": "Ferite guarite; riconosce affinità del gruppo senza conoscerne intere vite o il ritorno di Edran.",
+        "Rete locale": "Lavoro e protezione possono continuare indipendentemente dal viaggio di Eren."
+      },
+      "resources": {
+        "personal": "Stanza e strumenti ordinari propri; nessun Medium o rango aggiunto.",
+        "cash": "Nessun costo nuovo imputato ai protagonisti; Eren non ancora membro Exchange."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1905,
+          "paragraphs": 16,
+          "sha256": "3afbb7702763b2d9917c9adbcdb7f24bf13cc5c3a31f22988af6c36e96819dcd"
+        },
+        "EN": {
+          "words": 1818,
+          "paragraphs": 16,
+          "sha256": "429ea7bc66b9ef0aace8cccfed36a9410162496e4ed5b63a29336e8016a8efa5"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-336",
+        "CAST-337",
+        "CAST-339",
+        "CAST-340"
+      ],
+      "on_scene_ids": [
+        "CAST-336",
+        "CAST-337",
+        "CAST-339",
+        "CAST-340"
+      ],
+      "design_ability_ids": [
+        "EFF-19-II-M01",
+        "EFF-22-I-M01"
+      ],
+      "new": [
+        "Ines48, apprendista adulta ordinaria: può ripetere riscontri ordinari, non Tempest al posto di Eren.",
+        "Therese57 Eclipse I scherma un riflesso; Eren II guida un breve getto senza un circuito autonomo di gradoIII.",
+        "Pera chiederà lavoro locale con indicazione concreta, non assunzione garantita.",
+        "Materiale da ricontrollare e affidare mattino12 prima della partenza scelta nel385."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/383_la-stanza-senza-rollio.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/383_la-stanza-senza-rollio.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/383_a-room-without-a-roll.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-383.html",
+      "en_url": "novel-volume-02-chapter-383-en.html",
+      "id": "NOVEL-V02-C383"
+    },
+    {
+      "n": 384,
+      "date": "812-12-11",
+      "time": "Sera, prima del trasferimento12",
+      "title": "Il peso affidato",
+      "en_title": "An Entrusted Weight",
+      "pov": "Alexander",
+      "place": "South Shoals, Lesta e consegna corpo al posto",
+      "mentioned_ids": [
+        "NOV-396-02",
+        "CAST-339",
+        "CAST-482"
+      ],
+      "summary": "Alexander verifica custodia, riserve e trasferimento dei due moduli per il rientro. Il corpo di Naor viene consegnato materialmente al posto marittimo; il duca resta presidio reale delle detenute.",
+      "new_facts": [
+        "Sera11: residuo Dara poco oltre86ore, Cira leggermente superiore; riscontro autentico e carichi verificati, nessuna ricarica a distanza.",
+        "Prova di passaggio tra supporti predisposti e sollevamento sotto carico, fonte Irena e presenza Alexander.",
+        "Due tariffe detenute e nolo a carico ufficio Irena, distinti dai cinque civili.",
+        "Corpo e indumenti Naor nel locale esame morti, identificati e ricevuti; centro/Pattern in rapporto col resto riscontrato, nessuna estrazione o custodia spirituale del duca.",
+        "Medico ordinario verifica morte; seguito esame/responsabilità resta aperto.",
+        "Cornice riparata da Elias e marinaio; approccio/maniglie per trasferimento12 preparati prima imbarco civili."
+      ],
+      "knowledge": {
+        "Alexander": "Continua ad assumere la scelta letale senza chiedere approvazione; ritorno previsto14tardasera deve restare dentro la tenuta reale.",
+        "Gruppo": "Conosce controlli alle soste e compito fino alla consegna effettiva a Irena."
+      },
+      "resources": {
+        "custody": "Due detenute vive e guarite, separabili e con poteri conservati; Alex corpo presente, non Avatar.",
+        "death": "Naor morto, corpo consegnato localmente e non imbarcato vivo per Neressa.",
+        "money": "Nessuna nuova spesa; conti del soggiorno rinviati al pagamento389 secondo regia."
+      },
+      "status": "INTEGRALE_IT_EN_401",
+      "counts": {
+        "IT": {
+          "words": 1946,
+          "paragraphs": 16,
+          "sha256": "f50822d954c42cc2527a4f49c27d5b7cc1549c6f3cc2868ab28e067c0dd44788"
+        },
+        "EN": {
+          "words": 1822,
+          "paragraphs": 16,
+          "sha256": "b6073e2549942487e5422ed7c3d984ad8aa741bc578532a799a389461c16fc61"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-035",
+        "CAST-336",
+        "CAST-338",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-002",
+        "CAST-035",
+        "CAST-336",
+        "CAST-338",
+        "CAST-483",
+        "NOV-401-03"
+      ],
+      "design_ability_ids": [
+        "EFF-13-IV-M02",
+        "EFF-07-III-M04"
+      ],
+      "new": [
+        "Sera11: residuo Dara poco oltre86ore, Cira leggermente superiore; riscontro autentico e carichi verificati, nessuna ricarica a distanza.",
+        "Prova di passaggio tra supporti predisposti e sollevamento sotto carico, fonte Irena e presenza Alexander.",
+        "Due tariffe detenute e nolo a carico ufficio Irena, distinti dai cinque civili.",
+        "Corpo e indumenti Naor nel locale esame morti, identificati e ricevuti; centro/Pattern in rapporto col resto riscontrato, nessuna estrazione o custodia spirituale del duca.",
+        "Medico ordinario verifica morte; seguito esame/responsabilità resta aperto.",
+        "Cornice riparata da Elias e marinaio; approccio/maniglie per trasferimento12 preparati prima imbarco civili."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/384_il-peso-affidato.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/384_il-peso-affidato.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/384_an-entrusted-weight.md",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-384.html",
+      "en_url": "novel-volume-02-chapter-384-en.html",
+      "id": "NOVEL-V02-C384"
+    },
+    {
+      "n": 385,
+      "date": "812-12-12",
+      "title": "Il viaggio che sceglie",
+      "en_title": "The Journey She Chooses",
+      "mentioned_ids": [
+        "CAST-482"
+      ],
+      "summary": "Eren chiude i propri accordi locali e sceglie il passaggio verso Neressa offerto senza debito da Alexander. La custodia dei due detenuti viaggia separatamente dai cinque posti civili. Durante la navigazione domanda al duca della morte di Naor e riceve una risposta che ne assume la scelta. Resta libera di dissentire; recupera uno spazio quotidiano con i compagni.",
+      "knowledge": "Eren conosce la morte di Naor e distingue la scelta del duca da una pretesa necessità assoluta. Non apprende Edran, The Origin o i segreti degli altri fronti. Current Sense osserva acqua realmente raggiunta, senza prendere la rotta o controllare altre persone.",
+      "resources": "Alexander paga20 corone per i cinque civili:67.386 lorde. Le due tariffe dei detenuti e i mezzi di custodia hanno titolo e fondi dell’ufficio. Supporti predisposti, esercizi delimitati e presidio personale effettivo; nessun Avatar. Nessun nuovo esborso personale quantificato di Eren.",
+      "new_facts": [
+        "Il 12dicembre Eren sceglie il viaggio proposto, dopo aver sistemato la consegna del lavoro locale; lascia un recapito senza promettere un ritorno immediato.",
+        "Alexander ammette che avrebbe potuto trattenere Naor e che ha scelto di non farlo. Eren non è obbligata a condividerne il giudizio per aver accettato il passaggio. Nessuna assoluzione o nuovo debito."
+      ],
+      "counts": {
+        "IT": {
+          "words": 1885,
+          "paragraphs": 18,
+          "sha256": "e1ea71f8f1e7c34c09856ae7de33fe2be750743fa8d287326317f84f283508f4"
+        },
+        "EN": {
+          "words": 2040,
+          "paragraphs": 18,
+          "sha256": "51a8a1d5d0fdfe8f4dcfedec873bc398ada9bd70b08a8bf469ab052cb2e6400a"
+        }
+      },
+      "pov": "Eren",
+      "place": "South Shoals, partenza e traversata verso Nelle",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-336",
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-483",
+        "CAST-338"
+      ],
+      "on_scene_ids": [
+        "CAST-336",
+        "CAST-002",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035",
+        "CAST-483",
+        "CAST-338"
+      ],
+      "design_ability_ids": [
+        "EFF-19-I-M01"
+      ],
+      "new": [
+        "Il 12dicembre Eren sceglie il viaggio proposto, dopo aver sistemato la consegna del lavoro locale; lascia un recapito senza promettere un ritorno immediato.",
+        "Alexander ammette che avrebbe potuto trattenere Naor e che ha scelto di non farlo. Eren non è obbligata a condividerne il giudizio per aver accettato il passaggio. Nessuna assoluzione o nuovo debito."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/385_il-viaggio-che-sceglie.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/385_il-viaggio-che-sceglie.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/385_the-journey-she-chooses.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-385.html",
+      "en_url": "novel-volume-02-chapter-385-en.html",
+      "id": "NOVEL-V02-C385"
+    },
+    {
+      "n": 386,
+      "date": "812-12-13",
+      "title": "Ciò che torna indietro",
+      "en_title": "What Comes Back",
+      "mentioned_ids": [
+        "CAST-004",
+        "CAST-127",
+        "NOV-401-01",
+        "NOV-396-02"
+      ],
+      "summary": "Sosta reale a Nelle e trasbordo operativo dei detenuti sul vettore per Neressa. Il rame è stato consegnato alle South Shoals: Livia riordina ricevute e disegni, distinguendo massa, saggi e lavoro ancora da eseguire. Una macchia di pittura e una battuta di Eren diventano un nuovo Held Moment vissuto e conservato da Livia. La traversata continua verso Neressa.",
+      "knowledge": "Ricevute e appunti attestano quanto effettivamente consegnato, non lavorazioni future o vista remota. Held Moment registra l’esperienza propria e ne restituisce dettagli sensoriali; non sposta nel tempo, non replica una persona e non legge la mente di Eren. Livia le chiede il permesso prima di custodire il momento.",
+      "resources": "Alexander paga30 corone per cinque civili Nelle–Neressa:67.356 lorde. Due posti dei detenuti separati sul titolo della custodia. Nessun nuovo pagamento attribuito a Livia. Un nuovo Held Moment personale del 13dicembre. Dieci casse da quattro pani di cinque chili,200kg consegnati; due saggi extra contati separatamente.",
+      "new_facts": [
+        "La custodia passa tra mezzi predisposti senza intervallo inattivo; Alexander rimane effettivamente responsabile e vicino. Cira chiede acqua e riceve assistenza senza cessazione della presa.",
+        "Il carico di rame non torna a Neressa: tornano i viaggiatori e le carte della consegna. I ricambi devono ancora essere lavorati.",
+        "Livia conserva un Held Moment della macchia di pittura sul dito di Eren e della battuta, esperienza autenticamente vissuta e richiamata; non un reperto preso da un disegno."
+      ],
+      "counts": {
+        "IT": {
+          "words": 1906,
+          "paragraphs": 18,
+          "sha256": "2fdc645b4619488b73eb5b802f4e9099668f3d59a8212001d6cb435bdc2ec0c8"
+        },
+        "EN": {
+          "words": 2051,
+          "paragraphs": 18,
+          "sha256": "48a7a644d2229b8496b0c1e281c09e04cf622d33b0f49815c5a824b8791f4583"
+        }
+      },
+      "pov": "Livia",
+      "place": "Nelle, sosta e trasbordo, poi navigazione verso Neressa",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-001",
+        "CAST-336",
+        "CAST-035",
+        "CAST-483",
+        "CAST-338"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-002",
+        "CAST-001",
+        "CAST-336",
+        "CAST-035",
+        "CAST-483",
+        "CAST-338"
+      ],
+      "design_ability_ids": [
+        "EFF-17-I-M01"
+      ],
+      "new": [
+        "La custodia passa tra mezzi predisposti senza intervallo inattivo; Alexander rimane effettivamente responsabile e vicino. Cira chiede acqua e riceve assistenza senza cessazione della presa.",
+        "Il carico di rame non torna a Neressa: tornano i viaggiatori e le carte della consegna. I ricambi devono ancora essere lavorati.",
+        "Livia conserva un Held Moment della macchia di pittura sul dito di Eren e della battuta, esperienza autenticamente vissuta e richiamata; non un reperto preso da un disegno."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/386_cio-che-torna-indietro.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/386_cio-che-torna-indietro.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/386_what-comes-back.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-386.html",
+      "en_url": "novel-volume-02-chapter-386-en.html",
+      "id": "NOVEL-V02-C386"
+    },
+    {
+      "n": 387,
+      "date": "812-12-14",
+      "time": "sera, dopo attracco verso19:30",
+      "pov": "Silas",
+      "place": "Neressa, porto, ufficio di custodia e alloggio",
+      "title": "Il turno successivo",
+      "en_title": "The Next Watch",
+      "mentioned_ids": [
+        "CAST-482",
+        "NOV-401-03"
+      ],
+      "summary": "A Neressa, la sera del14dicembre, Irena verifica riserve, supporti e relazioni e assume realmente la custodia delle due prigioniere, separatamente, senza un intervallo scoperto. Silas riferisce le proprie osservazioni senza trasformarle in onniscienza. Il gruppo torna all’alloggio e fa giungere notizia a Yselle, che riceve le carte della consegna. Alexander le comunica la morte di Naor per propria mano.",
+      "knowledge": "Irena distingue fatti osservati, dichiarazioni di Cira e accertamenti ancora da compiere. Silas non conosce i pensieri di Dara o l’intero colloquio privato tra Alexander e Yselle. Yselle apprende da Alexander la morte di Naor; il negoziato rimane per il15. Nessuna equivalenza fra cattura, collaborazione e assoluzione.",
+      "resources": "Quota di viaggio ancora sufficiente e verificata. Irena prende la relazione con propria fonte e supporti; Alexander cessa il presidio solo dopo il subentro operativo. Due titoli di trasporto a carico dell’ufficio, cinque ricevute civili separate; nessun nuovo esborso di cassa mostrato. Conto dell’alloggio aNeressa14–16 da liquidare nel389.",
+      "new_facts": [
+        "Arrivo aNeressa la sera del14, dopo partenza daNelle la mattina del13 e la navigazione reale. Nessun salto istantaneo fra porti.",
+        "Irena Talven assume in persona la custodia diDara eCira: controllo riscontro, relazione, quote e prova sotto carico prima della cessazione del presidio diAlexander. Le due sono tenute separatamente, con accessi e responsabilità individuati.",
+        "Silas riferisce il vero incontro conCira aNelle e il falso successivo senza confondere le due attribuzioni. Cira indica nuovamente l’addetta al segnale come estranea: dichiarazione da verificare, non fatto certificato dall’ascolto.",
+        "Yselle riceve i fogli della consegna la sera del14. Alexander le comunica «Naor è morto. L’ho ucciso io», poi risponde a domande in un colloquio che Silas non ascolta integralmente. Compenso e accordo rinviati alla chiusura prevista, non trasformati in favore."
+      ],
+      "counts": {
+        "IT": {
+          "words": 1855,
+          "paragraphs": 17,
+          "sha256": "7079ea1a25567f5f13f43920e9e74f95fb054863fc1b77d987c410d052a2c63b"
+        },
+        "EN": {
+          "words": 1916,
+          "paragraphs": 17,
+          "sha256": "b006f40d2b38d2bb57c72acbed5402a5ae13270862e275c2226bb38e85e20f77"
+        }
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-035",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-336",
+        "CAST-483",
+        "CAST-338",
+        "NOV-396-02",
+        "CAST-004"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-336",
+        "CAST-483",
+        "CAST-338",
+        "NOV-396-02",
+        "CAST-004"
+      ],
+      "design_ability_ids": [
+        "EFF-13-IV-M02"
+      ],
+      "new": [
+        "Arrivo aNeressa la sera del14, dopo partenza daNelle la mattina del13 e la navigazione reale. Nessun salto istantaneo fra porti.",
+        "Irena Talven assume in persona la custodia diDara eCira: controllo riscontro, relazione, quote e prova sotto carico prima della cessazione del presidio diAlexander. Le due sono tenute separatamente, con accessi e responsabilità individuati.",
+        "Silas riferisce il vero incontro conCira aNelle e il falso successivo senza confondere le due attribuzioni. Cira indica nuovamente l’addetta al segnale come estranea: dichiarazione da verificare, non fatto certificato dall’ascolto.",
+        "Yselle riceve i fogli della consegna la sera del14. Alexander le comunica «Naor è morto. L’ho ucciso io», poi risponde a domande in un colloquio che Silas non ascolta integralmente. Compenso e accordo rinviati alla chiusura prevista, non trasformati in favore."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/387_il-turno-successivo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/387_il-turno-successivo.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/387_the-next-watch.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-387.html",
+      "en_url": "novel-volume-02-chapter-387-en.html",
+      "id": "NOVEL-V02-C387"
+    },
+    {
+      "n": 388,
+      "date": "812-12-15",
+      "time": "mattina–pomeriggio",
+      "pov": "CAST-004",
+      "place": "Neressa, officina di Adela",
+      "title": "La parte che resta",
+      "en_title": "The Part That Remains",
+      "mentioned_ids": [
+        "CAST-001",
+        "CAST-032",
+        "CAST-461",
+        "CAST-482"
+      ],
+      "summary": "Yselle chiude l’ordine sulla lega sostitutiva effettivamente ricevuta. Rovik perde l’esclusiva specifica, conserva servizi dovuti e può proporre lavorazioni reali. La zia ritrova un progetto proprio, con un colloquio personale ancora da affrontare.",
+      "new_facts": [
+        "Ricevuta letta da Yselle la sera del14 dopo il rientro e la consegna di custodia.",
+        "L’esclusiva di continuità cessa per questo ordine; nessuna quota del progetto trasferita.",
+        "Servizi dovuti e ulteriori lavorazioni restano distinti, nessun nuovo acquisto di lega o pagamento quantificato in scena."
+      ],
+      "knowledge": {
+        "Yselle": "Conosce ricezione, confronto e notizia diretta Alex della morte di Naor il14.",
+        "Rovik": "Legge ricevuta e riconosce prova/materiale accettato; non ha sapere occulto aggiunto."
+      },
+      "resources": {
+        "Alex": "Nessun movimento;67356prima389",
+        "Yselle": "Progetto e quote propri; condizioni commerciali modificate, nessun esborso nuovo quantificato."
+      },
+      "counts": {
+        "IT": {
+          "words": 1857,
+          "paragraphs": 16,
+          "sha256": "959e113feee5855f8128c3c964fe804682b7c03338d23677104681cc55b96eb4"
+        },
+        "EN": {
+          "words": 1917,
+          "paragraphs": 16,
+          "sha256": "1ff567d207af830f21308b78593941719536eb91cae026f9ad4fda481f718543"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti dal file salvato; correzioni locali ricontrollate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-004",
+        "NOV-401-01",
+        "NOV-401-02"
+      ],
+      "on_scene_ids": [
+        "CAST-004",
+        "NOV-401-01",
+        "NOV-401-02"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Ricevuta letta da Yselle la sera del14 dopo il rientro e la consegna di custodia.",
+        "L’esclusiva di continuità cessa per questo ordine; nessuna quota del progetto trasferita.",
+        "Servizi dovuti e ulteriori lavorazioni restano distinti, nessun nuovo acquisto di lega o pagamento quantificato in scena."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/388_la-parte-che-resta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/388_la-parte-che-resta.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/388_the-part-that-remains.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-388.html",
+      "en_url": "novel-volume-02-chapter-388-en.html",
+      "id": "NOVEL-V02-C388"
+    },
+    {
+      "n": 389,
+      "date": "812-12-16",
+      "time": "mattina–pomeriggio",
+      "pov": "CAST-002",
+      "place": "Neressa, officina e alloggio",
+      "title": "Il pezzo che mancava",
+      "en_title": "The Missing Piece",
+      "mentioned_ids": [
+        "CAST-338",
+        "CAST-483"
+      ],
+      "summary": "I tre incaricati consegnano i rispettivi lavori: Elias corregge la presa nel disegno, Livia attesta la ricezione, Silas distingue identità verificata e frode successiva. Yselle paga i compensi; Alex regola le due soste.",
+      "new_facts": [
+        "Yselle paga5Elias,2Livia,4Silas per incarico365, non taglie.",
+        "Elias19→24.",
+        "Alex paga24Neressa e20SouthShoals; notte3/posta già regolate escluse.",
+        "La manoElias è realmente guarita, nessuna lesione residua."
+      ],
+      "knowledge": {
+        "Elias": "Conosce il proprio lavoro e vede i pagamenti, non assume sapere remoto sul deposito.",
+        "Yselle": "Riceve tre relazioni distinguendo osservazioni e limiti."
+      },
+      "resources": {
+        "Elias": {
+          "before": 19,
+          "change": 5,
+          "after": 24
+        },
+        "Livia": {
+          "change": 2,
+          "balance_after": null
+        },
+        "Silas": {
+          "change": 4,
+          "balance_after": null
+        },
+        "Yselle": {
+          "change": -11,
+          "balance_after": null
+        },
+        "Alex": {
+          "before": 67356,
+          "change": -44,
+          "after": 67312,
+          "committed": 7500,
+          "free": 59812
+        }
+      },
+      "counts": {
+        "IT": {
+          "words": 1880,
+          "paragraphs": 16,
+          "sha256": "92262d75eda8f1e6fcad7128c7725b7da6969cfce8015553fd1f644fdeb0e806"
+        },
+        "EN": {
+          "words": 1868,
+          "paragraphs": 16,
+          "sha256": "b870119a7fd96f6fc8b0a8ca0d7905457fb12cc2be0a19f5e005ee208db2183e"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti dal file salvato; correzioni locali ricontrollate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-004",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001",
+        "CAST-336"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-004",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001",
+        "CAST-336"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Yselle paga5Elias,2Livia,4Silas per incarico365, non taglie.",
+        "Elias19→24.",
+        "Alex paga24Neressa e20SouthShoals; notte3/posta già regolate escluse.",
+        "La manoElias è realmente guarita, nessuna lesione residua."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/389_il-pezzo-che-mancava.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/389_il-pezzo-che-mancava.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/389_the-missing-piece.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-389.html",
+      "en_url": "novel-volume-02-chapter-389-en.html",
+      "id": "NOVEL-V02-C389"
+    },
+    {
+      "n": 390,
+      "date": "812-12-16",
+      "time": "tardo pomeriggio",
+      "pov": "CAST-001",
+      "place": "Neressa, stanza di lavoro Yselle",
+      "title": "La finestra aperta",
+      "en_title": "The Open Window",
+      "mentioned_ids": [
+        "CAST-003",
+        "CAST-464",
+        "CAST-461",
+        "CAST-482",
+        "CAST-483",
+        "CAST-338",
+        "CAST-002"
+      ],
+      "summary": "Alexander e Yselle parlano del progetto autonomo e della scelta di uccidere Naor. La zia riesce a formulare il proprio dispiacere senza assolverlo o perdere l’affetto. Gli consegna la lettera personale per Celine; resta a Neressa.",
+      "new_facts": [
+        "Lettera sigillata Yselle per Celine datata16dic affidata adAlex, consegna reale396il26.",
+        "Nessuna amnesia, rivelazioneEdran, promessa di esclusiva futura o trasferimento della zia.",
+        "Yselle restaNeressa, gruppo parte17, Martin restaLethorne."
+      ],
+      "knowledge": {
+        "Yselle": "Sa daAlex che avrebbe potuto trattenere Naor vivo e ha scelto di ucciderlo; non conosceEdran/Origin.",
+        "Alexander": "Conserva lettera sigillata, non ne legge contenuto privato."
+      },
+      "resources": {
+        "Alex": "67312/7500/59812 invariati; nessun nuovo esborso",
+        "ranks": "CinqueV invariati"
+      },
+      "counts": {
+        "IT": {
+          "words": 1875,
+          "paragraphs": 15,
+          "sha256": "9a992837685d338da43d7df1301a889861d97a7cf520e3ecdaefbf3023877fd6"
+        },
+        "EN": {
+          "words": 1852,
+          "paragraphs": 15,
+          "sha256": "2f18e220ff5528ff5116a5d847e99ea976713e82df3951aa6e068bb00d5b096a"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti dal file salvato; correzioni locali ricontrollate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-001",
+        "CAST-004"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-004"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Lettera sigillata Yselle per Celine datata16dic affidata adAlex, consegna reale396il26.",
+        "Nessuna amnesia, rivelazioneEdran, promessa di esclusiva futura o trasferimento della zia.",
+        "Yselle restaNeressa, gruppo parte17, Martin restaLethorne."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/390_la-finestra-aperta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/390_la-finestra-aperta.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/390_the-open-window.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-390.html",
+      "en_url": "novel-volume-02-chapter-390-en.html",
+      "id": "NOVEL-V02-C390"
+    },
+    {
+      "n": 391,
+      "date": "812-12-17",
+      "time": "mattina–sera",
+      "pov": "CAST-035",
+      "place": "Neressa, partenza e nave per Belanne",
+      "title": "Una sedia da chiedere",
+      "en_title": "A Chair to Ask For",
+      "mentioned_ids": [
+        "CAST-127",
+        "CAST-243",
+        "NOV-396-02",
+        "CAST-483",
+        "CAST-338"
+      ],
+      "summary": "Il gruppo parte per Belanne. Silas sostiene la proposta di invitareEren all’Exchange, distinguendo il proprio desiderio dal debito dei passaggi; i quattro attendono i due membri rimasti e il consenso personale diEren.",
+      "new_facts": [
+        "Alex paga60per5,67312→67252.",
+        "Traversata17–22 con80ore in moto più soste; nessuna custodiaDara/Cira sulla nuova nave.",
+        "Proposta ancora privata fra4membri: Eren non è ammessa né possiede un alias scelto da altri."
+      ],
+      "knowledge": {
+        "Silas/Livia/Elias/Alex": "Concordano di proporre, non votano perEdith/Helia.",
+        "Eren": "Non ascolta il colloquio privato oltre la cabina; nessuna rivelazione anticipata delle5V."
+      },
+      "resources": {
+        "Alex": {
+          "before": 67312,
+          "change": -60,
+          "after": 67252,
+          "committed": 7500,
+          "free": 59752
+        },
+        "Elias": 24,
+        "Hinge": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1860,
+          "paragraphs": 16,
+          "sha256": "a3a7aabee883c309d850de53755529633d328c70c93c0a101e02705171313c04"
+        },
+        "EN": {
+          "words": 1817,
+          "paragraphs": 16,
+          "sha256": "c09d0155b8198b0ad59b5aa5c6651f8e10bf4808c1087bae7aa88e2d96008d3b"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti dai file; correzioni locali di POV/riservatezza e lingua ricontrollate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-035",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-336",
+        "CAST-004"
+      ],
+      "on_scene_ids": [
+        "CAST-035",
+        "CAST-001",
+        "CAST-002",
+        "CAST-032",
+        "CAST-336",
+        "CAST-004"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Alex paga60per5,67312→67252.",
+        "Traversata17–22 con80ore in moto più soste; nessuna custodiaDara/Cira sulla nuova nave.",
+        "Proposta ancora privata fra4membri: Eren non è ammessa né possiede un alias scelto da altri."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/391_una-sedia-da-chiedere.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/391_una-sedia-da-chiedere.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/391_a-chair-to-ask-for.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-391.html",
+      "en_url": "novel-volume-02-chapter-391-en.html",
+      "id": "NOVEL-V02-C391"
+    },
+    {
+      "n": 392,
+      "date": "812-12-20",
+      "time": "mattina–notte",
+      "pov": "CAST-336",
+      "place": "Mare, servizio Neressa–Belanne",
+      "title": "Dove il mare prende luce",
+      "en_title": "Where the Sea Takes Light",
+      "mentioned_ids": [],
+      "summary": "Eren desidera ottenere bellezza dal proprio potere: con flussi raggiunti raccoglie aria umida e vapore già raffreddato in una spirale illuminata dal sole. Il mare luminoso notturno le offre una meraviglia indipendente dalla propria opera.",
+      "new_facts": [
+        "Catino e acqua ordinari, flusso d’aria reale da pennacchio raffreddato, nessuna creazione elementale o autonomiaIII.",
+        "Costo finito, esercizio cessato volontariamente prima esaurimento.",
+        "Luce della scia è fenomeno marino osservato, non allarme o nuovo mistero imposto."
+      ],
+      "knowledge": {
+        "Eren": "Percepisce occultamente flussi raggiunti e li dirige aII; il mare notturno resta osservazione, non potere nuovo.",
+        "Compagni": "Assistono alla spirale e alla scia, nessuna diagnosi scientifica onnisciente."
+      },
+      "resources": {
+        "ranks": "TempestII invariata; nessun avanzamento per altri",
+        "money": "Nessun movimento;Alex67252,Elias24",
+        "Hinge": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1827,
+          "paragraphs": 16,
+          "sha256": "7b1d8155480b5cc0f324c69956854903f58c3d0b2268a6762f8a0a9ed7ba1bf9"
+        },
+        "EN": {
+          "words": 1816,
+          "paragraphs": 16,
+          "sha256": "700e938c53d3cfcca50c2901c657ec9a148be1c7f1adae6d23a19bd98e6a620d"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti dai file; correzioni locali di POV/riservatezza e lingua ricontrollate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-336",
+        "CAST-002",
+        "CAST-035",
+        "CAST-032",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-336",
+        "CAST-002",
+        "CAST-035",
+        "CAST-032",
+        "CAST-001"
+      ],
+      "design_ability_ids": [
+        "EFF-19-I-M01",
+        "EFF-19-II-M01"
+      ],
+      "new": [
+        "Catino e acqua ordinari, flusso d’aria reale da pennacchio raffreddato, nessuna creazione elementale o autonomiaIII.",
+        "Costo finito, esercizio cessato volontariamente prima esaurimento.",
+        "Luce della scia è fenomeno marino osservato, non allarme o nuovo mistero imposto."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/392_dove-il-mare-prende-luce.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/392_dove-il-mare-prende-luce.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/392_where-the-sea-takes-light.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-392.html",
+      "en_url": "novel-volume-02-chapter-392-en.html",
+      "id": "NOVEL-V02-C392"
+    },
+    {
+      "n": 393,
+      "date": "812-12-22",
+      "time": "approdo–notte",
+      "pov": "CAST-032",
+      "place": "Belanne, molo, banco ferroviario e scala urbana",
+      "title": "La strada più lunga",
+      "en_title": "The Longer Way",
+      "mentioned_ids": [
+        "CAST-483",
+        "CAST-338",
+        "NOV-396-02",
+        "CAST-004",
+        "CAST-127",
+        "CAST-243"
+      ],
+      "summary": "Dopo l’arrivo aBelanne e l’acquisto dei due collegamenti ferroviari, Livia sceglie una salita senza incarico. ConSilas trova un panorama parziale e una risata condivisa. Prepara i treni23–24 e il ritorno a persone che hanno continuato la propria vita.",
+      "new_facts": [
+        "Alex paga40per5/dueferrovie/soste;67252→67212.",
+        "23Belanne–Veldane274km/8,56hmoto+attese, notteVeldane;24Veldane–Lethorne268km/7,88h+attese.",
+        "Messaggio ordinario affidato versoLethorne, nessuna risposta istantanea né anticipo garantito sul treno.",
+        "Livia non investeArchive nella sosta: ricordo spontaneo distinto da registrazione."
+      ],
+      "knowledge": {
+        "Livia": "Legge orari e pagamenti presenti, vive passeggiata ordinaria; nessuna memoria proiettata.",
+        "Gruppo": "Sa custodiaIrena dal14, non riceve aggiornamenti remoti."
+      },
+      "resources": {
+        "Alex": {
+          "before": 67252,
+          "change": -40,
+          "after": 67212,
+          "committed": 7500,
+          "free": 59712
+        },
+        "Elias": 24,
+        "Hinge": 1
+      },
+      "counts": {
+        "IT": {
+          "words": 1854,
+          "paragraphs": 16,
+          "sha256": "a17aa70b9e5119f70f31b83f90a85609787c14d816d4265c1e787394e308ee7c"
+        },
+        "EN": {
+          "words": 1827,
+          "paragraphs": 16,
+          "sha256": "2aab5190598188ada2f4836f46f375e31a62900ed502c90373931a5edddc9c46"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti dai file; correzioni locali di POV/riservatezza e lingua ricontrollate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-032",
+        "CAST-035",
+        "CAST-002",
+        "CAST-336",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-032",
+        "CAST-035",
+        "CAST-002",
+        "CAST-336",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Alex paga40per5/dueferrovie/soste;67252→67212.",
+        "23Belanne–Veldane274km/8,56hmoto+attese, notteVeldane;24Veldane–Lethorne268km/7,88h+attese.",
+        "Messaggio ordinario affidato versoLethorne, nessuna risposta istantanea né anticipo garantito sul treno.",
+        "Livia non investeArchive nella sosta: ricordo spontaneo distinto da registrazione."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/393_la-strada-piu-lunga.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/393_la-strada-piu-lunga.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/393_the-longer-way.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-393.html",
+      "en_url": "novel-volume-02-chapter-393-en.html",
+      "id": "NOVEL-V02-C393"
+    },
+    {
+      "n": 394,
+      "date": "812-12-24",
+      "time": "pomeriggio–sera",
+      "pov": "CAST-002",
+      "place": "Lethorne, arrivo, alloggioEren, bottegaRuy e casaVeyne",
+      "title": "Il rumore della chiave",
+      "en_title": "The Sound of the Key",
+      "mentioned_ids": [
+        "CAST-482",
+        "CAST-483"
+      ],
+      "summary": "Elias torna dopo due tratte ferroviarie reali, accompagnaEren nella scelta dell’alloggio e compra libro/materiali. Ruy ascolta il lavoroIII dal proprioII, poi Adrien eLise lo ricevono mantenendo vita e domande proprie.",
+      "new_facts": [
+        "Eren sceglie e paga3corone per4notti24–27, uscita28mattina; saldo attuale non quantificato.",
+        "Elias compra libroincisioni/quaderno/carta per1corona:24→23.",
+        "Silas va ad avvisareEdith/Helia localmente del ritorno/proposta, senza telepatia.",
+        "RuyAstrolabeII restaII e valuta il racconto/disegno, non una tecnicaIII propria."
+      ],
+      "knowledge": {
+        "Elias": "Conosce la propria esperienza e il ritorno, distingue azioniAlex da proprie.",
+        "Adrien/Lise": "Apprendono il racconto consentito e la ferita alla mano realmente curata; non segretiExchange/Edran.",
+        "Eren": "Conosce il recapito ordinario e il proprio alloggio, non è ancora membro."
+      },
+      "resources": {
+        "Elias": {
+          "before": 24,
+          "change": -1,
+          "after": 23,
+          "reason": "Libro/quaderno/carta, acquisto ordinario"
+        },
+        "Eren": {
+          "change": -3,
+          "balance_after": null,
+          "reason": "Quattro notti24–27, uscita28mattina; stanza scelta e pagata personalmente"
+        },
+        "ranks": "Nessun avanzamento; osservazioni ordinarie non classificate come abilità"
+      },
+      "counts": {
+        "IT": {
+          "words": 2046,
+          "paragraphs": 18,
+          "sha256": "b4dc6b6d1b88c011a60204513bbc198f7e342516867109bb55e9b32d5fb9b4af"
+        },
+        "EN": {
+          "words": 2097,
+          "paragraphs": 18,
+          "sha256": "fb899ed5b428585cca05a07a8e6540ef87c7f7f3812d4c62792746ada1092f59"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti; successive correzioni locali di POV, spostamenti e mano/arm verificate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-031",
+        "CAST-124",
+        "CAST-126",
+        "CAST-336",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-031",
+        "CAST-124",
+        "CAST-126",
+        "CAST-336",
+        "CAST-001",
+        "CAST-032",
+        "CAST-035"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Eren sceglie e paga3corone per4notti24–27, uscita28mattina; saldo attuale non quantificato.",
+        "Elias compra libroincisioni/quaderno/carta per1corona:24→23.",
+        "Silas va ad avvisareEdith/Helia localmente del ritorno/proposta, senza telepatia.",
+        "RuyAstrolabeII restaII e valuta il racconto/disegno, non una tecnicaIII propria."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/394_il-rumore-della-chiave.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/394_il-rumore-della-chiave.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/394_the-sound-of-the-key.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-394.html",
+      "en_url": "novel-volume-02-chapter-394-en.html",
+      "id": "NOVEL-V02-C394"
+    },
+    {
+      "n": 395,
+      "date": "812-12-25",
+      "time": "mattina–sera",
+      "pov": "CAST-002",
+      "place": "Lethorne, casaVeyne e bottegaAdrien",
+      "title": "Tre figure sulla riva",
+      "en_title": "Three Figures on the Shore",
+      "mentioned_ids": [
+        "CAST-031",
+        "CAST-032",
+        "CAST-035",
+        "CAST-483"
+      ],
+      "summary": "Elias contribuisce alla casa e passa una giornata diseguale conLise eAdrien. La sorella mantiene incontro e dissenso di scuola; il padre ascolta il piacere e il costo dell’uso offensivoIII. La copia dell’approdo diventa un disegno condiviso.",
+      "new_facts": [
+        "Contributo domestico scelto3corone,23→20, distinto da salarioAdrien o prezzo stanza.",
+        "Lise già ammessa/frequentante, nessun nuovo esito scolastico.",
+        "Adrien continua il proprio lavoro e una consegna ordinaria."
+      ],
+      "knowledge": {
+        "Elias": "Riconosce piacere e danno provocato, non cerca una certificazione morale dal padre.",
+        "Adrien": "Sa ciò che il figlio racconta, non ha osservato il duello.",
+        "Lise": "Racconta propria esperienza, senza poteri o sapere remoto."
+      },
+      "resources": {
+        "Elias": {
+          "before": 23,
+          "change": -3,
+          "after": 20,
+          "reason": "Contributo volontario alle spese comuni"
+        },
+        "Adrien": "Lavoratore attivo; nessun salario nuovo quantificato",
+        "power_changes": null
+      },
+      "counts": {
+        "IT": {
+          "words": 2074,
+          "paragraphs": 18,
+          "sha256": "2c3bc6d5180f821e4dbe71ca0180549e7d4e1c77151663724d3443d15e3fa9f8"
+        },
+        "EN": {
+          "words": 2116,
+          "paragraphs": 18,
+          "sha256": "21f2deb256fd7ee33b7321554c8416901270a316886e6dfafbf0ff70a87a490d"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti; successive correzioni locali di POV, spostamenti e mano/arm verificate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-124",
+        "CAST-126"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-124",
+        "CAST-126"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Contributo domestico scelto3corone,23→20, distinto da salarioAdrien o prezzo stanza.",
+        "Lise già ammessa/frequentante, nessun nuovo esito scolastico.",
+        "Adrien continua il proprio lavoro e una consegna ordinaria."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/395_tre-figure-sulla-riva.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/395_tre-figure-sulla-riva.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/395_three-figures-on-the-shore.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-395.html",
+      "en_url": "novel-volume-02-chapter-395-en.html",
+      "id": "NOVEL-V02-C395"
+    },
+    {
+      "n": 396,
+      "date": "812-12-26",
+      "time": "mattina–notte, ritorno27 programmato",
+      "pov": "CAST-001",
+      "place": "Lethorne–Rovenne in carrozza; residenza e giardino",
+      "title": "Un posto abbastanza lungo",
+      "en_title": "A Place Long Enough",
+      "mentioned_ids": [
+        "CAST-004",
+        "CAST-461",
+        "CAST-470",
+        "CAST-035"
+      ],
+      "summary": "Alexander raggiungeRovenne in3,5ore, consegna la lettera fisicaYselle e crea una panca richiesta daCeline. ConAurelie balla e vive un desiderio presente senza decidere nozze o residenza. Pernotta e prepara ritorno27mattina.",
+      "new_facts": [
+        "Percorso stradale23km,3,5ore compresesoste;26notteRovenne,27mattina rientro prima397serale.",
+        "Panca ordinaria nuova creata realmente conGenesis propria cumulataalV, da materiale/configurazioneconosciuti; resta dopo cessazione.",
+        "LetteraYselle16dic trasportata fisicamente finoCeline26, da mostrare nel390 ancora da scrivere.",
+        "Aurelie considera due sistemazioni per soggiorni propri aLethorne, senza scelta definitiva/nozze/importi."
+      ],
+      "knowledge": {
+        "Celine": "Sa racconto familiare e lettera destinata a lei; nessun accessoautomaticoOrigin/alias.",
+        "Aurelie": "Conosce appuntamento e ritorno ordinario, non nomeExchange né identitàEdran.",
+        "Alexander": "Memorie proprie disponibili, unica persona; nessuna amnesia o doppia anima."
+      },
+      "resources": {
+        "Alex": "67212lordi/7500impegni/59712liberi dopo393, nessun nuovo esborso in396",
+        "created_asset": "Una panca di legno stabile per3persone, nessunaFonte oMedium",
+        "Hinge": 1,
+        "ranks": "CinqueV invariati; nessun VI"
+      },
+      "counts": {
+        "IT": {
+          "words": 2023,
+          "paragraphs": 18,
+          "sha256": "e2b5b1836e3c9d2d7f8b75cf628b3e0a129727738df8cd598efb21735a7f5b43"
+        },
+        "EN": {
+          "words": 2034,
+          "paragraphs": 18,
+          "sha256": "40d39432ffbe2b0e6177dee6914ab62adacf5aa28d645e34f51fcfa3a138f413"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti; successive correzioni locali di POV, spostamenti e mano/arm verificate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-001",
+        "CAST-003",
+        "CAST-089",
+        "CAST-464"
+      ],
+      "on_scene_ids": [
+        "CAST-001",
+        "CAST-003",
+        "CAST-089",
+        "CAST-464"
+      ],
+      "design_ability_ids": [
+        "EFF-01-I-M01"
+      ],
+      "new": [
+        "Percorso stradale23km,3,5ore compresesoste;26notteRovenne,27mattina rientro prima397serale.",
+        "Panca ordinaria nuova creata realmente conGenesis propria cumulataalV, da materiale/configurazioneconosciuti; resta dopo cessazione.",
+        "LetteraYselle16dic trasportata fisicamente finoCeline26, da mostrare nel390 ancora da scrivere.",
+        "Aurelie considera due sistemazioni per soggiorni propri aLethorne, senza scelta definitiva/nozze/importi."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/396_un-posto-abbastanza-lungo.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/396_un-posto-abbastanza-lungo.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/396_a-place-long-enough.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-396.html",
+      "en_url": "novel-volume-02-chapter-396-en.html",
+      "id": "NOVEL-V02-C396"
+    },
+    {
+      "n": 397,
+      "date": "812-12-27",
+      "time": "mattina–sera",
+      "pov": "CAST-336",
+      "place": "Lethorne e Room Six",
+      "title": "Sounding",
+      "en_title": "Sounding",
+      "mentioned_ids": [
+        "CAST-482",
+        "CAST-483",
+        "CAST-338",
+        "NOV-396-02"
+      ],
+      "summary": "Dopo colloqui locali Edith/Helia, Eren entra di persona a RoomSix. I sei membri approvano, lei accetta e sceglie Sounding. Il tavolo diventa luogo di una familiarità concreta, non compenso per il soccorso.",
+      "new_facts": [
+        "Alex tornaRovenne→Lethorne27mattina in3,5h, prima della riunione.",
+        "Exchange6→7 soltanto dopo sei consensi e sìEren; Sounding scelto da lei.",
+        "Eren apprende cinqueV nella stessa persona, riserva e centro unici; storia privata non rivelata.",
+        "Hinge1intatta, nessun avanzamentoTempestII.",
+        "Eren ha impegno proprio28, compatibile sua assenza398.",
+        "Domanda effettivaEren sul sostegno simultaneo5V; Alex dichiara condizione personale, nessuna via promessa né origine rivelata."
+      ],
+      "knowledge": {
+        "Eren": "Apprende cinqueV e recapiti reali, nonEdran/Origin; distingue proprio osservato da contatto letale non visto.",
+        "Edith/Helia": "Ricevono resoconto attribuito delle osservazioni e raccontoAlex, non testimonianza diretta."
+      },
+      "resources": {
+        "Elias": "20invariate",
+        "Alex": "67212/7500/59712 invariati",
+        "Hinge": 1,
+        "Eren": "TempestII invariata; stanza pagata394fino28mattina"
+      },
+      "counts": {
+        "IT": {
+          "words": 2042,
+          "paragraphs": 18,
+          "sha256": "478cb13361360b1b19ad089f56b6fc05871afe9add52e844f45b054bb5d6ac41"
+        },
+        "EN": {
+          "words": 1975,
+          "paragraphs": 18,
+          "sha256": "a5424fffe6d408cfa7fc76a301ee96e4ef82584665e876113f5ac8a5ce4ab97d"
+        }
+      },
+      "review": {
+        "status": "COMPLETE_AUTHOR_REVIEW",
+        "coverage": "IT e EN integralmente riletti dal file salvato; correzioni locali ricontrollate."
+      },
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-336",
+        "CAST-127",
+        "CAST-243",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "on_scene_ids": [
+        "CAST-336",
+        "CAST-127",
+        "CAST-243",
+        "CAST-002",
+        "CAST-032",
+        "CAST-035",
+        "CAST-001"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Alex tornaRovenne→Lethorne27mattina in3,5h, prima della riunione.",
+        "Exchange6→7 soltanto dopo sei consensi e sìEren; Sounding scelto da lei.",
+        "Eren apprende cinqueV nella stessa persona, riserva e centro unici; storia privata non rivelata.",
+        "Hinge1intatta, nessun avanzamentoTempestII.",
+        "Eren ha impegno proprio28, compatibile sua assenza398.",
+        "Domanda effettivaEren sul sostegno simultaneo5V; Alex dichiara condizione personale, nessuna via promessa né origine rivelata."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/397_sounding.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/397_sounding.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/397_sounding.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-397.html",
+      "en_url": "novel-volume-02-chapter-397-en.html",
+      "id": "NOVEL-V02-C397"
+    },
+    {
+      "n": 398,
+      "date": "812-12-28",
+      "title": "Il posto sulla carta",
+      "en_title": "A Place on the Map",
+      "mentioned_ids": [
+        "CAST-246",
+        "CAST-001",
+        "CAST-336"
+      ],
+      "knowledge": "Elias e Livia non riconoscono il segno inviato da Manon. Confronto di forme e misure, non accesso al sito o presa soprannaturale sul disegno. Ruy porta posta ordinaria al recapito lasciato. Adrien e Lise non apprendono i segreti del circolo.",
+      "resources": "Elias conta20corone già registrate dopo libro/materiale e contributo familiare; nessun nuovo esborso mostrato. Risposta scritta ma non ancora affidata al vettore. Nessuna partenza per Grey Embankment.",
+      "new_facts": [
+        "Lettera di Manon Davren da Grey Embankment, datata22dicembre, consegnata28 tramite recapito Lethorne e Marcel Ruy. Il proprio lavoro ha scoperto incisioni sulla faccia coperta di una pietra; rilievo con dimensioni e bordo spezzato, non artefatto investito.",
+        "Elias e Livia preparano domande per un riscontro; nessuna identificazione certa né viaggio promesso. Elias scrive risposta e conserva copia; spedizione successiva ancora futura.",
+        "Elias mantiene la promessa di aiutare Lise a trasportare mobili. Adrien finisce un manico di coltello con il proprio lavoro. Il letto spostato da Lise apre spazio alla finestra."
+      ],
+      "counts": {
+        "IT": {
+          "words": 2234,
+          "paragraphs": 22,
+          "sha256": "fe1f6ae5d994ed35f0f0eba80bf3ec0a46e13528a2ced26d47871606c26bc673"
+        },
+        "EN": {
+          "words": 2468,
+          "paragraphs": 22,
+          "sha256": "8453340ab1135979f306b3ecb0ad3eea6c31f0f95599dc3e25f5e13e68b9f17a"
+        }
+      },
+      "summary": "Il Volume II si chiude con il ritorno alla vita familiare e al lavoro proprio. Elias e Livia esaminano un rilievo inviato da Manon e preparano domande, senza identificazione certa, partenza già compiuta o nuovo pericolo attivo.",
+      "pov": "Elias",
+      "place": "Lethorne, casa e incontro con Livia",
+      "regia_source": "RISERVATO_401_Regia_decimo_arco.md",
+      "cast": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-124",
+        "CAST-126",
+        "CAST-031"
+      ],
+      "on_scene_ids": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-124",
+        "CAST-126",
+        "CAST-031"
+      ],
+      "design_ability_ids": [],
+      "new": [
+        "Lettera di Manon Davren da Grey Embankment, datata22dicembre, consegnata28 tramite recapito Lethorne e Marcel Ruy. Il proprio lavoro ha scoperto incisioni sulla faccia coperta di una pietra; rilievo con dimensioni e bordo spezzato, non artefatto investito.",
+        "Elias e Livia preparano domande per un riscontro; nessuna identificazione certa né viaggio promesso. Elias scrive risposta e conserva copia; spedizione successiva ancora futura.",
+        "Elias mantiene la promessa di aiutare Lise a trasportare mobili. Adrien finisce un manico di coltello con il proprio lavoro. Il letto spostato da Lise apre spazio alla finestra."
+      ],
+      "volume": 2,
+      "arc": 10,
+      "file": "EDIZIONE_024/IT/Volume_02/398_il-posto-sulla-carta.md",
+      "manuscript_source": "NOVEL/EDIZIONE_024/IT/Volume_02/398_il-posto-sulla-carta.md",
+      "english_source": "NOVEL/EDIZIONE_024/EN/Volume_02/398_a-place-on-the-map.md",
+      "status": "INTEGRALE_IT_EN_401",
+      "draft_written": true,
+      "url": "novel-volume-02-capitolo-398.html",
+      "en_url": "novel-volume-02-chapter-398-en.html",
+      "id": "NOVEL-V02-C398"
+    }
+  ],
+  "resources_end": {
+    "date": "812-12-28, sera, Lethorne",
+    "elias": "Astrolabe III, Chamberlain. Nessun avanzamento IV. Ultimo saldo quantificato 20 corone:19 iniziali, compenso 5 nel 389, acquisto 1 nel 394, contributo 3 alla famiglia nel 395. Le lesioni subite nel confronto con Dara sono curate realmente da Alexander. Adrien CAST 124 è il padre e Lise CAST 126 la sorella; non una compagna sentimentale.",
+    "livia": "Archive II, Chronicler. Compenso professionale 2 corone nel 389; saldo complessivo non quantificato. Conserva il proprio Held Moment del 1 dicembre a Corten e il nuovo momento del 13 dicembre a Nelle: la macchia di pittura sul dito di Eren, la battuta e i dettagli sensoriali realmente vissuti. Nessuna vista remota o alterazione del tempo.",
+    "alexander": "Cradle V, Ruin V, Scroll V, Halo V e Heart V, un solo corpo e centro personale. The Origin e The First Testament propri, nessun nuovo Seat o Effige estranea assimilata. Cassa finale 67.212 corone; impegni quantificati 7.500; differenza 59.712. Le spese di questo arco ammontano a 240, con il conto della notte 3 dicembre finalmente saldato nel 361. Nessun costo di Lethorne attribuito implicitamente a lui.",
+    "exchange": "Sette membri dal 397,27 dicembre, con ingresso effettivo di Eren/Sounding. Elias/Northbound, Livia/Footnote, Edith/Steadyhand, Alexander/Hearth, Helia/Cinder, Silas/Understudy. Teren non è membro. Room Six rimane fisica a Lethorne,18 × 15 m, tavolo 8 × 3 m, dodici sedie. Hinge conserva una apertura inutilizzata. Nessun ingresso automatico di altri candidati.",
+    "silas": "Mask III, Understudy. Compenso professionale 4 corone nel 389; saldo complessivo non quantificato. Distingue l’identità autentica presentata da Cira a Nelle dal successivo falso messaggio sul canale operativo effettivamente raggiunto. Non diventa onnisciente sulle identità e non deve dimenticare una capacità per produrre l’inganno.",
+    "alise": "Archive II. Liberata dalla prosecuzione contestata 8 ottobre; sceglie ospitalità temporanea alla legatoria di via dei Tintori 6,Veldane, poi parte autonomamente 19 ottobre per Lethorne. Conserva la tavoletta personale della registrazione 25 settembre. Il recapito presso Livia concordato 312 riceve soltanto richieste pertinenti, non dà accesso illimitato alla sua persona o alle fonti private.",
+    "marwen": "Crown V ancora posseduta. Perde la presa operativa sulla custodia 8 ottobre. Sospensione cautelare della proroga 11 ottobre e successiva decisione locale 3 novembre; non dichiarato ordinario, morto o detenuto da semplici manette. Responsabilità personali ulteriori rimangono da accertare.",
+    "elisa": "Elisa Vorn,Banner III,resta a Veldane. Guida la propria squadra per liberare Alise. La funzione d’ufficio sottratta da Marwen è distinta dal proprio repertorio e dalla fedeltà effettiva delle persone.",
+    "documents": "A: preliminare tecnica Livia 6 settembre ricevuta Doria 24. B: mandato tutela/custodia 25 settembre, termine 8 ottobreore 12. C: estratto selettivo con contrassegni e frase autentici ma senza termine; foglio operativo di prosecuzione distinto. Consegna e consultazione 9 ottobre, sospensione 11 e decisione 3 novembre non sono un unico atto.",
+    "travel": "6–8 dicembre Neressa–Nelle;9 Nelle–South Shoals. Servizio locale e scontro 10, conseguenze 11; ritorno 12–14 via Nelle. Partenza 17 da Neressa, arrivo Belanne 22, treni 23–24 via Veldane a Lethorne. Alexander 26 va in carrozza a Rovenne,23 km e circa 3,5 ore, vi pernotta e torna 27 prima dell’incontro. Nessun trasporto di gruppo tramite Halo o Root.",
+    "letters": "Lettere già riportate nello stato 400 restano storiche. La corrispondenza del 26 novembre da Noran segue il proprio percorso lungo e non è ricevuta in questo volume. Yselle affida una lettera del 16 dicembre che viene mostrata il 26. Manon Davren CAST 246 scrive da Grey Embankment 22 dicembre: ricezione 28 tramite recapito Lethorne e Marcel Ruy CAST 031. Il disegno è un rilievo formale, non una presa sulla Root. Elias e Livia preparano domande; la risposta scritta non è ancora spedita nel 398.",
+    "travel_budget": "Movimenti effettivi di Alexander:−6 nel 361,−24 nel 366,−16 nel 370,−20 nel 385,−30 nel 386,−24 e−20 nel 389,−60 nel 391,−40 nel 393. Totale 240. I due posti e i mezzi delle detenute sono coperti dall’ufficio di custodia e hanno titolo distinto dai cinque passeggeri civili. Nessuna prenotazione di novembre rimasta artificialmente futura.",
+    "next": "Volume II completo:200 capitoli 199–398. Volume I completo 1–198. Il Volume III non è iniziato; nessuna partenza per Grey Embankment compiuta o promessa come obbligatoria. Campagna autonoma.",
+    "edith": "Heart I dal 269; proprio avanzamento formativo da Iven, non Spirito II. Ritorna con il gruppo; vita privata e servizio non cancellati.",
+    "helia": "Crucible III. È rimasta a Lethorne per lavoro proprio presso banco condiviso. Richieste integrative Deren via consulente ancora aperte; non automaticamente assolta.",
+    "iven": "Heart IV; resta alservizio Namar, garantisce custodia Arven con funzione spirituale e presidio preparato, non solo manette. Non accompagna ilgruppo nel ritorno o nell’Origin.",
+    "arven": "Heart III catturato vivo 258; non reso ordinario oprivato dell’Effige. Custodia Namar sostenuta da Iven IV.",
+    "sela": "CAST 293, donna umana 56 anni. Lesione mano 19 agosto; R 2 applicato 30 agosto a Namar da équipe arrivata 29. Beneficio iniziale reale con dipendenza nascosta, separazione/cura 259 mediante funzioni IV già possedute. Guarita mantiene opinioni e voto non acquistati dallacura.",
+    "sevra": "Seed IV, rimane Elven; POV 262 non conosce l’esito 9 settembre per assenza di recapito già giunto. Nessun telecomando delgraft dalcontinente o partenza per Namar.",
+    "hadrik": "Crucible IV in custodia Deren con Elren Oracle IV; non trasferito/morto per effetto dell’altro fronte.",
+    "corten": "La coercizione emerge a mezzogiorno del 22 novembre. Livia porta subito l’allarme; Alexander arriva e interviene durante la contesa. I quattro ospiti adulti escono dal circuito. Le lesioni raggiunte vengono curate realmente; ricordi, legami e giudizi personali non sono cancellati né modificati per ottenere gratitudine.",
+    "ishven": "Labyrinth IV, vivo. Ritira volontariamente la componente attiva ed espone il confine locale da separare, in cambio del passaggio fuori dal sito garantito da Alexander. Ruin recide il vincolo raggiunto a contatto. Alexander avrebbe la forza di trattenerlo, ma mantiene il patto: una scelta con un prezzo, non un limite artificiale alla capacità di curare. Non gli concede impunità futura né il ritorno sugli ospiti. La sua Effige e la sua architettura rimangono proprie; nessuna sconfitta cosmica o detenzione con semplici manette.",
+    "neris": "Mask III, vivo e curato. Interrompe la contesa, fornisce informazioni e un recapito verificabile, collabora agli accertamenti; ciò non lo assolve. L’abito grigio è portato fuori, poi depositato durante i primi colloqui e ritirato il 28 novembre. Nessun nuovo grado, identità storica o corpo biologico creato dalle rappresentazioni.",
+    "guests": "Marek Lennar, 21 anni, è Nethri con corpo Independent e non un Avatar: riceve assistenza da Selma e sceglie tempi, silenzio e colloqui. Rena Tervin, umana di 29 anni, mantiene commissioni e alloggio propri, con un rapporto scelto con Darel Osven, cuoco umano di 34 anni. Solin Mar, umano di 41 anni, torna a un lavoro con modalità concordate. Nessuno dei quattro accompagna il gruppo a Neressa.",
+    "noran": "Wena (Sepulchre II) e Astrid (Eclipse IV) rimangono a Noran. Elna Verr è realmente morta, nella custodia preesistente investita da Ossiel: ascolto autorizzato e facoltà di rifiuto, non una nuova Spirit Custody III di Wena. Rifiuta un ritorno corporeo e non è la persona cercata da Meraine. Il raccordo ostile viene separato preservando i tre accessi di soccorso e la custodia. Nessuna vittoria di una II su Ossiel V e nessuna Root completata. La lettera professionale del 26 novembre richiede oltre 62 giorni di viaggio e non viene ricevuta nel Volume II.",
+    "tevren": "Teva Marr, Crescent IV, rimane nella valle di Tevren. Confronta la formulazione investita completa autorizzata e la copia periferica su un ramo di prova vuoto; contende una fascinazione e un anatema realmente raggiunti. Rifiuta il rinnovo che scarica il costo nascosto, preservando un servizio locale più piccolo con la propria fonte, il famiglio e i turni ordinari. Nessun comando di una IV su Ilyren VII e nessuna integrazione completa.",
+    "last_confirmed_policy": "I campi conservano gli ultimi fatti effettivamente narrati per ciascun fronte; non attestano un monitoraggio remoto simultaneo al 28 dicembre né congelano le iniziative fuori scena.",
+    "eren": "Tempest II, Windcaller, nessuna III acquisita. Viaggio professionale 30 novembre–3 dicembre, incontro reale 4 dicembre, ritorno alle South Shoals per lavoro 6–9, scelta autonoma del passaggio dal 12 e del seguito del viaggio. Paga personalmente 3 corone per quattro notti a Lethorne 24/25/26/27, uscita 28 mattina; saldo complessivo non quantificato. Le domande e il dissenso non costituiscono un debito verso Alexander.",
+    "yselle": "La vecchia garanzia sulle azioni è già liberata l’8 giugno,65–66. Nuova campagna costiera, distinta. ANeressa dal 27 novembre dopo viaggio 19–27 per lavoro proprio. Alexander crea 200 kg di lega ordinaria nota nel 364, quaranta pani da 5 kg in dieci casse daquattro, più due saggi separati da 100 g. Il metallo viene realmente consegnato alle South Shoals, non riportato a Neressa. L’accordo del 388 chiude il deficit e la condizione commerciale corrispondente; altre lavorazioni conservano compensi e responsabilità reali. Yselle resta a Neressa, Martin a Lethorne.",
+    "custody": "Dara Ulven, Maw III, e Cira Queral, Mask II, rimangono vive. Moduli Chain IV realmente predisposti da Irena, quote finite 120 ore dall’attivazione 10 dicembre, inattivi prima. Verifica e presidio personale effettivo di Alexander nel viaggio, nessuna ricarica di Irena assente. Nel 387,14 dicembre, Irena assume in persona la custodia a Neressa. Cattura e collaborazione non equivalgono ad assoluzione; non restano lasciate a normali manette.",
+    "naor": "Naor Vesk, Tempest IV, muore nel 380 per scelta letale di Alexander a contatto effettivamente raggiunto. La possibilità di ritirata nel progetto 396 non è un evento della novel. La morte non trasferisce automaticamente Tempest ad Alexander. Per condizioni del corpo, residui e loro gestione fanno fede i fatti dettagliati nei registri 380–384 riportati sotto.",
+    "naor_and_aftermath_details": [
+      {
+        "chapter": 380,
+        "facts": [
+          "Entrambi i polsi di Naor riuniti nella stessa mano del V; altra mano apre lo scollo e pone il palmo sul torace scoperto.",
+          "Ruin recide la coesione vitale raggiunta; Naor muore davvero, corpo quasi intatto sostenuto sul ponte.",
+          "Centro/Pattern e componente morta ancora in rapporto col resto al momento osservato; nessun drop trasferibile automatico o incorporazione Tempest.",
+          "Nessuna custodia spirituale privata, resurrezione tentata o annientamento cosmico dichiarato.",
+          "Attacchi già lanciati dissipati sotto protezione; corpo coperto e assicurato per consegna locale."
+        ],
+        "resources": {
+          "death": "Naor CAST-482 morto 10 dicembre; corpo sulla nave assalitrice sotto controllo effettivo.",
+          "powers": "Nessun Tempest acquisito; Continuity Recovery posseduta non messa in opera."
+        }
+      },
+      {
+        "chapter": 381,
+        "facts": [
+          "Secondo modulo attivato pochi minuti dopo il primo, con quota separata.",
+          "Braccio e palmo del rematore complice curati; rematore innocente già al sicuro a riva.",
+          "Livia usa urto del repertorio per il cuneo durante la messa in sicurezza del boccaporto.",
+          "Consegnate dieci casse da quattro pani:40 x 5 kg=200 kg; più due saggi extra da 100 g distinti.",
+          "Ricevuta autentica datata 10; originale a Livia per Neressa, copie agli addetti."
+        ],
+        "resources": {
+          "stock": "200 kg lega e due saggi 100 g consegnati e accettati a South Shoals.",
+          "custody": "Dara e Cira vive, guarite e nei due moduli; corpo Naor ancora in seguito locale.",
+          "cash": "Nessun pagamento o anticipo ai tre incaricati."
+        }
+      },
+      {
+        "chapter": 382,
+        "facts": [
+          "Posto marittimo assume dichiarazioni e prepara esame del corpo, senza ancora chiudere il seguito.",
+          "Pera non identifica automaticamente Dara come autrice del proprio episodio precedente.",
+          "Tavren concorda lavoro di riparazione del bordo con Elias il giorno 11, senza una spesa fantasma.",
+          "Return Mark e Held Chamber cessati dopo restituzione scorte residue; cuneo e cima perduti non ricompaiono."
+        ],
+        "resources": {
+          "cash": "Elias 19, nessun addebito concordato; lavoro riparazione senza nuovo compenso.",
+          "material": "Restituite due coperte e cunei rimasti; danno alla cornice da riparare."
+        }
+      },
+      {
+        "chapter": 384,
+        "facts": [
+          "Sera 11: residuo Dara poco oltre 86 ore, Cira leggermente superiore; riscontro autentico e carichi verificati, nessuna ricarica a distanza.",
+          "Prova di passaggio tra supporti predisposti e sollevamento sotto carico, fonte Irena e presenza Alexander.",
+          "Due tariffe detenute e nolo a carico ufficio Irena, distinti dai cinque civili.",
+          "Corpo e indumenti Naor nel locale esame morti, identificati e ricevuti; centro/Pattern in rapporto col resto riscontrato, nessuna estrazione o custodia spirituale del duca.",
+          "Medico ordinario verifica morte; seguito esame/responsabilità resta aperto.",
+          "Cornice riparata da Elias e marinaio; approccio/maniglie per trasferimento 12 preparati prima imbarco civili."
+        ],
+        "resources": {
+          "custody": "Due detenute vive e guarite, separabili e con poteri conservati; Alex corpo presente, non Avatar.",
+          "death": "Naor morto, corpo consegnato localmente e non imbarcato vivo per Neressa.",
+          "money": "Nessuna nuova spesa; conti del soggiorno rinviati al pagamento 389 secondo regia."
+        }
+      }
+    ]
+  },
+  "novel_only_people": [
+    {
+      "id": "NOV-401-01",
+      "name": "Adela Sern",
+      "age": 46,
+      "biology": "Umana",
+      "role": "Saggiatrice e artigiana ordinaria a Neressa. Collabora al nuovo ordine di Yselle e confronta campioni di lega con lavorazioni e prove effettive. Nessuna Effige assegnata."
+    },
+    {
+      "id": "NOV-401-02",
+      "name": "Rovik Kest",
+      "age": 51,
+      "biology": "Umano",
+      "role": "Rappresentante ordinario di un fornitore di metallo. Difende un interesse commerciale proprio nella campagna costiera di Yselle; non è automaticamente collegato ai pirati o ad altri fronti occulti. Nessuna Effige assegnata."
+    },
+    {
+      "id": "NOV-401-03",
+      "name": "Tavren Helm",
+      "age": 52,
+      "biology": "Serekh di linea salmastra",
+      "role": "Capitano ordinario della nave impegnata sulla rotta regionale. Competenza professionale e responsabilità reali verso passeggeri ed equipaggio; non gli vengono assegnate Effigi né appartenenze criminali per specie."
+    },
+    {
+      "id": "NOV-396-02",
+      "name": "Irena Talven",
+      "age": 48,
+      "biology": "Umana",
+      "role": "Responsabile della custodia portuale a Neressa, Chain IV. Introdotta nella progettazione396 e resa operativa nel testo401; la custodia richiede supporti, quote, condizioni e passaggi di consegna effettivi. Non un nuovo Seat o un intervento gratuito di una divinità."
+    }
+  ]
+}
