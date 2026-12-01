@@ -1,0 +1,812 @@
+{
+  "revision": 402,
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "arc": {
+    "n": 12,
+    "title": "The Living Orchard",
+    "first": 439,
+    "last": 478,
+    "start": "813-02-01",
+    "end": "813-04-08",
+    "theatre": "Lethorne, Ossen Reach, Veyford, Elven; un fronte distinto a Noran",
+    "question": "Una comunità può conservare il beneficio di una crescita senza consegnare a chi la governa il diritto di renderla dipendente?",
+    "engine": "Preparazione invernale, crescita personale, risalita reale e confronto fra una coltura utile, una derivazione criminale moderna e un lotto antico.",
+    "opposition": [
+      "CAST-478"
+    ],
+    "people": [
+      "CAST-077",
+      "CAST-286",
+      "CAST-289",
+      "CAST-290",
+      "CAST-582",
+      "CAST-023",
+      "CAST-013"
+    ],
+    "truths": [
+      "M10"
+    ],
+    "evidence": [
+      "EVD-04",
+      "EVD-05"
+    ],
+    "outcome": "Le cure e le colture sane restano. Il ramo attuale della Red Orchard viene separato; Sevra è catturata viva e passa alla custodia personale di Ysra VI. Un confronto sufficiente identifica la diramazione antica; non prova ancora tutte le responsabilità della caduta. Eren diventa III al444; Livia III al459.",
+    "cost": "Chi accetta una soluzione indipendente perde alcune comodità di una rete; chi la rifiuta non perde il soccorso. Sevra non diventa confessore di fatti antichi ignoti. Il corpo dell’adulta raggiunta viene curato davvero.",
+    "handoff": "Ysra osserva una pratica riconoscibile e chiede ad Alexander un colloquio privato; nessun culto riceve automaticamente notizia del ritorno."
+  },
+  "chapters": [
+    {
+      "n": 439,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-01",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "Il conto della partenza",
+      "scene": "A Lethorne Elias verifica compenso e lavoro familiare prima di promettere un nuovo viaggio.",
+      "change": "La partenza non assorbe automaticamente tutto il gruppo.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 438,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 440,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-02",
+      "pov": "CAST-336",
+      "place_plan": "Lethorne",
+      "title_provisional": "Un circuito proprio",
+      "scene": "Eren tratta con Miren Dast il contatto Tempest III, destinandovi nove corone di un compenso professionale realmente ricevuto; prova la fonte senza chiamare prova un avanzamento.",
+      "change": "Fonte, costo e possibilità di interrompere esistono prima della trasformazione; il saldo complessivo ignoto non viene inventato.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 439,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 441,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-04",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "Una riserva che finisce",
+      "scene": "Alexander usa un programma Cradle VI su un lavoro civile e ne mostra la quota finita, conservando il beneficio materiale.",
+      "change": "La potenza VI è reale ma non una fabbrica infinita o una mente moltiplicata.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 440,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 442,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-06",
+      "pov": "CAST-032",
+      "place_plan": "Lethorne",
+      "title_provisional": "I giorni per studiare",
+      "scene": "Livia rilegge la richiesta spedita a Elsa Norrel e chiude le proprie consegne di Lethorne, senza fingere una conferma già arrivata da Elven.",
+      "change": "Nessun nuovo potere via lettera; accettazione e incontro fisico restano futuri.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 441,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 443,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-09",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "Ventitré",
+      "scene": "Il9febbraio Elias compie23anni con Adrien e Lise; una festa cambia un rapporto senza diventare una conferenza sui ranghi.",
+      "change": "Età e denaro restano dati reali, nessuna tragedia obbligatoria di compleanno.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 442,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 444,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-12",
+      "pov": "CAST-336",
+      "place_plan": "Lethorne",
+      "title_provisional": "Quattro correnti",
+      "scene": "Eren incorpora e collauda tutte le quattro operazioni III davanti a Miren, poi le ripete senza guida.",
+      "change": "Diventa Tempest III, con un centro solo e repertorio cumulativo.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 443,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 445,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-15",
+      "pov": "CAST-588",
+      "place_plan": "Lethorne",
+      "title_provisional": "Un incarico che resta",
+      "scene": "Tavian sceglie di restare a Lethorne per un lavoro proprio, riconosce il contributo ordinario di un'assistente e fornisce un confronto limitato prima della partenza.",
+      "change": "L'Exchange non obbliga ogni membro a seguire Elias; correggere un torto professionale richiede un atto, non una confessione assolutoria.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 444,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 446,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-18",
+      "pov": "CAST-127",
+      "place_plan": "Lethorne",
+      "title_provisional": "Il tempo del servizio",
+      "scene": "Edith concorda con Iven un periodo successivo di formazione a Namar, con sostituzione e data di rientro.",
+      "change": "La sua nuova richiesta non le dà già Heart II.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 445,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 447,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-21",
+      "pov": "CAST-243",
+      "place_plan": "Lethorne",
+      "title_provisional": "Il ferro freddo",
+      "scene": "Helia affronta una conseguenza concreta degli atti di Deren e consegna un lavoro utile senza amnistia privata.",
+      "change": "Il filo giudiziario avanza; Hadrik resta custodito, non evade per riciclare l'arco6.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 446,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 448,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-02-25",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "Il fiume aspetta",
+      "scene": "La verifica invernale porta a prenotare il passaggio di marzo; una busta di Noran ricevuta da Alexander il14febbraio mostra quanto viaggino lentamente alcune notizie.",
+      "change": "Il tempo saltato comprende lavoro e preparazione. Elias non apprende il contenuto privato dalla sola vista della busta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 447,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 449,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-03",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne–Ossen Reach",
+      "title_provisional": "Sotto gli archi di Ossen",
+      "scene": "Il gruppo raggiunge Ossen in treno e sale sul vettore fluviale realmente operativo il3marzo.",
+      "change": "Esistono biglietti, soste e una data di consegna a Elven.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 448,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 450,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-05",
+      "pov": "CAST-002",
+      "place_plan": "Battello Ossen Reach–Veyford",
+      "title_provisional": "La corrente contraria",
+      "scene": "Sul fiume Eren III gestisce un circuito raggiunto mentre equipaggio e macchina restano indispensabili.",
+      "change": "Tempest non elimina le chiuse o genera una velocità di nave arbitraria.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 449,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 451,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-07",
+      "pov": "CAST-002",
+      "place_plan": "Battello Ossen Reach–Veyford",
+      "title_provisional": "Una sera sul ponte",
+      "scene": "Livia e Elias si raccontano qualcosa che non serve al caso; una risposta cambia la loro fiducia.",
+      "change": "La relazione non è ricompensa per un salvataggio o promessa di romance automatica.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 450,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 452,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-10",
+      "pov": "CAST-001",
+      "place_plan": "Battello Ossen Reach–Veyford",
+      "title_provisional": "La lettera arrivata da nord",
+      "scene": "Una notizia di Noran ricevuta prima della partenza continua a pesare nella scelta di Alexander di non ignorare un'altra comunità.",
+      "change": "La consegna tardiva è dichiarata; nessuno vive in diretta le scene di Wena.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 451,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 453,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-12",
+      "pov": "CAST-421",
+      "place_plan": "Noran",
+      "title_provisional": "Dopo il soccorso",
+      "scene": "A Noran Wena sostiene un confronto locale successivo alla separazione riuscita e sceglie cosa non vendere a un interrogante.",
+      "change": "Non si annulla il risultato del volumeII né si riapre la stessa custodia come se nulla fosse.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 452,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 454,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-15",
+      "pov": "CAST-002",
+      "place_plan": "Veyford",
+      "title_provisional": "Veyford",
+      "scene": "Arrivo alla prima tappa dopo dodici giorni reali; la barca per Elven richiede un altro trasferimento.",
+      "change": "La mappa regionale mostra un mondo abitato, non stanze collegate dalla trama.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 453,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 455,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-19",
+      "pov": "CAST-002",
+      "place_plan": "Battello Veyford–Elven",
+      "title_provisional": "Una scarica tenuta",
+      "scene": "Durante un problema di cavo Eren usa una Charged Boundary delimitata e ne interrompe la presa quando l'equipaggio deve lavorare.",
+      "change": "Potere offensivo e responsabilità di cessazione convivono.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 454,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 456,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-24",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il nodo comune",
+      "scene": "Arrivo a Elven il24marzo; Elsa offre alloggio di servizio e confronto, non autorità su tutti gli undici principati.",
+      "change": "La ricerca entra in una città e in obblighi differenti da quelli di Namar.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 455,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 457,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-24",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Undici decisioni",
+      "scene": "Ursin difende una scelta locale sul sostegno agricolo mentre delegazioni di principati diversi discutono lotti e prezzo.",
+      "change": "Il dissenso non dimostra occultismo o colpa collettiva.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 456,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 458,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-25",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il campo che nutre",
+      "scene": "Neris accompagna il gruppo in una coltura utile e indipendente; le sue persone non vogliono perdere il raccolto per un'indagine.",
+      "change": "Il libro mostra prima perché quel sistema venga desiderato davvero.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 457,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 459,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-26",
+      "pov": "CAST-032",
+      "place_plan": "Elven",
+      "title_provisional": "Cinque prove nuove",
+      "scene": "Con Elsa presente Livia incorpora Archive III e collauda separatamente le cinque autorità.",
+      "change": "La sua magia non riproduce capacità divine registrate come se fossero proprie.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 458,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 460,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-26",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Una radice estranea",
+      "scene": "Dorin mostra un innesto che deve essere nutrito da una linea distinta; conosce il ramo corrente, non il Departure.",
+      "change": "L'indizio è materiale, non una confessione di un uomo onnisciente.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 459,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 461,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-27",
+      "pov": "CAST-478",
+      "place_plan": "Elven",
+      "title_provisional": "Il vivaio necessario",
+      "scene": "Sevra riceve la visita e prepara una separazione ingannevole del ramo commerciale per conservare la dipendenza residua.",
+      "change": "Sa del proprio crimine, ignora quello antico di Othrem e non prevede il ritorno.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 460,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 462,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-27",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il corridoio tra i filari",
+      "scene": "Elias ricostruisce accessi e carichi; un errore di percorso proprio lo espone a una contesa III reale.",
+      "change": "La competenza non lo rende già semidivino o immune.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 461,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 463,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-28",
+      "pov": "CAST-336",
+      "place_plan": "Elven",
+      "title_provisional": "Sotto la pelle del legno",
+      "scene": "Eren scopre un condotto vivente che reagisce a un comando raggiunto e avverte subito gli altri.",
+      "change": "L'orrore è meccanismo corporeo e minaccia concreta, non allusione generica.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 462,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 464,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-28",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "Una presa separabile",
+      "scene": "Alexander interviene nel sito raggiunto, mantiene le funzioni utili e separa il ramo coercitivo reale.",
+      "change": "Il soccorso riuscito non deve attendere che finisca il mistero storico.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 463,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 465,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-29",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il precedente diverso",
+      "scene": "Precedent Test distingue la preparazione corrente da un campione antico disponibile dopo il riscontro.",
+      "change": "La somiglianza non prova che siano il medesimo lotto.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 464,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 466,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-29",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Ciò che Sevra tenta",
+      "scene": "Sevra IV tenta una fuga con un supporto vivo e mette una propria collaboratrice adulta in pericolo.",
+      "change": "La risposta è immediata; non si bilancia artificialmente una IV contro cinque VI.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 465,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 467,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-30",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "Il corpo non è il contratto",
+      "scene": "Alexander ferma Sevra e cura l'adulta raggiunta, conservando separabili la persona e il sostegno di cui ha bisogno.",
+      "change": "Sevra catturata viva, non spogliata magicamente di Seed; Arven non è tornato dal carcere.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 466,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 468,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-30",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "La cura dopo la cura",
+      "scene": "Jacques gestisce il lavoro ordinario e Heart II dove basta, con Iven informato tramite messaggio reale per la custodia successiva.",
+      "change": "L'arrivo del duca non cancella i mestieri né concede a Jacques capacità IV.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 467,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 469,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-03-31",
+      "pov": "CAST-013",
+      "place_plan": "Elven",
+      "title_provisional": "Una richiesta non ancora un ritorno",
+      "scene": "Othrem riceve il campione e la richiesta nei canali attuali: riconosce la questione tecnica, non sa chi sia Alexander.",
+      "change": "Il suo punto di vista non nasconde il proprio atto antico e non conosce il Refuge.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 468,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 470,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-04-01",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "La diramazione antica",
+      "scene": "Un confronto completo EVD04/05 rende identificabile l'intervento materiale antico; Alexander formula subito la conclusione sufficiente.",
+      "change": "Nessuna caccia obbligatoria ad altre cinque copie quando la prova basta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 469,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 471,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-04-01",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "La scelta del raccolto",
+      "scene": "Le assemblee adottano sostegni indipendenti dove disponibili e mantengono servizi utili separati dalla rete criminale.",
+      "change": "La regione non viene lasciata affamata per punire una religione.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 470,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 472,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-04-02",
+      "pov": "CAST-077",
+      "place_plan": "Elven",
+      "title_provisional": "Una porta di casa",
+      "scene": "Neris difende la propria famiglia da una richiesta di testimonianza invasiva, pur contribuendo alla prova tecnica.",
+      "change": "Un cognome Cal non certifica parentela, colpa o fedeltà divina.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 471,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 473,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-04-03",
+      "pov": "CAST-032",
+      "place_plan": "Elven",
+      "title_provisional": "La custodia verificata",
+      "scene": "La presa locale su Sevra passa a Ysra VI, giunta dal proprio settore di Elven e consenziente a tenerla; Ysra spedisce anche una domanda tecnica al recapito di Erath a Velis.",
+      "change": "Solo dopo il subentro Alexander può lasciare il presidio. La lettera non annuncia un ritorno che Ysra non ha ancora autenticato.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 472,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 474,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-04-04",
+      "pov": "CAST-023",
+      "place_plan": "Elven",
+      "title_provisional": "La mano conosciuta",
+      "scene": "Ysra osserva una precisa operazione e una correzione di Alexander che le ricordano il passato; chiede un confronto privato.",
+      "change": "Il sospetto nasce da un accesso concreto, non dal colore degli occhi.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 473,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 475,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-04-05",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il compenso e il debito",
+      "scene": "Elias e Livia consegnano il proprio lavoro e sono pagati senza che il salario dipenda dalla denuncia di un dio.",
+      "change": "La sopravvivenza economica del gruppo non richiede un principe sempre finanziatore.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 474,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 476,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-04-06",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Senza il fiume",
+      "scene": "Eren interrompe il circuito, lascia l'equipaggio e sceglie quale lavoro accettare dopo; un nuovo rango cambia le sue possibilità.",
+      "change": "Non riceve un ordine del club di restare disponibile.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 475,
+      "source_arc": "ARC-12",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 477,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-04-07",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "Una risposta che non arriva al mondo",
+      "scene": "Alexander prepara per Ysra una prova personale del passato, distinta dalla denuncia sul lotto.",
+      "change": "La scelta di rivelarsi è privata e deliberata; non annuncia un'integrazione completa.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 476,
+      "source_arc": "ARC-12"
+    },
+    {
+      "n": 478,
+      "volume": 3,
+      "arc": 12,
+      "date": "813-04-08",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Le finestre accese",
+      "scene": "Una serata a Elven chiude il caso corrente. Elias accetta un colloquio sul proprio percorso IV e vuole sapere chi può realmente aiutarlo.",
+      "change": "Il prossimo arco riguarda persone antiche vive, non una seconda emergenza nello stesso vivaio.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 477,
+      "source_arc": "ARC-12"
+    }
+  ]
+}

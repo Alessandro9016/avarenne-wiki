@@ -1,0 +1,806 @@
+{
+  "revision": 402,
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "arc": {
+    "n": 15,
+    "title": "An Exit Kept Open",
+    "first": 559,
+    "last": 598,
+    "start": "813-07-16",
+    "end": "813-09-20",
+    "theatre": "Namar–Rethar Basin, Nine Houses Field; ritorno via Veyford e Ossen; Rovenne e Lethorne",
+    "question": "Come si giudica una porta chiusa quando il pericolo fuori era reale e l’alternativa non fu tentata?",
+    "engine": "Formazione semidivina preparata e lavoro su un accesso presente; un incontro con Helyr e un confronto con Sereth rendono accertabile una responsabilità precisa della caduta.",
+    "opposition": [
+      "CAST-024"
+    ],
+    "people": [
+      "CAST-011",
+      "CAST-002",
+      "CAST-032",
+      "CAST-336"
+    ],
+    "truths": [
+      "M13",
+      "M10"
+    ],
+    "evidence": [
+      "EVD-07",
+      "EVD-08"
+    ],
+    "outcome": "Elias incorpora Astrolabe IV al568 e mantiene il proprio esercizio dopo distacco. Una via presente viene resa usabile con manutenzione reale. Sereth deve rispondere della chiusura e dell’alternativa non tentata; il rischio regionale rimane vero. Helyr riconosce Edran e mantiene tre Seats, senza sacrificio predestinato. Una richiesta motivata viene spedita al Witness e la sola ricevuta arriva prima della fine.",
+    "cost": "Un’accusa corretta non certifica che la deviazione avrebbe salvato tutti. La responsabilità richiede un seguito, non un’esecuzione comoda. Elias cresce senza ereditare già un dio.",
+    "handoff": "Volume IV: domanda precisa su allegati, copertura e tre rinnovi, con una relazione Elias–Alexander già cambiata. Nessuna risposta di Talren o vittoria futura è un fatto scritto."
+  },
+  "chapters": [
+    {
+      "n": 559,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-16",
+      "pov": "CAST-002",
+      "place_plan": "Strada Namar–Rethar Basin",
+      "title_provisional": "Sei giorni di strada",
+      "scene": "Il tragitto Namar–Rethar procede con due trasbordi e soste; una scena scelta mostra chi paga il lavoro di montagna.",
+      "change": "Nessun arrivo prima delle ore effettive o scorciatoia con la vecchia Hinge.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 558,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 560,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-17",
+      "pov": "CAST-002",
+      "place_plan": "Strada Namar–Rethar Basin",
+      "title_provisional": "La pressione dell'altezza",
+      "scene": "Eren III opera su flussi raggiunti senza regalare adattamento biologico permanente a tutti.",
+      "change": "Un problema respiratorio ordinario può richiedere fermarsi o assistenza reale.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 559,
+      "source_arc": "ARC-15",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 561,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-19",
+      "pov": "CAST-002",
+      "place_plan": "Strada Namar–Rethar Basin",
+      "title_provisional": "Il paesaggio non ricorda tutto",
+      "scene": "Livia distingue ruderi e nodi ancora investiti alla prima vista del bacino.",
+      "change": "Non appare una registrazione panoramica della caduta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 560,
+      "source_arc": "ARC-15",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 562,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-21",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "La casa dei manutentori",
+      "scene": "Arrivo al servizio che ha accettato il tirocinio e la ricognizione; si verificano accessi, fonte IV e ritorno.",
+      "change": "Il bisogno locale di lavoro precede l'arrivo dell'eroe.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 561,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 563,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-22",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Il corridoio ridotto",
+      "scene": "Sereth mostra ciò che mantiene davvero e indica una chiusura che non equivale a ogni varco del cosmo.",
+      "change": "La sua protezione regionale è reale; non cancella la responsabilità antica.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 562,
+      "source_arc": "ARC-15",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 564,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-24",
+      "pov": "CAST-001",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Chi è arrivato prima",
+      "scene": "Alexander raggiunge Helyr nel luogo concordato e autentica privatamente la propria continuità.",
+      "change": "Helyr riconosce Edran, non conosceva il ritorno dal semplice uso di Astrolabe nel mondo.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 563,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 565,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-24",
+      "pov": "CAST-011",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "L'amico e tre Seats",
+      "scene": "Helyr distingue la ricerca fallita di allora dal proprio esercizio moderno plurimo e incompleto.",
+      "change": "Tre VII non sono The Continuum completo, né un premio già assegnato a Elias.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 564,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 566,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-25",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Il primo giorno della trasformazione",
+      "scene": "Con una configurazione IV autentica del servizio di Helyr Elias comincia a trasformare corpo e centro, con possibilità reale di arresto.",
+      "change": "Non è ancora IV, non viene promosso dal solo prestito di un Gate.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 565,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 567,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-26",
+      "pov": "CAST-032",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "La stanza non si svuota",
+      "scene": "Livia prepara un riscontro materiale del volume personale che Elias dovrà riconfigurare.",
+      "change": "Archive III certifica solo ciò che raggiunge, non tutto il suo centro.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 566,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 568,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-27",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Quattro direzioni",
+      "scene": "Elias incorpora le quattro nuove operazioni Astrolabe IV e supera le prove senza guida attiva.",
+      "change": "Passaggio semidivino effettivo: difesa materiale e spirituale propria, nessuna invulnerabilità assoluta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 567,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 569,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-28",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Il corpo dopo",
+      "scene": "Il riposo e una seconda prova dopo distacco mostrano il cambiamento, compresa una difficoltà ordinaria non risolta dal rango.",
+      "change": "Il IV rimane anche senza il maestro; non è un'esplosione di potere ottenuta dalla rabbia.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 568,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 570,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-29",
+      "pov": "CAST-001",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "L'uscita non tentata",
+      "scene": "Con Helyr e una fonte autentica Alexander esamina l'alternativa storica non usata da Sereth.",
+      "change": "Si può provare l'omissione senza dichiarare che tutti sarebbero stati salvati.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 569,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 571,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-30",
+      "pov": "CAST-024",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Il rischio che vide",
+      "scene": "Sereth riconosce la chiusura e il rischio effettivamente visto, senza confessare parti di Othrem che ignorava.",
+      "change": "Una responsabilità concreta diventa accertata; nessun nuovo telecomando lo assolve.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 570,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 572,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-07-31",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Un percorso attuale",
+      "scene": "Elias IV affronta un accesso locale per cui si è formato; un cambiamento reale del terreno richiede un'altra soluzione.",
+      "change": "Il passato non si ripete identico per offrire un esame all'eroe.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 571,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 573,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-01",
+      "pov": "CAST-336",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Il segnale raggiunto",
+      "scene": "Eren e i manutentori mantengono un allarme ordinario e una linea Tempest separati.",
+      "change": "Se emerge un rischio comunicabile, chiamano subito Alexander; non nascondono un'emergenza per protagonismo.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 572,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 574,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-02",
+      "pov": "CAST-032",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Una copia di cessazione",
+      "scene": "Una copia locale autentica distingue ordine ricevuto e atto eseguito; arriva anche la risposta di Selma su CRE019, inoltrata da Namar al bacino dopo il27giugno.",
+      "change": "Il riscontro di Corten non è prova della caduta e il suo rifiuto rimane valido. La fonte sul corridoio può bastare senza tutte le nove sedi.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 573,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 575,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-03",
+      "pov": "CAST-001",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "La misura di una colpa",
+      "scene": "Alexander confronta Sereth dopo la prova sufficiente, con la capacità reale di imporgli molto più di una risposta.",
+      "change": "Sceglie un impegno verificabile e conserva responsabilità futura; non è impotente davanti a una formula giuridica.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 574,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 576,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-04",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Il limite del patto",
+      "scene": "Helyr non offre la propria Seat e accetta un lavoro circoscritto con Elias senza conoscerne un destino predestinato.",
+      "change": "Il rapporto ha futuro perché entrambi vogliono qualcosa, non perché il maestro deve morire.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 575,
+      "source_arc": "ARC-15",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 577,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-05",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Il Gate tenuto",
+      "scene": "Elias apre una soglia IV su riferimenti raggiunti e contende un attraversamento investito nel servizio attuale.",
+      "change": "Bersaglio, accesso, difesa ed esito restano leggibili; nessun telefrag automatico.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 576,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 578,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-06",
+      "pov": "CAST-336",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Chi attraversa per ultimo",
+      "scene": "Eren conclude un circuito raggiunto mentre una squadra passa; una perdita materiale reale richiede cambiare carico.",
+      "change": "Le persone vengono messe al sicuro senza trauma permanente imposto per dare peso alla scena.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 577,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 579,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-07",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "La testimonianza del lavoro",
+      "scene": "Livia conserva il risultato proprio e attribuisce i contributi di operatori ordinari e Bearers.",
+      "change": "La stesura non diventa un verbale al posto della scena già vissuta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 578,
+      "source_arc": "ARC-15",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 580,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-09",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "La strada aperta",
+      "scene": "Il percorso attuale funziona con uscita e manutenzione, senza richiedere la presenza perpetua di Elias.",
+      "change": "Un risultato magico utile rimane dopo la fine del combattimento o del capitolo.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 579,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 581,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-10",
+      "pov": "CAST-001",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "La domanda per il Witness",
+      "scene": "Il confronto sufficiente sul corridoio motiva una richiesta precisa di allegati a Talren per il futuro volume.",
+      "change": "Non si rimanda una deduzione già fatta per conservare un titolo di arco.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 580,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 582,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-11",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Restare a rispondere",
+      "scene": "Sereth sceglie di mantenere accesso al confronto e un compito riparativo attuale, senza falsa assoluzione.",
+      "change": "Le conseguenze continuano; non viene ucciso perché è l'ultimo capitolo di una missione.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 581,
+      "source_arc": "ARC-15",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 583,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-12",
+      "pov": "CAST-002",
+      "place_plan": "Nine Houses Field e strada di ritorno a Rethar",
+      "title_provisional": "Nove case, nessuna voce unica",
+      "scene": "Un sopralluogo reale al Field mostra archivi spenti e delegati morti con responsabilità differenti.",
+      "change": "Il nome Nove Sedi non nasconde nuove Seats o un unico colpevole collettivo.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 582,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 584,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-13",
+      "pov": "CAST-002",
+      "place_plan": "Nine Houses Field e strada di ritorno a Rethar",
+      "title_provisional": "La protesta sopravvissuta",
+      "scene": "Si raggiunge una copia pertinente della protesta medica EVD08 e la si distingue dall'elenco degli allegati.",
+      "change": "La novità cambia la domanda a Talren, non riscrive il Departure.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 583,
+      "source_arc": "ARC-15",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 585,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-15",
+      "pov": "CAST-001",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Una memoria abbastanza intera",
+      "scene": "Alexander riconosce ciò che sapeva e ciò che la nuova fonte gli permette di aggiungere.",
+      "change": "Il suo passato non gli aveva dato esperienza di ogni nodo remoto durante la caduta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 584,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 586,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-17",
+      "pov": "CAST-011",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Dopo l'incontro",
+      "scene": "Helyr prosegue una propria iniziativa su un percorso abitato e accetta un nuovo recapito verificabile.",
+      "change": "Il dio non resta fermo a custodire la futura ascesa di Elias.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 585,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 587,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-20",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Il salario del ritorno",
+      "scene": "L'incarico di Elias è consegnato e pagato, distinguendo formazione, trasporto e manutenzione futura.",
+      "change": "Le capacità IV non trasformano in denaro gratuito tutto ciò che sa fare.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 586,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 588,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-21",
+      "pov": "CAST-032",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "La copia che parte",
+      "scene": "Parte la richiesta effettiva a Talren con destinatario, vettore e fonti delimitate.",
+      "change": "La risposta resta futura; non diventa una convocazione già ricevuta del VolumeIV.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 587,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 589,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-22",
+      "pov": "CAST-002",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Un'altra offerta di lavoro",
+      "scene": "Eren decide una propria collaborazione successiva sulla costa e concorda come restare in rapporto col gruppo.",
+      "change": "Non è un tradimento o un'uscita definitiva assegnata per liberare una sedia.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 588,
+      "source_arc": "ARC-15",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 590,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-23",
+      "pov": "CAST-002",
+      "place_plan": "Strada Rethar Basin–Namar",
+      "title_provisional": "I giorni verso Namar",
+      "scene": "Ritorno corporeo con soste, salutando i manutentori che non li seguono.",
+      "change": "Nessun transito di gruppo con Halo; tutti gli effetti di viaggio hanno fonte e carico.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 589,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 591,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-24",
+      "pov": "CAST-001",
+      "place_plan": "Rientro personale verso Rovenne",
+      "title_provisional": "La strada da solo",
+      "scene": "Alexander usa il proprio mezzo VI su riferimenti preparati per tornare prima alla vita ducale, comunicando la partenza.",
+      "change": "Non appare anche accanto al gruppo in forma di avatar gratuito.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 590,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 592,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-26",
+      "pov": "CAST-001",
+      "place_plan": "Rovenne",
+      "title_provisional": "La stanza di Celine",
+      "scene": "A Rovenne Alexander mantiene un rapporto familiare e affronta un'aspettativa sociale con Aurelie.",
+      "change": "La corte non è un intermezzo privo di conseguenze fra due avventure cosmiche.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 591,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 593,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-08-30",
+      "pov": "CAST-002",
+      "place_plan": "Namar–Veyford",
+      "title_provisional": "A valle con un corpo nuovo",
+      "scene": "Durante il ritorno Elias riconosce una conseguenza quotidiana del IV e cerca un limite reale senza autocompiacimento.",
+      "change": "Il cambiamento non lo rende estraneo per decreto a ogni persona ordinaria.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 592,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 594,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-09-02",
+      "pov": "CAST-032",
+      "place_plan": "Namar–Veyford",
+      "title_provisional": "Il luogo del prossimo inverno",
+      "scene": "Livia prende una decisione concreta sulla propria casa e professione dopo mesi di viaggio.",
+      "change": "Il suo sviluppo non è ridotto alla cronologia del protagonista.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 593,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 595,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-09-03",
+      "pov": "CAST-127",
+      "place_plan": "Lethorne",
+      "title_provisional": "Chi è tornata prima",
+      "scene": "A Lethorne Edith II e Helia III mostrano un lavoro e una relazione mutati durante l'assenza degli altri.",
+      "change": "Il mondo vicino ha continuato a vivere con notizie finite.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 594,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 596,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-09-12",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "La mano di Adrien",
+      "scene": "Elias torna da padre e sorella e affronta un bisogno concreto senza sostituire ogni lavoro con la magia.",
+      "change": "La chiusura familiare risponde al compleanno e alle promesse di partenza.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 595,
+      "source_arc": "ARC-15"
+    },
+    {
+      "n": 597,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-09-14",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "Otto posti occupati",
+      "scene": "Riunione fisica dell'Exchange con gli otto membri effettivamente rientrati e un accordo su fonti e libertà di rifiuto.",
+      "change": "Nessuna candidatura diventa adesione senza scena; Hinge ancora una apertura.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 596,
+      "source_arc": "ARC-15",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 598,
+      "volume": 3,
+      "arc": 15,
+      "date": "813-09-20",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "Il nome non sepolto",
+      "scene": "Elias conclude un proprio lavoro e sceglie con Alexander che uso fare della verità condivisa, mentre arriva la ricevuta della richiesta al Witness.",
+      "change": "Il rapporto è cambiato dal431 e non una rivelazione rimandata al prossimo volume. La risposta di Talren e l'indagine successiva restano future.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 597,
+      "source_arc": "ARC-15"
+    }
+  ]
+}

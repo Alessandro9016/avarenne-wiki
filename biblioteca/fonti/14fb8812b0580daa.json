@@ -1,0 +1,451 @@
+{
+  "revision": 402,
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "changes": [
+    {
+      "actor": "CAST-001",
+      "effigies": [
+        "Cradle",
+        "Ruin"
+      ],
+      "from_stage": 5,
+      "to_stage": 6,
+      "chapter": 406,
+      "date": "813-01-05",
+      "method": "Origin e First Testament propri; trasformazione reale del centro e prova dei due rami, non nuova acquisizione da un oggetto.",
+      "tests": [
+        {
+          "id": "EFF-01-VI-M01",
+          "effigy": "Cradle",
+          "authority": "Creation",
+          "name": "Recursive Genesis",
+          "description": "Conferisce a una creazione propria un programma generativo circoscritto e una riserva finita: il supporto può generare nuovi enti progettati e rispondere a condizioni locali senza un nuovo atto deliberato del creatore per ogni nascita. Il programma non è un’altra persona né una fonte infinita.",
+          "boundary": "Il supporto può eseguire solo funzioni di Cradle assimilate e conferite, entro Reserve, Load, Pattern e limiti di compatibilità. Nessuna crescita esponenziale di potenza: tutte le bocche e i programmi dividono l’investimento. Non copia il Core, Origin, First Testament o Seat del Bearer.",
+          "source": "GIOCATORE_41_Cradle_progressione_completa.md",
+          "test": "Un supporto generativo costruisce una serie finita di piccoli elementi predisposti, la quota cala, il programma cessa quando si chiude il contatto; i prodotti stabili restano."
+        },
+        {
+          "id": "EFF-02-VI-M01",
+          "effigy": "Ruin",
+          "authority": "Destruction",
+          "name": "Ruin Seed",
+          "description": "Rende trasferibile un investimento distruttivo: una componente marcata può imprimere la stessa operazione delimitata su un altro ente tramite un contatto realmente avvenuto. Ogni nuova presa è contendibile e consuma la quota assegnata; il portatore non deve dirigere ogni salto.",
+          "boundary": "Distruzione diretta trasferita per contatto, non malattia, desiderio, degenerazione morale o maledizione che inventa condizioni arbitrarie. Il seme non replica energia dal nulla, non salta a chiunque conosca il bersaglio e non crea un secondo centro personale. Accesso Ruin: contatto corporeo effettivo obbligatorio a tutti i sette stadi. La crescita aumenta massa, energia, profondità e natura del bersaglio, non concede raggi o campi remoti. Ruin Mark richiede contatto di impianto e agisce poi soltanto sulla presa depositata. Destructive Cascade deve percorrere una continuità distruggendo il tragitto: non salta intatto dal braccio alla gamba. Finality e gli atti successivi richiedono contatto con il corpo, supporto o interfaccia realmente pertinente; nessuna presa automatica su centri remoti. Il mantello difensivo coincide con la superficie corporea investita. Ruin Seed prende altri bersagli soltanto attraverso i contatti realmente avvenuti previsti a VI.",
+          "source": "GIOCATORE_42_Ruin_progressione_completa.md",
+          "test": "Una presa depositata per contatto passa a un secondo supporto che tocca davvero il primo; un terzo non toccato resta intatto. Quota e cessazione sono verificate."
+        }
+      ],
+      "titles": {
+        "Cradle": "Demiurge",
+        "Ruin": "Scourge"
+      },
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "actor": "CAST-001",
+      "effigies": [
+        "Scroll",
+        "Halo",
+        "Heart"
+      ],
+      "from_stage": 5,
+      "to_stage": 6,
+      "chapter": 408,
+      "date": "813-01-07",
+      "method": "Seconda trasformazione di tre Inscription con centro condiviso; collaudo distinto delle dieci nuove operazioni, poi compatibilità con Cradle/Ruin VI.",
+      "tests": [
+        {
+          "id": "EFF-03-VI-M01",
+          "effigy": "Scroll",
+          "authority": "Information",
+          "name": "Code Substitution",
+          "description": "Sostituisce una componente di istruzione raggiunta mantenendo il resto della struttura operativa compatibile.",
+          "boundary": "Lavora su dati e strutture operative accessibili; non aggiunge fatti ignoti o proprietà di altre Effigi.",
+          "source": "GIOCATORE_43_Scroll_progressione_completa.md",
+          "test": "In un circuito di prova raggiunto sostituisce una istruzione mantenendo intatta la funzione di allarme; un dato mancante non viene indovinato."
+        },
+        {
+          "id": "EFF-03-VI-M02",
+          "effigy": "Scroll",
+          "authority": "Language",
+          "name": "Inherited Expression",
+          "description": "Una formulazione trasporta una parte del proprio significato in un’altra espressione investita compatibile.",
+          "boundary": "Il significato investito è l'operazione; non occorre suono e non basta nominare un dio per raggiungerlo.",
+          "source": "GIOCATORE_43_Scroll_progressione_completa.md",
+          "test": "Una formulazione investita ricevuta trasferisce significato delimitato a una seconda espressione compatibile raggiunta, con alimentazione reale."
+        },
+        {
+          "id": "EFF-03-VI-M03",
+          "effigy": "Scroll",
+          "authority": "Will",
+          "name": "Intent Transmission",
+          "description": "Conferisce a un significato investito ricevuto la capacità di veicolare l’imposizione attraverso un secondo interlocutore o messaggio autenticamente raccordato. La catena trasmette una volontà delimitata, non la coscienza del Bearer: ogni nuovo destinatario riceve il comando, lo vive senza un avviso soggettivo necessario e oppone la propria resistenza. Il portatore può servirsi della comunicazione dei vettori senza presenziare a ogni passaggio.",
+          "boundary": "Occorrono una coscienza capace di deliberare, un significato effettivamente ricevuto e un accesso valido. Attivazione deliberata: le conversazioni ordinarie del Bearer non comandano per accidente. Rango, fonte, difese della volontà, profondità, durata, conflitto dell’ordine e numero di destinatari determinano la contesa; se l’imposizione prevale, la vittima non conserva un veto automatico solo perché prima non voleva eseguire. Ordini pericolosi o contrari ai valori non hanno un’immunità morale universale: la loro difficoltà appartiene alla contesa. L’azione deve restare materialmente eseguibile e non acquisisce abilità ignote; un corpo immobilizzato può voler camminare senza riuscirci. Non legge pensieri o ricordi, non ricrea il passato, non impone emozioni di attrazione e non pilota direttamente i muscoli. Resistenza e scoperta sono distinte: si può resistere o fallire la resistenza senza capire chi abbia agito. Il comando non rivela al Bearer informazioni private non altrimenti raggiunte. Il venir meno dell’investimento termina il vincolo sostenuto; ricordi degli atti compiuti, conseguenze e prove esterne restano. Ogni passaggio richiede ricezione semantica e investimento valido, con quota e carico condivisi. Nessuna epidemia gratuita su tutti quelli che citano la frase. Un intermediario non diventa un Avatar e il Bearer non riceve automaticamente le sue percezioni. Interrompere il vettore o la ricezione può fermare il ramo successivo.",
+          "source": "GIOCATORE_43_Scroll_progressione_completa.md",
+          "test": "Su se stesso e poi su un adulto di prova informato trasmette un comando innocuo fra due messaggi raccordati, ne contende e poi termina la presa. Il consenso è una scelta etica del test, non requisito universale di Will."
+        },
+        {
+          "id": "EFF-04-VI-M01",
+          "effigy": "Halo",
+          "authority": "Light",
+          "name": "Radiant Storage",
+          "description": "Confinamento luminoso trattiene una quota di radiazione propria e la libera da interfacce predisposte.",
+          "boundary": "Governa radiazione luminosa; osservazione, comprensione e comando non sono conseguenze automatiche della luce.",
+          "source": "GIOCATORE_44_Halo_progressione_completa.md",
+          "test": "Conserva una quota propria in un supporto predisposto, interrompe l’emissione diretta e libera dopo la quota accumulata; non genera una seconda fonte."
+        },
+        {
+          "id": "EFF-04-VI-M02",
+          "effigy": "Halo",
+          "authority": "Revelation",
+          "name": "Revelation Transfer",
+          "description": "Trasmette a un accesso autorizzato la stessa esposizione ottenuta senza duplicare il fenomeno rivelato.",
+          "boundary": "Rende osservabile il raggiunto; non garantisce nome, interpretazione o storia vera.",
+          "source": "GIOCATORE_44_Halo_progressione_completa.md",
+          "test": "Trasmette un’esposizione davvero ottenuta a una interfaccia autorizzata; fuori dal raccordo non arriva alcuna vista."
+        },
+        {
+          "id": "EFF-04-VI-M03",
+          "effigy": "Halo",
+          "authority": "Manifestation",
+          "name": "Selective Incarnation",
+          "description": "Sostiene interfacce differenti per componenti di un’unica presenza, lasciando distinta la loro natura.",
+          "boundary": "Rende interagibile un'esistenza già reale; non crea nuove persone, Avatar o corpi privi di fonte.",
+          "source": "GIOCATORE_44_Halo_progressione_completa.md",
+          "test": "Rende materialmente interagibile una componente di una presenza raggiunta lasciando le altre spirituali; non appare una seconda persona."
+        },
+        {
+          "id": "EFF-04-VI-M04",
+          "effigy": "Halo",
+          "authority": "Purification",
+          "name": "Differential Cleansing",
+          "description": "Separa contaminazioni sovrapposte con criteri differenti e conserva quelle funzioni dell’ospite che non dipendono dall’invasione.",
+          "boundary": "Separa contaminazioni autentiche e incompatibili; impuro non significa nemico o moralmente cattivo.",
+          "source": "GIOCATORE_44_Halo_progressione_completa.md",
+          "test": "Separa due contaminazioni diverse in un supporto di prova preservandone una funzione investita indipendente."
+        },
+        {
+          "id": "EFF-05-VI-M01",
+          "effigy": "Heart",
+          "authority": "Life",
+          "name": "Functional Substitution",
+          "description": "Fa sostenere temporaneamente una funzione vitale del soggetto raggiunto da una struttura vivente esterna compatibile e realmente disponibile, raccordata mediante investimento proprio. Un supporto di tessuto vivo può sostenere gli scambi respiratori di un ferito i cui polmoni non funzionano. Il tessuto non viene creato dal nulla da Life, il rapporto richiede alimentazione e tenuta; interrotto il collegamento, il sostegno termina. Non è una seconda ridondanza interna: l’organo funzionale può trovarsi fuori dal corpo assistito.",
+          "boundary": "Sostiene o aggredisce funzioni viventi; non governa tutta l'ereditarietà o crea individui dal nulla.",
+          "source": "GIOCATORE_45_Heart_progressione_completa.md",
+          "test": "Un tessuto vivente proprio disponibile sostiene una funzione raggiunta mentre ne viene diagnosticato il rapporto; non crea l’organo tramite Life."
+        },
+        {
+          "id": "EFF-05-VI-M02",
+          "effigy": "Heart",
+          "authority": "Spirit",
+          "name": "Spiritual Isolation",
+          "description": "Isola una frattura o componente spirituale lesa impedendone la propagazione nel resto della continuità raggiunta.",
+          "boundary": "Governa componente spirituale pertinente della vita; sapere il nome non concede accesso universale alle anime.",
+          "source": "GIOCATORE_45_Heart_progressione_completa.md",
+          "test": "Isola la frattura preparata in un supporto di prova pertinente senza trasferirla al resto del centro; nessuna lesione deliberata di vittime per una prova."
+        },
+        {
+          "id": "EFF-05-VI-M03",
+          "effigy": "Heart",
+          "authority": "Restoration",
+          "name": "Restorative Relay",
+          "description": "Una configurazione riparativa incorporata in una componente recuperata può alimentare la riparazione di una seconda componente compatibile attraverso un raccordo predisposto.",
+          "boundary": "Restituisce integrità alla medesima esistenza recuperabile; non elimina automaticamente la causa né copia la persona estinta.",
+          "source": "GIOCATORE_45_Heart_progressione_completa.md",
+          "test": "Una configurazione recuperata alimenta la riparazione di una seconda componente compatibile attraverso un raccordo reale; consumo e fine del relay sono osservabili."
+        }
+      ],
+      "titles": {
+        "Scroll": "Redactor",
+        "Halo": "Incarnator",
+        "Heart": "Lifebinder"
+      },
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "actor": "CAST-336",
+      "effigies": [
+        "Tempest"
+      ],
+      "from_stage": 2,
+      "to_stage": 3,
+      "chapter": 444,
+      "date": "813-02-12",
+      "method": "Contatto didattico III autentico di Miren, incorporazione autonoma, distacco e quattro prove; non energia rimasta addosso dalla lezione.",
+      "tests": [
+        {
+          "id": "EFF-19-III-M01",
+          "effigy": "Tempest",
+          "authority": "Flow",
+          "name": "Circulation Loop",
+          "description": "Un circuito mantiene flussi coordinati fra nodi reali, con sorgente e perdite.",
+          "boundary": "Governa flussi presenti o propri, non ogni elemento creato dal nulla o vie spaziali senza percorso.",
+          "source": "GIOCATORE_59_Tempest_progressione_completa.md",
+          "test": "Sostiene un circuito fra tre nodi reali, lascia libere le mani per un’altra azione e poi lo chiude senza guida."
+        },
+        {
+          "id": "EFF-19-III-M02",
+          "effigy": "Tempest",
+          "authority": "Pressure",
+          "name": "Pressure Gradient",
+          "description": "Configura un gradiente che muove materia e ostacola un passaggio, senza teleportare.",
+          "boundary": "Contende pressione e carico su mezzi raggiunti; non è gravità generale Astrolabe.",
+          "source": "GIOCATORE_59_Tempest_progressione_completa.md",
+          "test": "Muove un carico con differenza di pressione lungo un tratto raggiunto, non con teletrasporto o forza telecinetica generica."
+        },
+        {
+          "id": "EFF-19-III-M03",
+          "effigy": "Tempest",
+          "authority": "Turbulence",
+          "name": "Turbulent Routing",
+          "description": "Usa instabilità collegate per instradare un flusso lungo percorsi diversi senza renderlo uniforme.",
+          "boundary": "Perturba flussi attraverso fenomeni reali; non redistribuisce probabilità o genera catastrofi per destino.",
+          "source": "GIOCATORE_59_Tempest_progressione_completa.md",
+          "test": "Instrada il flusso instabile fra due percorsi predisposti e ne cambia la destinazione durante l’esercizio."
+        },
+        {
+          "id": "EFF-19-III-M04",
+          "effigy": "Tempest",
+          "authority": "Discharge",
+          "name": "Charged Boundary",
+          "description": "Una riserva investita scarica al contatto o trigger, utile come arma e protezione.",
+          "boundary": "Scariche sono emissioni con fonte e canale; non copia purificazione Halo o annullamento Ruin.",
+          "source": "GIOCATORE_59_Tempest_progressione_completa.md",
+          "test": "Deposita una scarica su confine delimitato, prova il trigger su bersaglio sicuro e disarma il supporto prima del lavoro dell’addetto."
+        }
+      ],
+      "titles": {
+        "Tempest": "Stormbinder"
+      },
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "actor": "CAST-032",
+      "effigies": [
+        "Archive"
+      ],
+      "from_stage": 2,
+      "to_stage": 3,
+      "chapter": 459,
+      "date": "813-03-26",
+      "method": "Elsa Norrel Archive III, presente a Elven, offre un contatto concordato della propria configurazione; cinque prove e ripetizione senza direzione altrui.",
+      "tests": [
+        {
+          "id": "EFF-17-III-M01",
+          "effigy": "Archive",
+          "authority": "Memory",
+          "name": "Memory Vault",
+          "description": "Isola registrazioni dalla confusione esterna: conserva un repertorio anche durante un'aggressione mentale, senza immunità assoluta.",
+          "boundary": "Conserva esperienze autentiche; una copia di informazioni non è la persona e non produce eventi inventati.",
+          "source": "GIOCATORE_57_Archive_progressione_completa.md",
+          "test": "Conserva un repertorio raggiunto mentre una interferenza mentale controllata tenta di confonderlo; recupera un dettaglio dopo distacco."
+        },
+        {
+          "id": "EFF-17-III-M02",
+          "effigy": "Archive",
+          "authority": "Trace",
+          "name": "Resonant Pursuit",
+          "description": "Segue una sequenza di tracce e ne mette in risonanza una raggiunta: individua un varco e scuote il suo sigillo residuo.",
+          "boundary": "Segue residui autentici e collegamenti pertinenti; una fotografia non autorizza a colpire qualunque Core.",
+          "source": "GIOCATORE_57_Archive_progressione_completa.md",
+          "test": "Segue una sequenza disponibile di tracce, mette in risonanza quella raggiunta e scuote un sigillo residuo di prova."
+        },
+        {
+          "id": "EFF-17-III-M03",
+          "effigy": "Archive",
+          "authority": "Attestation",
+          "name": "Precedent Test",
+          "description": "Confronta magicamente un evento raggiunto con un precedente autentico disponibile e rende percepibili le divergenze operative anche se il rituale ha identica apparenza. Il precedente può essere un documento ordinario realmente verificabile o una testimonianza diretta, senza Memory.",
+          "boundary": "Rende operante il precedente vero; non stabilisce leggi Crown e non rende vero il falso.",
+          "source": "GIOCATORE_57_Archive_progressione_completa.md",
+          "test": "Confronta due atti raggiunti con un precedente autentico e rende percepibile una differenza operativa che la somiglianza dei sigilli nasconde."
+        },
+        {
+          "id": "EFF-17-III-M04",
+          "effigy": "Archive",
+          "authority": "Preservation",
+          "name": "Echo Bastion",
+          "description": "Mantiene strati finiti di protezione registrata: più parate successive, consumabili e non infinite.",
+          "boundary": "Preserva stati e registrazioni raggiunti; non ferma universalmente il tempo e non offre immortalità incondizionata.",
+          "source": "GIOCATORE_57_Archive_progressione_completa.md",
+          "test": "Mantiene un numero finito di parate registrate e vede consumare gli strati sotto urti controllati; non difesa infinita."
+        },
+        {
+          "id": "EFF-17-III-M05",
+          "effigy": "Archive",
+          "authority": "Re-enactment",
+          "name": "Event Weaving",
+          "description": "Combina esercizi registrati compatibili: barriera seguita da scarica attraverso un'apertura predisposta.",
+          "boundary": "Riproduce funzioni di eventi autentici con potenza presente; nessun viaggio nel passato, duplicato storico o copia di Seat.",
+          "source": "GIOCATORE_57_Archive_progressione_completa.md",
+          "test": "Combina una difesa e un contrattacco compatibili del proprio repertorio registrato, mantenendone accessi e carico."
+        }
+      ],
+      "titles": {
+        "Archive": "Curator"
+      },
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "actor": "CAST-127",
+      "effigies": [
+        "Heart"
+      ],
+      "from_stage": 1,
+      "to_stage": 2,
+      "chapter": 530,
+      "date": "813-06-21",
+      "method": "Contatto autentico del servizio di Iven IV, periodo scelto e sostituzione del turno; tre esercizi propri dopo distacco.",
+      "tests": [
+        {
+          "id": "EFF-05-II-M01",
+          "effigy": "Heart",
+          "authority": "Life",
+          "name": "Functional Interference",
+          "description": "Altera una funzione vitale percepita: spasmo o cedimento del respiro su corpo raggiunto.",
+          "boundary": "Sostiene o aggredisce funzioni viventi; non governa tutta l'ereditarietà o crea individui dal nulla.",
+          "source": "GIOCATORE_45_Heart_progressione_completa.md",
+          "test": "Su un proprio tessuto vivente raggiunto altera temporaneamente una funzione compatibile e ne richiama la presa; non è cura, movimento motorio a distanza o nuova creazione."
+        },
+        {
+          "id": "EFF-05-II-M02",
+          "effigy": "Heart",
+          "authority": "Spirit",
+          "name": "Spirit Pulse",
+          "description": "Un impulso sostiene o lede lo spirito realmente percepito; il dosaggio offensivo non cura automaticamente il nemico.",
+          "boundary": "Governa componente spirituale pertinente della vita; sapere il nome non concede accesso universale alle anime.",
+          "source": "GIOCATORE_45_Heart_progressione_completa.md",
+          "test": "Invia un impulso spirituale proprio verso un bersaglio di prova effettivamente raggiunto e mostra una contesa distinta dalla percezione vitale."
+        },
+        {
+          "id": "EFF-05-II-M03",
+          "effigy": "Heart",
+          "authority": "Restoration",
+          "name": "Restorative Template",
+          "description": "Investe una configurazione integra come riferimento operativo per la riparazione successiva.",
+          "boundary": "Restituisce integrità alla medesima esistenza recuperabile; non elimina automaticamente la causa né copia la persona estinta.",
+          "source": "GIOCATORE_45_Heart_progressione_completa.md",
+          "test": "Ripara due volte una lesione di prova già diagnosticata attraverso una matrice propria, poi verifica che senza il contatto didattico la funzione rimanga esercitabile."
+        }
+      ],
+      "titles": {
+        "Heart": "Chirurgeon"
+      },
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "actor": "CAST-002",
+      "effigies": [
+        "Astrolabe"
+      ],
+      "from_stage": 3,
+      "to_stage": 4,
+      "chapter": 568,
+      "date": "813-07-27",
+      "method": "Configurazione IV autentica fornita dal servizio di Helyr, lui consenziente e realmente raggiunto. Trasformazione semidivina del corpo e centro; quattro prove e opposizione controllata. Nessuna Seat, Root o secondo ramo come compenso.",
+      "tests": [
+        {
+          "id": "EFF-09-IV-M01",
+          "effigy": "Astrolabe",
+          "authority": "Space",
+          "name": "Spatial Refolding",
+          "description": "Riconfigura gli accessi di un volume proprio già costituito senza svuotarlo o trasportarne tutti i contenuti uno a uno.",
+          "boundary": "Contende posizioni e distanze tramite coordinate e accessi reali; non apre destinazioni mai individuate per desiderio.",
+          "source": "GIOCATORE_49_Astrolabe_progressione_completa.md",
+          "test": "Riconfigura l’accesso del volume personale mantenendo dentro il carico realmente trasferito; nessun oggetto viene duplicato."
+        },
+        {
+          "id": "EFF-09-IV-M02",
+          "effigy": "Astrolabe",
+          "authority": "Gravity",
+          "name": "Gravitational Articulation",
+          "description": "Distribuisce direzioni gravitazionali differenti fra parti collegate mantenendo contendibile la coesione della struttura.",
+          "boundary": "Governa carichi gravitazionali raggiunti; non controlla ogni energia o trasforma materia senza fonte.",
+          "source": "GIOCATORE_49_Astrolabe_progressione_completa.md",
+          "test": "Imposta direzioni gravitazionali differenti su parti collegate di una struttura sicura senza cancellarne la coesione."
+        },
+        {
+          "id": "EFF-09-IV-M03",
+          "effigy": "Astrolabe",
+          "authority": "Orientation",
+          "name": "Reference Isolation",
+          "description": "Compartimenta il raccordo investito a riferimenti diversi, impedendo a una dislocazione o falsificazione spaziale presa su uno di propagarsi automaticamente all’altro. Non basta sapere che sono due luoghi diversi: la separazione è tenuta magica esercitata sui rapporti.",
+          "boundary": "Riferimenti e destinazioni, non divinazione enciclopedica o conoscenza automatica di persone moderne.",
+          "source": "GIOCATORE_49_Astrolabe_progressione_completa.md",
+          "test": "Compartimenta due riferimenti investiti e contende una distorsione controllata del primo, impedendone la propagazione automatica al secondo."
+        },
+        {
+          "id": "EFF-09-IV-M04",
+          "effigy": "Astrolabe",
+          "authority": "Passage",
+          "name": "Guarded Gate",
+          "description": "Una soglia semidivina discrimina trasferimenti e contende chi forza l'accesso, senza legge universale.",
+          "boundary": "Trasferimento effettivo con ingresso e arrivo; non esiste un corpo duplicato dietro ciascuna apertura.",
+          "source": "GIOCATORE_49_Astrolabe_progressione_completa.md",
+          "test": "Apre su riferimenti raggiunti una soglia discriminante e oppone realmente una forzatura controllata; il test non gli concede una legge universale."
+        }
+      ],
+      "titles": {
+        "Astrolabe": "Threshold Warden"
+      },
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    }
+  ],
+  "new_novel_person": {
+    "id": "NOV-402-01",
+    "name": "Miren Dast",
+    "age_at_first_scene": 44,
+    "place": "Lethorne",
+    "biology": "Donna umana; nessuna parentela con Corvin Dast dedotta dal cognome.",
+    "powers": [
+      {
+        "effigy": "Tempest",
+        "stage": 3,
+        "stage_title": "Stormbinder"
+      }
+    ],
+    "role": "Istruttrice tecnica indipendente per circuiti investiti e sicurezza di apparati ad acqua.",
+    "history": "Operatrice di condotte prima dell’acquisizione I nel799; incorpora III nel808 con una fonte scolastica verificata. Non dipende dalla morte o dai resti di Naor.",
+    "want": "Consegnare un tirocinio che lasci a Eren una configurazione propria e un debito economico circoscritto, non una fedeltà personale.",
+    "conflict": "Una commessa stagionale richiede il suo banco nella stessa settimana: concorda ore e priorità prima di accettare.",
+    "cost": "Nove corone pattuite per contatto didattico, banco e supervisione; spesa personale di Eren, non saldo totale inventato.",
+    "voice": "Chiede dove possa essere fermato un circuito prima di chiedere quanto sia potente.",
+    "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+    "first_planned_chapter": 440
+  },
+  "member_change": {
+    "chapter": 437,
+    "actor": "CAST-588",
+    "alias": "Margin",
+    "before": 7,
+    "after": 8,
+    "requires_physical_presence": true
+  },
+  "unchanged": [
+    "Silas Mask III",
+    "Helia Crucible III",
+    "Tavian Oracle II",
+    "Hinge: una apertura non usata",
+    "Tutte le Seats attuali; nessuna integrazione cosmica completata"
+  ],
+  "cash_entry": {
+    "Alexander": 67212,
+    "committed": 7500,
+    "free": 59712,
+    "Elias": 20
+  },
+  "accounting_rule": "Budget e tariffe in preventivo non sono addebiti; ogni movimento sarà registrato nel capitolo effettivo prima di aggiornare un saldo. Saldi non noti di Livia/Eren/Silas non vanno inventati.",
+  "working_budget": {
+    "Alexander_maximum_uncommitted_outlay": 1200,
+    "not_yet_spent": true,
+    "expense_types": [
+      "trasporti realmente usati",
+      "alloggi",
+      "strumenti",
+      "eventuali commissioni professionali"
+    ],
+    "training_Eren": 9,
+    "training_Eren_payer": "CAST-336",
+    "Elias_advance_no_automatic_gift": true
+  }
+}

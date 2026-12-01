@@ -1,0 +1,178 @@
+{
+  "revision": 402,
+  "date": "2026-12-01",
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "volume": 3,
+  "title": "The Unburied Name",
+  "chapter_range": [
+    399,
+    598
+  ],
+  "chapter_budget": 200,
+  "total_work_volumes": 8,
+  "total_work_arcs": 40,
+  "total_work_projected_chapters": 1598,
+  "written_chapters_unchanged": 398,
+  "arcs": [
+    {
+      "n": 11,
+      "title": "The Workshop Behind the Mark",
+      "first": 399,
+      "last": 438,
+      "start": "812-12-29",
+      "end": "813-01-31",
+      "theatre": "Lethorne, Rovenne, Arel Cut, Grey Embankment, Sarn Gate",
+      "question": "Che cosa resta di una liberazione quando il suo autore deve rispondere anche di chi non riuscì a salvare?",
+      "engine": "Un rilievo ordinario porta a due pietre differenti; una ricerca sul passato raggiunge una nuova operazione criminale prima che venga estesa.",
+      "opposition": [
+        "CAST-476"
+      ],
+      "people": [
+        "CAST-246",
+        "CAST-250",
+        "CAST-015",
+        "CAST-588"
+      ],
+      "truths": [
+        "M09",
+        "M11"
+      ],
+      "evidence": [
+        "EVD-01",
+        "EVD-02"
+      ],
+      "outcome": "La prova dei Grey Brands conserva vittoria ed errore alleato. Il ramo moderno di Voren viene separato; Voren è catturato vivo e consegnato di persona a Deyran, dopo custodia reale di Alexander. Elias apprende volontariamente da Alexander l’identità Edran, in privato. Tavian entra come ottavo membro solo al437.",
+      "cost": "Alexander sceglie la visibilità davanti a due persone precise e dedica giorni effettivi alla custodia; la ricostruzione non può più essere soltanto una celebrazione. La confidenza non fa di Elias un servitore.",
+      "handoff": "Una corrispondenza tecnica su lotti apre la domanda di Elven, non prova ancora un ordine antico di Othrem."
+    },
+    {
+      "n": 12,
+      "title": "The Living Orchard",
+      "first": 439,
+      "last": 478,
+      "start": "813-02-01",
+      "end": "813-04-08",
+      "theatre": "Lethorne, Ossen Reach, Veyford, Elven; un fronte distinto a Noran",
+      "question": "Una comunità può conservare il beneficio di una crescita senza consegnare a chi la governa il diritto di renderla dipendente?",
+      "engine": "Preparazione invernale, crescita personale, risalita reale e confronto fra una coltura utile, una derivazione criminale moderna e un lotto antico.",
+      "opposition": [
+        "CAST-478"
+      ],
+      "people": [
+        "CAST-077",
+        "CAST-286",
+        "CAST-289",
+        "CAST-290",
+        "CAST-582",
+        "CAST-023",
+        "CAST-013"
+      ],
+      "truths": [
+        "M10"
+      ],
+      "evidence": [
+        "EVD-04",
+        "EVD-05"
+      ],
+      "outcome": "Le cure e le colture sane restano. Il ramo attuale della Red Orchard viene separato; Sevra è catturata viva e passa alla custodia personale di Ysra VI. Un confronto sufficiente identifica la diramazione antica; non prova ancora tutte le responsabilità della caduta. Eren diventa III al444; Livia III al459.",
+      "cost": "Chi accetta una soluzione indipendente perde alcune comodità di una rete; chi la rifiuta non perde il soccorso. Sevra non diventa confessore di fatti antichi ignoti. Il corpo dell’adulta raggiunta viene curato davvero.",
+      "handoff": "Ysra osserva una pratica riconoscibile e chiede ad Alexander un colloquio privato; nessun culto riceve automaticamente notizia del ritorno."
+    },
+    {
+      "n": 13,
+      "title": "The Friend Who Changed",
+      "first": 479,
+      "last": 518,
+      "start": "813-04-09",
+      "end": "813-05-31",
+      "theatre": "Elven; viaggio personale di Alexander e linea autonoma di Erath a Velis",
+      "question": "Riconoscere la stessa persona obbliga a riprendere la stessa alleanza?",
+      "engine": "Due incontri antichi autentici, servizi presenti, negoziato con i titolari moderni e lavoro autonomo di Elias durante un’assenza dichiarata di Alexander.",
+      "opposition": [
+        "CAST-013"
+      ],
+      "people": [
+        "CAST-023",
+        "CAST-039",
+        "CAST-008",
+        "CAST-011",
+        "CAST-007"
+      ],
+      "truths": [
+        "M11",
+        "M10"
+      ],
+      "evidence": [
+        "EVD-11",
+        "EVD-12",
+        "EVD-17"
+      ],
+      "outcome": "Ysra ed Erath riconoscono Edran attraverso prove e incontri reali; conservano reti e volontà proprie. Le pienezze attuali di Sairen e Oriel risultano distinte dal ritorno. Nasce un accordo limitato, non una corte ricostituita. Viene preparata una richiesta a Helyr.",
+      "cost": "La vecchia amicizia sopporta dissenso e rapporti posteriori. Alexander scopre che non può chiedere indietro millenni di vita altrui; può però offrire aiuto e decidere che cosa pretendere di legittimo.",
+      "handoff": "Una questione attuale di persona indipendente e un incarico verso il bacino motivano il ritorno a Namar, senza riaprire il caso clinico già risolto."
+    },
+    {
+      "n": 14,
+      "title": "A Person Made Here",
+      "first": 519,
+      "last": 558,
+      "start": "813-06-01",
+      "end": "813-07-15",
+      "theatre": "Elven–Veyford–Namar, Upper Works; Corten soltanto per messaggi e fonti delimitate",
+      "question": "Chi esiste grazie a un’opera può scegliere una vita che non sia l’opera?",
+      "engine": "Il trasferimento di CRE010 incrocia una fornitura medica di copertura: Vareth VI e Ilena IV hanno attraversato oceano e vie interne con sei adulti coerciti. Visita, scoperta e intervento immediato culminano in un conflitto fra fonti realmente comparabili; la ricostruzione delle vite prosegue dopo il soccorso.",
+      "opposition": [
+        "CAST-492",
+        "CAST-493"
+      ],
+      "people": [
+        "CAST-029",
+        "CAST-008",
+        "CAST-035",
+        "CAST-127"
+      ],
+      "truths": [
+        "M12"
+      ],
+      "evidence": [
+        "CRE-010",
+        "CRE-019",
+        "EVD-12"
+      ],
+      "outcome": "Vareth e Ilena sono catturati vivi; i sei adulti sono separati dai sostegni coercitivi, curati e affidati a mezzi indipendenti, senza tributo al liberatore. Alexander mantiene il presidio fino al subentro effettivo di Oriel VII nel540. Nessuna Effige viene assimilata. CRE010 ottiene casa e lavoro separabili; CRE019 rifiuta il corpo in una scena a Corten il cui esito arriverà davvero per posta. Edith diventa Heart II al530.",
+      "cost": "La contesa VI ha opposizione autentica; i partecipanti inferiori svolgono compiti raggiungibili, non diventano immuni al predatore. Il servizio deve cambiare pratiche e investimenti, le persone liberate hanno tempi e richieste proprie. Oriel assume un onere concreto, non soltanto un ruolo retorico.",
+      "handoff": "Il gruppo parte realmente per il bacino il15luglio; ha vettore, incarico e uscita, non una ripetizione del Departure."
+    },
+    {
+      "n": 15,
+      "title": "An Exit Kept Open",
+      "first": 559,
+      "last": 598,
+      "start": "813-07-16",
+      "end": "813-09-20",
+      "theatre": "Namar–Rethar Basin, Nine Houses Field; ritorno via Veyford e Ossen; Rovenne e Lethorne",
+      "question": "Come si giudica una porta chiusa quando il pericolo fuori era reale e l’alternativa non fu tentata?",
+      "engine": "Formazione semidivina preparata e lavoro su un accesso presente; un incontro con Helyr e un confronto con Sereth rendono accertabile una responsabilità precisa della caduta.",
+      "opposition": [
+        "CAST-024"
+      ],
+      "people": [
+        "CAST-011",
+        "CAST-002",
+        "CAST-032",
+        "CAST-336"
+      ],
+      "truths": [
+        "M13",
+        "M10"
+      ],
+      "evidence": [
+        "EVD-07",
+        "EVD-08"
+      ],
+      "outcome": "Elias incorpora Astrolabe IV al568 e mantiene il proprio esercizio dopo distacco. Una via presente viene resa usabile con manutenzione reale. Sereth deve rispondere della chiusura e dell’alternativa non tentata; il rischio regionale rimane vero. Helyr riconosce Edran e mantiene tre Seats, senza sacrificio predestinato. Una richiesta motivata viene spedita al Witness e la sola ricevuta arriva prima della fine.",
+      "cost": "Un’accusa corretta non certifica che la deviazione avrebbe salvato tutti. La responsabilità richiede un seguito, non un’esecuzione comoda. Elias cresce senza ereditare già un dio.",
+      "handoff": "Volume IV: domanda precisa su allegati, copertura e tre rinnovi, con una relazione Elias–Alexander già cambiata. Nessuna risposta di Talren o vittoria futura è un fatto scritto."
+    }
+  ]
+}

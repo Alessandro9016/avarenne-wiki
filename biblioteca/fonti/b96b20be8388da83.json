@@ -1,0 +1,807 @@
+{
+  "revision": 402,
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "arc": {
+    "n": 11,
+    "title": "The Workshop Behind the Mark",
+    "first": 399,
+    "last": 438,
+    "start": "812-12-29",
+    "end": "813-01-31",
+    "theatre": "Lethorne, Rovenne, Arel Cut, Grey Embankment, Sarn Gate",
+    "question": "Che cosa resta di una liberazione quando il suo autore deve rispondere anche di chi non riuscì a salvare?",
+    "engine": "Un rilievo ordinario porta a due pietre differenti; una ricerca sul passato raggiunge una nuova operazione criminale prima che venga estesa.",
+    "opposition": [
+      "CAST-476"
+    ],
+    "people": [
+      "CAST-246",
+      "CAST-250",
+      "CAST-015",
+      "CAST-588"
+    ],
+    "truths": [
+      "M09",
+      "M11"
+    ],
+    "evidence": [
+      "EVD-01",
+      "EVD-02"
+    ],
+    "outcome": "La prova dei Grey Brands conserva vittoria ed errore alleato. Il ramo moderno di Voren viene separato; Voren è catturato vivo e consegnato di persona a Deyran, dopo custodia reale di Alexander. Elias apprende volontariamente da Alexander l’identità Edran, in privato. Tavian entra come ottavo membro solo al437.",
+    "cost": "Alexander sceglie la visibilità davanti a due persone precise e dedica giorni effettivi alla custodia; la ricostruzione non può più essere soltanto una celebrazione. La confidenza non fa di Elias un servitore.",
+    "handoff": "Una corrispondenza tecnica su lotti apre la domanda di Elven, non prova ancora un ordine antico di Othrem."
+  },
+  "chapters": [
+    {
+      "n": 399,
+      "volume": 3,
+      "arc": 11,
+      "date": "812-12-29",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "La lettera parte",
+      "scene": "Elias spedisce davvero le domande scritte nel398; Ruy contratta un lavoro finito prima che una spedizione diventi possibile.",
+      "change": "La copia resta a Elias, la lettera passa al vettore; nessuna partenza o risposta già avvenuta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 398,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 400,
+      "volume": 3,
+      "arc": 11,
+      "date": "812-12-30",
+      "pov": "CAST-001",
+      "place_plan": "Rovenne",
+      "title_provisional": "Un giorno del duca",
+      "scene": "Alexander passa con Celine una giornata promessa e affronta un pagamento patrimoniale con Albin; poi apre il lavoro privato sul proprio centro V.",
+      "change": "Decide di affrontare il recupero VI ora, senza subordinare la propria crescita a quella di Elias.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 399,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 401,
+      "volume": 3,
+      "arc": 11,
+      "date": "812-12-31",
+      "pov": "CAST-032",
+      "place_plan": "Lethorne",
+      "title_provisional": "La prova che canta",
+      "scene": "Livia ascolta una registrazione raggiunta, ne confronta la copertura con il rilievo ordinario e riceve da Tavian una proposta di confronto limitato.",
+      "change": "Il disegno non esercita poteri; Tavian porta un metodo Oracle II distinto dal suo Archive.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 400,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 402,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-01",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "Fuori dal laboratorio",
+      "scene": "Capodanno con Adrien e Lise: Elias rispetta il loro tempo, perde una piccola gara ordinaria e comprende quanto si sia abituato a risolvere tutto intervenendo.",
+      "change": "Promette date di presenza e un contributo familiare esplicito, non disponibilità o denaro illimitati.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 401,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 403,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-02",
+      "pov": "CAST-001",
+      "place_plan": "Lethorne",
+      "title_provisional": "Una fonte sola",
+      "scene": "Nel proprio rapporto fisico a Origin Alexander diagnostica la trasformazione V–VI: capacità e raccordi sono attuali, non cinque centri o cinque prestiti.",
+      "change": "Stabilisce due sessioni controllate per le cinque incorporazioni; nessuna nuova chiave esterna o attesa rituale.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 402,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 404,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-03",
+      "pov": "CAST-246",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "La faccia coperta",
+      "scene": "Manon riceve la lettera, misura personalmente le due pietre e impedisce che una targhetta di lotto valga come diagnosi.",
+      "change": "Invia una risposta al recapito di Arel che Elias le ha indicato; nessun operaio è obbligato a continuare una prova pericolosa.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 403,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 405,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-04",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "Il nome sul preventivo",
+      "scene": "Elias concorda con Ruy una ricognizione finanziata dal laboratorio, con compensi e contributi definiti di Tavian e Livia; l'accesso finale resta da verificare ad Arel.",
+      "change": "La risposta di Manon non è ancora arrivata a Lethorne. La spedizione è scelta sul rilievo ordinario, senza fingere un'emergenza.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 404,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 406,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-05",
+      "pov": "CAST-001",
+      "place_plan": "Lethorne",
+      "title_provisional": "Ciò che continua senza di lui",
+      "scene": "Alexander incorpora Cradle VI e Ruin VI, provando un programma generativo finito e un trasferimento distruttivo solo attraverso contatti reali.",
+      "change": "I due esercizi diventano propri; gli altri tre restano V fino alla seconda trasformazione. Nessuna Seat VII.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 405,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 407,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-06",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne–Arel Cut",
+      "title_provisional": "Le ruote nel fango",
+      "scene": "Il gruppo parte su strada; Livia e Tavian litigano su chi firmerà il confronto e devono risolvere un problema materiale di carico.",
+      "change": "Il credito professionale viene concordato prima del risultato; il viaggio non diventa un portale.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 406,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 408,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-07",
+      "pov": "CAST-001",
+      "place_plan": "Strada per Arel Cut",
+      "title_provisional": "La parola che passa",
+      "scene": "Durante la sosta protetta Alexander incorpora Scroll, Halo e Heart VI, collauda i nuovi rami e verifica il centro congiunto dopo il richiamo.",
+      "change": "Cinque VI effettivi. Le persone restano altre persone; nessuna trasmissione accidentale di Will durante una conversazione.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 407,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 409,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-08",
+      "pov": "CAST-002",
+      "place_plan": "Strada per Arel Cut",
+      "title_provisional": "Un modello che sbaglia",
+      "scene": "Tavian prova su un carico raggiunto un modello Oracle II, ne incontra un limite e accetta la correzione ordinaria del carrettiere.",
+      "change": "La magia produce un effetto reale, ma non dati ignoti o infallibilità; cambia il suo rapporto con Elias.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 408,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 410,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-09",
+      "pov": "CAST-002",
+      "place_plan": "Arel Cut",
+      "title_provisional": "Il taglio nella collina",
+      "scene": "Arrivo dopo quattro giorni; al recapito concordato Elias trova la risposta di Manon, poi una guida mostra due uscite e le superfici comuni delle gallerie.",
+      "change": "L'accesso è confermato sul posto. Kharven antico e Arel Cut moderno sono collegati da provenienza, non identificati per somiglianza.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 409,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 411,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-10",
+      "pov": "CAST-002",
+      "place_plan": "Arel Cut–Grey Embankment",
+      "title_provisional": "La strada alta",
+      "scene": "Benoit accompagna il gruppo sul tratto di59km e distingue la propria disponibilità dal mandato di Manon.",
+      "change": "L'arrivo conclude una giornata lunga; si stabiliscono un'uscita alta e un punto di raccolta ordinari.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 410,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 412,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-11",
+      "pov": "CAST-002",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "Due pietre",
+      "scene": "Elias misura la relazione fra blocco inerte e blocco investito; una piccola contesa di accesso non rende il detrito un organismo vivo.",
+      "change": "Le diagnosi distinguono il sostegno moderno dalla funzione antica e consentono di lavorare senza distruggere tutto.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 411,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 413,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-11",
+      "pov": "CAST-001",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "L'aria di allora",
+      "scene": "Alexander riconosce le operazioni vissute e ricorda l'ordine alleato sui filtri mentre una squadra apre un condotto moderno separato.",
+      "change": "Il lettore riceve il ricordo pertinente senza falsa amnesia; nessun flashback giocato o storia alternativa.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 412,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 414,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-12",
+      "pov": "CAST-032",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "La traccia ha un bordo",
+      "scene": "Livia mette in rapporto una traccia autentica con la copia civile già disponibile, facendo vedere cosa resta fuori dalla registrazione.",
+      "change": "Vara e le evacuazioni entrano nella ricostruzione; non si inventa la memoria della pietra intera.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 413,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 415,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-12",
+      "pov": "CAST-588",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "Il costo di un circuito",
+      "scene": "Tavian espone magicamente una condizione del circuito raggiunto e permette a un operaio ordinario di verificarne l'effetto con un carico sicuro.",
+      "change": "Oracle e Archive lavorano su due oggetti diversi; Elias non riceve la soluzione dal titolo di uno studioso.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 414,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 416,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-13",
+      "pov": "CAST-001",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "La vittoria e il ponte",
+      "scene": "Confronto sufficiente EVD02: responsabilità militare di Rethan Ul e sottostima alleata del rischio risultano entrambe.",
+      "change": "Alexander non attribuisce al nemico il proprio errore; accetta la conservazione della prova non celebrativa.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 415,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 417,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-13",
+      "pov": "CAST-002",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "Il turno finisce",
+      "scene": "Manon chiude il turno e discute con chi vende tutto il materiale come investito; la squadra sceglie una manutenzione reale.",
+      "change": "Il lavoro continua in sicurezza e la ricerca non compra il diritto di trattenere i lavoratori.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 416,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 418,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-14",
+      "pov": "CAST-002",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "Un carico senza marchio",
+      "scene": "Una consegna permette a Elias di scoprire che una cassa ordinaria viene usata per trasportare un supporto recente di vincolo.",
+      "change": "Avverte subito Alexander nello stesso cantiere; il pericolo non resta segreto per dieci capitoli.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 417,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 419,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-14",
+      "pov": "CAST-002",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "Il vincolo recente",
+      "scene": "Alexander separa a contatto il supporto di prova e libera l'adulto raggiunto; la diagnosi distingue l'imitazione moderna dai Grey Brands cessati.",
+      "change": "La liberazione è immediata e reale. La provenienza conduce a una base attuale di Voren, non al convoglio del T0.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 418,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 420,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-15",
+      "pov": "CAST-476",
+      "place_plan": "Arel Cut",
+      "title_provisional": "Una rendita perduta",
+      "scene": "Voren riceve una notizia attraverso il proprio corriere e decide di ritirare componenti e pagamenti prima che la perdita diventi pubblica.",
+      "change": "Il suo piano è economico e criminale, non conoscenza di Edran; il lettore vede la sua iniziativa concreta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 419,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 421,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-15",
+      "pov": "CAST-002",
+      "place_plan": "Grey Embankment",
+      "title_provisional": "Che cosa si porta via",
+      "scene": "Livia documenta la separazione riuscita, restituisce una dichiarazione al lavoratore e concorda col consorzio dove restano le pietre.",
+      "change": "Non occorre asportare il blocco antico per provare il nuovo reato; le persone liberate non diventano fonti obbligate.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 420,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 422,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-16",
+      "pov": "CAST-002",
+      "place_plan": "Grey Embankment–Arel Cut",
+      "title_provisional": "La stessa strada al contrario",
+      "scene": "Il ritorno segue il tratto di59km; Elias usa capacità III per un incidente di trasporto circoscritto, senza fingere una trasformazione IV.",
+      "change": "Si salva un carico e si perde tempo effettivo; le informazioni sull'operazione arrivano ad Arel insieme ai corpi.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 421,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 423,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-17",
+      "pov": "CAST-002",
+      "place_plan": "Arel Cut",
+      "title_provisional": "Una guida dice no",
+      "scene": "Benoit rifiuta l'accesso a una galleria abitata dal percorso insicuro e mostra l'uscita di servizio nota.",
+      "change": "Il piano cambia prima dell'assalto; il suo I non diventa un radar universale.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 422,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 424,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-17",
+      "pov": "CAST-002",
+      "place_plan": "Arel Cut",
+      "title_provisional": "Le porte che conosco",
+      "scene": "Elias e Manon preparano due raccolte reali mentre Alexander verifica dove si trovi la fonte del vincolo attuale.",
+      "change": "Il soccorso può iniziare senza attendere la consegna di un altro documento; l'avversario ha un luogo raggiunto.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 423,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 425,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-18",
+      "pov": "CAST-001",
+      "place_plan": "Arel Cut",
+      "title_provisional": "Il proprietario delle catene",
+      "scene": "Voren contende il proprio dominio V. Alexander VI ne spezza le prese raggiunte e lo cattura con opposizione personale e comando Will deliberato.",
+      "change": "La differenza di potere conta davvero; non è uno scontro fittiziamente pari o una resa ottenuta con sola retorica.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 424,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 426,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-18",
+      "pov": "CAST-002",
+      "place_plan": "Arel Cut",
+      "title_provisional": "La galleria aperta",
+      "scene": "Elias III sostiene evacuazione e accessi mentre cessano i vincoli raggiunti; Manon e Benoit tengono la squadra fuori da un cedimento ordinario.",
+      "change": "La vittoria di Alexander non compie al posto degli altri i trasferimenti materiali già in corso.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 425,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 427,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-19",
+      "pov": "CAST-001",
+      "place_plan": "Arel Cut",
+      "title_provisional": "Custodire un angelo",
+      "scene": "Voren è vivo e conserva Chain V. Alexander mantiene di persona la custodia investita e accetta di doverlo accompagnare fino a un titolare adeguato.",
+      "change": "Un ordine Will conteso non è cancellazione dell'Effige; niente semplice manetta o prigioniero lasciato senza fonte.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 426,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 428,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-19",
+      "pov": "CAST-002",
+      "place_plan": "Arel Cut",
+      "title_provisional": "La copia scomoda",
+      "scene": "Con lavoratori e consorzio Livia prepara la restituzione dei reperti e due resoconti distinti: reato moderno e errore antico.",
+      "change": "L'autenticità non viene usata per amalgamare ogni nemico in un'unica cospirazione.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 427,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 429,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-20",
+      "pov": "CAST-002",
+      "place_plan": "Arel Cut–Lethorne",
+      "title_provisional": "Il lavoro di tornare",
+      "scene": "Parte il ritorno ordinario di quattro giorni; Elias vede che il suo compenso non dipende dal numero di segreti trovati.",
+      "change": "Il prigioniero viaggia sotto la custodia continua di Alexander, separata dai compiti civili.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 428,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 430,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-21",
+      "pov": "CAST-492",
+      "place_plan": "Ashen Quay; partenza oceanica",
+      "title_provisional": "Il carico che respira",
+      "scene": "Vareth Senn e Ilena Dorr partono con sei adulti realmente trattenuti e supporti viventi: il viaggio verso Mereth segue una commessa medica ordinaria di copertura.",
+      "change": "Il lettore vede persone, nutrizione e lesioni che il venditore chiama componenti. I protagonisti non conoscono questa partenza e non possono intervenire su un pericolo non ricevuto.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 429,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 431,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-22",
+      "pov": "CAST-002",
+      "place_plan": "Strada per Lethorne",
+      "title_provisional": "Quello che non si ripara con una porta",
+      "scene": "Elias domanda ad Alexander quale rapporto personale abbia con le opere riconosciute. Alexander sceglie di rispondere e gli dice di essere Edran Vael.",
+      "change": "Elias apprende l'identità in un colloquio privato; non riceve automaticamente Origin, Testament, Refuge o la verità intera della caduta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 430,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 432,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-23",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "Restituire il banco",
+      "scene": "Arrivo, restituzione degli strumenti e consegna professionale. Livia fissa un successivo periodo di formazione III senza considerarsi già promossa.",
+      "change": "Compensi e rimborsi sono registrati, le prove antiche non ricominciano da zero.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 431,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 433,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-24",
+      "pov": "CAST-001",
+      "place_plan": "Lethorne–Sarn Gate",
+      "title_provisional": "Un custode raggiungibile",
+      "scene": "Alexander accompagna Voren per ferrovia, dopo avere inviato prima una richiesta con fatti e condizioni reali al presidio di Deyran.",
+      "change": "La consegna richiede presenza e accettazione, non il nome di un dio scritto sulla scatola.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 432,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 434,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-25",
+      "pov": "CAST-001",
+      "place_plan": "Sarn Gate",
+      "title_provisional": "Un amico non un suddito",
+      "scene": "Deyran prende effettivamente in carico Voren. Alexander sceglie un'autenticazione privata del proprio passato e il vecchio compagno lo riconosce.",
+      "change": "Il ritorno diventa noto a una persona antica precisa; nessun riconoscimento mondiale o giuramento automatico.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 433,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 435,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-26",
+      "pov": "CAST-015",
+      "place_plan": "Sarn Gate",
+      "title_provisional": "Il presente del liberato",
+      "scene": "Nel punto di vista di Deyran affetto, debito e interessi moderni divergono. Mantiene il segreto ricevuto e il procedimento sul crimine attuale.",
+      "change": "Il lettore incontra una potenza con iniziativa; il passato comune non la riduce a subordinato riattivato.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 434,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 436,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-27",
+      "pov": "CAST-001",
+      "place_plan": "Sarn Gate–Lethorne",
+      "title_provisional": "La strada del ritorno",
+      "scene": "Dopo la consegna autentica Alexander torna in treno; a casa affronta una richiesta di Celine che il viaggio non ha risolto.",
+      "change": "Niente Avatar al capezzale o obblighi ducali cancellati dalla potenza VI.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 435,
+      "source_arc": "ARC-11"
+    },
+    {
+      "n": 437,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-30",
+      "pov": "CAST-002",
+      "place_plan": "Room Six, Lethorne",
+      "title_provisional": "Margin",
+      "scene": "I sette membri discutono contributi, limiti e riservatezza; Tavian presente accetta lo scambio e sceglie Margin.",
+      "change": "Ottavo membro effettivo solo qui. Il numero delle sedie resta dodici e Hinge conserva una apertura.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 436,
+      "source_arc": "ARC-11",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 438,
+      "volume": 3,
+      "arc": 11,
+      "date": "813-01-31",
+      "pov": "CAST-002",
+      "place_plan": "Lethorne",
+      "title_provisional": "La firma sotto il nome",
+      "scene": "Il confronto dei lotti indica una configurazione biologica da verificare a Elven. Il gruppo chiude il lavoro e distingue una domanda nuova da una nuova emergenza.",
+      "change": "Una richiesta parte per canali ordinari; nessuna colpa di Othrem già provata da una forma simile.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 437,
+      "source_arc": "ARC-11"
+    }
+  ]
+}

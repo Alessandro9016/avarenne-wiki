@@ -30383,8 +30383,8 @@
       "group": "Novel — secondo arco 389",
       "url": "66658b0b3496be11.html",
       "raw": "fonti/66658b0b3496be11.md",
-      "sha256": "520e112964aa34e7eab5a7102847ab71149d10418d4024590a597ce1761680f0",
-      "bytes": 11521
+      "sha256": "0c28af42c13235db27975f866989dd0c07abef67c2182056e80aaed2d03a5384",
+      "bytes": 11758
     },
     {
       "source": "NOVEL/01_Bibbia_narrativa.md",
@@ -39385,6 +39385,249 @@
       "raw": "fonti/1ff76aba77122f7f.txt",
       "sha256": "8c8dc8c1e85da7932fbacfee929dacb9a4d1516dbe73647aa65328810d2a1a0c",
       "bytes": 2262252
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/00_LEGGIMI_SENZA_ANTICIPAZIONI.md",
+      "title": "00 LEGGIMI SENZA ANTICIPAZIONI",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "1b95e761d4df683e.html",
+      "raw": "fonti/1b95e761d4df683e.md",
+      "sha256": "85cfbe5f66eab7a70bbfc40097e377c5673efb2910e66a42b41236893e0f3c6f",
+      "bytes": 1695
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/BASELINE_CAPITOLI_001_398.json",
+      "title": "BASELINE CAPITOLI 001 398",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "9c667b078b296c93.html",
+      "raw": "fonti/9c667b078b296c93.json",
+      "sha256": "b449805844ad17f122624c90fd986e2ff1c9196c06008684e25cd00742b235bf",
+      "bytes": 200577
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/MANIFESTO_VOLUME_03.json",
+      "title": "MANIFESTO VOLUME 03",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "93a797044f064c89.html",
+      "raw": "fonti/93a797044f064c89.json",
+      "sha256": "46a55ac9049227ca7e934100f7c9e2f39ef6eef365ee915639158c0772a8e5a0",
+      "bytes": 4999
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_01_Bilancio_Volume_II.md",
+      "title": "RISERVATO 01 Bilancio Volume II",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "ea46f9a7fcb92a63.html",
+      "raw": "fonti/ea46f9a7fcb92a63.md",
+      "sha256": "74c1bc6dcc5d7290ff32229b3a355b8d1d9986d5d9b684c1f12305a8d4b770f0",
+      "bytes": 4559
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_02_Architettura_Volume_III.json",
+      "title": "RISERVATO 02 Architettura Volume III",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "5e4f7b1ce40b895e.html",
+      "raw": "fonti/5e4f7b1ce40b895e.json",
+      "sha256": "23c91341f0a47bf911564fe0cda53a5a220b31895f2695a5f77d167f0d79bc45",
+      "bytes": 8566
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_02_Architettura_Volume_III.md",
+      "title": "RISERVATO 02 Architettura Volume III",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "6fc993ca679f83f0.html",
+      "raw": "fonti/6fc993ca679f83f0.md",
+      "sha256": "7d022ec16b3f548d42527882bbe8edbec2e98cd50e7e697a356ba8f1ebbfda9e",
+      "bytes": 12363
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_03_Misteri_e_conoscenze.json",
+      "title": "RISERVATO 03 Misteri e conoscenze",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "dd04f2dd9c04994f.html",
+      "raw": "fonti/dd04f2dd9c04994f.json",
+      "sha256": "6971751af5d1e5bc0526bc4b11d521bc795166e5c608fcb15157bff26193db10",
+      "bytes": 11324
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_04_Progressioni_e_persone.json",
+      "title": "RISERVATO 04 Progressioni e persone",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "14fb8812b0580daa.html",
+      "raw": "fonti/14fb8812b0580daa.json",
+      "sha256": "c13528c0a3e0b7deb8bacb028b1443d66e47e1d9fe43482955f212308ce7cf36",
+      "bytes": 27698
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_05_Capitoli_399_598.json",
+      "title": "RISERVATO 05 Capitoli 399 598",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "4b435f8aad002c01.html",
+      "raw": "fonti/4b435f8aad002c01.json",
+      "sha256": "07d38f91d4e4b16c6b2282d825c1e231a0885d08e916c3a796a2f00f743c9d84",
+      "bytes": 145741
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_06_Logistica_e_calendario.json",
+      "title": "RISERVATO 06 Logistica e calendario",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "412a85bb2a202fa0.html",
+      "raw": "fonti/412a85bb2a202fa0.json",
+      "sha256": "75963a023127ef80bb4a5f8ed2500a79d5175a8c9b8f1043e78cff1c2bb34310",
+      "bytes": 24418
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_07_Protocollo_editoriale_Volume_III.md",
+      "title": "RISERVATO 07 Protocollo editoriale Volume III",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "117c9cc1c9ee5644.html",
+      "raw": "fonti/117c9cc1c9ee5644.md",
+      "sha256": "b07274a33e56a33bb98a98fd129c41c200dd981679416e8c9ae504e098eadfe2",
+      "bytes": 5214
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_08_Raccordi_e_limiti_del_progetto.md",
+      "title": "RISERVATO 08 Raccordi e limiti del progetto",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "810240f3e4f0b772.html",
+      "raw": "fonti/810240f3e4f0b772.md",
+      "sha256": "79d91d4a7bd00bd07ad600025ee5f2b33d940bf46ea4dc06cfbe6a071097eeb0",
+      "bytes": 3903
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_11_399_438.json",
+      "title": "RISERVATO Arco 11 399 438",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "b96b20be8388da83.html",
+      "raw": "fonti/b96b20be8388da83.json",
+      "sha256": "4fcf8fd79cddc6aefb59c72f333161fadcfcdf32bd62c3a7d53784ab56ee3d4d",
+      "bytes": 32396
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_11_399_438.md",
+      "title": "RISERVATO Arco 11 399 438",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "07087e2adad1b1b5.html",
+      "raw": "fonti/07087e2adad1b1b5.md",
+      "sha256": "b557e873b6de8fd53e01a5d6c27bcd61d0f65e63fe518c031b78e94af6f63b8a",
+      "bytes": 14891
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_12_439_478.json",
+      "title": "RISERVATO Arco 12 439 478",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "7f5a958c391d8a83.html",
+      "raw": "fonti/7f5a958c391d8a83.json",
+      "sha256": "a9b581eb8a212798de6d2985c45504dffba43faae014038f8e5ca92feb17143e",
+      "bytes": 31277
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_12_439_478.md",
+      "title": "RISERVATO Arco 12 439 478",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "af44f2c2dcf1c373.html",
+      "raw": "fonti/af44f2c2dcf1c373.md",
+      "sha256": "fd4c3258fefe7e36284d47eebaa0f41e46c96e26eded79d53de92381b997b6f7",
+      "bytes": 12900
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_13_479_518.json",
+      "title": "RISERVATO Arco 13 479 518",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "728166d8cbc04ff6.html",
+      "raw": "fonti/728166d8cbc04ff6.json",
+      "sha256": "360710919720a831e9435f17ea4cfdd73705f23f3b78d81f27266f6ca336be87",
+      "bytes": 29403
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_13_479_518.md",
+      "title": "RISERVATO Arco 13 479 518",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "2e5c4c3dcf711e22.html",
+      "raw": "fonti/2e5c4c3dcf711e22.md",
+      "sha256": "b18cac165fed77e0ab6c2f183427b8c5676cf67b3456fd60f2c55e066508c3e7",
+      "bytes": 12671
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_14_519_558.json",
+      "title": "RISERVATO Arco 14 519 558",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "33fbda7b535d5779.html",
+      "raw": "fonti/33fbda7b535d5779.json",
+      "sha256": "b5fe97798712484f296a8542562d1ac243b075d45b388a0c16ec30db663e4ef7",
+      "bytes": 30746
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_14_519_558.md",
+      "title": "RISERVATO Arco 14 519 558",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "67e7e40f7cfd3612.html",
+      "raw": "fonti/67e7e40f7cfd3612.md",
+      "sha256": "ec6b34fd81b5b07b6271b7e5e6be41c4d7d56131dbb50c8d59ad330f4f2d2397",
+      "bytes": 13759
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_15_559_598.json",
+      "title": "RISERVATO Arco 15 559 598",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "9dbb81a8e55256cb.html",
+      "raw": "fonti/9dbb81a8e55256cb.json",
+      "sha256": "a0f69ff5755f519bf27f54b0a8efa910fbf26885e1ac654d244a5a3f1dc8b726",
+      "bytes": 30199
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_Arco_15_559_598.md",
+      "title": "RISERVATO Arco 15 559 598",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "1bb005ea8ab4f831.html",
+      "raw": "fonti/1bb005ea8ab4f831.md",
+      "sha256": "ede265e829e2b290ea3f8146c24d87d19676b7bf8519ae2bf753ba12231cf567",
+      "bytes": 12937
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/STATO_DI_PARTENZA_398.json",
+      "title": "STATO DI PARTENZA 398",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "4b22dfba20774ef5.html",
+      "raw": "fonti/4b22dfba20774ef5.json",
+      "sha256": "a89cb449e4aeb82c5d74a43e370bdc1790b7980de866b69eec24edfa5f6dc924",
+      "bytes": 14854
+    },
+    {
+      "source": "CANONE_VIGENTE/Progetto_letterario_Volume_03_402.json",
+      "title": "Progetto letterario Volume 03 402",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "751e5b36e210c82b.html",
+      "raw": "fonti/751e5b36e210c82b.json",
+      "sha256": "e24457539250fc9f124df89ff8ae7819cc60371c22e24d93c41500e269f22369",
+      "bytes": 8661
+    },
+    {
+      "source": "402_Registro_di_precedenza.md",
+      "title": "402 Registro di precedenza",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "b216e78da7c88e2e.html",
+      "raw": "fonti/b216e78da7c88e2e.md",
+      "sha256": "420fc02221b6ba907f46d7bcb7bdc7624a773945bd3d549b9c8ef69a1703a852",
+      "bytes": 365
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/VERIFICA_PROGETTAZIONE_402.json",
+      "title": "VERIFICA PROGETTAZIONE 402",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "ef76190d30c16e90.html",
+      "raw": "fonti/ef76190d30c16e90.json",
+      "sha256": "1b184ac46bf496c16a1ad3a1aff1e23e4f5efa86724bffcef371c230377b94cf",
+      "bytes": 1096
+    },
+    {
+      "source": "NOVEL/PROGETTAZIONE_VOLUME_03/RISERVATO_09_Contesa_Last_Vessel_e_custodia.md",
+      "title": "RISERVATO 09 Contesa Last Vessel e custodia",
+      "group": "Novel — progetto del Volume III, non avvenuto — 402",
+      "url": "df3577dd8c0ed49b.html",
+      "raw": "fonti/df3577dd8c0ed49b.md",
+      "sha256": "fe36ac496d45b0374d6e5010e5eb3c3d8b3d82d68c71b7fe6e9deafde025bb1d",
+      "bytes": 4768
     }
   ],
   "precedence": "REGISTRO_PRECEDENZA_328.txt",
@@ -39398,7 +39641,7 @@
   "practical_faq_revision": "349",
   "operational_revision": "350",
   "current_topic_register": "350_Fonti_vigenti_per_argomento.md",
-  "current_revision": 401,
+  "current_revision": 402,
   "revision_373_scope": "Culti, legalità locale e pratiche biologiche; nessuna modifica delle progressioni.",
   "revision_374_scope": "Consolidamento, 24 rapporti, 48 reti, culture, fede, scene e risposta alle crisi. Progressioni e fatti protetti invariati.",
   "revision_376_scope": "Rappresentazione e applicazioni dell’orrore generativo, intimità aliena e scala ambientale e divina; nessuna progressione modificata.",
@@ -39417,5 +39660,7 @@
   "english_novel_revision_385": false,
   "english_novel_revision_386": true,
   "english_novel_revision_387": true,
-  "english_novel_revision_388": true
+  "english_novel_revision_388": true,
+  "current_novel_planning_source": "NOVEL/PROGETTAZIONE_VOLUME_03/MANIFESTO_VOLUME_03.json",
+  "novel_planning_is_not_written_continuity": true
 }

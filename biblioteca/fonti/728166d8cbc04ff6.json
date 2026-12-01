@@ -1,0 +1,806 @@
+{
+  "revision": 402,
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "arc": {
+    "n": 13,
+    "title": "The Friend Who Changed",
+    "first": 479,
+    "last": 518,
+    "start": "813-04-09",
+    "end": "813-05-31",
+    "theatre": "Elven; viaggio personale di Alexander e linea autonoma di Erath a Velis",
+    "question": "Riconoscere la stessa persona obbliga a riprendere la stessa alleanza?",
+    "engine": "Due incontri antichi autentici, servizi presenti, negoziato con i titolari moderni e lavoro autonomo di Elias durante un’assenza dichiarata di Alexander.",
+    "opposition": [
+      "CAST-013"
+    ],
+    "people": [
+      "CAST-023",
+      "CAST-039",
+      "CAST-008",
+      "CAST-011",
+      "CAST-007"
+    ],
+    "truths": [
+      "M11",
+      "M10"
+    ],
+    "evidence": [
+      "EVD-11",
+      "EVD-12",
+      "EVD-17"
+    ],
+    "outcome": "Ysra ed Erath riconoscono Edran attraverso prove e incontri reali; conservano reti e volontà proprie. Le pienezze attuali di Sairen e Oriel risultano distinte dal ritorno. Nasce un accordo limitato, non una corte ricostituita. Viene preparata una richiesta a Helyr.",
+    "cost": "La vecchia amicizia sopporta dissenso e rapporti posteriori. Alexander scopre che non può chiedere indietro millenni di vita altrui; può però offrire aiuto e decidere che cosa pretendere di legittimo.",
+    "handoff": "Una questione attuale di persona indipendente e un incarico verso il bacino motivano il ritorno a Namar, senza riaprire il caso clinico già risolto."
+  },
+  "chapters": [
+    {
+      "n": 479,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-09",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "La domanda di Ysra",
+      "scene": "Alexander e Ysra si incontrano con prove raggiunte e ricordi personali verificabili.",
+      "change": "Lei riconosce Edran; il volto moderno non sostituisce l'autenticazione.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 478,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 480,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-10",
+      "pov": "CAST-023",
+      "place_plan": "Elven",
+      "title_provisional": "Il compagno e il curatore",
+      "scene": "Ysra racconta una propria scelta dopo la caduta e rifiuta di lasciare il servizio come gesto di fedeltà.",
+      "change": "Riconoscimento e subordinazione sono eventi differenti.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 479,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 481,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-12",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il maestro non è il mondo",
+      "scene": "Elias parla con Ruy attraverso una corrispondenza arrivata davvero e accetta di dover cercare una fonte IV diversa.",
+      "change": "Superare il maestro non cancella la sua competenza né ne richiede la morte.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 480,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 482,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-14",
+      "pov": "CAST-032",
+      "place_plan": "Elven",
+      "title_provisional": "Una memoria da non pubblicare",
+      "scene": "Livia distingue la nuova confidenza personale di una paziente dalla prova che le è stato chiesto di conservare.",
+      "change": "La possibilità tecnica di registrare non diventa un diritto su ogni vita.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 481,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 483,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-16",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "Quello che Edran sa",
+      "scene": "Alexander espone a Ysra il tratto del proprio vissuto pertinente; non racconta il Refuge come se lei lo avesse già osservato.",
+      "change": "Il lettore ottiene conoscenza onesta dal suo punto di vista.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 482,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 484,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-18",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Le persone rimaste",
+      "scene": "Ysra mostra una rete clinica concreta e le contraddizioni del servizio di Oriel, compresi benefici reali.",
+      "change": "Non ogni sostenitore del dio è un persecutore o un traditore antico.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 483,
+      "source_arc": "ARC-13",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 485,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-20",
+      "pov": "CAST-008",
+      "place_plan": "Elven",
+      "title_provisional": "Un titolare moderno",
+      "scene": "Oriel riceve un riscontro pertinente da Ysra e decide una delega circoscritta, non la propria Seat.",
+      "change": "La disputa presente ha una posta autentica senza inventare la sua colpa nella caduta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 484,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 486,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-22",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il volume che mi appartiene",
+      "scene": "Elias applica il repertorio III a un luogo difficile e individua cosa manchi per farlo diventare costituzione IV.",
+      "change": "La preparazione è operazione magica, non esercizio di osservazione ordinaria spacciato per potere.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 485,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 487,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-28",
+      "pov": "CAST-039",
+      "place_plan": "Velis",
+      "title_provisional": "La posta di Velis",
+      "scene": "Erath riceve a Velis la richiesta inviata in precedenza e verifica il canale prima di rispondere.",
+      "change": "Una lettera non trasporta il corpo di Alexander o la presenza di Ysra.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 486,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 488,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-28",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "Un nome alla volta",
+      "scene": "Con Ysra Alexander distingue compagni vivi, morti ed estinti dai casi EVD17 effettivamente documentabili.",
+      "change": "Non ottiene un elenco universale di ubicazioni e nessun morto appare per un flashback.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 487,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 489,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-29",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il porto che manca",
+      "scene": "Eren e Elias preparano un percorso locale senza chiedere che Halo trasporti il gruppo.",
+      "change": "L'autonomia comporta lavoro e scelta, non un divieto per Alexander di usare ciò che possiede.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 488,
+      "source_arc": "ARC-13",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 490,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-29",
+      "pov": "CAST-127",
+      "place_plan": "Lethorne",
+      "title_provisional": "La lettera di Edith",
+      "scene": "Da Lethorne Edith conferma il periodo concordato a Namar e ciò che vuole apprendere; non è già sul posto.",
+      "change": "La linea infermieristica procede con iniziativa propria.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 489,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 491,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-30",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Non la stessa alleanza",
+      "scene": "Ysra mette una condizione reale a un accordo clinico con Edran e accetta soltanto un impegno che può mantenere.",
+      "change": "L'affetto antico sopporta un rifiuto senza diventare ostilità artificiale.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 490,
+      "source_arc": "ARC-13",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 492,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-04-30",
+      "pov": "CAST-032",
+      "place_plan": "Elven",
+      "title_provisional": "Il ricordo registrato",
+      "scene": "Livia confronta due testimonianze nuove senza mutarle in accesso al vissuto intero degli interlocutori.",
+      "change": "La magia serve una scelta nel presente, non l'infallibilità di una biografia.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 491,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 493,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-01",
+      "pov": "CAST-001",
+      "place_plan": "Elven; viaggio personale verso Velis",
+      "title_provisional": "Una promessa riconoscibile",
+      "scene": "Ysra fornisce il recapito attuale di Erath; Alexander prepara e compie un viaggio personale lungo un itinerario verificato, lasciando al gruppo un lavoro proprio.",
+      "change": "Il messaggio già spedito da Ysra può precederlo; l'incontro non è ancora avvenuto e il gruppo dispone di un recapito ordinario.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 492,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 494,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-05",
+      "pov": "CAST-039",
+      "place_plan": "Velis",
+      "title_provisional": "La luce e il volto",
+      "scene": "Erath incontra Alexander realmente arrivato e verifica continuità con prova limitata concordata.",
+      "change": "Terzo riconoscimento privato del volume, nessuna onniscienza automatica su Origin o successioni.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 493,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 495,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-06",
+      "pov": "CAST-001",
+      "place_plan": "Velis",
+      "title_provisional": "La Seat di un'altra",
+      "scene": "Alexander apprende da Erath le condizioni autentiche di Sairen e distingue desiderio di recupero da diritto sul titolare attuale.",
+      "change": "Halo VI non diventa VII perché un antico alleato lo riconosce.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 494,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 496,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-07",
+      "pov": "CAST-039",
+      "place_plan": "Velis",
+      "title_provisional": "La separazione che custodisce",
+      "scene": "Il lavoro di Erath mostra una contesa spirituale raggiunta e il bisogno presente che gli impedisce di abbandonare il luogo.",
+      "change": "Il lettore vede Halo superiore usato concretamente senza avatar inventati per tutti.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 495,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 497,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-08",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il lavoro senza il duca",
+      "scene": "Elias, Livia ed Eren conducono a Elven una consegna propria che Alexander non deve firmare al loro posto.",
+      "change": "L'autonomia non nasce da un'altra rapina per cui nessuno osa chiamarlo.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 496,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 498,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-09",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Una casa nell'acqua",
+      "scene": "Ysra mostra una propria abitudine Serekh e una relazione moderna, senza riassumere una specie in un carattere.",
+      "change": "La corporeità e i millenni hanno peso quotidiano, non soltanto un numero sul dossier.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 497,
+      "source_arc": "ARC-13",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 499,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-10",
+      "pov": "CAST-001",
+      "place_plan": "Velis",
+      "title_provisional": "Quello che manca ancora",
+      "scene": "Il colloquio con Erath chiarisce un accesso realmente mancante per VII e un fatto conosciuto senza aggiungere una nuova soglia.",
+      "change": "Il recupero futuro ha un problema concreto e non una data di trama.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 498,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 500,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-11",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Un errore condiviso",
+      "scene": "Elias sbaglia un'inferenza tecnica; Livia lo corregge e lui ripara il lavoro invece di farne una gara di fiducia.",
+      "change": "Il rapporto evolve mediante una responsabilità piccola ma effettiva.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 499,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 501,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-12",
+      "pov": "CAST-039",
+      "place_plan": "Velis",
+      "title_provisional": "Il nome non parte",
+      "scene": "Erath decide quali informazioni comunicare a Sairen e quali confidenze non gli appartengano.",
+      "change": "La riservatezza è una scelta rischiosa, non un sigillo cosmico sul nome Edran.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 500,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 502,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-14",
+      "pov": "CAST-001",
+      "place_plan": "Velis–Elven, rientro personale",
+      "title_provisional": "Rientrare davvero",
+      "scene": "Alexander torna a Elven con il tragitto personale preparato; le notizie non precedono la loro fonte.",
+      "change": "Una giornata di assenza e rientro non equivale a presenziare contemporaneamente a due servizi.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 501,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 503,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-15",
+      "pov": "CAST-023",
+      "place_plan": "Elven",
+      "title_provisional": "Una richiesta per Helyr",
+      "scene": "Ysra e Alexander costruiscono una richiesta autenticata per l'antico alleato, con il livello di identità che Alexander sceglie di consegnare.",
+      "change": "Il messaggio richiede arrivo e risposta; non assegna Elias come erede predestinato.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 502,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 504,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-16",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Un colloquio senza titolo",
+      "scene": "Elias incontra un referente del servizio di itinerario e domanda una formazione IV con prezzo e condizioni.",
+      "change": "La via del protagonista esiste per un bisogno e una competenza suoi.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 503,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 505,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-17",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Una storia con margini",
+      "scene": "Livia completa una ricostruzione locale e distingue i fatti provati dal tratto ancora ignoto della caduta.",
+      "change": "Nessuna reticenza se una conclusione è già sufficiente.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 504,
+      "source_arc": "ARC-13",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 506,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-18",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "Chi firmò il resto",
+      "scene": "Un riscontro su copie antiche permette di distinguere copertura di Talren e modifica materiale di Othrem.",
+      "change": "La responsabilità non viene spostata su un nuovo regista nascosto.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 505,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 507,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-20",
+      "pov": "CAST-023",
+      "place_plan": "Elven",
+      "title_provisional": "La cura non cambia bandiera",
+      "scene": "Ysra accorda un servizio indipendente e mantiene in custodia Sevra, senza consegnarla al consenso dei familiari o dei seguaci.",
+      "change": "Le conseguenze dell'arco12 non scompaiono quando cambia il tema del volume.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 506,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 508,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-21",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Le cose di casa",
+      "scene": "Una risposta di Lise mostra uno sviluppo avvenuto senza Elias, che deve decidere come esserci dopo.",
+      "change": "La famiglia non aspetta immobile l'eroe.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 507,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 509,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-22",
+      "pov": "CAST-001",
+      "place_plan": "Rovenne, visita personale di Alexander",
+      "title_provisional": "Il patto che non rinnova",
+      "scene": "In una visita personale a Rovenne Alexander affronta con Aurelie un'aspettativa concreta sul fidanzamento, e con Celine una promessa che la sua assenza ha reso difficile.",
+      "change": "Avere potere VI non risolve il rapporto fra duca, figlia di un conte e persona desiderata. Un dissenso può restare senza diventare disamore o tradimento.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 508,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 510,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-23",
+      "pov": "CAST-039",
+      "place_plan": "Velis",
+      "title_provisional": "La luce dopo l'ospite",
+      "scene": "A Velis Erath prosegue il proprio servizio e prende un'iniziativa limitata legata alla notizia ricevuta.",
+      "change": "Il mondo agisce anche dopo la partenza di Alexander.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 509,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 511,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-25",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "La strada per il bacino",
+      "scene": "Il referente locale concorda le condizioni da proporre al servizio di Helyr; Elias prepara il successivo viaggio a Namar senza fingere una risposta già giunta.",
+      "change": "Nessuna convocazione, fonte IV o Root è ancora garantita; la conferma dovrà arrivare realmente.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 510,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 512,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-25",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Quello che si restituisce",
+      "scene": "Livia riconsegna una fonte locale e trattiene soltanto la copia che le è stata concessa.",
+      "change": "Il suo nuovo Archive III non trasforma il possesso in diritto illimitato.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 511,
+      "source_arc": "ARC-13",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 513,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-26",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "Un messaggio senza minaccia",
+      "scene": "Alexander invia un riscontro tecnico a Othrem con fatti provati e richiesta precisa, senza usare Will come macchina della verità.",
+      "change": "Othrem riceverà dati reali, non un segnale cosmico del ritorno.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 512,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 514,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-27",
+      "pov": "CAST-013",
+      "place_plan": "Elven",
+      "title_provisional": "La derivazione riconosciuta",
+      "scene": "A Elven Othrem esamina il riscontro di Alexander e una proposta commerciale di supporti autonomi arrivata da Corten per Namar; decide di lasciarla esaminare ai curatori.",
+      "change": "Non guida segretamente ogni trafficante Maw. Conosce la propria responsabilità antica ma non ha ancora ricevuto prove delle persone trattenute nella nuova fornitura.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 513,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 515,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-28",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Il diritto di restare",
+      "scene": "Ysra declina il viaggio: persone e servizio la trattengono per scelta, senza renderla debole o prigioniera.",
+      "change": "Il gruppo perde un'accompagnatrice possibile ma conserva un rapporto autentico.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 514,
+      "source_arc": "ARC-13",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 516,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-29",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Una sera non utile",
+      "scene": "Una cena e una breve uscita a Elven modificano un rapporto del gruppo senza raccogliere un nuovo indizio.",
+      "change": "Respiro e piacere fanno parte del volume adulto.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 515,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 517,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-30",
+      "pov": "CAST-001",
+      "place_plan": "Elven",
+      "title_provisional": "Il corpo presente",
+      "scene": "Alexander mette in sicurezza il proprio esercizio VI dopo il viaggio e verifica che la fonte personale sia ancora una sola.",
+      "change": "Nessun costo simbolico o frattura inventata perché ha avuto una conversazione difficile.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 516,
+      "source_arc": "ARC-13"
+    },
+    {
+      "n": 518,
+      "volume": 3,
+      "arc": 13,
+      "date": "813-05-31",
+      "pov": "CAST-002",
+      "place_plan": "Elven",
+      "title_provisional": "Chi verrà con noi",
+      "scene": "Si conclude il lavoro a Elven e parte il piano per Namar con persone, biglietti e date reali.",
+      "change": "Il lettore conosce il nuovo desiderio del protagonista prima della partenza.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 517,
+      "source_arc": "ARC-13"
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "revision": 402,
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "mysteries": [
+    {
+      "id": "V3-M01",
+      "canonical": "M09",
+      "truth": "CAM01/EVD02: RethanUl aprì i condotti; il piano alleato sottostimò il rischio. La vittoria deiGreyBrands non abolì ogni catena delmondo.",
+      "clues": [
+        {
+          "chapter": 412,
+          "fact": "Due blocchi con condizioni differenti."
+        },
+        {
+          "chapter": 413,
+          "fact": "Ricordo vissuto dell’ordine sui filtri."
+        },
+        {
+          "chapter": 414,
+          "fact": "Registro e copia civile diVara."
+        },
+        {
+          "chapter": 416,
+          "fact": "Prova sufficiente della responsabilità distinta."
+        }
+      ],
+      "wrong": "Tutto il danno è prova cheEdran fosse un falso liberatore, oppure il nemico assolve ogni decisione alleata.",
+      "payoff": 416,
+      "remaining": "L’errore operativo non è la causa della caduta successiva e non attribuisce aRethanUl ilDeparture."
+    },
+    {
+      "id": "V3-M02",
+      "canonical": "M10",
+      "truth": "La derivazione antica è diOthrem; i supporti moderni diSevra non sono automaticamente quel lotto. Arven è in custodia aNamar.",
+      "clues": [
+        {
+          "chapter": 460,
+          "fact": "Ramo moderno distinto dal tessuto utile."
+        },
+        {
+          "chapter": 465,
+          "fact": "Confronto con precedente autentico."
+        },
+        {
+          "chapter": 470,
+          "fact": "EVD04/05 più ordine o fonte indipendente rendono identificabile l’autore antico."
+        }
+      ],
+      "wrong": "Una pianta simile dimostra la colpa di ogni coltivatore o permette aSevra di confessare atti di dodicimila anni fa.",
+      "payoff": 470,
+      "remaining": "Tre rinnoviCrown e coperturaArchive richiedono altre fonti; nessun nuovo colpevole."
+    },
+    {
+      "id": "V3-M03",
+      "canonical": "M11",
+      "truth": "Alexander èEdran. Vivo, morto, estinto, dormiente e registrato non sono stati intercambiabili.",
+      "clues": [
+        {
+          "chapter": 431,
+          "fact": "Confidenza deliberata aElias."
+        },
+        {
+          "chapter": 434,
+          "fact": "Incontro e autenticazione conDeyran."
+        },
+        {
+          "chapter": 479,
+          "fact": "Incontro e prova aYsra."
+        },
+        {
+          "chapter": 494,
+          "fact": "Incontro e prova aErath."
+        },
+        {
+          "chapter": 564,
+          "fact": "Incontro e prova aHelyr."
+        }
+      ],
+      "wrong": "Ogni conoscitore dell’identità apprendeOrigin,Refuge e l’intera caduta; tutti riprendono automaticamente il vecchio servizio.",
+      "payoff": 564,
+      "remaining": "Il nome non è ancora una rivelazione pubblica mondiale; nessuna barriera metafisica ne proibisce la diffusione."
+    },
+    {
+      "id": "V3-M04",
+      "canonical": "M12",
+      "truth": "CRE010 èIndependent e cosciente, nato790; CRE019 è una persona morta con continuità parziale in custodia dal809. Una formaMask mantiene il centro delBearer.",
+      "clues": [
+        {
+          "chapter": 523,
+          "fact": "Bisogni, scala e richieste proprie diCRE010."
+        },
+        {
+          "chapter": 528,
+          "fact": "Risposta nuova distinta da registrazione."
+        },
+        {
+          "chapter": 538,
+          "fact": "Rifiuto attuale diCRE019 su fonte e canale veri."
+        }
+      ],
+      "wrong": "Basta un aspetto umano, una memoria completa o una carta per conferire o togliere persona.",
+      "payoff": 547,
+      "remaining": "Non è diagnosi universale della morte o licenza di ricostruire tutti i defunti."
+    },
+    {
+      "id": "V3-M05",
+      "canonical": "M13",
+      "truth": "SerethVI chiuse il corridoio specifico con mezzo superiore; non tentò la deviazione diHelyr. Il rischio perRethar era reale e l’alternativa non aveva successo garantito.",
+      "clues": [
+        {
+          "chapter": 563,
+          "fact": "Limite attuale del corridoio."
+        },
+        {
+          "chapter": 570,
+          "fact": "Alternativa predisposta raggiunta conHelyr."
+        },
+        {
+          "chapter": 571,
+          "fact": "Decisione diSereth e ciò che seppe davvero."
+        },
+        {
+          "chapter": 574,
+          "fact": "Copia autentica della cessazione."
+        }
+      ],
+      "wrong": "La colpa rende inventato il rischio, oppure il rischio assolve automaticamente la chiusura.",
+      "payoff": 575,
+      "remaining": "La scelta è provata; non rivela ilRefuge aSereth e non fonde tre nodi antichi in uno."
+    },
+    {
+      "id": "V3-M06",
+      "canonical": "M10",
+      "truth": "La protesta diSovan e l’elenco diVesra sono due fonti distinte. Copertura delle matrici e condotta successiva diTalren non sono equivalenti alla falsificazione deliberata di ogni attestazione.",
+      "clues": [
+        {
+          "chapter": 506,
+          "fact": "Distinzione di copertura dal lotto."
+        },
+        {
+          "chapter": 583,
+          "fact": "Sedi e delegati morti non sono un soggetto collettivo."
+        },
+        {
+          "chapter": 584,
+          "fact": "Copia della protesta medica con provenienza."
+        }
+      ],
+      "wrong": "Talren sapeva tutto perché eraArchiveVII, oppure non ha responsabilità perché ogni foglio è autentico.",
+      "payoff": 588,
+      "remaining": "La richiesta è spedita e riceve ricevuta; la risposta e il confronto politico appartengono a successiva stesura."
+    },
+    {
+      "id": "V3-M07",
+      "canonical": "M12 / FAC-24",
+      "truth": "VarethVI eIlenaIV hanno trasferito una nuova coorte di sei adulti sotto copertura medica. Il VI predatorio non crea persone copiandole e non è il creatore diCRE010. Othrem valuta una proposta commerciale, non è il mandante universale di ogni rapimento.",
+      "clues": [
+        {
+          "chapter": 430,
+          "fact": "Il lettore vede la partenza e il carico; i protagonisti no."
+        },
+        {
+          "chapter": 514,
+          "fact": "Proposta di supporti autonomi daCorten."
+        },
+        {
+          "chapter": 527,
+          "fact": "Preventivo nel lavoro diSilas."
+        },
+        {
+          "chapter": 534,
+          "fact": "Venditore realeVI e richiesta di diagnosi."
+        },
+        {
+          "chapter": 537,
+          "fact": "Coercizione osservata: allarme e intervento immediati."
+        }
+      ],
+      "wrong": "Il contratto vero prova consenso reale, oppure ogni persona creata è una funzione vendibile.",
+      "payoff": 540,
+      "remaining": "I liberati hanno vite e scelte proprie; Vareth eIlena rimangono vivi, con leEffigi, sotto custodiaVII realmente assunta. Non si resetta il corpo o si acquisisceMaw come ricompensa."
+    }
+  ],
+  "knowledge": [
+    {
+      "actor": "CAST-002",
+      "entry": "Quanto vissuto fino398; non conosceEdran néOrigin/Testament.",
+      "changes": [
+        {
+          "chapter": 416,
+          "knows": "Vicenda antica deiGreyBrands nei limiti del reperto e della ricostruzione condivisa."
+        },
+        {
+          "chapter": 431,
+          "knows": "Alexander èEdran per confidenza diretta; non apprende tutti i segreti tecnici o la biografia di ogni immortale."
+        },
+        {
+          "chapter": 568,
+          "knows": "Propria costituzioneIV collaudata."
+        },
+        {
+          "chapter": 575,
+          "knows": "Conclusioni sul corridoio nei limiti di ciò cui ha accesso."
+        }
+      ]
+    },
+    {
+      "actor": "CAST-032",
+      "entry": "Esperienza e fonti fino398.",
+      "changes": [
+        {
+          "chapter": 416,
+          "knows": "Prova storicaGrayBrands raggiunta."
+        },
+        {
+          "chapter": 431,
+          "knows": "Non presente al colloquio privato; nessuna identitàEdran aggiunta automaticamente."
+        },
+        {
+          "chapter": 459,
+          "knows": "Cinque nuove operazioniArchiveIII."
+        },
+        {
+          "chapter": 584,
+          "knows": "Protesta raggiunta e relativa copertura."
+        }
+      ]
+    },
+    {
+      "actor": "CAST-015",
+      "entry": "Antico compagno, conoscevaEdran ma non ilritorno.",
+      "changes": [
+        {
+          "chapter": 434,
+          "knows": "Ritorno autenticato personalmente; nonRefuge o tecnica completa delQuietGlass per deduzione."
+        }
+      ]
+    },
+    {
+      "actor": "CAST-023",
+      "entry": "Ricordi propri e servizi moderni, non ilritorno.",
+      "changes": [
+        {
+          "chapter": 474,
+          "knows": "Sospetto da un’operazione raggiunta, non identificazione onnisciente."
+        },
+        {
+          "chapter": 479,
+          "knows": "Ritorno autenticato attraverso colloquio e prova."
+        }
+      ]
+    },
+    {
+      "actor": "CAST-039",
+      "entry": "Propria custodia aVelis, non ilritorno.",
+      "changes": [
+        {
+          "chapter": 487,
+          "knows": "Richiesta pertinente diYsra; non conoscenza diOrigin."
+        },
+        {
+          "chapter": 494,
+          "knows": "Identità confermata nell’incontro corporeo."
+        }
+      ]
+    },
+    {
+      "actor": "CAST-011",
+      "entry": "Antico amico e ricerca fallita di ricongiungimento; nessun accesso alRefuge.",
+      "changes": [
+        {
+          "chapter": 564,
+          "knows": "Ritorno autenticato; resta senza accesso retroattivo allaDormancy."
+        },
+        {
+          "chapter": 568,
+          "knows": "Operazione di formazioneIV cui partecipa o il cui esito è riferito davvero."
+        }
+      ]
+    },
+    {
+      "actor": "CAST-013",
+      "entry": "La propria manomissione antica, non ilRefuge o ilritorno.",
+      "changes": [
+        {
+          "chapter": 469,
+          "knows": "Campione e domanda realmente ricevuti."
+        },
+        {
+          "chapter": 514,
+          "knows": "Contestazione circoscritta inviata513, non ogni colloquio privato diAlexander."
+        }
+      ]
+    },
+    {
+      "actor": "CAST-024",
+      "entry": "Il rischio e la propria chiusura, non tutte le cause delcollasso.",
+      "changes": [
+        {
+          "chapter": 550,
+          "knows": "Richiesta locale giunta a finegiugno."
+        },
+        {
+          "chapter": 575,
+          "knows": "Contestazione e prova ricevute nel confronto; ilpiano non gli assegna automaticamente ilRefuge."
+        }
+      ]
+    },
+    {
+      "actor": "CAST-492",
+      "entry": "La propria attività aAshenQuay e la commessa moderna, non il ritorno diEdran.",
+      "changes": [
+        {
+          "chapter": 430,
+          "knows": "Composizione del carico e copertura; nessuna notizia diVoren."
+        },
+        {
+          "chapter": 534,
+          "knows": "Alexander è un interlocutore attuale con esercizio reale, non conosceOrigin oRefuge."
+        },
+        {
+          "chapter": 537,
+          "knows": "La propria presa è raggiunta e viene contesa; non compare una nuova autorità per sottrarsi al confronto."
+        }
+      ]
+    }
+  ],
+  "rule": "Le schede dicono ciò che il progetto intende far ricevere in scena. Se una fonte o un incontro sufficiente arriva prima, aggiornare i tempi, non rendere improvvisamente incapace il personaggio. Non esiste un veto del piano sulle deduzioni corrette."
+}

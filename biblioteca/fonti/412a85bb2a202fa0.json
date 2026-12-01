@@ -1,0 +1,752 @@
+{
+  "revision": 402,
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "start": "812-12-29",
+  "end": "813-09-20",
+  "trips": [
+    {
+      "id": "TR402-01",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-001",
+        "CAST-588"
+      ],
+      "start": "813-01-06",
+      "end": "813-01-09",
+      "route_ids": [
+        "ROUTE-028"
+      ],
+      "departure": "Lethorne",
+      "arrival": "Arel Cut",
+      "length_km": 173,
+      "moving_hours": 28.83,
+      "notes": "Quattro giornate di carro, soste invernali e arrivo9. La conversione VI diAlexander avviene durante sosta protetta, non mentre presidia il prigioniero futuro.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-02",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-001",
+        "CAST-588",
+        "CAST-250"
+      ],
+      "start": "813-01-10",
+      "end": "813-01-10",
+      "route_ids": [
+        "ROUTE-029"
+      ],
+      "departure": "Arel Cut",
+      "arrival": "Grey Embankment",
+      "length_km": 59,
+      "moving_hours": 11.8,
+      "notes": "Una lunga giornata con partenza prima dell’alba e riposo dopo arrivo; più di12ore con sosta. Non due giornate di presenza simultanea altrove.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-03",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-001",
+        "CAST-588",
+        "CAST-250"
+      ],
+      "start": "813-01-16",
+      "end": "813-01-16",
+      "route_ids": [
+        "ROUTE-029"
+      ],
+      "departure": "Grey Embankment",
+      "arrival": "Arel Cut",
+      "length_km": 59,
+      "moving_hours": 11.8,
+      "notes": "Ritorno corporeo; Manon eBenoit hanno mandati distinti, non sono entrati nel club.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-04",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-001",
+        "CAST-588",
+        "CAST-476"
+      ],
+      "start": "813-01-20",
+      "end": "813-01-23",
+      "route_ids": [
+        "ROUTE-028"
+      ],
+      "departure": "Arel Cut",
+      "arrival": "Lethorne",
+      "length_km": 173,
+      "moving_hours": 28.83,
+      "notes": "Il V prigioniero conserva le proprie capacità. Alexander VI mantiene presenza corporea, presa Will contesa e mezzi propri durante tutto il tratto; nessuna detenzione con sola manetta.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-05",
+      "actors": [
+        "CAST-001",
+        "CAST-476"
+      ],
+      "start": "813-01-24",
+      "end": "813-01-24",
+      "route_ids": [
+        "ROUTE-007"
+      ],
+      "departure": "Lethorne",
+      "arrival": "Sarn Gate",
+      "length_km": 238,
+      "moving_hours": 7.93,
+      "notes": "Trasferimento con trasporto e custodia verificati prima di imbarcare. Deyran non ha ancora preso il carico soltanto perché ha risposto.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-06",
+      "actors": [
+        "CAST-001"
+      ],
+      "start": "813-01-27",
+      "end": "813-01-27",
+      "route_ids": [
+        "ROUTE-007"
+      ],
+      "departure": "Sarn Gate",
+      "arrival": "Lethorne",
+      "length_km": 238,
+      "moving_hours": 7.93,
+      "notes": "Dopo subentro effettivo del25; ritorno ferroviario scelto e pagato, non obbligo di lentezza per un HaloVI.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-07",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-001",
+        "CAST-336"
+      ],
+      "start": "813-03-03",
+      "end": "813-03-03",
+      "route_ids": [
+        "ROUTE-014"
+      ],
+      "departure": "Lethorne",
+      "arrival": "Ossen Reach",
+      "length_km": 187,
+      "moving_hours": 6.68,
+      "notes": "Parte il gruppo effettivamente disponibile. Miren,Helia,Silas,Edith,Tavian restano ai propri incarichi; non sono assenti per punizione.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-08",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-001",
+        "CAST-336"
+      ],
+      "start": "813-03-03",
+      "end": "813-03-15",
+      "route_ids": [
+        "ROUTE-016"
+      ],
+      "departure": "Ossen Reach",
+      "arrival": "Veyford",
+      "length_km": 390,
+      "moving_hours": 130,
+      "notes": "Risalita diurna,13date di viaggio con chiuse. L’apertura viene controllata prima dell’imbarco; nessuna corsa durante ghiaccio dichiarato invalicabile.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-09",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-001",
+        "CAST-336"
+      ],
+      "start": "813-03-16",
+      "end": "813-03-24",
+      "route_ids": [
+        "ROUTE-017"
+      ],
+      "departure": "Veyford",
+      "arrival": "Elven",
+      "length_km": 310,
+      "moving_hours": 88.57,
+      "notes": "Nove date, con attese. Riferimento minimo7,38giornate da12ore più soste; a marzo la navigabilità deve risultare verificata nella stesura.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-10",
+      "actors": [
+        "CAST-001"
+      ],
+      "start": "813-05-01",
+      "end": "813-05-14",
+      "route_ids": [],
+      "departure": "Elven",
+      "arrival": "Velis e ritorno",
+      "length_km": null,
+      "moving_hours": null,
+      "notes": "Viaggio PERSONALE. HaloVI può accorciare davvero le tratte: limite fino5000km per via ottica valida; città regionali distano molto meno. Preparare sulla mappa i segmenti, gli ostacoli e i raccordi prima dell’atto; non basta conoscere il nome Velis. Dove manca il percorso aperto usare tratta ordinaria esistente. Finestra1–14 comprende appuntamenti e permanenza, non tredici giorni obbligatori di propagazione. Nessun Gate a coordinate ignote, compagno trasportato o doppio corpo.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-11",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-336"
+      ],
+      "start": "813-06-01",
+      "end": "813-06-09",
+      "route_ids": [
+        "ROUTE-017"
+      ],
+      "departure": "Elven",
+      "arrival": "Veyford",
+      "length_km": 310,
+      "moving_hours": 88.57,
+      "notes": "Percorso inverso prudente su vettore discendente; non assumere risalita più rapida o inventare una ferrovia. Otto giornate effettive bastano anche al riferimento conservativo di88,57ore.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-12",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-336"
+      ],
+      "start": "813-06-10",
+      "end": "813-06-13",
+      "route_ids": [
+        "ROUTE-018"
+      ],
+      "departure": "Veyford",
+      "arrival": "Namar",
+      "length_km": 204,
+      "moving_hours": 40.8,
+      "notes": "Quattro date di carro da almeno10,2ore in moto al giorno più soste; nessuna visita in città prima dell’arrivo.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-13",
+      "actors": [
+        "CAST-127"
+      ],
+      "start": "813-06-01",
+      "end": "813-06-18",
+      "route_ids": [
+        "ROUTE-014",
+        "ROUTE-016",
+        "ROUTE-018"
+      ],
+      "departure": "Lethorne",
+      "arrival": "Namar",
+      "length_km": 781,
+      "moving_hours": 177.48,
+      "notes": "Treno1giugno, risalita2–14, carro15–18. Il525 del18 è dopo l’arrivo, non una lezione a cui partecipa mentre è a Lethorne.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-14",
+      "actors": [
+        "CAST-127"
+      ],
+      "start": "813-07-10",
+      "end": "813-07-21",
+      "route_ids": [
+        "ROUTE-018",
+        "ROUTE-016",
+        "ROUTE-014"
+      ],
+      "departure": "Namar",
+      "arrival": "Lethorne",
+      "length_km": 781,
+      "moving_hours": null,
+      "notes": "Dopo consegna del9. Discesa ordinaria e fermate con orario verificato, distinta dalla precedente risalita. Presente in città nel595 e597.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-15",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-336"
+      ],
+      "start": "813-07-15",
+      "end": "813-07-21",
+      "route_ids": [
+        "ROUTE-020"
+      ],
+      "departure": "Namar",
+      "arrival": "Rethar Basin",
+      "length_km": 304,
+      "moving_hours": 67.56,
+      "notes": "Partenza15nel558, scene di tragitto16–20 e arrivo21nel562. Sei giornate di marcia più trasbordi, non tutti i capitoli sono nuove partenze.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-16",
+      "actors": [
+        "CAST-001"
+      ],
+      "start": "813-07-15",
+      "end": "813-07-24",
+      "route_ids": [],
+      "departure": "Namar",
+      "arrival": "Rethar Basin",
+      "length_km": null,
+      "moving_hours": null,
+      "notes": "Viaggio personale con HaloVI dopo preparazione dei rapporti reali; la finestra include lavori e appuntamenti, non tempo minimo. Può arrivare prima del gruppo senza esserne copia. Incontro corporeo conHelyr24.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-17",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-336"
+      ],
+      "start": "813-08-12",
+      "end": "813-08-13",
+      "route_ids": [
+        "ROUTE-021"
+      ],
+      "departure": "Rethar Basin",
+      "arrival": "Nine Houses Field e ritorno",
+      "length_km": 62,
+      "moving_hours": 15.5,
+      "notes": "Una giornata all’andata, riposo e ritorno il13; deposito e scavo non sono la stessa stanza. EVD08 viene consultata sul mezzo raggiunto.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-18",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-336"
+      ],
+      "start": "813-08-23",
+      "end": "813-08-29",
+      "route_ids": [
+        "ROUTE-020"
+      ],
+      "departure": "Rethar Basin",
+      "arrival": "Namar",
+      "length_km": 304,
+      "moving_hours": 67.56,
+      "notes": "Ritorno su trasbordi e soste; i capitoli593–594 successivi non li pongono ancora a Lethorne.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-19",
+      "actors": [
+        "CAST-002",
+        "CAST-032",
+        "CAST-336"
+      ],
+      "start": "813-08-30",
+      "end": "813-09-10",
+      "route_ids": [
+        "ROUTE-018",
+        "ROUTE-016",
+        "ROUTE-014"
+      ],
+      "departure": "Namar",
+      "arrival": "Lethorne",
+      "length_km": 781,
+      "moving_hours": null,
+      "notes": "Carro30agosto–2settembre; discesaVeyford–Ossen3–9settembre con78ore prudenti in sette giornate da12ore; treno10, ritrovo familiare12. Conserva gli orari diurni, non introduce una corsa notturna per abbreviare il ritorno.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-20",
+      "actors": [
+        "CAST-001"
+      ],
+      "start": "813-08-24",
+      "end": "813-08-26",
+      "route_ids": [],
+      "departure": "Rethar Basin",
+      "arrival": "Rovenne",
+      "length_km": null,
+      "moving_hours": null,
+      "notes": "Rientro personale HaloVI su percorso preparato e arrivo26per incontro familiare. Una volta partito non esercita presenza locale accanto al gruppo.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-21",
+      "actors": [
+        "CAST-039"
+      ],
+      "start": "813-04-28",
+      "end": "813-05-14",
+      "route_ids": [],
+      "departure": "Velis",
+      "arrival": "Velis",
+      "length_km": 0,
+      "moving_hours": 0,
+      "notes": "Erath rimane nel proprio presidio: incontra Alexander effettivamente arrivato, non una proiezione ricevuta per lettera.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-22",
+      "actors": [
+        "CAST-011"
+      ],
+      "start": "813-07-24",
+      "end": "813-07-24",
+      "route_ids": [],
+      "departure": "Rapporto operativo a Crossing",
+      "arrival": "Rethar Basin",
+      "length_km": null,
+      "moving_hours": null,
+      "notes": "Helyr dispone diAstrolabeVII e di un servizio con riferimenti al bacino. Prepara un accesso proprio al luogo di incontro e lo percorre realmente; nessun invito conferisce quel Gate o laRoot aElias. Non implicaTheContinuum completo.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-23",
+      "actors": [
+        "CAST-035"
+      ],
+      "start": "813-05-30",
+      "end": "813-06-18",
+      "route_ids": [
+        "ROUTE-014",
+        "ROUTE-016",
+        "ROUTE-018"
+      ],
+      "departure": "Lethorne",
+      "arrival": "Namar",
+      "length_km": 781,
+      "moving_hours": 177.48,
+      "notes": "Incarico proprio concordato prima del viaggio,19date con fermate. Presente al527, non trasportato dal titolo di membro.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-24",
+      "actors": [
+        "CAST-035"
+      ],
+      "start": "813-06-29",
+      "end": "813-07-11",
+      "route_ids": [
+        "ROUTE-018",
+        "ROUTE-016",
+        "ROUTE-014"
+      ],
+      "departure": "Namar",
+      "arrival": "Lethorne",
+      "length_km": 781,
+      "moving_hours": null,
+      "notes": "Dopo il proprio incarico, ritorno ordinario con soste. Il556 risponde daLethorne, non è ancora alfianco degli altri aNamar.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-25",
+      "actors": [
+        "CAST-001"
+      ],
+      "start": "813-05-21",
+      "end": "813-05-23",
+      "route_ids": [],
+      "departure": "Elven",
+      "arrival": "Rovenne e ritorno",
+      "length_km": null,
+      "moving_hours": null,
+      "notes": "Visita personale conHaloVI e riferimenti predisposti; un solo corpo. La scena509 è aRovenne, gli altri non vi compaiono né vengono lasciati senza presidio di un’emergenza nota.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-26",
+      "actors": [
+        "CAST-492",
+        "CAST-493"
+      ],
+      "start": "813-01-21",
+      "end": "813-05-05",
+      "route_ids": [],
+      "departure": "Ashen Quay",
+      "arrival": "Neressa",
+      "length_km": 30180,
+      "moving_hours": 2321.54,
+      "notes": "OCEAN-02 in senso inverso:102giorni minimi commerciali,105date disponibili con rifornimenti e attese. Viaggiano anche sei adulti trattenuti, nascosti sotto documenti clinici di copertura; non sono materiale inerte o copie. Nessun protagonista conosce ancora il carico.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-27",
+      "actors": [
+        "CAST-492",
+        "CAST-493"
+      ],
+      "start": "813-05-06",
+      "end": "813-05-07",
+      "route_ids": [
+        "ROUTE-025"
+      ],
+      "departure": "Neressa",
+      "arrival": "Corten",
+      "length_km": 380,
+      "moving_hours": 34.55,
+      "notes": "Scalo reale della spedizione. Le prove del reato non vengono recapitate magicamente aAlexander nella vicinaVelis. Un catalogo commerciale da solo non rivela i trattenuti.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "TR402-28",
+      "actors": [
+        "CAST-492",
+        "CAST-493"
+      ],
+      "start": "813-05-25",
+      "end": "813-06-22",
+      "route_ids": [
+        "ROUTE-025",
+        "ROUTE-022",
+        "ROUTE-006",
+        "ROUTE-003",
+        "ROUTE-014",
+        "ROUTE-016",
+        "ROUTE-018"
+      ],
+      "departure": "Corten",
+      "arrival": "Namar",
+      "length_km": 2663,
+      "moving_hours": 408.47,
+      "notes": "La nave oceanica resta al porto; corpi e supporti passano a vettori adatti, poi ferrovia, battello fluviale e carro. Percorso viaNeressa,Belanne,Veldane,Lethorne,Ossen,Veyford;29date includono13giorni di risalita e4di strada. Le carte mediche sono una copertura ordinaria, non un incantesimo che rende tutti ciechi.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    }
+  ],
+  "messages": [
+    {
+      "id": "MSG402-01",
+      "chapter_reference": 399,
+      "sent": "812-12-29",
+      "received": "813-01-03",
+      "from_place": "Lethorne",
+      "to_place": "Grey Embankment",
+      "senders": [
+        "CAST-002",
+        "CAST-032"
+      ],
+      "recipients": [
+        "CAST-246"
+      ],
+      "content_and_limits": "Domande ordinarie scritte398, con recapito futuro diArel. Cinque giorni sulla filiera già usata; nessun cavallo in attesa dal398.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-02",
+      "chapter_reference": 404,
+      "sent": "813-01-03",
+      "received": "813-01-09",
+      "from_place": "Grey Embankment",
+      "to_place": "Arel Cut",
+      "senders": [
+        "CAST-246"
+      ],
+      "recipients": [
+        "CAST-002"
+      ],
+      "content_and_limits": "Risposta passata al recapito diArel; trovata all’arrivo del410. NON ricevuta aLethorne il4. Il preventivo405 è ricognizione finanziata dal laboratorio, accesso finale condizionato.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-03",
+      "chapter_reference": 448,
+      "sent": "812-11-26",
+      "received": "813-02-14",
+      "from_place": "Noran",
+      "to_place": "Lethorne",
+      "senders": [
+        "CAST-421"
+      ],
+      "recipients": [
+        "CAST-001"
+      ],
+      "content_and_limits": "Lettera già spedita nelVolumeII, non nuova comunicazione.80giorni di transito: almeno12giorniNoran–NorellRoads,62oceano e2ferrovia, più attese; ricevuta durante la preparazione invernale dell’arco12. Il452 ne usa soltanto dati realmente condivisi, non la mente diWena.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-04",
+      "chapter_reference": 438,
+      "sent": "813-01-31",
+      "received": "813-02-24",
+      "from_place": "Lethorne",
+      "to_place": "Elven",
+      "senders": [
+        "CAST-002",
+        "CAST-032"
+      ],
+      "recipients": [
+        "CAST-077",
+        "CAST-582"
+      ],
+      "content_and_limits": "Richiesta aElven su lotti e formazione. TrenoOssen+risalita13giorni+Elven9giorni+attese:24giorni. Può precedere la partenza dei protagonisti di marzo.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-05",
+      "chapter_reference": 473,
+      "sent": "813-04-03",
+      "received": "813-04-28",
+      "from_place": "Elven",
+      "to_place": "Velis",
+      "senders": [
+        "CAST-023"
+      ],
+      "recipients": [
+        "CAST-039"
+      ],
+      "content_and_limits": "Domanda tecnica diYsra dopo ilsubentro473, prima di autenticare ilritorno: non annunciaEdran. ViaVeyford,Ossen,Lethorne,Belanne,Neressa,Velis con discese e attese:25giorni; nessun corriere soprannaturale. Erath riceve487; Alexander viaggia493 senza fingere una risposta già arrivata.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-06",
+      "chapter_reference": 503,
+      "sent": "813-05-15",
+      "received": "813-06-06",
+      "from_place": "Elven",
+      "to_place": "servizio diHelyr aOssen",
+      "senders": [
+        "CAST-001",
+        "CAST-023"
+      ],
+      "recipients": [
+        "CAST-011"
+      ],
+      "content_and_limits": "Discesa finoVeyford eOssen su vettori ordinari. Recapito operativo verificato dal referente; non cartolina che localizza ogniRoot.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-07",
+      "chapter_reference": 551,
+      "sent": "813-06-07",
+      "received": "813-06-25",
+      "from_place": "servizio diHelyr aOssen",
+      "to_place": "Namar",
+      "senders": [
+        "CAST-011"
+      ],
+      "recipients": [
+        "CAST-001",
+        "CAST-002"
+      ],
+      "content_and_limits": "Risposta indirizzata in anticipo alla tappaNamar, viaVeyford e strada204km. Non attesa aElven il511; il551 può riferirsi al riscontro già arrivato. Colloquio e fonteIV si confermano allora.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-08",
+      "chapter_reference": 531,
+      "sent": "813-06-21",
+      "received": "813-06-28",
+      "from_place": "Namar",
+      "to_place": "Rethar Basin",
+      "senders": [
+        "CAST-002",
+        "CAST-001"
+      ],
+      "recipients": [
+        "CAST-024"
+      ],
+      "content_and_limits": "Richiesta di itinerario e accesso portata sulla strada304km. Sereth la rilegge il550/6luglio: non riceve ilgiornodopo una lettera spedita549.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-09",
+      "chapter_reference": 588,
+      "sent": "813-08-21",
+      "received": "813-09-10",
+      "from_place": "Rethar Basin",
+      "to_place": "Teren, recapitoWitness",
+      "senders": [
+        "CAST-001",
+        "CAST-032"
+      ],
+      "recipients": [
+        "CAST-018"
+      ],
+      "content_and_limits": "Richiesta circoscritta a fonti provate, non convocazione già accettata. ViaNamar,Veyford,Ossen,Lethorne,SarnGate,RethNarrows,Teren;20giorni compresi soste e trasbordi. Nessuna via diretta non documentata.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-10",
+      "chapter_reference": 598,
+      "sent": "813-09-11",
+      "received": "813-09-17",
+      "from_place": "Teren",
+      "to_place": "Lethorne",
+      "senders": [
+        "CAST-018"
+      ],
+      "recipients": [
+        "CAST-001",
+        "CAST-002"
+      ],
+      "content_and_limits": "Ricevuta dell’ufficio diTeren, non risposta personale diTalren. Linee ferroviarie9/8/7 con smistamento. Consegnata prima della scena finale del20settembre.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-11",
+      "chapter_reference": 522,
+      "sent": "813-06-09",
+      "received": "813-06-25",
+      "from_place": "Veyford",
+      "to_place": "Corten",
+      "senders": [
+        "CAST-032"
+      ],
+      "recipients": [
+        "CAST-157"
+      ],
+      "content_and_limits": "Richiesta sul casoCRE019 attraversoOssen,Lethorne,Belanne,Neressa:16giorni di servizio discendente e marittimo, non risalita. Selma legge535 sulposto; nessun collega lontano partecipa alcolloquio.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-12",
+      "chapter_reference": 538,
+      "sent": "813-06-27",
+      "received": "813-08-02",
+      "from_place": "Corten",
+      "to_place": "Rethar Basin via recapitoNamar",
+      "senders": [
+        "CAST-157"
+      ],
+      "recipients": [
+        "CAST-032",
+        "CAST-001"
+      ],
+      "content_and_limits": "Risposta autorizzata, non tutta la memoria delmorto. Corten–Neressa2giorni, Belanne6, Lethorne2,Ossen1,Veyford13,Namar4 e inoltro albacino6più attese. Il574 riceve ciò cheil538 ha mostrato soltanto aSelma. Non era già conoscenza diLivia nel540.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    },
+    {
+      "id": "MSG402-13",
+      "chapter_reference": 537,
+      "sent": "813-06-27",
+      "received": "813-06-28",
+      "from_place": "Namar",
+      "to_place": "presidio diOriel nelleUpperWorks",
+      "senders": [
+        "CAST-029"
+      ],
+      "recipients": [
+        "CAST-008"
+      ],
+      "content_and_limits": "Allarme affidato subito a un vettore sulla strada38km; lo scontro dura minuti e non attende il suo arrivo. Oriel rientra personalmente su strada il28/29 e verifica il subentro nel540. Nessuna presenzaVII remota inventata per il caso.",
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO"
+    }
+  ],
+  "calendar_notes": [
+    "Mesi italiani correnti; nessun cambio dei calendari delmondo.",
+    "Elias compie23anni il9febbraio813:cap443. Non propagare la vecchia età22.",
+    "Data di scena non è teletrasporto: un POV aVelis non trasferisce ilgruppo; una lettera ricevuta non prova l’arrivo del mittente.",
+    "Helyr nel proprio dominio non è fisicamente nel bacino fino all’incontro; accessoVII e guidaIV appartengono al suo esercizio reale, non a quello diElias.",
+    "Le date di posta sono scelte di stesura con itinerario; orari nuovi sono espliciti e non cancellano quelli adottati."
+  ]
+}

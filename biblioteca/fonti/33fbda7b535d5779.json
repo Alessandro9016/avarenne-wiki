@@ -1,0 +1,806 @@
+{
+  "revision": 402,
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "arc": {
+    "n": 14,
+    "title": "A Person Made Here",
+    "first": 519,
+    "last": 558,
+    "start": "813-06-01",
+    "end": "813-07-15",
+    "theatre": "Elven–Veyford–Namar, Upper Works; Corten soltanto per messaggi e fonti delimitate",
+    "question": "Chi esiste grazie a un’opera può scegliere una vita che non sia l’opera?",
+    "engine": "Il trasferimento di CRE010 incrocia una fornitura medica di copertura: Vareth VI e Ilena IV hanno attraversato oceano e vie interne con sei adulti coerciti. Visita, scoperta e intervento immediato culminano in un conflitto fra fonti realmente comparabili; la ricostruzione delle vite prosegue dopo il soccorso.",
+    "opposition": [
+      "CAST-492",
+      "CAST-493"
+    ],
+    "people": [
+      "CAST-029",
+      "CAST-008",
+      "CAST-035",
+      "CAST-127"
+    ],
+    "truths": [
+      "M12"
+    ],
+    "evidence": [
+      "CRE-010",
+      "CRE-019",
+      "EVD-12"
+    ],
+    "outcome": "Vareth e Ilena sono catturati vivi; i sei adulti sono separati dai sostegni coercitivi, curati e affidati a mezzi indipendenti, senza tributo al liberatore. Alexander mantiene il presidio fino al subentro effettivo di Oriel VII nel540. Nessuna Effige viene assimilata. CRE010 ottiene casa e lavoro separabili; CRE019 rifiuta il corpo in una scena a Corten il cui esito arriverà davvero per posta. Edith diventa Heart II al530.",
+    "cost": "La contesa VI ha opposizione autentica; i partecipanti inferiori svolgono compiti raggiungibili, non diventano immuni al predatore. Il servizio deve cambiare pratiche e investimenti, le persone liberate hanno tempi e richieste proprie. Oriel assume un onere concreto, non soltanto un ruolo retorico.",
+    "handoff": "Il gruppo parte realmente per il bacino il15luglio; ha vettore, incarico e uscita, non una ripetizione del Departure."
+  },
+  "chapters": [
+    {
+      "n": 519,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-01",
+      "pov": "CAST-002",
+      "place_plan": "Battello Elven–Veyford",
+      "title_provisional": "A valle",
+      "scene": "Il viaggio Elven–Veyford comincia con un servizio effettivo e tempi prudenti verificati.",
+      "change": "Un salto di giorni è esplicito, non una traversata continentale in una sera.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 518,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 520,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-01",
+      "pov": "CAST-127",
+      "place_plan": "Lethorne",
+      "title_provisional": "Il turno consegnato",
+      "scene": "Edith lascia Lethorne per il periodo concordato a Namar dopo il passaggio effettivo delle proprie mansioni.",
+      "change": "Iven non la considera già Heart II.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 519,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 521,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-05",
+      "pov": "CAST-002",
+      "place_plan": "Battello Elven–Veyford",
+      "title_provisional": "La voce conservata",
+      "scene": "Una fonte di Corten distinta dal caso risolto del volumeII pone un problema di consenso al colloquio.",
+      "change": "CRE019 non diventa testimone della caduta o registrazione passiva.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 520,
+      "source_arc": "ARC-14",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 522,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-09",
+      "pov": "CAST-002",
+      "place_plan": "Veyford",
+      "title_provisional": "Una stanza di passaggio",
+      "scene": "A Veyford il gruppo cambia vettore e deve scegliere come trasportare un volume personale senza perderne i riferimenti.",
+      "change": "Le capacità III aiutano senza cancellare il tragitto stradale successivo.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 521,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 523,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-12",
+      "pov": "CAST-001",
+      "place_plan": "Namar",
+      "title_provisional": "La persona che aspettava",
+      "scene": "A Namar Alexander raggiunge CRE010 ancora persona autonoma, nel corpo di40cm documentato.",
+      "change": "Il caso non è una specie servile né un bambino umano di ventitré anni.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 522,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 524,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-13",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "Namar una seconda volta",
+      "scene": "Arrivo a Namar: il risultato clinico precedente regge e Sela conserva la propria vita.",
+      "change": "Non si riammala per creare una nuova missione.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 523,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 525,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-18",
+      "pov": "CAST-127",
+      "place_plan": "Namar",
+      "title_provisional": "Un apprendimento diverso",
+      "scene": "Edith prova con Iven una configurazione II sul Medium prima di incorporarla.",
+      "change": "Un risultato prestato è registrato come tale e non venduto come nuova capacità.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 524,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 526,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-18",
+      "pov": "CAST-001",
+      "place_plan": "Namar",
+      "title_provisional": "La brace e l'impiego",
+      "scene": "CRE010 rifiuta di essere trasferito con l'attrezzatura; Alexander gli offre un'alternativa concreta senza crearne una copia.",
+      "change": "Il problema riguarda una persona che può lavorare e scegliere, non un dibattito astratto.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 525,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 527,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-19",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "L'abito e chi lo indossa",
+      "scene": "Silas arriva con un incarico già concordato e confronta una rappresentazione Mask con CRE010; il suo lavoro incrocia un preventivo di supporti viventi attesi da Corten.",
+      "change": "Il contratto di copertura non prova ancora un rapimento; una forma Mask non diventa persona indipendente perché qualcuno la offre come tale.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 526,
+      "source_arc": "ARC-14",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 528,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-19",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "Una risposta nuova",
+      "scene": "Livia confronta una richiesta attuale di CRE010 con una registrazione che non risponde.",
+      "change": "La differenza si mostra in scena senza imporre prove crudeli di umanità.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 527,
+      "source_arc": "ARC-14",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 529,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-20",
+      "pov": "CAST-001",
+      "place_plan": "Namar",
+      "title_provisional": "Ciò che può creare",
+      "scene": "Alexander genera un sostegno indipendente delimitato; ne verifica nutrizione, cessazione del rapporto e assenza di obbedienza incorporata.",
+      "change": "La meraviglia di Cradle rimane reale e non una trappola morale obbligatoria.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 528,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 530,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-21",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "Tre rami personali",
+      "scene": "Edith incorpora Heart II con prove proprie per Life, Spirit e Restoration, poi ripete senza guida.",
+      "change": "Diventa II perché cambia costituzione ed esercizio, non per l'anzianità di servizio.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 529,
+      "source_arc": "ARC-14",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 531,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-21",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "L'incarico del bacino",
+      "scene": "Elias riceve le condizioni preliminari per un percorso di Rethar, subordinate alla formazione IV, e spedisce dal recapito di Namar la richiesta locale di accesso per Sereth.",
+      "change": "La fonte IV sarà confermata dalla risposta autentica del servizio di Helyr. Nessun pericolo deve essere affrontato sottogrado.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 530,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 532,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-22",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "Il volto senza padrone",
+      "scene": "Silas e CRE010 discutono un caso concreto di sostituzione d'impiego; l'attore non decide chi sia persona dal proprio mestiere.",
+      "change": "Una nuova alleanza personale non richiede adesione al club.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 531,
+      "source_arc": "ARC-14",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 533,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-23",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "Un servizio che può perdere",
+      "scene": "Oriel consente una separazione realmente utile ma difende un limite su un altro sostegno.",
+      "change": "Non è completamente assolto o trasformato nel tiranno generico del volume.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 532,
+      "source_arc": "ARC-14",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 534,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-24",
+      "pov": "CAST-001",
+      "place_plan": "Namar",
+      "title_provisional": "La fonte del reparto",
+      "scene": "Arrivato realmente a Namar, Vareth VI propone di acquistare il lavoro di CRE010 e offre supporti dichiarati autonomi. Alexander e Iven impongono visita e diagnosi sui mezzi prima di ogni accordo.",
+      "change": "Il VI straniero contende le proprie interfacce; il foglio non lo rende innocente. Nessuno ha ancora visto una persona che chieda di uscire e venga trattenuta.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 533,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 535,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-25",
+      "pov": "CAST-157",
+      "place_plan": "Corten",
+      "title_provisional": "La richiesta di Corten",
+      "scene": "A Corten Selma Arel riceve la richiesta inoltrata da Livia a Veyford il9giugno e raggiunge il custode locale e il Medium Sepulchre III già documentato di CRE019.",
+      "change": "Il colloquio avviene fra persone e supporti realmente sul posto. Livia e Alexander non lo ascoltano da Namar.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 534,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 536,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-26",
+      "pov": "CAST-127",
+      "place_plan": "Namar",
+      "title_provisional": "La prima notte libera",
+      "scene": "Edith usa Heart II in servizio e trova un limite reale che richiede Iven, senza ricorrere automaticamente al duca.",
+      "change": "Cura riuscita e competenza diversa hanno entrambe conseguenze.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 535,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 537,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-27",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "Il letto troppo alto",
+      "scene": "Durante la visita una delle sei persone trasportate chiede di uscire e Vareth tenta di riassorbirne la presa corporea. Elias dà subito l'allarme ad Alexander presente e apre un'uscita ordinaria con Iven e i propri esercizi III.",
+      "change": "Comincia immediatamente una contesa VI reale. Elias non controlla Maw o Gate IV: sostiene carichi e percorso raggiunti mentre il duca affronta la fonte superiore.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 536,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 538,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-27",
+      "pov": "CAST-157",
+      "place_plan": "Corten",
+      "title_provisional": "Chi non vuole un corpo",
+      "scene": "A Corten CRE019 rifiuta un ritorno corporeo e limita la propria testimonianza; Selma rispetta la richiesta e affida la risposta concessa alla posta.",
+      "change": "Il lettore conosce il rifiuto prima dei protagonisti a Namar. Nessun interlocutore acquisisce Sepulchre III soltanto usando un Medium predisposto.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 537,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 539,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-27",
+      "pov": "CAST-035",
+      "place_plan": "Namar",
+      "title_provisional": "Quello che il predatore non tiene",
+      "scene": "Nello stesso scontro, pochi minuti dopo il537, Silas protegge una raccolta con Mask III mentre Iven IV contende Ilena IV. Alexander VI separa per contatto la presa raggiunta di Vareth e lo cattura vivo, predisponendo sostegni indipendenti per gli adulti liberati.",
+      "change": "Le persone vengono curate davvero. Vareth conserva Maw VI, Ilena Heart IV; la custodia resta personale di Alexander e non passa a normali manette o a Silas III.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 538,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 540,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-29",
+      "pov": "CAST-032",
+      "place_plan": "Namar",
+      "title_provisional": "L'originale resta",
+      "scene": "Oriel VII, allertato attraverso un vettore reale dopo lo scontro, arriva di persona e assume la custodia investita di Vareth e Ilena. Livia conserva l'attestazione iniziale di Corten, non una risposta ancora in viaggio.",
+      "change": "Solo il subentro effettivo libera Alexander dal presidio. Il titolare Heart agisce davvero; nessuna Seat Maw viene trasferita a lui o al duca per la cattura.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 539,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 541,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-29",
+      "pov": "CAST-001",
+      "place_plan": "Namar Upper Works, visita personale di Alexander",
+      "title_provisional": "La visita a un'opera",
+      "scene": "Alexander raggiunge un settore di Upper Works e distingue la propria costruzione dalle aggiunte posteriori.",
+      "change": "Un grande miracolo può essere riconosciuto senza estromettere gli abitanti moderni.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 540,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 542,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-06-30",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "La prima opposizione",
+      "scene": "Elias prova la propria tenuta III contro un investimento controllato, prima della futura trasformazione IV.",
+      "change": "Non è un agguato con pistola o trauma necessario per salire.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 541,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 543,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-01",
+      "pov": "CAST-127",
+      "place_plan": "Namar",
+      "title_provisional": "Un affetto con orari",
+      "scene": "Edith e una persona del servizio scelgono tempo e confini di un rapporto, senza diventare premio per il protagonista.",
+      "change": "La vita adulta comprende desiderio e riservatezza senza esplicitezza sessuale.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 542,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 544,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-01",
+      "pov": "CAST-001",
+      "place_plan": "Namar",
+      "title_provisional": "Il limite di Oriel",
+      "scene": "Una risposta di Oriel chiarisce l'accesso Heart VII attuale e ciò che resta da contendere o negoziare.",
+      "change": "Nessuna Seat è ceduta da una lettera o da un debito morale.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 543,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 545,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-02",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "Il ponte della prova",
+      "scene": "Con Iven Elias prepara un carico e riferimenti per la futura formazione; il supporto di un curatore non sostituisce Astrolabe.",
+      "change": "Le prove riguardano operazioni vere e non la semplice capacità di progettare un ponte.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 544,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 546,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-03",
+      "pov": "CAST-032",
+      "place_plan": "Namar",
+      "title_provisional": "Una parte da raccontare",
+      "scene": "Livia scrive il racconto pubblico del caso con la persona creata, che corregge la descrizione del proprio lavoro.",
+      "change": "Il suo nome resta quello che sceglie; non si inventa una nuova identità numerata senza decisione esplicita.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 545,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 547,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-03",
+      "pov": "CAST-001",
+      "place_plan": "Namar",
+      "title_provisional": "Un luogo suo",
+      "scene": "CRE010 sceglie un'abitazione e un lavoro separabili dal creatore; Alexander accetta di non essere il centro della sua vita.",
+      "change": "L'esito resta in vigore dopo il capitolo, non torna in custodia nel volume successivo.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 546,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 548,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-04",
+      "pov": "CAST-127",
+      "place_plan": "Namar",
+      "title_provisional": "Quando non c'è più bisogno",
+      "scene": "Una cura termina; Edith lascia andare il paziente invece di moltiplicare le visite per gratitudine.",
+      "change": "Il potere cambia la professione e non cancella la persona curata.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 547,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 549,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-05",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "Il prezzo del viaggio",
+      "scene": "Si concordano vettore, soste e compenso per il tragitto di304km verso Rethar.",
+      "change": "Nessuna ferrovia diretta o trasporto collettivo Halo aggiunto per comodità.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 548,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 550,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-06",
+      "pov": "CAST-024",
+      "place_plan": "Rethar Basin",
+      "title_provisional": "Il custode dell'accesso",
+      "scene": "A Rethar Sereth rilegge la richiesta partita da Namar nel531, già arrivata a finegiugno, e decide cosa mostrare del corridoio attuale.",
+      "change": "Sa la propria scelta antica, non il Refuge; non diventa insegnante casuale di Elias.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 549,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 551,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-07",
+      "pov": "CAST-001",
+      "place_plan": "Namar",
+      "title_provisional": "La domanda sul ritorno",
+      "scene": "Alexander chiede a Helyr un confronto autentico sul mezzo preparato prima della caduta, tramite canale già concordato.",
+      "change": "La risposta futura non è ascoltata da tutti per magia della trama.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 550,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 552,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-08",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "La vita non è un duplicato",
+      "scene": "Una conclusione con CRE010 distingue Independent, forma Mask, custodia e registrazione senza farne un elenco in dialogo.",
+      "change": "La differenza cambia una decisione concreta sull'impiego.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 551,
+      "source_arc": "ARC-14",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 553,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-09",
+      "pov": "CAST-127",
+      "place_plan": "Namar",
+      "title_provisional": "Il servizio consegnato",
+      "scene": "Edith consegna il proprio periodo di formazione e sceglie di rientrare a Lethorne con data e sostituzione.",
+      "change": "Non viene trascinata al bacino perché il gruppo viaggia lì.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 552,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 554,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-10",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "La strada che non userà",
+      "scene": "Elias scarta una scorciatoia non verificata e prepara due uscite corporee per il proprio incarico.",
+      "change": "Prudenza attiva non significa ritardare un soccorso già noto.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 553,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 555,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-11",
+      "pov": "CAST-001",
+      "place_plan": "Namar",
+      "title_provisional": "La promessa al vivo",
+      "scene": "Alexander mantiene un appuntamento ordinario con la persona creata dopo avere trattato con un dio.",
+      "change": "La scala cosmica non cancella l'attenzione al presente.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 554,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 556,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-12",
+      "pov": "CAST-035",
+      "place_plan": "Lethorne",
+      "title_provisional": "Una lettera a Understudy",
+      "scene": "Silas risponde a una richiesta dell'Exchange dal proprio luogo reale e rifiuta una disponibilità illimitata.",
+      "change": "La stanza di Lethorne non è una chiamata olografica permanente.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 555,
+      "source_arc": "ARC-14"
+    },
+    {
+      "n": 557,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-13",
+      "pov": "CAST-002",
+      "place_plan": "Namar",
+      "title_provisional": "Ciò che non viene con noi",
+      "scene": "Si chiudono consegne e copie prima della partenza; due persone salutano senza aderire allo scambio.",
+      "change": "Le relazioni continuano fuori dalla pagina con iniziative determinate.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 556,
+      "source_arc": "ARC-14",
+      "focalization_note": "Elias è fisicamente presente alla scena. Rendere gli altri attraverso azioni, parole e informazioni realmente ricevute; nessun accesso ai loro pensieri privati. La loro decisione rimane propria, anche quando il lettore la vede dal protagonista."
+    },
+    {
+      "n": 558,
+      "volume": 3,
+      "arc": 14,
+      "date": "813-07-15",
+      "pov": "CAST-002",
+      "place_plan": "Namar; partenza per Rethar Basin",
+      "title_provisional": "Verso l'altopiano",
+      "scene": "Il gruppo lascia Namar per il bacino e comincia la strada con il proprio vettore.",
+      "change": "Il caso delle persone indipendenti ha una conclusione; il viaggio successivo ha una domanda diversa.",
+      "body_words_each_language": [
+        1800,
+        2800
+      ],
+      "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+      "draft_written": false,
+      "causal_predecessor": 557,
+      "source_arc": "ARC-14"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "revision": 402,
+  "date": "2026-12-01",
+  "title": "The Unburied Name",
+  "status": "PROGETTO_AUTORIALE_NON_AVVENUTO",
+  "planned_chapters": 200,
+  "written_chapters": 0,
+  "range": [
+    399,
+    598
+  ],
+  "arcs": [
+    {
+      "n": 11,
+      "title": "The Workshop Behind the Mark",
+      "first": 399,
+      "last": 438,
+      "planned_count": 40
+    },
+    {
+      "n": 12,
+      "title": "The Living Orchard",
+      "first": 439,
+      "last": 478,
+      "planned_count": 40
+    },
+    {
+      "n": 13,
+      "title": "The Friend Who Changed",
+      "first": 479,
+      "last": 518,
+      "planned_count": 40
+    },
+    {
+      "n": 14,
+      "title": "A Person Made Here",
+      "first": 519,
+      "last": 558,
+      "planned_count": 40
+    },
+    {
+      "n": 15,
+      "title": "An Exit Kept Open",
+      "first": 559,
+      "last": 598,
+      "planned_count": 40
+    }
+  ],
+  "current_literary_continuity": "CANONE_VIGENTE/Continuita_letteraria_401.json",
+  "source_manifest": [
+    {
+      "path": "CANONE_VIGENTE/Continuita_letteraria_401.json",
+      "sha256": "7cadab1d2364a5f8be97a518c7114afac9e3bfd0ccc91f0681aaf7dbbc5c72c7"
+    },
+    {
+      "path": "NOVEL/01_Bibbia_narrativa.md",
+      "sha256": "96bc95e0718182ff2a423f8e42ff701ca65d45d457d0ae59f0d1cdcf20f8523f"
+    },
+    {
+      "path": "CANONE_VIGENTE/Trama_riservata.json",
+      "sha256": "1a83f9e98508932bbdee741ba40e23af0c0cd467d58e098c8a0d331f818cf59a"
+    },
+    {
+      "path": "RISERVATO_197_Archi_11_20.md",
+      "sha256": "a9cd07dc7c976f2c7bc537f3e095456761a48dab498f84bed573a06f9afdaf3d"
+    },
+    {
+      "path": "CANONE_VIGENTE/Misteri_trama.json",
+      "sha256": "a528265072343c2fa2a01e900674e3b7c604a1cb85d5997f1402b7a0359d9ebc"
+    },
+    {
+      "path": "CANONE_VIGENTE/Progressioni_effigi.json",
+      "sha256": "4aa7a711b43f5b166fdd784736a09cf9ce2b240b99a03009262d5da601365b15"
+    },
+    {
+      "path": "CANONE_VIGENTE/Nomi_stadi_approvati.json",
+      "sha256": "52c7554dc47dc048c279f1495c8480170bdc158443513cec97206922b3d68534"
+    },
+    {
+      "path": "CANONE_VIGENTE/Regole_comuni.json",
+      "sha256": "8af58578d31f26fb099ded10fc8b357076b17cf98f419346e8a944511656e569"
+    },
+    {
+      "path": "CANONE_VIGENTE/Procedure_avanzamento_339.json",
+      "sha256": "0530d6b2852fd4dbb52b3d6a9cf85fdb9620d78d7c6c36da12ecf7c4cd340037"
+    },
+    {
+      "path": "GIOCATORE_34_Acquisizione_avanzamento_e_recupero.md",
+      "sha256": "5e62b83382f6bb81923af13b533f54c167a2477b57d2080534020e15c6124517"
+    },
+    {
+      "path": "GIOCATORE_144_Halo_transito_luminoso_e_Fulfilment.md",
+      "sha256": "68436516ba9d6bd4176b07ba2ac47742b1adc6d9eed23143c4871f54a5df1fee"
+    },
+    {
+      "path": "RISERVATO_84_Caduta_continuita_ritorno_e_Seats.md",
+      "sha256": "27e22930d605135e6c4220e0c14854e8db8b63068ed05b215e7010300de9e858"
+    },
+    {
+      "path": "RISERVATO_96_Campagne_opere_ed_eredita_del_Creator.md",
+      "sha256": "d8c31cb239f378967af5de95d4cfa7ab0cdfa61e946bb77efbec0fc37c614e05"
+    },
+    {
+      "path": "RISERVATO_97_Caduta_Nove_Sedi_e_storia_delle_attribuzioni.md",
+      "sha256": "bec13ae72c33df3e006e80ad08796acc5a689d9d8656708d5162f925d9e3419f"
+    },
+    {
+      "path": "RISERVATO_98_Seats_successioni_e_antichi_compagni.md",
+      "sha256": "74b0a388b2ef8cf73c66cf3d3d89a6883ad0f5041783d84b106405ac4534cfb0"
+    },
+    {
+      "path": "RISERVATO_101_Repertorio_delle_prove_e_trasmissioni.md",
+      "sha256": "5556fcd0a93d79660fde8c71e2d3e5841439e7e8d171299703b98adc452874cd"
+    },
+    {
+      "path": "CANONE_VIGENTE/Geografia_riservata.json",
+      "sha256": "67f97c7c04653caa2c7d6e9267a1a3f511ebec103bfa756e372028669d01fe6c"
+    },
+    {
+      "path": "CANONE_VIGENTE/Cast_riservato.json",
+      "sha256": "a71bff96abcb80208a567a8d9646affa9c908e771f02cc536bbe7785922d4872"
+    },
+    {
+      "path": "CANONE_VIGENTE/Exchange_dodici_366.json",
+      "sha256": "a1859cd467c305db2386303a77697869aace15ecb7a5489412f51d75d8a34468"
+    },
+    {
+      "path": "CANONE_VIGENTE/Oggetti_creature_materiali.json",
+      "sha256": "b5c0a05d79d7ae60bf3492696ad956b872b02c3eccb7e1bef1220e12accfd512"
+    },
+    {
+      "path": "CANONE_VIGENTE/Quattro_Axials_371.json",
+      "sha256": "66a1fc2fbb59fdecc3688ee501c9e948fca34f25ed5dc40084fd36ce5de5ed2f"
+    },
+    {
+      "path": "CANONE_VIGENTE/Orrore_generativo_376.json",
+      "sha256": "255cf00a633bcdd962a9e550a4f8d88a71c2c90779e9477769bd977cb14cf6ee"
+    },
+    {
+      "path": "CANONE_VIGENTE/Archi_operativi_367.json",
+      "sha256": "a08655d7004ef981689dbf3772d58ffc6e169805fd19925f3822c5b911bce25b"
+    },
+    {
+      "path": "CANONE_VIGENTE/Fronti_operativi_326.json",
+      "sha256": "850637700c8bae3019e78806d531af2234b4819a2b750744731c2bf471b202fd"
+    },
+    {
+      "path": "NOVEL/PROGETTAZIONE_VOLUME_02/RISERVATO_02_Architettura_Volume_II.md",
+      "sha256": "63b6a42ef16bd64e58471c29d04d71142141038283d3f86307555d0c66c4ac19"
+    }
+  ],
+  "protected_file_count": 1603,
+  "no_zip": true,
+  "no_push": true
+}
