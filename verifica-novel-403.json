@@ -1,0 +1,178 @@
+{
+  "revision": 403,
+  "chapter_pairs": 40,
+  "first_398_wiki_bodies_unchanged": true,
+  "protected_files_checked": 1603,
+  "source_hashes_checked": 4473,
+  "it_words": 77496,
+  "en_words": 79762,
+  "word_ranges": {
+    "it": [
+      1848,
+      2079
+    ],
+    "en": [
+      1809,
+      2200
+    ]
+  },
+  "errors": [],
+  "editorial": {
+    "revision": 403,
+    "date": "2026-12-05",
+    "whole_arc_reviewed": true,
+    "chapter_range": [
+      399,
+      438
+    ],
+    "protected_sources_checked": 1603,
+    "review_reports": [
+      "PEER_BY_A.json",
+      "PEER_BY_ROOT.json",
+      "PEER_BY_C.json"
+    ],
+    "method": [
+      "Quaranta capitoli integrali per lingua, autorevisione dei file effettivi e metadati con conteggi eSHA.",
+      "Seconda lettura indipendente integrale delle due lingue, ripartita fra regia e collaboratori senza riletture del proprio testo conteggiate come indipendenti; copertura e SHA delle versioni finali controllati.",
+      "Rilievi concreti e raccordi risolti prima dell’approvazione; letture di regia dei punti critici documentate separatamente.",
+      "Controllo di storia, biologie, conoscenze, fonti, autorità e ranghi; Ruin acontatto, Will volontà e non motricità, cinqueVI con un centro.",
+      "Viaggi, corrispondenza, fondoRuy, conti personali e custodia investita verificati sulle scene effettive.",
+      "Campagna distinta dalla novel; VolumiI–IIcompleti,VolumeIIIin corso; nessuna scena futura convertita in fatto."
+    ],
+    "unresolved_concrete_errors": [],
+    "resolved_findings": [
+      {
+        "id": "A-412-01",
+        "n": 412,
+        "resolution": "Autore B corregge bersaglio in pietre gravanti sul puntello e rilascio, verificati i paragrafi ITEN aggiornati."
+      },
+      {
+        "id": "A-414-01",
+        "n": 414,
+        "resolution": "Autore B corregge in accolse la conferma con un sospiro sollevato; EN gia coerente, incipit aggiornato verificato."
+      },
+      {
+        "id": "A-424-01",
+        "n": 424,
+        "resolution": "Tre passaggi IT/EN corretti su autorizzazione root: officina destinazione di scarico, attrezzature accostate e spazio per carico in arrivo. Verificati entrambi i testi modificati; raccordo finale423 da verificare alla disponibilità."
+      },
+      {
+        "chapter": 426,
+        "issue": "Eliminare commento metanarrativo sulla promessa lasciata aperta per gravità della giornata; usare percezione concreta del guarito.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 426,
+        "issue": "Uniformare signalled a signaled.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 430,
+        "issue": "Uniformare Towards/signalled a Toward/signaled in inglese US.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 431,
+        "issue": "Precisare deliveries come supply records; controllato416, si tratta di consegne di filtri, non istruzioni.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 433,
+        "issue": "Riscrivere night spent in the watch of his own agreed upon their return: sintassi inglese opaca.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 433,
+        "issue": "Dialogo ferroviario: Keep to your usual schedule, invece di Keep your schedule for your service.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 425,
+        "issue": "Identità dei sei prigionieri e distinzione dagli addetti della cava.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 434,
+        "issue": "Riconoscimento personale e domanda di Deyran in prima persona.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 435,
+        "issue": "Specificare la valuta della fattura.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 436,
+        "issue": "Frasi di raccordo e revisione idiomatica inglese sul viaggio e sulla governante.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "chapter": 437,
+        "issue": "Contare sette veterani, rendere la richiesta di Edith effettivamente rifiutabile, togliere la glossa su Silas.",
+        "status": "RESOLVED_AFTER_AUTHOR_PATCH_AND_ROOT_READING"
+      },
+      {
+        "id": "C-403-01",
+        "priority": 3,
+        "n": 403,
+        "languages": [
+          "IT",
+          "EN"
+        ],
+        "issue": "DuefrasiinizialiparagrafoFirstTestamentripetonoorganizzazionerapportileggibiliquasidentica.",
+        "requested_fix": "Eliminareprima frase,conservareseconda;nessuncambiofattuale.",
+        "status": "RESOLVED_VARIANTS_READ"
+      },
+      {
+        "id": "C-409-01",
+        "priority": 3,
+        "n": 409,
+        "languages": [
+          "EN"
+        ],
+        "issue": "DialogoNoThatswhyitrestsmecalcoItalianomiriposa.",
+        "requested_fix": "No. Thats why I find it relaxing. Oequivalenteidiomatico.",
+        "status": "RESOLVED_VARIANTS_READ"
+      },
+      {
+        "id": "C-438-01",
+        "priority": 3,
+        "n": 438,
+        "languages": [
+          "IT",
+          "EN"
+        ],
+        "issue": "ConsegnecustodiaENdeliveriesambiguo;duebustesmistamentosingolareinITEN.",
+        "requested_fix": "ENhandovers;ITsarebberostatesmistate/ENtheywouldbesorted.",
+        "status": "RESOLVED_BY_ROOT_VARIANTS_READ"
+      }
+    ],
+    "technical_integration": "Da verificare dopo esportazione."
+  },
+  "style_signals": {
+    "IT": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    },
+    "EN": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    }
+  },
+  "html_files_checked": 7135,
+  "local_links_checked": 219549,
+  "local_link_errors": 0,
+  "current_novel_chapters": 438,
+  "volume1_complete": true,
+  "volume2_complete": true,
+  "volume3_complete": false,
+  "volume3_written_chapters": 40,
+  "volume3_planned_chapters": 200,
+  "current_arc": 11,
+  "next_arc": 12,
+  "next_chapter": 439,
+  "novel_campaign_independent": true,
+  "zip_created": false,
+  "push_performed": false,
+  "publication_pending_user_push": true
+}

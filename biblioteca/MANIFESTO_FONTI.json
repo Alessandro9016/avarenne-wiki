@@ -39628,6 +39628,816 @@
       "raw": "fonti/df3577dd8c0ed49b.md",
       "sha256": "fe36ac496d45b0374d6e5010e5eb3c3d8b3d82d68c71b7fe6e9deafde025bb1d",
       "bytes": 4768
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/399_la-lettera-parte.md",
+      "title": "399 la-lettera-parte",
+      "group": "Novel — undicesimo arco 403",
+      "url": "73cffe792a4a6b6e.html",
+      "raw": "fonti/73cffe792a4a6b6e.md",
+      "sha256": "689359c69e5dc76e0f9a259a50c8b27f8e6e2e8d434a9d4860b48d9ac891baf7",
+      "bytes": 11872
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/399_the-letter-leaves.md",
+      "title": "399 the-letter-leaves",
+      "group": "Novel — undicesimo arco 403",
+      "url": "36d090114bdf96de.html",
+      "raw": "fonti/36d090114bdf96de.md",
+      "sha256": "473f3b01698a1330ef4109444c7521857a35030f1069be2ea05c5d9137c11536",
+      "bytes": 11571
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/400_il-posto-del-lettore.md",
+      "title": "400 il-posto-del-lettore",
+      "group": "Novel — undicesimo arco 403",
+      "url": "4bf49a7e6a6040e3.html",
+      "raw": "fonti/4bf49a7e6a6040e3.md",
+      "sha256": "ba83280a8037563515a960267903afc6c9b754b572cc5cfb16ddb0a43b65847c",
+      "bytes": 12080
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/400_the-reader-s-place.md",
+      "title": "400 the-reader-s-place",
+      "group": "Novel — undicesimo arco 403",
+      "url": "d0cb22d34a926140.html",
+      "raw": "fonti/d0cb22d34a926140.md",
+      "sha256": "4e8e47c45a43ff2501652a42d4ad4e7ee6d2a9f9c493eaacbae43cb5f4d220d8",
+      "bytes": 11739
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/401_la-prova-che-canta.md",
+      "title": "401 la-prova-che-canta",
+      "group": "Novel — undicesimo arco 403",
+      "url": "db2a94f9d9f03b8f.html",
+      "raw": "fonti/db2a94f9d9f03b8f.md",
+      "sha256": "42913dd23cb7dd7b0c8adc8e3bab36412ba4c7e9216754b363793228fec26020",
+      "bytes": 12790
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/401_the-test-that-sings.md",
+      "title": "401 the-test-that-sings",
+      "group": "Novel — undicesimo arco 403",
+      "url": "651f441ee55aef1b.html",
+      "raw": "fonti/651f441ee55aef1b.md",
+      "sha256": "97aa723f1208ccb69280a7583b9da225008ac3d3bcad7b6048a22df4b52e708c",
+      "bytes": 12263
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/402_tre-fagioli.md",
+      "title": "402 tre-fagioli",
+      "group": "Novel — undicesimo arco 403",
+      "url": "f3983714322b1840.html",
+      "raw": "fonti/f3983714322b1840.md",
+      "sha256": "817794bede27d39f5a1f7cb102b41ed7c804225725b8a547a293c20547c32e68",
+      "bytes": 12815
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/402_three-beans.md",
+      "title": "402 three-beans",
+      "group": "Novel — undicesimo arco 403",
+      "url": "05563cfb6d2b3fc8.html",
+      "raw": "fonti/05563cfb6d2b3fc8.md",
+      "sha256": "4e3bb212723ef9f7043bd04fd282b7ca53d0709f73b5d53f68dc177896b080ef",
+      "bytes": 12142
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/403_una-fonte-sola.md",
+      "title": "403 una-fonte-sola",
+      "group": "Novel — undicesimo arco 403",
+      "url": "593d8db6a5ef800a.html",
+      "raw": "fonti/593d8db6a5ef800a.md",
+      "sha256": "f6537700394dcad3cdba1f135de3f7c3d92dd5c5f18026ab439384a22a942e8d",
+      "bytes": 12131
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/403_one-source.md",
+      "title": "403 one-source",
+      "group": "Novel — undicesimo arco 403",
+      "url": "54ea6d584f9145be.html",
+      "raw": "fonti/54ea6d584f9145be.md",
+      "sha256": "519c6b807db2d03016e6e9575faea360da21d13f895dcf165a997b9642096c9d",
+      "bytes": 11359
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/404_la-faccia-coperta.md",
+      "title": "404 la-faccia-coperta",
+      "group": "Novel — undicesimo arco 403",
+      "url": "8e7d776096c1ded6.html",
+      "raw": "fonti/8e7d776096c1ded6.md",
+      "sha256": "3634a5a0d8cdaefa17070e12c079d2049dd29fb3a167dc14d829b74a9e827eca",
+      "bytes": 11860
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/404_the-covered-face.md",
+      "title": "404 the-covered-face",
+      "group": "Novel — undicesimo arco 403",
+      "url": "99f11f143e766d93.html",
+      "raw": "fonti/99f11f143e766d93.md",
+      "sha256": "3701f53971e24a925a6db71907792f4d1c436b0f1531d0be5859bd11cc6d3d87",
+      "bytes": 11038
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/405_il-nome-sul-preventivo.md",
+      "title": "405 il-nome-sul-preventivo",
+      "group": "Novel — undicesimo arco 403",
+      "url": "a927ab541f0f9fa4.html",
+      "raw": "fonti/a927ab541f0f9fa4.md",
+      "sha256": "a2c1a6a7e8dca082270248727291722a23e6aee56c7cff9198758edafac2e7cd",
+      "bytes": 12058
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/405_the-name-on-the-estimate.md",
+      "title": "405 the-name-on-the-estimate",
+      "group": "Novel — undicesimo arco 403",
+      "url": "e53d4d6dd68688fe.html",
+      "raw": "fonti/e53d4d6dd68688fe.md",
+      "sha256": "96a686ec25ffa4acb895cccd426c930d5e6bdd069302d933b81cdc75571a37f6",
+      "bytes": 11270
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/406_le-cose-che-restano.md",
+      "title": "406 le-cose-che-restano",
+      "group": "Novel — undicesimo arco 403",
+      "url": "2792abac102d5f27.html",
+      "raw": "fonti/2792abac102d5f27.md",
+      "sha256": "7c61ffe37f3710175be050dc9ec8b2d4787eaed9c267954ffa04234f554bc8fd",
+      "bytes": 11816
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/406_the-things-that-remain.md",
+      "title": "406 the-things-that-remain",
+      "group": "Novel — undicesimo arco 403",
+      "url": "9aee95c561e25f82.html",
+      "raw": "fonti/9aee95c561e25f82.md",
+      "sha256": "aa56651526334d4112343179c639e52f293ff9fb17ca11fa3ce4e8ddfa946005",
+      "bytes": 11123
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/407_il-nome-sulla-cassa.md",
+      "title": "407 il-nome-sulla-cassa",
+      "group": "Novel — undicesimo arco 403",
+      "url": "16cd27acdd9f0959.html",
+      "raw": "fonti/16cd27acdd9f0959.md",
+      "sha256": "dd8f6883f6517ceb0eabc9d790ce450a0b6fd667cb1960a28296155c1bf1defc",
+      "bytes": 12228
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/407_the-name-on-the-crate.md",
+      "title": "407 the-name-on-the-crate",
+      "group": "Novel — undicesimo arco 403",
+      "url": "32690094d1fb4712.html",
+      "raw": "fonti/32690094d1fb4712.md",
+      "sha256": "69bae89198b405794477b5fd2c3d46e4dfb987333e1d804a94584e142296d7d3",
+      "bytes": 10925
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/408_la-parola-che-passa.md",
+      "title": "408 la-parola-che-passa",
+      "group": "Novel — undicesimo arco 403",
+      "url": "9f00e83413dae2ec.html",
+      "raw": "fonti/9f00e83413dae2ec.md",
+      "sha256": "f3e3c691fb4fc3239b31b615ccdcca0dc1f8f4db8911e1d735167ff9f7ae6341",
+      "bytes": 13094
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/408_the-word-that-passes.md",
+      "title": "408 the-word-that-passes",
+      "group": "Novel — undicesimo arco 403",
+      "url": "737997c538f09f09.html",
+      "raw": "fonti/737997c538f09f09.md",
+      "sha256": "86466179d1141f42c6a4d259f4eb7663da68d86bb4428813b451b0778a937f0e",
+      "bytes": 12192
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/409_il-peso-che-si-muove.md",
+      "title": "409 il-peso-che-si-muove",
+      "group": "Novel — undicesimo arco 403",
+      "url": "8f7d998b51d55df6.html",
+      "raw": "fonti/8f7d998b51d55df6.md",
+      "sha256": "d3828b997366896efc28c8031a0ccfd034337433f01f7f441072a6f795bfc42c",
+      "bytes": 11940
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/409_the-weight-that-moves.md",
+      "title": "409 the-weight-that-moves",
+      "group": "Novel — undicesimo arco 403",
+      "url": "9660d1a2d7995ac2.html",
+      "raw": "fonti/9660d1a2d7995ac2.md",
+      "sha256": "5df1a0eb7ef8d3ad9b21fe4363f4c63ff9a7320be582db6f9ff9523b87fac6cc",
+      "bytes": 11030
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/410_il-taglio-nella-collina.md",
+      "title": "410 il-taglio-nella-collina",
+      "group": "Novel — undicesimo arco 403",
+      "url": "fa0791862662f89c.html",
+      "raw": "fonti/fa0791862662f89c.md",
+      "sha256": "bb41690a0e27d0ad9b399de6c2ef947d74fa0349864eb7b4de208bb9814ec584",
+      "bytes": 12501
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/410_the-cut-in-the-hill.md",
+      "title": "410 the-cut-in-the-hill",
+      "group": "Novel — undicesimo arco 403",
+      "url": "50e85355444e090c.html",
+      "raw": "fonti/50e85355444e090c.md",
+      "sha256": "6cdd76c319de804355fab03c3758f81b553a80f3d87dbb41c963d7d4671787f9",
+      "bytes": 11259
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/411_la-strada-alta.md",
+      "title": "411 la-strada-alta",
+      "group": "Novel — undicesimo arco 403",
+      "url": "f5089a70c32ba1aa.html",
+      "raw": "fonti/f5089a70c32ba1aa.md",
+      "sha256": "7c7ef280bca86cecf747c8a02938230c1c4ac2f3ac762afeef584596d1a9b5e9",
+      "bytes": 12006
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/411_the-high-road.md",
+      "title": "411 the-high-road",
+      "group": "Novel — undicesimo arco 403",
+      "url": "852ee0b348ca0b5a.html",
+      "raw": "fonti/852ee0b348ca0b5a.md",
+      "sha256": "b17fff6b5357fb79e9f50271bea585301ed1f2719831572dec48dc33084fb14f",
+      "bytes": 10774
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/412_due-pietre.md",
+      "title": "412 due-pietre",
+      "group": "Novel — undicesimo arco 403",
+      "url": "34ce9ac909f81aef.html",
+      "raw": "fonti/34ce9ac909f81aef.md",
+      "sha256": "8202318a941bbc0d2faf672f4c3cc2843b4cfc5aea48edcbc31e8b527e097d5b",
+      "bytes": 12376
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/412_two-stones.md",
+      "title": "412 two-stones",
+      "group": "Novel — undicesimo arco 403",
+      "url": "f05a7fdd7926eef1.html",
+      "raw": "fonti/f05a7fdd7926eef1.md",
+      "sha256": "50fa35c5a714aa474fc242e0d01e9334c6f88b66a2cf40c3875b5685b467615f",
+      "bytes": 12116
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/413_l-aria-di-allora.md",
+      "title": "413 l-aria-di-allora",
+      "group": "Novel — undicesimo arco 403",
+      "url": "b90a3405ddfce166.html",
+      "raw": "fonti/b90a3405ddfce166.md",
+      "sha256": "658f81863d637e7640abe854695a6b9f6b3f18cc9fea393aa39d4a3632d9581e",
+      "bytes": 12049
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/413_the-air-back-then.md",
+      "title": "413 the-air-back-then",
+      "group": "Novel — undicesimo arco 403",
+      "url": "c4c54c788bb8024b.html",
+      "raw": "fonti/c4c54c788bb8024b.md",
+      "sha256": "02143c0565436b6fd05293296c4dbd9b674990e76b0b939b0242dd21bc177d8d",
+      "bytes": 11704
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/414_la-traccia-ha-un-bordo.md",
+      "title": "414 la-traccia-ha-un-bordo",
+      "group": "Novel — undicesimo arco 403",
+      "url": "ac1ea46aca276106.html",
+      "raw": "fonti/ac1ea46aca276106.md",
+      "sha256": "fd016795f36c262b77be8115f379549d2e59e496cc6b98cf1863828482e2f496",
+      "bytes": 12223
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/414_a-record-has-an-edge.md",
+      "title": "414 a-record-has-an-edge",
+      "group": "Novel — undicesimo arco 403",
+      "url": "92c4d319a9329a53.html",
+      "raw": "fonti/92c4d319a9329a53.md",
+      "sha256": "cc74dc82e59f616f6330a47b206c95440306ae6bb36c097754449aa96d99b865",
+      "bytes": 11956
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/415_il-costo-di-un-circuito.md",
+      "title": "415 il-costo-di-un-circuito",
+      "group": "Novel — undicesimo arco 403",
+      "url": "dd6eaa251a04183b.html",
+      "raw": "fonti/dd6eaa251a04183b.md",
+      "sha256": "0438f549ec3422391e8d21c6ce286f7a27b9cbf1c50b38d78e73e6b567a25934",
+      "bytes": 11939
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/415_the-cost-of-a-circuit.md",
+      "title": "415 the-cost-of-a-circuit",
+      "group": "Novel — undicesimo arco 403",
+      "url": "008655940157a1c8.html",
+      "raw": "fonti/008655940157a1c8.md",
+      "sha256": "70522fde07a8b295bc684d4f79aa8157eab670a0ebe969dd7902df3d68ff5bdd",
+      "bytes": 11414
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/416_la-vittoria-e-il-prezzo.md",
+      "title": "416 la-vittoria-e-il-prezzo",
+      "group": "Novel — undicesimo arco 403",
+      "url": "f9276274ec4470c0.html",
+      "raw": "fonti/f9276274ec4470c0.md",
+      "sha256": "e13ff558e6517c3c1403620d19870dde9c81d33055a6896b7f5ac93c71abe8f7",
+      "bytes": 13209
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/416_the-victory-and-the-price.md",
+      "title": "416 the-victory-and-the-price",
+      "group": "Novel — undicesimo arco 403",
+      "url": "664949956996a014.html",
+      "raw": "fonti/664949956996a014.md",
+      "sha256": "c2a85af1c3d6195c4883ba3a4c6d1c4e443e34af7fc7d696838b73a7ade5d5d1",
+      "bytes": 12677
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/417_il-turno-finisce.md",
+      "title": "417 il-turno-finisce",
+      "group": "Novel — undicesimo arco 403",
+      "url": "bff7308b7834383b.html",
+      "raw": "fonti/bff7308b7834383b.md",
+      "sha256": "03739af052799085420926048aad7a12c036cfcec82e79cfd43050bf51299e15",
+      "bytes": 12479
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/417_the-shift-ends.md",
+      "title": "417 the-shift-ends",
+      "group": "Novel — undicesimo arco 403",
+      "url": "371dda21b0bd3641.html",
+      "raw": "fonti/371dda21b0bd3641.md",
+      "sha256": "28619ee3dd6489b96118ac57674a507b538eb1a2b83c9a14cbdc4f2c1965736d",
+      "bytes": 11521
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/418_un-carico-senza-marchio.md",
+      "title": "418 un-carico-senza-marchio",
+      "group": "Novel — undicesimo arco 403",
+      "url": "794d98a2604035d3.html",
+      "raw": "fonti/794d98a2604035d3.md",
+      "sha256": "33e99971df35098b304f1db9187235eaec65f54549b3d7870eb926c6e86407d2",
+      "bytes": 11741
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/418_an-unmarked-load.md",
+      "title": "418 an-unmarked-load",
+      "group": "Novel — undicesimo arco 403",
+      "url": "2797faa98fb021ca.html",
+      "raw": "fonti/2797faa98fb021ca.md",
+      "sha256": "0aed471e97c6cb85c141595491f15affbed78309b57eb64fa50aa687bed34786",
+      "bytes": 11118
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/419_il-vincolo-recente.md",
+      "title": "419 il-vincolo-recente",
+      "group": "Novel — undicesimo arco 403",
+      "url": "5a3c908de183428d.html",
+      "raw": "fonti/5a3c908de183428d.md",
+      "sha256": "7811cb894df8ffe66a7e33c1b3636719029646acccece17c38a6336ecb925a03",
+      "bytes": 12241
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/419_the-recent-bond.md",
+      "title": "419 the-recent-bond",
+      "group": "Novel — undicesimo arco 403",
+      "url": "a9407f13d6c89896.html",
+      "raw": "fonti/a9407f13d6c89896.md",
+      "sha256": "9162cc26262a0df1bc6ebd98101fd891ed01f5b3f5e326f792e0fb9c1e729f97",
+      "bytes": 11430
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/420_una-rendita-perduta.md",
+      "title": "420 una-rendita-perduta",
+      "group": "Novel — undicesimo arco 403",
+      "url": "f2ef57b65a506017.html",
+      "raw": "fonti/f2ef57b65a506017.md",
+      "sha256": "ad83f1671083a1bc0d71ecf02c2630fa437fffab58e891c9e713c781913876f9",
+      "bytes": 12262
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/420_a-lost-source-of-income.md",
+      "title": "420 a-lost-source-of-income",
+      "group": "Novel — undicesimo arco 403",
+      "url": "31ba3b647c285ad1.html",
+      "raw": "fonti/31ba3b647c285ad1.md",
+      "sha256": "a718f095f6bf4534abe9ed2447308be7e66750b5ddd2e8ebe8df85f2bafe1222",
+      "bytes": 11414
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/421_che-cosa-si-porta-via.md",
+      "title": "421 che-cosa-si-porta-via",
+      "group": "Novel — undicesimo arco 403",
+      "url": "125bd1db5d4e0bc3.html",
+      "raw": "fonti/125bd1db5d4e0bc3.md",
+      "sha256": "1ff9bbeef07d5570115279eb75ced18169531fe48f9de215111d9a1317f7397b",
+      "bytes": 12034
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/421_what-we-take-away.md",
+      "title": "421 what-we-take-away",
+      "group": "Novel — undicesimo arco 403",
+      "url": "1d8d3de21defac5f.html",
+      "raw": "fonti/1d8d3de21defac5f.md",
+      "sha256": "69a76d88e1edbde73a89e2d28da6de4cbce0a5cf828f5288ddc19e857c185ef2",
+      "bytes": 11240
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/422_la-stessa-strada-al-contrario.md",
+      "title": "422 la-stessa-strada-al-contrario",
+      "group": "Novel — undicesimo arco 403",
+      "url": "e4df2b12cc6aa3f0.html",
+      "raw": "fonti/e4df2b12cc6aa3f0.md",
+      "sha256": "f6707574d3d0ec257d2533d13eab834794cabee7fd960f8e7dfa6745faf5d7e4",
+      "bytes": 12219
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/422_the-same-road-back.md",
+      "title": "422 the-same-road-back",
+      "group": "Novel — undicesimo arco 403",
+      "url": "b8594e29d475eeea.html",
+      "raw": "fonti/b8594e29d475eeea.md",
+      "sha256": "f744392ee158c5ebda01a4364d98174b560aee252df9c0eea0452066f2a0f19b",
+      "bytes": 11233
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/423_una-guida-dice-no.md",
+      "title": "423 una-guida-dice-no",
+      "group": "Novel — undicesimo arco 403",
+      "url": "ae094950ad7ac35b.html",
+      "raw": "fonti/ae094950ad7ac35b.md",
+      "sha256": "b9b62827ff5744b51cdea455f5389a517130ff9ea6277f027f0414990e161a16",
+      "bytes": 12802
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/423_a-guide-says-no.md",
+      "title": "423 a-guide-says-no",
+      "group": "Novel — undicesimo arco 403",
+      "url": "c0de8a999b9b963c.html",
+      "raw": "fonti/c0de8a999b9b963c.md",
+      "sha256": "449b596df889e68f2c671ddac0dcab414ac7d243131ac02afbf3457238a00a6a",
+      "bytes": 11697
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/424_le-porte-che-conosco.md",
+      "title": "424 le-porte-che-conosco",
+      "group": "Novel — undicesimo arco 403",
+      "url": "4fbf0da63b17ec3b.html",
+      "raw": "fonti/4fbf0da63b17ec3b.md",
+      "sha256": "33a753f309802d19e01382edefbb3078d9fa86426092fa8c71aecdb88aa8a606",
+      "bytes": 11744
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/424_the-doors-i-know.md",
+      "title": "424 the-doors-i-know",
+      "group": "Novel — undicesimo arco 403",
+      "url": "c1d68dc592a519b9.html",
+      "raw": "fonti/c1d68dc592a519b9.md",
+      "sha256": "753555b502b21d089db54b28408f221906b084d7a2a71bd203c300c5d8a9046e",
+      "bytes": 11300
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/425_il-proprietario-delle-catene.md",
+      "title": "425 il-proprietario-delle-catene",
+      "group": "Novel — undicesimo arco 403",
+      "url": "07fe281f5100c659.html",
+      "raw": "fonti/07fe281f5100c659.md",
+      "sha256": "cd8c7cef62e27fb2daa6303ba70f7670e5ed77cd47d309f914f2442a2efd7132",
+      "bytes": 13225
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/425_the-owner-of-the-chains.md",
+      "title": "425 the-owner-of-the-chains",
+      "group": "Novel — undicesimo arco 403",
+      "url": "31fc22be354d25e9.html",
+      "raw": "fonti/31fc22be354d25e9.md",
+      "sha256": "dd34dcdbd98301ae780ff73cc1745f0bd5650b5063b8fdc17997a105f9f16a76",
+      "bytes": 12543
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/426_la-galleria-aperta.md",
+      "title": "426 la-galleria-aperta",
+      "group": "Novel — undicesimo arco 403",
+      "url": "b5d69358ea77606a.html",
+      "raw": "fonti/b5d69358ea77606a.md",
+      "sha256": "ed3065565225c1d59220a1a5f90529fbcb9954b720b0e662e248ebe65990e027",
+      "bytes": 12846
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/426_the-open-gallery.md",
+      "title": "426 the-open-gallery",
+      "group": "Novel — undicesimo arco 403",
+      "url": "4e8d582885f60ad9.html",
+      "raw": "fonti/4e8d582885f60ad9.md",
+      "sha256": "4156fa74ec8c89642360ef4ab87af70d42bf439139dae00570c81ecd67b967b6",
+      "bytes": 12426
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/427_custodire-un-angelo.md",
+      "title": "427 custodire-un-angelo",
+      "group": "Novel — undicesimo arco 403",
+      "url": "0a80a3700abc5bab.html",
+      "raw": "fonti/0a80a3700abc5bab.md",
+      "sha256": "c53384871f54576ad5c13aec5023959ae08bbfdf4ecc032d5e5ab412759ca925",
+      "bytes": 13517
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/427_keeping-an-angel.md",
+      "title": "427 keeping-an-angel",
+      "group": "Novel — undicesimo arco 403",
+      "url": "0a54d8c556c3921b.html",
+      "raw": "fonti/0a54d8c556c3921b.md",
+      "sha256": "ae96dd8eaed54bbcc55bdb14c88e59182d9608489400ddd078ea7399ebeaa13f",
+      "bytes": 12916
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/428_la-copia-scomoda.md",
+      "title": "428 la-copia-scomoda",
+      "group": "Novel — undicesimo arco 403",
+      "url": "fa126f624babfc31.html",
+      "raw": "fonti/fa126f624babfc31.md",
+      "sha256": "0916571b64390061d4c387343bad3a7d42d135c323110a5c4c2829d55db636ed",
+      "bytes": 12571
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/428_the-awkward-copy.md",
+      "title": "428 the-awkward-copy",
+      "group": "Novel — undicesimo arco 403",
+      "url": "589f0687a84c084b.html",
+      "raw": "fonti/589f0687a84c084b.md",
+      "sha256": "581402a290025919a889d0422141d61cc0fcaf94683cde74fc5d18270350e212",
+      "bytes": 11755
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/429_il-lavoro-di-tornare.md",
+      "title": "429 il-lavoro-di-tornare",
+      "group": "Novel — undicesimo arco 403",
+      "url": "f1489b4598689045.html",
+      "raw": "fonti/f1489b4598689045.md",
+      "sha256": "b292e495410d0ab54c0f6d3dda7c5b7cd3dd98e5cd5217da7e3bafd121301975",
+      "bytes": 12307
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/429_the-work-of-returning.md",
+      "title": "429 the-work-of-returning",
+      "group": "Novel — undicesimo arco 403",
+      "url": "4962e61542d39d9a.html",
+      "raw": "fonti/4962e61542d39d9a.md",
+      "sha256": "2ce9606f09272d21324b560975f18c4ab3fe98896b172c2379bc3988b26d37f5",
+      "bytes": 11430
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/430_il-carico-che-respira.md",
+      "title": "430 il-carico-che-respira",
+      "group": "Novel — undicesimo arco 403",
+      "url": "82c56d30866d9118.html",
+      "raw": "fonti/82c56d30866d9118.md",
+      "sha256": "c854e01e84eb5dce40761d26989d60f7662a338bfd4cbdc21ea6c6992d94f0fa",
+      "bytes": 13055
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/430_the-cargo-that-breathes.md",
+      "title": "430 the-cargo-that-breathes",
+      "group": "Novel — undicesimo arco 403",
+      "url": "341908df89a0eead.html",
+      "raw": "fonti/341908df89a0eead.md",
+      "sha256": "8495d4ae2e00c141583c66efbeb5bd9a61af17a1c4f52bf7c8cb64a62e9c4b0b",
+      "bytes": 12329
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/431_quello-che-non-si-ripara-con-una-porta.md",
+      "title": "431 quello-che-non-si-ripara-con-una-porta",
+      "group": "Novel — undicesimo arco 403",
+      "url": "f66e0e4eb3a2a627.html",
+      "raw": "fonti/f66e0e4eb3a2a627.md",
+      "sha256": "a422adabb230ad57621c0757ec510c47b70ce8b16cc71061f82a1f2c7a587c4f",
+      "bytes": 12872
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/431_what-a-door-cannot-mend.md",
+      "title": "431 what-a-door-cannot-mend",
+      "group": "Novel — undicesimo arco 403",
+      "url": "8adc3aea34f6314b.html",
+      "raw": "fonti/8adc3aea34f6314b.md",
+      "sha256": "c553288bc6fcd58a40effa840c99c8fad830808254e40f3bfb24cabd143a548f",
+      "bytes": 12060
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/432_restituire-il-banco.md",
+      "title": "432 restituire-il-banco",
+      "group": "Novel — undicesimo arco 403",
+      "url": "fb848ef3b5c1d1fe.html",
+      "raw": "fonti/fb848ef3b5c1d1fe.md",
+      "sha256": "bf4df1a8094cd339a68f69eb43eceb9cc6922f1816dee67a232de13a7aa3786a",
+      "bytes": 12634
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/432_returning-the-bench.md",
+      "title": "432 returning-the-bench",
+      "group": "Novel — undicesimo arco 403",
+      "url": "09245be46a48f1c8.html",
+      "raw": "fonti/09245be46a48f1c8.md",
+      "sha256": "0f1bb080eaf4cac17c63643d2565d56c0b76eb610beb9408c2860e3e191c362a",
+      "bytes": 11914
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/433_un-custode-raggiungibile.md",
+      "title": "433 un-custode-raggiungibile",
+      "group": "Novel — undicesimo arco 403",
+      "url": "f827242c944cdeed.html",
+      "raw": "fonti/f827242c944cdeed.md",
+      "sha256": "f6f3114f05570b62d660c1728bf54faa69897110536d67b5a9046a33cb9b5cec",
+      "bytes": 12293
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/433_a-custodian-within-reach.md",
+      "title": "433 a-custodian-within-reach",
+      "group": "Novel — undicesimo arco 403",
+      "url": "539195b5faa77e81.html",
+      "raw": "fonti/539195b5faa77e81.md",
+      "sha256": "39a3b0260966efed040be82af26a1830e3e6bca0f760d35c6f17c4ea0fc3cd8f",
+      "bytes": 11188
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/434_un-amico-non-un-suddito.md",
+      "title": "434 un-amico-non-un-suddito",
+      "group": "Novel — undicesimo arco 403",
+      "url": "48b7e7d43f9e69c3.html",
+      "raw": "fonti/48b7e7d43f9e69c3.md",
+      "sha256": "ff0c5a023684b90a26da92f1e1773683138edf7dc27561ba123c52f542d65f01",
+      "bytes": 12262
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/434_a-friend-not-a-subject.md",
+      "title": "434 a-friend-not-a-subject",
+      "group": "Novel — undicesimo arco 403",
+      "url": "0528c26d90ba0ea9.html",
+      "raw": "fonti/0528c26d90ba0ea9.md",
+      "sha256": "d49757d3daf1ec670da77f0b31ddffc7e6846220cf27fe2ce87774e4514d586c",
+      "bytes": 11488
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/435_il-presente-del-liberato.md",
+      "title": "435 il-presente-del-liberato",
+      "group": "Novel — undicesimo arco 403",
+      "url": "eba5c2bd217ddb97.html",
+      "raw": "fonti/eba5c2bd217ddb97.md",
+      "sha256": "628e78575b6bec554fb50379c53d0b3cb3a9c5aa25075cf35448b26819c28f19",
+      "bytes": 12418
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/435_the-freed-man-s-present.md",
+      "title": "435 the-freed-man-s-present",
+      "group": "Novel — undicesimo arco 403",
+      "url": "1aabe5e9a85a9375.html",
+      "raw": "fonti/1aabe5e9a85a9375.md",
+      "sha256": "772eac16b678089b0a81c019ebd694c67826db155bc1c1ce4fb6b1582e8d9584",
+      "bytes": 11082
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/436_la-strada-del-ritorno.md",
+      "title": "436 la-strada-del-ritorno",
+      "group": "Novel — undicesimo arco 403",
+      "url": "77f2ac6c3c0681f6.html",
+      "raw": "fonti/77f2ac6c3c0681f6.md",
+      "sha256": "2f5f060619c6300451d029b7c074928c7efd7c37d68f7e770b3d92e9a14f1808",
+      "bytes": 12044
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/436_the-road-back.md",
+      "title": "436 the-road-back",
+      "group": "Novel — undicesimo arco 403",
+      "url": "81ef5102b06698c9.html",
+      "raw": "fonti/81ef5102b06698c9.md",
+      "sha256": "2cd152de926494fa6095d27594c7a62a7a394650d3fcc4269fe15229bf4cdf4f",
+      "bytes": 10785
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/437_margin.md",
+      "title": "437 margin",
+      "group": "Novel — undicesimo arco 403",
+      "url": "9107254e9eb98d76.html",
+      "raw": "fonti/9107254e9eb98d76.md",
+      "sha256": "3a9a0b51459b28fed20d57ef1528f64324541bf3be6faa67d37e9e712ef2db32",
+      "bytes": 12188
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/437_margin.md",
+      "title": "437 margin",
+      "group": "Novel — undicesimo arco 403",
+      "url": "7451cb670d4eb6cb.html",
+      "raw": "fonti/7451cb670d4eb6cb.md",
+      "sha256": "9c90848ca5612d1a185dfaac5e38ebc7e3504996fe27ea7734dfba85cd7dfa64",
+      "bytes": 11047
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/IT/Volume_03/438_la-firma-sotto-il-nome.md",
+      "title": "438 la-firma-sotto-il-nome",
+      "group": "Novel — undicesimo arco 403",
+      "url": "9ac003e9f9a89631.html",
+      "raw": "fonti/9ac003e9f9a89631.md",
+      "sha256": "4e0169a3d0e7cdf9c97509d089e9e6595c8e8df6bd8dc7b5013f0adb2658d8d3",
+      "bytes": 12187
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/EN/Volume_03/438_the-signature-beneath-the-name.md",
+      "title": "438 the-signature-beneath-the-name",
+      "group": "Novel — undicesimo arco 403",
+      "url": "b07538badd00c436.html",
+      "raw": "fonti/b07538badd00c436.md",
+      "sha256": "27f2f43c745b28526286638cf5296e590341cb97bc7bc2580bd1ccf6888e25b1",
+      "bytes": 12037
+    },
+    {
+      "source": "CANONE_VIGENTE/Continuita_letteraria_403.json",
+      "title": "Continuita letteraria 403",
+      "group": "Novel — undicesimo arco 403",
+      "url": "9cea0c7cb08ca0cb.html",
+      "raw": "fonti/9cea0c7cb08ca0cb.json",
+      "sha256": "a0f57c8138826b9272c76977d4f9fb6cf4eacb337c575281e86e36d5cf76d178",
+      "bytes": 1926018
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/MANIFEST_NOVEL_025.json",
+      "title": "MANIFEST NOVEL 025",
+      "group": "Novel — undicesimo arco 403",
+      "url": "15c988a0bdccb34c.html",
+      "raw": "fonti/15c988a0bdccb34c.json",
+      "sha256": "d02279fc336341c25ad60531872ac88abb4ab639ce728c3f46bc68fd81356317",
+      "bytes": 29409
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/REGISTRO_NOVEL_403.json",
+      "title": "REGISTRO NOVEL 403",
+      "group": "Novel — undicesimo arco 403",
+      "url": "e45076650a5b969d.html",
+      "raw": "fonti/e45076650a5b969d.json",
+      "sha256": "a7ba1796ba9142b9afc950995cee94228f3c19152f198bdc4519d73798f21d13",
+      "bytes": 242098
+    },
+    {
+      "source": "403_Registro_di_precedenza.md",
+      "title": "403 Registro di precedenza",
+      "group": "Novel — undicesimo arco 403",
+      "url": "d533f778d0cc59cf.html",
+      "raw": "fonti/d533f778d0cc59cf.md",
+      "sha256": "2eba9879d2d0943225b5ade8f0fb6540023cb866ddae44e92740fcfc2003da76",
+      "bytes": 290
+    },
+    {
+      "source": "RISERVATO_403_Regia_undicesimo_arco.md",
+      "title": "RISERVATO 403 Regia undicesimo arco",
+      "group": "Novel — undicesimo arco 403",
+      "url": "d9b6562ca3ed5f90.html",
+      "raw": "fonti/d9b6562ca3ed5f90.md",
+      "sha256": "9c17e979692e5c8441abcf3f8d395a1403f6cc121844c58679c223099fd8c083",
+      "bytes": 16927
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/LEGGIMI.md",
+      "title": "LEGGIMI",
+      "group": "Novel — undicesimo arco 403",
+      "url": "4b560f060b84f9a9.html",
+      "raw": "fonti/4b560f060b84f9a9.md",
+      "sha256": "c55b19e4bde38054adec35cddf47295a14a505ee4e39fd0c8c7a47078fde2dae",
+      "bytes": 281
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/LETTURA_Arco_11_IT.md",
+      "title": "LETTURA Arco 11 IT",
+      "group": "Novel — undicesimo arco 403",
+      "url": "893ca11d1cad827a.html",
+      "raw": "fonti/893ca11d1cad827a.md",
+      "sha256": "a5e6be98b8101a402a652483f4d4f37a3ff6141c4d62c53e9accea318cec826c",
+      "bytes": 493115
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/LETTURA_Arco_11_EN.md",
+      "title": "LETTURA Arco 11 EN",
+      "group": "Novel — undicesimo arco 403",
+      "url": "c131cca73673a9c1.html",
+      "raw": "fonti/c131cca73673a9c1.md",
+      "sha256": "879f61b580593d0e0ecb6c116818b0583b77f53bbe1342a27a2c9b3ae9dc760f",
+      "bytes": 462690
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/PUBBLICAZIONE/IT/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — undicesimo arco 403",
+      "url": "8d4d58202c75e721.html",
+      "raw": "fonti/8d4d58202c75e721.csv",
+      "sha256": "01efc5424d45c09b04e3e66fc4a4e58664092cf123afbf6fa583129b58cb45b0",
+      "bytes": 1577
+    },
+    {
+      "source": "NOVEL/EDIZIONE_025/PUBBLICAZIONE/EN/INDICE.csv",
+      "title": "INDICE",
+      "group": "Novel — undicesimo arco 403",
+      "url": "15cb1aa8ec7fb034.html",
+      "raw": "fonti/15cb1aa8ec7fb034.csv",
+      "sha256": "bbb1bbc6268f41f52366aa5d8802e078beebd8be19dc99a6b65f92249882f452",
+      "bytes": 1522
     }
   ],
   "precedence": "REGISTRO_PRECEDENZA_328.txt",
@@ -39641,7 +40451,7 @@
   "practical_faq_revision": "349",
   "operational_revision": "350",
   "current_topic_register": "350_Fonti_vigenti_per_argomento.md",
-  "current_revision": 402,
+  "current_revision": 403,
   "revision_373_scope": "Culti, legalità locale e pratiche biologiche; nessuna modifica delle progressioni.",
   "revision_374_scope": "Consolidamento, 24 rapporti, 48 reti, culture, fede, scene e risposta alle crisi. Progressioni e fatti protetti invariati.",
   "revision_376_scope": "Rappresentazione e applicazioni dell’orrore generativo, intimità aliena e scala ambientale e divina; nessuna progressione modificata.",
@@ -39652,9 +40462,9 @@
   "revision_381_scope": "Trentotto capitoli IT/EN; aggiornamenti letterari distinti dalla campagna.",
   "revision_382_scope": "58 capitoli, testo integrale italiano nella wiki e Biblioteca; secondo arco concluso, continuità della campagna distinta.",
   "revision_383_scope": "78 testi italiani integrali; terzo arco concluso, campagna distinta.",
-  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_401.json",
-  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019_ARCO06_ED020_ARCO07_ED021_ARCO08_ED022_ARCO09_ED023_ARCO10_ED024",
-  "current_novel_precedence_source": "401_Registro_di_precedenza.md",
+  "current_novel_source": "CANONE_VIGENTE/Continuita_letteraria_403.json",
+  "current_novel_edition": "ARCO01_ED012_ARCO02_ED014_ARCO03_ED016_ARCO04_ED018_ARCO05_ED019_ARCO06_ED020_ARCO07_ED021_ARCO08_ED022_ARCO09_ED023_ARCO10_ED024_ARCO11_ED025",
+  "current_novel_precedence_source": "403_Registro_di_precedenza.md",
   "revision_384_scope": "Ricomposizione in 25 capitoli, superata e conservata solo come archivio.",
   "revision_385_scope": "Primo arco italiano ampliato e revisionato, 38 capitoli separati. Inglese da riallineare; archi 2 e 3 non revisionati. Nessun accorpamento.",
   "english_novel_revision_385": false,
