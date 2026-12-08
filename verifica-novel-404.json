@@ -1,0 +1,144 @@
+{
+  "revision": 404,
+  "chapter_pairs": 40,
+  "first_438_wiki_bodies_unchanged": true,
+  "protected_files_checked": 2637,
+  "source_hashes_checked": 4563,
+  "it_words": 77513,
+  "en_words": 77288,
+  "word_ranges": {
+    "it": [
+      1835,
+      2126
+    ],
+    "en": [
+      1809,
+      2180
+    ]
+  },
+  "errors": [],
+  "editorial": {
+    "revision": 404,
+    "date": "2026-12-08",
+    "whole_arc_reviewed": true,
+    "chapter_range": [
+      439,
+      478
+    ],
+    "protected_sources_checked": 2637,
+    "review_reports": [
+      "PEER_BY_A.json",
+      "PEER_BY_B.json",
+      "PEER_BY_C.json"
+    ],
+    "method": [
+      "Quaranta capitoli integrali per lingua, autorevisione dei file effettivi e metadati con conteggi eSHA.",
+      "Seconda lettura indipendente integrale delle due lingue, ripartita fra regia e collaboratori senza riletture del proprio testo conteggiate come indipendenti; copertura e SHA delle versioni finali controllati.",
+      "Rilievi concreti e raccordi risolti prima dell’approvazione; letture di regia dei punti critici documentate separatamente.",
+      "Controllo di storia, biologie, conoscenze, fonti, autorità e ranghi; Ruin acontatto, Will volontà e non motricità, cinqueVI con un centro.",
+      "Viaggi, corrispondenza, spese professionali e fondi personali, conti personali e custodia investita verificati sulle scene effettive.",
+      "Campagna distinta dalla novel; VolumiI–IIcompleti,VolumeIIIin corso; nessuna scena futura convertita in fatto."
+    ],
+    "unresolved_concrete_errors": [],
+    "resolved_findings": [
+      {
+        "id": "A12-453-01",
+        "n": 453,
+        "resolution": "B precisa capacità del piano delcarro: corpo+1persona; Wena alposto anteriore. PassaggiITEN verificati."
+      },
+      {
+        "id": "A12-454-01",
+        "n": 454,
+        "resolution": "B sostituisce completataquellamattina con allarrivo; preservata marcia diurna del15 finoVeyford. PassaggiITEN verificati."
+      },
+      {
+        "id": "A12-457-01",
+        "n": 457,
+        "resolution": "B adegua Ursin alruolo primario segretaria, femminile mirato ITEN; varianti verificate. Azioni CrownII invariate."
+      },
+      {
+        "id": "A12-464-01",
+        "n": [
+          463,
+          464
+        ],
+        "resolution": "EN463 battuta I want to pull my hand away; EN464incipit wanted to pull his hand away. Entrambi paragrafi modificati riletti dai file; eliminata ambiguità amputazione."
+      },
+      {
+        "id": "B-466-01",
+        "n": 466,
+        "severity": "concrete",
+        "description": "Eren donna: IT§8 gli→le; EN§13He→She; EN§8whichflowhe→she chiarisce referenteTempest.",
+        "status": "RESOLVED_C_PATCH_LOCALLY_VERIFIED"
+      },
+      {
+        "id": "B-470-01",
+        "n": 470,
+        "severity": "concrete",
+        "description": "1aprile: confronto29marzo avvenuto3giorni prima, non2. ITtre/ENthree days earlier.",
+        "status": "RESOLVED_C_PATCH_LOCALLY_VERIFIED"
+      },
+      {
+        "id": "B-478-01",
+        "n": 478,
+        "severity": "translation",
+        "description": "EN culture per coltura agricola; soup kitchen per locale della zuppa. Correzione richiesta C.",
+        "status": "RESOLVED_C_PATCH_LOCALLY_VERIFIED"
+      },
+      {
+        "id": "C-439-01",
+        "priority": 3,
+        "n": 439,
+        "language": "EN",
+        "issue": "Ruy took the bearing suona rilievo direzione, invece sta reggendo appoggio durante carico sospeso.",
+        "requested_fix": "Ruy steadied the support from the dry side o equivalente.",
+        "status": "RESOLVED_VARIANT_READ"
+      },
+      {
+        "id": "C-446-01",
+        "priority": 3,
+        "n": 446,
+        "language": "EN",
+        "issue": "ENhadher sketchaggiungeazionepazientedisegna vsITLefecevedereilbordodisegnatopre esistent e.",
+        "requested_fix": "Edith showed her the metal edge drawn on the assistance sheet to establish where they had removed the piece.",
+        "status": "RESOLVED_VARIANT_READ"
+      },
+      {
+        "id": "C-449-01",
+        "priority": 3,
+        "n": 449,
+        "language": "EN",
+        "issue": "Thedukeheldtheemptycupwiththeeyesofaman suonastrumentaletenerecongliocchi.",
+        "requested_fix": "Thedukeheldtheemptycup,lookinglikeamanwhoknewperfectlywellthatsomethingelsecouldbedone o equivalente.",
+        "status": "RESOLVED_VARIANT_READ"
+      }
+    ],
+    "technical_integration": "Da verificare dopo esportazione."
+  },
+  "style_signals": {
+    "IT": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    },
+    "EN": {
+      "quote_signals": [],
+      "repeated_long_paragraphs": []
+    }
+  },
+  "html_files_checked": 7312,
+  "local_links_checked": 225735,
+  "local_link_errors": 0,
+  "current_novel_chapters": 478,
+  "volume1_complete": true,
+  "volume2_complete": true,
+  "volume3_complete": false,
+  "volume3_written_chapters": 80,
+  "volume3_planned_chapters": 200,
+  "current_arc": 12,
+  "next_arc": 13,
+  "next_chapter": 479,
+  "novel_campaign_independent": true,
+  "zip_created": false,
+  "push_performed": false,
+  "publication_pending_user_push": true
+}

@@ -116,7 +116,7 @@
     "title": "Adrien Veyne",
     "kind": "Personaggi",
     "url": "cast-124-adrien-veyne.html",
-    "bytes": 36504,
+    "bytes": 40240,
     "image_count": 2
   },
   {
@@ -220,7 +220,7 @@
     "title": "Alexander Valcienne",
     "kind": "Personaggi",
     "url": "cast-001-alexander-valcienne.html",
-    "bytes": 178337,
+    "bytes": 191564,
     "image_count": 7
   },
   {
@@ -500,7 +500,7 @@
     "title": "Archive",
     "kind": "Effigi",
     "url": "archive.html",
-    "bytes": 133646,
+    "bytes": 135001,
     "image_count": 2
   },
   {
@@ -904,6 +904,14 @@
     "image_count": 1
   },
   {
+    "id": "NOVEL-ARC-12",
+    "title": "Arco 12 — The Living Orchard",
+    "kind": "Archi della novel",
+    "url": "novel-arco-12-the-living-orchard.html",
+    "bytes": 14980,
+    "image_count": 1
+  },
+  {
     "id": "NOVEL-ARC-02",
     "title": "Arco 2 — The Price of a Miracle",
     "kind": "Archi della novel",
@@ -1092,7 +1100,7 @@
     "title": "Arven Sorel",
     "kind": "Personaggi",
     "url": "cast-479-arven-sorel.html",
-    "bytes": 22801,
+    "bytes": 24342,
     "image_count": 2
   },
   {
@@ -1204,7 +1212,7 @@
     "title": "Astrid Noll",
     "kind": "Personaggi",
     "url": "cast-177-astrid-noll.html",
-    "bytes": 24441,
+    "bytes": 25063,
     "image_count": 2
   },
   {
@@ -1309,6 +1317,14 @@
     "kind": "Testo integrale della novel",
     "url": "novel-ed025-arco11-lettura.html",
     "bytes": 520784,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-READING-ED026-IT",
+    "title": "AVARENNE — Arco 12 integrale italiano",
+    "kind": "Testo integrale della novel",
+    "url": "novel-ed026-arco12-lettura.html",
+    "bytes": 516421,
     "image_count": 0
   },
   {
@@ -1420,7 +1436,7 @@
     "title": "AVARENNE — La novel integrale, IT / EN",
     "kind": "Opera",
     "url": "novel.html",
-    "bytes": 95886,
+    "bytes": 104034,
     "image_count": 0
   },
   {
@@ -1588,7 +1604,7 @@
     "title": "AVARENNE — The complete novel text, IT / EN",
     "kind": "Opera",
     "url": "novel-en.html",
-    "bytes": 95512,
+    "bytes": 103621,
     "image_count": 0
   },
   {
@@ -1605,6 +1621,14 @@
     "kind": "Testo integrale della novel",
     "url": "novel-ed016-arco03-reading-en.html",
     "bytes": 498980,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-READING-ED026-EN",
+    "title": "AVARENNE — Twelfth arc in English",
+    "kind": "Testo integrale della novel",
+    "url": "novel-ed026-arco12-reading-en.html",
+    "bytes": 475099,
     "image_count": 0
   },
   {
@@ -6164,7 +6188,15 @@
     "title": "Capitolo 438 — La firma sotto il nome",
     "kind": "Capitoli della novel",
     "url": "novel-volume-03-capitolo-438.html",
-    "bytes": 19348,
+    "bytes": 19520,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C439",
+    "title": "Capitolo 439 — Il conto della partenza",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-439.html",
+    "bytes": 20304,
     "image_count": 0
   },
   {
@@ -6176,11 +6208,171 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V03-C440",
+    "title": "Capitolo 440 — Un circuito proprio",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-440.html",
+    "bytes": 20851,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C441",
+    "title": "Capitolo 441 — Una riserva che finisce",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-441.html",
+    "bytes": 19902,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C442",
+    "title": "Capitolo 442 — I giorni per studiare",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-442.html",
+    "bytes": 19993,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C443",
+    "title": "Capitolo 443 — Ventitré",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-443.html",
+    "bytes": 19960,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C444",
+    "title": "Capitolo 444 — Quattro correnti",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-444.html",
+    "bytes": 20517,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C445",
+    "title": "Capitolo 445 — Un incarico che resta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-445.html",
+    "bytes": 20316,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C446",
+    "title": "Capitolo 446 — Il tempo del servizio",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-446.html",
+    "bytes": 20200,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C447",
+    "title": "Capitolo 447 — Il ferro freddo",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-447.html",
+    "bytes": 19541,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C448",
+    "title": "Capitolo 448 — Il fiume aspetta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-448.html",
+    "bytes": 19478,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C449",
+    "title": "Capitolo 449 — Sotto gli archi di Ossen",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-449.html",
+    "bytes": 19431,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C045",
     "title": "Capitolo 45 — Sei corone da guadagnare",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-capitolo-045.html",
     "bytes": 19651,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C450",
+    "title": "Capitolo 450 — La corrente contraria",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-450.html",
+    "bytes": 18717,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C451",
+    "title": "Capitolo 451 — Una sera sul ponte",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-451.html",
+    "bytes": 19129,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C452",
+    "title": "Capitolo 452 — La lettera arrivata da nord",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-452.html",
+    "bytes": 19631,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C453",
+    "title": "Capitolo 453 — La parte che non si vende",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-453.html",
+    "bytes": 20209,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C454",
+    "title": "Capitolo 454 — Dove cambia il battello",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-454.html",
+    "bytes": 20308,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C455",
+    "title": "Capitolo 455 — Il punto della scarica",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-455.html",
+    "bytes": 18737,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C456",
+    "title": "Capitolo 456 — Il nodo comune",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-456.html",
+    "bytes": 20125,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C457",
+    "title": "Capitolo 457 — La terra che sceglievano",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-457.html",
+    "bytes": 19321,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C458",
+    "title": "Capitolo 458 — Il campo che nutriva",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-458.html",
+    "bytes": 19091,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C459",
+    "title": "Capitolo 459 — La pagina che restava",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-459.html",
+    "bytes": 19648,
     "image_count": 0
   },
   {
@@ -6192,11 +6384,163 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V03-C460",
+    "title": "Capitolo 460 — Il nutrimento nascosto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-460.html",
+    "bytes": 19719,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C461",
+    "title": "Capitolo 461 — Il vivaio necessario",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-461.html",
+    "bytes": 19506,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C462",
+    "title": "Capitolo 462 — La via che sembrava aperta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-462.html",
+    "bytes": 19623,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C463",
+    "title": "Capitolo 463 — Sotto la venatura",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-463.html",
+    "bytes": 19997,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C464",
+    "title": "Capitolo 464 — La mano restituita",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-464.html",
+    "bytes": 19868,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C465",
+    "title": "Capitolo 465 — Il precedente diverso",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-465.html",
+    "bytes": 20328,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C466",
+    "title": "Capitolo 466 — Il peso della porta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-466.html",
+    "bytes": 19299,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C467",
+    "title": "Capitolo 467 — Il corpo non è il contratto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-467.html",
+    "bytes": 19192,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C468",
+    "title": "Capitolo 468 — Le cose da portare",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-468.html",
+    "bytes": 19249,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C469",
+    "title": "Capitolo 469 — La domanda ricevuta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-469.html",
+    "bytes": 19811,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C047",
     "title": "Capitolo 47 — Ventitré chilometri",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-capitolo-047.html",
     "bytes": 19622,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C470",
+    "title": "Capitolo 470 — La diramazione antica",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-470.html",
+    "bytes": 19901,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C471",
+    "title": "Capitolo 471 — La scelta del raccolto",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-471.html",
+    "bytes": 19222,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C472",
+    "title": "Capitolo 472 — Una porta di casa",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-472.html",
+    "bytes": 19406,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C473",
+    "title": "Capitolo 473 — La custodia verificata",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-473.html",
+    "bytes": 19593,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C474",
+    "title": "Capitolo 474 — La mano conosciuta",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-474.html",
+    "bytes": 19307,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C475",
+    "title": "Capitolo 475 — Il compenso e il debito",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-475.html",
+    "bytes": 18864,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C476",
+    "title": "Capitolo 476 — Senza il fiume",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-476.html",
+    "bytes": 19450,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C477",
+    "title": "Capitolo 477 — Una risposta che non arriva al mondo",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-477.html",
+    "bytes": 19329,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C478",
+    "title": "Capitolo 478 — Le finestre accese",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-capitolo-478.html",
+    "bytes": 19227,
     "image_count": 0
   },
   {
@@ -9876,7 +10220,15 @@
     "title": "Chapter 438 — The Signature Beneath the Name",
     "kind": "Capitoli della novel",
     "url": "novel-volume-03-chapter-438-en.html",
-    "bytes": 19206,
+    "bytes": 19382,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C439-EN",
+    "title": "Chapter 439 — Counting the Cost of Leaving",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-439-en.html",
+    "bytes": 19380,
     "image_count": 0
   },
   {
@@ -9888,11 +10240,171 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V03-C440-EN",
+    "title": "Chapter 440 — A Circuit of Her Own",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-440-en.html",
+    "bytes": 19904,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C441-EN",
+    "title": "Chapter 441 — A Reserve That Runs Out",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-441-en.html",
+    "bytes": 18818,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C442-EN",
+    "title": "Chapter 442 — Days to Study",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-442-en.html",
+    "bytes": 18850,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C443-EN",
+    "title": "Chapter 443 — Twenty-Three",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-443-en.html",
+    "bytes": 18746,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C444-EN",
+    "title": "Chapter 444 — Four Currents",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-444-en.html",
+    "bytes": 19242,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C445-EN",
+    "title": "Chapter 445 — Work That Stays",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-445-en.html",
+    "bytes": 18752,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C446-EN",
+    "title": "Chapter 446 — Time in Service",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-446-en.html",
+    "bytes": 18628,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C447-EN",
+    "title": "Chapter 447 — Cold Iron",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-447-en.html",
+    "bytes": 18070,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C448-EN",
+    "title": "Chapter 448 — The River Waits",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-448-en.html",
+    "bytes": 17983,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C449-EN",
+    "title": "Chapter 449 — Beneath the Arches of Ossen",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-449-en.html",
+    "bytes": 17989,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C045-EN",
     "title": "Chapter 45 — Six Crowns to Earn",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-chapter-045-en.html",
     "bytes": 19223,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C450-EN",
+    "title": "Chapter 450 — Against the Current",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-450-en.html",
+    "bytes": 18058,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C451-EN",
+    "title": "Chapter 451 — An Evening on Deck",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-451-en.html",
+    "bytes": 17852,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C452-EN",
+    "title": "Chapter 452 — The Letter from the North",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-452-en.html",
+    "bytes": 18446,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C453-EN",
+    "title": "Chapter 453 — The Part She Would Not Sell",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-453-en.html",
+    "bytes": 19287,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C454-EN",
+    "title": "Chapter 454 — Where They Changed Boats",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-454-en.html",
+    "bytes": 19437,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C455-EN",
+    "title": "Chapter 455 — The Point of Discharge",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-455-en.html",
+    "bytes": 18028,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C456-EN",
+    "title": "Chapter 456 — The Common Ground",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-456-en.html",
+    "bytes": 19177,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C457-EN",
+    "title": "Chapter 457 — The Ground They Chose",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-457-en.html",
+    "bytes": 18181,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C458-EN",
+    "title": "Chapter 458 — The Field That Fed Them",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-458-en.html",
+    "bytes": 17980,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C459-EN",
+    "title": "Chapter 459 — The Page She Kept",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-459-en.html",
+    "bytes": 18601,
     "image_count": 0
   },
   {
@@ -9904,11 +10416,163 @@
     "image_count": 0
   },
   {
+    "id": "NOVEL-V03-C460-EN",
+    "title": "Chapter 460 — The Hidden Nourishment",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-460-en.html",
+    "bytes": 18741,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C461-EN",
+    "title": "Chapter 461 — The Necessary Nursery",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-461-en.html",
+    "bytes": 18388,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C462-EN",
+    "title": "Chapter 462 — The Route That Seemed Open",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-462-en.html",
+    "bytes": 18377,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C463-EN",
+    "title": "Chapter 463 — Beneath the Grain",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-463-en.html",
+    "bytes": 18477,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C464-EN",
+    "title": "Chapter 464 — A Hand Returned",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-464-en.html",
+    "bytes": 18568,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C465-EN",
+    "title": "Chapter 465 — A Different Precedent",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-465-en.html",
+    "bytes": 19800,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C466-EN",
+    "title": "Chapter 466 — The Weight of the Door",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-466-en.html",
+    "bytes": 18645,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C467-EN",
+    "title": "Chapter 467 — The Body Is Not the Contract",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-467-en.html",
+    "bytes": 18942,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C468-EN",
+    "title": "Chapter 468 — Things to Carry",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-468-en.html",
+    "bytes": 18593,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C469-EN",
+    "title": "Chapter 469 — The Question Received",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-469-en.html",
+    "bytes": 19071,
+    "image_count": 0
+  },
+  {
     "id": "NOVEL-V01-C047-EN",
     "title": "Chapter 47 — Twenty-Three Kilometers",
     "kind": "Capitoli della novel",
     "url": "novel-volume-01-chapter-047-en.html",
     "bytes": 18661,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C470-EN",
+    "title": "Chapter 470 — The Ancient Branch",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-470-en.html",
+    "bytes": 19102,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C471-EN",
+    "title": "Chapter 471 — Choosing the Harvest",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-471-en.html",
+    "bytes": 18486,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C472-EN",
+    "title": "Chapter 472 — A Door at Home",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-472-en.html",
+    "bytes": 18696,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C473-EN",
+    "title": "Chapter 473 — Verified Custody",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-473-en.html",
+    "bytes": 18965,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C474-EN",
+    "title": "Chapter 474 — The Familiar Hand",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-474-en.html",
+    "bytes": 18209,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C475-EN",
+    "title": "Chapter 475 — Wages and Debts",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-475-en.html",
+    "bytes": 17835,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C476-EN",
+    "title": "Chapter 476 — Without the River",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-476-en.html",
+    "bytes": 18206,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C477-EN",
+    "title": "Chapter 477 — An Answer the World Does Not Receive",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-477-en.html",
+    "bytes": 18000,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-V03-C478-EN",
+    "title": "Chapter 478 — The Lighted Windows",
+    "kind": "Capitoli della novel",
+    "url": "novel-volume-03-chapter-478-en.html",
+    "bytes": 18390,
     "image_count": 0
   },
   {
@@ -10852,7 +11516,7 @@
     "title": "Cradle",
     "kind": "Effigi",
     "url": "cradle.html",
-    "bytes": 66447,
+    "bytes": 67190,
     "image_count": 2
   },
   {
@@ -10925,6 +11589,14 @@
     "kind": "Cronologia della novel",
     "url": "novel-cronologia-401.html",
     "bytes": 31658,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-CHRONOLOGY-404",
+    "title": "Cronologia del dodicesimo arco — 404",
+    "kind": "Cronologia della novel",
+    "url": "novel-cronologia-404.html",
+    "bytes": 35180,
     "image_count": 0
   },
   {
@@ -11476,7 +12148,7 @@
     "title": "Deyran Ur",
     "kind": "Personaggi",
     "url": "cast-015-deyran-ur.html",
-    "bytes": 27576,
+    "bytes": 28157,
     "image_count": 4
   },
   {
@@ -11533,6 +12205,14 @@
     "kind": "Approfondimenti",
     "url": "doc-161-reti-e-copertura-del-cast.html",
     "bytes": 111637,
+    "image_count": 0
+  },
+  {
+    "id": "NOVEL-REVISION-404",
+    "title": "Dodicesimo arco — revisione 404",
+    "kind": "Opera",
+    "url": "novel-revisione-404.html",
+    "bytes": 10807,
     "image_count": 0
   },
   {
@@ -11604,7 +12284,7 @@
     "title": "Dorin Ossel",
     "kind": "Personaggi",
     "url": "cast-289-dorin-ossel.html",
-    "bytes": 17061,
+    "bytes": 21345,
     "image_count": 0
   },
   {
@@ -11772,7 +12452,7 @@
     "title": "Edith Torrel",
     "kind": "Personaggi",
     "url": "cast-127-edith-torrel.html",
-    "bytes": 66389,
+    "bytes": 66952,
     "image_count": 4
   },
   {
@@ -12100,7 +12780,7 @@
     "title": "Elias Veyne",
     "kind": "Personaggi",
     "url": "elias-veyne.html",
-    "bytes": 165681,
+    "bytes": 180358,
     "image_count": 7
   },
   {
@@ -12180,7 +12860,7 @@
     "title": "Elren Voss",
     "kind": "Personaggi",
     "url": "cast-027-elren-voss.html",
-    "bytes": 27318,
+    "bytes": 27915,
     "image_count": 4
   },
   {
@@ -12196,7 +12876,7 @@
     "title": "Elsa Norrel",
     "kind": "Personaggi",
     "url": "cast-582-elsa-norrel.html",
-    "bytes": 11700,
+    "bytes": 19162,
     "image_count": 1
   },
   {
@@ -12268,7 +12948,7 @@
     "title": "Erath Pell",
     "kind": "Personaggi",
     "url": "cast-039-erath-pell.html",
-    "bytes": 23140,
+    "bytes": 24129,
     "image_count": 2
   },
   {
@@ -12308,7 +12988,7 @@
     "title": "Eren Teth",
     "kind": "Personaggi",
     "url": "cast-336-eren-teth.html",
-    "bytes": 27547,
+    "bytes": 37271,
     "image_count": 4
   },
   {
@@ -12892,7 +13572,7 @@
     "title": "Guida decisionale del Narratore",
     "kind": "Consultazione",
     "url": "guida-decisionale-narratore.html",
-    "bytes": 13566,
+    "bytes": 13956,
     "image_count": 0
   },
   {
@@ -12900,7 +13580,7 @@
     "title": "Hadrik Vos",
     "kind": "Personaggi",
     "url": "cast-486-hadrik-vos.html",
-    "bytes": 23694,
+    "bytes": 24291,
     "image_count": 2
   },
   {
@@ -12972,7 +13652,7 @@
     "title": "Heart",
     "kind": "Effigi",
     "url": "heart.html",
-    "bytes": 105814,
+    "bytes": 108383,
     "image_count": 2
   },
   {
@@ -13092,7 +13772,7 @@
     "title": "Helia Welren",
     "kind": "Personaggi",
     "url": "cast-243-helia-welren.html",
-    "bytes": 26783,
+    "bytes": 27380,
     "image_count": 3
   },
   {
@@ -13404,7 +14084,7 @@
     "title": "Indice generale A–Z",
     "kind": "Indici",
     "url": "indice-generale.html",
-    "bytes": 278385,
+    "bytes": 288761,
     "image_count": 0
   },
   {
@@ -13468,7 +14148,7 @@
     "title": "Informazioni sulla wiki",
     "kind": "Enciclopedia",
     "url": "informazioni.html",
-    "bytes": 9356,
+    "bytes": 9746,
     "image_count": 0
   },
   {
@@ -13692,7 +14372,7 @@
     "title": "Iven Namar",
     "kind": "Personaggi",
     "url": "cast-029-iven-namar.html",
-    "bytes": 25677,
+    "bytes": 27007,
     "image_count": 4
   },
   {
@@ -13708,7 +14388,7 @@
     "title": "Jacques Boren",
     "kind": "Personaggi",
     "url": "cast-290-jacques-boren.html",
-    "bytes": 17399,
+    "bytes": 20008,
     "image_count": 0
   },
   {
@@ -14092,7 +14772,7 @@
     "title": "La novel — dettagli, fonti e precedenza",
     "kind": "Opera",
     "url": "novel-dettagli-e-fonti.html",
-    "bytes": 8619,
+    "bytes": 9009,
     "image_count": 0
   },
   {
@@ -14380,7 +15060,7 @@
     "title": "Lise Veyne",
     "kind": "Personaggi",
     "url": "cast-126-lise-veyne.html",
-    "bytes": 35604,
+    "bytes": 38093,
     "image_count": 2
   },
   {
@@ -14388,7 +15068,7 @@
     "title": "Livia Varn",
     "kind": "Personaggi",
     "url": "cast-032-livia-varn.html",
-    "bytes": 109682,
+    "bytes": 120877,
     "image_count": 5
   },
   {
@@ -14548,7 +15228,7 @@
     "title": "L’opera",
     "kind": "Indici tematici",
     "url": "opera.html",
-    "bytes": 29397,
+    "bytes": 29787,
     "image_count": 48
   },
   {
@@ -14700,7 +15380,15 @@
     "title": "Mara Veyne",
     "kind": "Personaggi",
     "url": "cast-125-mara-veyne.html",
-    "bytes": 14096,
+    "bytes": 14677,
+    "image_count": 0
+  },
+  {
+    "id": "NOV-404-01",
+    "title": "Mara Veyt — personaggio della novel",
+    "kind": "Personaggi della novel",
+    "url": "novel-personaggio-mara-veyt.html",
+    "bytes": 8985,
     "image_count": 0
   },
   {
@@ -14716,7 +15404,7 @@
     "title": "Marcel Ruy",
     "kind": "Personaggi",
     "url": "cast-031-marcel-ruy.html",
-    "bytes": 72193,
+    "bytes": 75199,
     "image_count": 4
   },
   {
@@ -15420,7 +16108,7 @@
     "title": "Neris Cal",
     "kind": "Personaggi",
     "url": "cast-077-neris-cal.html",
-    "bytes": 14700,
+    "bytes": 22161,
     "image_count": 2
   },
   {
@@ -15702,6 +16390,14 @@
     "url": "cast-139-odette-sarin.html",
     "bytes": 16690,
     "image_count": 2
+  },
+  {
+    "id": "NOV-404-02",
+    "title": "Odile Frin — personaggio della novel",
+    "kind": "Personaggi della novel",
+    "url": "novel-personaggio-odile-frin.html",
+    "bytes": 6996,
+    "image_count": 0
   },
   {
     "id": "CAST-619",
@@ -16060,7 +16756,7 @@
     "title": "Othrem Cal",
     "kind": "Personaggi",
     "url": "cast-013-othrem-cal.html",
-    "bytes": 24544,
+    "bytes": 27135,
     "image_count": 4
   },
   {
@@ -16108,7 +16804,7 @@
     "title": "Pagina principale",
     "kind": "Enciclopedia",
     "url": "index.html",
-    "bytes": 24635,
+    "bytes": 25025,
     "image_count": 33
   },
   {
@@ -16252,7 +16948,7 @@
     "title": "Personaggi",
     "kind": "Indici tematici",
     "url": "personaggi.html",
-    "bytes": 218798,
+    "bytes": 219502,
     "image_count": 330
   },
   {
@@ -16428,7 +17124,7 @@
     "title": "Progetto arco 12 — The Living Orchard",
     "kind": "Progettazione della novel",
     "url": "novel-progetto-arco-12.html",
-    "bytes": 21206,
+    "bytes": 21649,
     "image_count": 1
   },
   {
@@ -16476,7 +17172,7 @@
     "title": "Protocollo operativo del Narratore",
     "kind": "Consegna",
     "url": "protocollo-narratore.html",
-    "bytes": 35203,
+    "bytes": 35593,
     "image_count": 0
   },
   {
@@ -16996,7 +17692,7 @@
     "title": "Room Six",
     "kind": "Luoghi soprannaturali",
     "url": "room-six.html",
-    "bytes": 22823,
+    "bytes": 23547,
     "image_count": 3
   },
   {
@@ -17460,7 +18156,7 @@
     "title": "Seed",
     "kind": "Effigi",
     "url": "seed.html",
-    "bytes": 107364,
+    "bytes": 109847,
     "image_count": 2
   },
   {
@@ -17708,7 +18404,7 @@
     "title": "Sevra Dhal",
     "kind": "Personaggi",
     "url": "cast-478-sevra-dhal.html",
-    "bytes": 21739,
+    "bytes": 29769,
     "image_count": 2
   },
   {
@@ -17748,7 +18444,7 @@
     "title": "Silas Merrow",
     "kind": "Personaggi",
     "url": "cast-035-silas-merrow.html",
-    "bytes": 46177,
+    "bytes": 46737,
     "image_count": 5
   },
   {
@@ -18140,7 +18836,7 @@
     "title": "Talren Soth",
     "kind": "Personaggi",
     "url": "cast-018-talren-soth.html",
-    "bytes": 31704,
+    "bytes": 33169,
     "image_count": 4
   },
   {
@@ -18204,7 +18900,7 @@
     "title": "Tavian Rell",
     "kind": "Personaggi",
     "url": "cast-588-tavian-rell.html",
-    "bytes": 15916,
+    "bytes": 17323,
     "image_count": 3
   },
   {
@@ -18244,7 +18940,7 @@
     "title": "Tempest",
     "kind": "Effigi",
     "url": "tempest.html",
-    "bytes": 107565,
+    "bytes": 109965,
     "image_count": 2
   },
   {
@@ -19252,7 +19948,7 @@
     "title": "The Living Orchard",
     "kind": "Archi narrativi",
     "url": "arc-12-the-living-orchard.html",
-    "bytes": 17316,
+    "bytes": 17970,
     "image_count": 1
   },
   {
@@ -19404,7 +20100,7 @@
     "title": "The Origin",
     "kind": "Roots",
     "url": "root-01-the-origin.html",
-    "bytes": 85718,
+    "bytes": 86461,
     "image_count": 5
   },
   {
@@ -19804,7 +20500,7 @@
     "title": "The Unbound Exchange",
     "kind": "Organizzazioni",
     "url": "group-unbound-the-unbound-exchange.html",
-    "bytes": 50519,
+    "bytes": 51243,
     "image_count": 3
   },
   {
@@ -19844,7 +20540,7 @@
     "title": "The Unburied Name",
     "kind": "Volumi",
     "url": "vol-03-the-unburied-name.html",
-    "bytes": 14252,
+    "bytes": 14924,
     "image_count": 6
   },
   {
@@ -20396,7 +21092,7 @@
     "title": "Ursin Erel",
     "kind": "Personaggi",
     "url": "cast-286-ursin-erel.html",
-    "bytes": 15955,
+    "bytes": 17834,
     "image_count": 2
   },
   {
@@ -20820,7 +21516,7 @@
     "title": "Volume III — The Unburied Name: progetto",
     "kind": "Progettazione della novel",
     "url": "novel-volume-03-progetto.html",
-    "bytes": 11307,
+    "bytes": 11687,
     "image_count": 1
   },
   {
@@ -20876,7 +21572,7 @@
     "title": "Wena Cadrin",
     "kind": "Personaggi",
     "url": "cast-421-wena-cadrin.html",
-    "bytes": 19504,
+    "bytes": 21003,
     "image_count": 4
   },
   {
@@ -21172,7 +21868,7 @@
     "title": "Ysra Venn",
     "kind": "Personaggi",
     "url": "cast-023-ysra-venn.html",
-    "bytes": 24000,
+    "bytes": 27037,
     "image_count": 4
   },
   {
